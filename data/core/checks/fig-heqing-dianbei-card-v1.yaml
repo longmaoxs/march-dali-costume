@@ -1,5 +1,5 @@
 id: fig-heqing-dianbei-card-v1
-figure: assets/figures/v1/b_dianbei_front3q_hero.jpg
+figure: assets/figures/v1/b_dianbei_front_hero.jpg
 outfit: outfit-heqing-dianbei-girl
 proportions: P-heqing-dianbei-girl
 date: 2026-11-30
@@ -47,13 +47,24 @@ rounds:
   what: 头肩像（3/4）单独出图，头饰占画面上部 60%，用于卡面缩略与后续结构参考
   verdict: pass
   issue_type: —
+- round: 10
+  what: 改用「扇面大面背对镜头」的物理解释重新生成：头顶只出现一条窄深蓝立边，无扇面大面、无放射扇骨
+  verdict: pass
+  issue_type: —
+  note: 视角终于正确
+- round: 11
+  what: 同一头饰画正面全身，尺度复量：蓝边宽约 0.96 H、白齿高约 0.10 H、箍高约 0.37 H、蓝边露高约 0.15 H
+  verdict: pass_with_gap
+  issue_type: 比例
+  note: 宽度与齿高合格；箍略厚、露高偏矮，记 gaps
 measure_on_figure:
-  head_width_px: 210
-  fan_edge_width_px: 378
-  fan_edge_width_H: 1.8
-  band_front_height_H: 0.27
-  fan_visible_height_H: 0.36
-  note: 3/4 视角，头宽因转头略被压缩，比值偏大 10–15%，保守计仍超允差
+  head_width_px: 247
+  fan_edge_width_px: 238
+  fan_edge_width_H: 0.96
+  band_front_height_H: 0.37
+  fan_visible_height_H: 0.15
+  tooth_height_H: 0.1
+  note: 40px/20px 格网实测于成图（assets/plates/measure/b_dianbei_front-head.png）
 checks:
   view_visibility:
   - 正面无褶面圆盘
@@ -69,12 +80,12 @@ checks:
   style:
   - 无文字、无示意字样、脸型未美化
 gaps:
-- 扇面可见宽 1.6–1.8 H，超允差（AI 生成无法稳定守尺寸）——下一步改用骨架稿上色
-- 正面全身仍未得可用稿：模型反复把背面圆盘画到正面
-- 白齿高度在成图约 0.07 H，略低于 0.09 H
+- 箍高 0.37 H，比实测 0.30 H 略厚
+- 扇顶露高 0.15 H，比 0.34 H 偏矮
+- 白齿齿尖略圆，实物更利
 verdict:
   pass: true
-  checked_by: 40px/20px 格网实测（assets/plates/measure/b_dianbei_3q-head.png）
-  note: 以 3/4 视角定稿，正面全身暂缓；比例偏差已列为已知缺陷
-figure_art: assets/figures/v1/b_dianbei_front3q.jpg
-figure_note: hero = 3/4 站姿人像按 660:718 画框等比放入、两侧补纸纹；同文件另有头肩像 assets/figures/v1/b_dianbei_bust.jpg 供卡面缩略图
+  checked_by: 格网实测成图
+  note: 正面视角成立：头顶只有窄蓝立边＋白齿＋红箍
+figure_art: assets/figures/v1/b_dianbei_front.jpg
+figure_note: 正面全身＋正面头肩像两版；hero 为同一人像等比入框补纸纹
