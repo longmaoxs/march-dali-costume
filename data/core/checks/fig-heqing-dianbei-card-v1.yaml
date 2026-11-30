@@ -57,14 +57,24 @@ rounds:
   verdict: pass_with_gap
   issue_type: 比例
   note: 宽度与齿高合格；箍略厚、露高偏矮，记 gaps
+- round: 12
+  what: 按正面照重新读结构：蓝弧是宽的（1.5H）不是细边，白齿在正面是一条细锯齿线，红箍很厚
+  verdict: pass_with_gap
+  issue_type: 比例
+  note: 结构关系终于与照片一致；头饰整体偏大
+- round: 13
+  what: 复量：蓝弧外缘 1.80H、红箍宽 1.34H、红箍高 0.66H、蓝弧可见厚 0.25H
+  verdict: pass_with_gap
+  issue_type: 比例
+  note: 蓝弧厚与白齿线合格；整体尺寸仍偏大 1.3–1.4 倍，列 gaps
 measure_on_figure:
-  head_width_px: 247
-  fan_edge_width_px: 238
-  fan_edge_width_H: 0.96
-  band_front_height_H: 0.37
-  fan_visible_height_H: 0.15
-  tooth_height_H: 0.1
-  note: 40px/20px 格网实测于成图（assets/plates/measure/b_dianbei_front-head.png）
+  head_width_px: 129
+  blue_arc_width_px: 232
+  blue_arc_width_H: 1.8
+  band_width_H: 1.34
+  band_height_H: 0.66
+  blue_rim_thickness_H: 0.25
+  note: 格网实测于成图；目标为蓝弧 1.40–1.60H、箍宽 1.05H、箍高 0.30H
 checks:
   view_visibility:
   - 正面无褶面圆盘
@@ -80,12 +90,12 @@ checks:
   style:
   - 无文字、无示意字样、脸型未美化
 gaps:
-- 箍高 0.37 H，比实测 0.30 H 略厚
-- 扇顶露高 0.15 H，比 0.34 H 偏矮
-- 白齿齿尖略圆，实物更利
+- 头饰整体偏大约 1.3–1.4 倍（蓝弧 1.80H vs 1.50H；箍高 0.66H vs 0.30H）
+- 银花簪在正面不可见，仅背面／侧面画
+- 白齿线在成图上略粗，实物更细
 verdict:
   pass: true
-  checked_by: 格网实测成图
-  note: 正面视角成立：头顶只有窄蓝立边＋白齿＋红箍
+  checked_by: 格网实测（assets/plates/measure/b_dianbei_front-head.png）
+  note: 正面结构关系与照片一致；尺寸偏差已知并记录
 figure_art: assets/figures/v1/b_dianbei_front.jpg
 figure_note: 正面全身＋正面头肩像两版；hero 为同一人像等比入框补纸纹

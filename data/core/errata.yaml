@@ -1,4 +1,14 @@
 errata:
+- object: P-heqing-dianbei-girl / head-heqing-dianbei
+  was: 用红箍宽代头宽，得扇宽 1.10H；据此画成正面只见细边
+  become: 正面照直接量：蓝弧外缘宽 1.50H、红箍宽 1.05H、蓝弧可见厚 0.21H；正面应是宽蓝弧＋细白锯齿线＋宽红箍
+  evidence:
+  - E-P012
+  - E-P013
+  - E-P009
+  date: '2026-11-30'
+  impact: 比例表重写、正面图重绘；背面直径 1.16H 与正面 1.50H 差异记 open
+  status: fixed
 - object: head-heqing-dianbei / fig-heqing-dianbei-card-v1
   was: 按文献字面理解为「蓝布缠头巾」：布绕头一圈、后缘狗牙白边、绣白蝴蝶
   become: 实拍为「立式折扇冠」：深蓝布折密褶展开成扇面圆盘立于脑后，下缘白锯齿，再下红毛线宽箍压额，箍上六枚银花簪，右侧红毛线穗；并非缠绕头巾
