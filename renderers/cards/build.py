@@ -79,9 +79,27 @@ def check_photos(spec):
     if len(angles) < 2:
         raise SystemExit(f"G1.5 BLOCKED：实拍角度仅 {sorted(angles)}，要求 ≥2（正/侧/背/俯）")
 
+
+def check_figure(spec):
+    """G1.7 成图闸（standards/14-figure-check.md）：人像未通过自检不出卡。"""
+    cid = spec.get("figure_check")
+    if not cid:
+        raise SystemExit("G1.7 BLOCKED：spec 未挂 figure_check（先画人、再自检、后排版）")
+    path = ROOT / "data/core/checks" / f"{cid}.yaml"
+    if not path.exists():
+        raise SystemExit(f"G1.7 BLOCKED：自检记录 data/core/checks/{cid}.yaml 不存在")
+    d = yaml.safe_load(path.read_text(encoding="utf-8"))
+    if not (d.get("verdict") or {}).get("pass"):
+        rounds = d.get("rounds") or []
+        raise SystemExit(f"G1.7 BLOCKED：成图自检未通过（最后一轮 {rounds[-1].get('issue_type') if rounds else '无记录'}），先返工再排版")
+    hero = spec.get("hero", {}).get("img")
+    if hero and d.get("figure") and hero != d["figure"]:
+        raise SystemExit(f"G1.7 BLOCKED：自检针对 {d['figure']}，当前主图是 {hero}（换图须重检）")
+
 def build(spec_path):
     spec = yaml.safe_load(open(spec_path, encoding="utf-8"))
     check_photos(spec)
+    check_figure(spec)
     missing = []
     for im in [spec["hero"]["img"]] + [t["img"] for t in spec["thumbs"]]:
         if not (ROOT / im).exists():

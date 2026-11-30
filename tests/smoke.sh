@@ -14,3 +14,20 @@ else
 fi
 
 echo "SMOKE OK"
+
+# G1.7 成图闸反向断言：摘掉 figure_check 必须拒绝出卡
+/Users/louis/project/.venv-atlas/bin/python - <<'PY'
+import yaml, pathlib, shutil, subprocess, sys
+root = pathlib.Path(".")
+spec = yaml.safe_load(open("renderers/cards/specs/07-heqing-dianbei.yaml", encoding="utf-8"))
+spec.pop("figure_check", None)
+tmp = pathlib.Path("/tmp/smoke-07-nocheck.yaml")
+tmp.write_text(yaml.dump(spec, allow_unicode=True, sort_keys=False), encoding="utf-8")
+r = subprocess.run(["/Users/louis/project/.venv-atlas/bin/python", "renderers/cards/build.py", str(tmp)],
+                   capture_output=True, text=True)
+if r.returncode == 0 or "G1.7 BLOCKED" not in (r.stdout + r.stderr):
+    print("SMOKE FAIL: G1.7 未拦住无自检的卡"); sys.exit(1)
+print("GATE BLOCKED as expected（G1.7 成图闸生效）")
+PY
+if [ $? -ne 0 ]; then exit 1; fi
+echo "SMOKE OK (2)"

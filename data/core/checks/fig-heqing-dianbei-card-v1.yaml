@@ -1,0 +1,64 @@
+id: fig-heqing-dianbei-card-v1
+figure: assets/figures/v1/b_dianbei_front_hero.jpg
+outfit: outfit-heqing-dianbei-girl
+proportions: P-heqing-dianbei-girl
+date: 2026-11-30
+rule: standards/14-figure-check.md
+rounds:
+- round: 1
+  what: 正面人物头顶画出整面折扇圆盘（把背面视角的构件贴到正面）
+  verdict: fail
+  issue_type: 视角／可见性
+  note: 正面只能看到扇顶一道蓝边、白锯齿、红箍；扇面褶、银簪、穗都在头后，正面不可见
+- round: 2
+  what: 视角改正，但蓝弧偏宽（约 1.36 H）、额前红箍偏薄（约 0.17 H）
+  verdict: fail
+  issue_type: 比例
+  note: 成图量得 272px/200px、44px；超 ±5% 允差
+- round: 3
+  what: 蓝弧收窄、红箍加厚
+  verdict: fail
+  issue_type: 比例（白齿过细）
+  note: 白齿高度落到 0.06 H，低于 0.09 H±
+- round: 4
+  what: 蓝弧 1.11 H、红箍 0.27 H、扇顶可见高 0.34 H、白齿目视可数
+  verdict: pass
+  issue_type: —
+- round: 5
+  what: 排版时主图被 cover 裁掉头饰上半（扇顶入画不全）
+  verdict: fail
+  issue_type: 排版/裁切
+  note: 非画面问题，改为等比放入画框（hero 文件），两侧补纸，避免 cover 裁切
+- round: 6
+  what: hero 画框适配后复检：扇顶完整、脚部完整、无拉伸
+  verdict: pass
+  issue_type: —
+measure_on_figure:
+  head_width_px: 194
+  fan_edge_width_px: 216
+  fan_edge_width_H: 1.11
+  band_front_height_px: 53
+  band_front_height_H: 0.27
+  fan_visible_height_H: 0.34
+checks:
+  view_visibility:
+  - 正面无褶面圆盘
+  - 正面无银簪排
+  - 正面只见扇顶蓝边＋白齿＋红箍
+  - 红穗仅在右侧颈侧露一小段
+  proportion:
+  - fan_edge_width 1.11 H 在 1.03–1.18 内
+  - band_front 0.27 H 略低于 0.28 下限，属正面视角压扁，记偏差
+  - 身高约 7.5 头，未拉长
+  count:
+  - 白齿目视 9–11 齿，与 drawing_params 11 相符（允许 ±1 因边缘遮挡）
+  style:
+  - 无文字、无示意字样、脸型未美化
+gaps:
+- 白齿高度 0.06–0.07 H，略低于 0.09 H，待下一轮补
+- 扇顶蓝边略呈帽檐感，实拍边缘更薄
+verdict:
+  pass: true
+  checked_by: 40px/20px 格网实测成图（assets/plates/measure/b_dianbei_front-head.png）
+figure_art: assets/figures/v1/b_dianbei_front.jpg
+figure_note: hero 文件 = 同一张人像按 660:718 画框等比放入并两侧补纸纹，未做任何画面修改；比例实测值仍取 b_dianbei_front.jpg

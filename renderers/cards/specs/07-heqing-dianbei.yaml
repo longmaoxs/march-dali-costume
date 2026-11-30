@@ -6,7 +6,7 @@ title:
 - 折扇包头，
 - 蓝天白云一点红
 hero:
-  img: assets/figures/v1/b_dianbei_front.jpg
+  img: assets/figures/v1/b_dianbei_front_hero.jpg
   nm: 少女　折扇包头
   tag: 日常 · 蓝扇／白齿／红箍
 thumbs:
@@ -41,3 +41,4 @@ photo_refs:
   angle: 侧俯
 - id: E-P012
   angle: 正面
+figure_check: fig-heqing-dianbei-card-v1

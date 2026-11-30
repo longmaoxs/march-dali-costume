@@ -4,6 +4,7 @@
 |---|---|---|---|
 | G0 | 立项 | subject + 目标 | 不建包 |
 | G1 | 证据装箱 | `pack.yaml`（≥2 份独立） | 回去找资料，禁止动笔 |
+| G1.7 成图闸：人像自检记录存在且 verdict.pass、与当前主图一致 | `renderers/cards/build.py` | BLOCKED |
 | G1.6 比例闸：proportion sheet 存在、unit 定义、≥6 条比值、≥2 角度、drawing_params 可核 | `tools/gate.py` | BLOCKED |
 | G1.5 | 实拍闸 | `photos:` 清单（≥3 张、≥2 角度、关键件近景、≥1 A/B） | 无实拍不得开画，去拍/去找照片 |
 | G2 | 形制核读 | `claim-sheet.md` | 不许动笔 |
