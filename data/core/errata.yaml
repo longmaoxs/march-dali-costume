@@ -34,3 +34,27 @@ errata:
   date: '2026-11-30'
   impact: 第 03 张
   status: fixed
+- object: fig-heqing-dianbei-card-v1 / head-heqing-dianbei
+  was: 生成图里白狗牙边呈圆滑齿状花边，齿宽不齐
+  become: 文献为「狗牙状」等距三角齿；需实拍确认齿宽与齿数
+  evidence:
+  - E-L002
+  date: '2026-11-30'
+  impact: 第 07 张；不阻塞发布，但卡面已写明「纵子与圈数只作整体关系」
+  status: open
+- object: fig-heqing-diannan-card-v1
+  was: 主图为 3/4 侧脸像，不合本项目正面口径
+  become: 应重绘正面全身，帽檐褶与帽花仍按 S004 2.2
+  evidence:
+  - E-L002
+  date: '2026-11-30'
+  impact: 第 08 张
+  status: open
+- object: outfit-heqing-dianbei-bride / layers
+  was: 曾把「腰带（sash）」单列为一层
+  become: 文献只有围腰＋把手＋飘带，无独立腰带；已删该层
+  evidence:
+  - E-L002
+  date: '2026-11-30'
+  impact: 套装结构；部件库 sash 目录暂空
+  status: fixed

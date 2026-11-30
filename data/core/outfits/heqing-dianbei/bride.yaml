@@ -7,33 +7,39 @@ authenticity: native
 layers:
 - n: 1
   type: head
-  item: 蓝头巾（红头绳 365 圈）
-  src: S004
+  item: 两块蓝底白狗牙边头巾＋红头绳
+  src: E-L002
 - n: 2
   type: under-layer
-  item: 衬衫
-  src: S004
+  item: 白衬衣（鸡冠状大披领）
+  src: E-L002
 - n: 3
   type: outer-robe
-  item: 长衣
-  src: S004
+  item: 蓝长衣（前短后长）
+  src: E-L002
 - n: 4
   type: vest
-  item: 领褂
-  src: S004
+  item: 领褂一对：藏青在内、红在外
+  src: E-L002
 - n: 5
   type: apron
-  item: 围腰
-  src: S004
+  item: 扇形黑围腰，缀珠，彩毛线把手，黑底绣花飘带
+  src: E-L002
 - n: 6
-  type: sash
-  item: 腰带
-  src: S004
+  type: trousers
+  item: 宽腰大裆裤
+  src: E-L002
+- n: 7
+  type: silver
+  item: 银耳环、银手镯、银链（挂右领褂扣）
+  src: E-L002
 head:
   component: head-heqing-dianbei
-silver: []
+  variant: bride
+silver:
+- silver-heqing-dianbei
 sources:
 - S004
 - S005
-notes: 新娘是否改黑长帕、或仍戴蓝头巾，文献未明；此条按「蓝头巾盛装」登记并标存疑
-status: draft
+notes: 新娘当日戴双蓝巾；当晚由婆婆换已婚头饰（黑长帕）。婚礼后为 married 档。
+status: reviewed

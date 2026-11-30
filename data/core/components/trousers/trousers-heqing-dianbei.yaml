@@ -1,0 +1,18 @@
+id: trousers-heqing-dianbei
+type: trousers
+branch: heqing-dianbei
+name:
+  zh: 宽腰大裆裤
+  en: Wide-waist, wide-crotch trousers
+gender: women
+form:
+  cut: 宽腰大裆，宽松
+  today: 今演变为直筒裤
+claims:
+- field: trousers.cut
+  value: 宽腰大裆裤
+  src: E-L002
+  conf: recorded
+  quote: 甸北的青年女性的裤子为宽腰大裆裤，比较宽松
+era:
+  observed_at: 2026-11

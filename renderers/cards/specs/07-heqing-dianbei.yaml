@@ -1,0 +1,35 @@
+name: 07-heqing-dianbei
+serial: "07"
+num: "07"
+kicker: 白族服饰图鉴 · 支系 07　鹤庆 · 甸北
+title:
+  - 蓝天白云，
+  - 一点红
+hero:
+  img: assets/figures/v1/b_dianbei_bride.jpg
+  nm: 新娘　双蓝巾
+  tag: 盛装 · 领褂一对，红在外
+thumbs:
+  - img: assets/figures/heads/07-01-heqing-dianbei-girl.png
+    lab: 蓝头巾
+    who: 少女
+  - img: assets/figures/heads/08-01-heqing-dianbei-bride.png
+    lab: 双蓝巾
+    who: 新娘
+  - img: assets/figures/heads/09-01-heqing-dianbei-married.png
+    lab: 黑长帕
+    who: 婚后
+blocks:
+  - lb: 地　区
+    muted: true
+    tx: 鹤庆坝子北半 · 草海镇、板桥一带　三面环山，漾弓江横穿；与甸南以积德村沙河堤为界。
+  - lb: 头　饰
+    tx: 蓝布包头：蓝为天，白狗牙边为云，合称「吉祥的蓝天白云」。红毛线顺时针缠 365 圈，喻一年顺遂，丧葬改绿绳；头巾后打 24 个纵子应 24 节气，绣 4 只白蝴蝶应四季。新娘用两块蓝底白狗牙边头巾；婚后换黑长头帕层层盘绕；田间劳作改白头巾；今多戴灰、藏青、黑圆帽。
+  - lb: 上　装
+    tx: 白衬衣，领为鸡冠状大披领；蓝长衣前短后长；最外为红、藏青无袖领褂。新娘领褂穿一对，藏青在内、红在外，喻好事成双。
+  - lb: 下　装
+    tx: 宽腰大裆裤，劳作时小腿缠绑腿布，脚穿绣花布鞋。新娘系扇形黑围腰，面底缀珠；彩毛线织把手，黑底绣花飘带；右侧领褂扣挂银链，配银耳环、银手镯。
+sources:
+  - S004 期刊《鹤庆甸南与甸北白族服饰的差异》第 2 节（原句见 E-L002）
+  - S005 腾讯新闻《白族传统已婚服饰再度惊艳重现》2026-04-17（原句见 E-L003）
+credit: 图为水彩复原，非实物照片；纵子与圈数只作整体关系，不计数。

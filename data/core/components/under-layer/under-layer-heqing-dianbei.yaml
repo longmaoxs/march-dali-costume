@@ -1,0 +1,21 @@
+id: under-layer-heqing-dianbei
+type: under-layer
+branch: heqing-dianbei
+name:
+  zh: 衬衣（鸡冠状大披领）
+  en: White shirt with cockscomb collar
+gender: women
+form:
+  collar: 鸡冠状大披领
+  worn: 穿在长衣里面
+  color: 多为白色
+claims:
+- field: shirt.color
+  value: 白色为主
+  src: E-L002
+  conf: recorded
+  quote: 衬衣颜色多为白色，衣领是鸡冠状的大披领，穿在长衣里面
+materials:
+- 白布
+era:
+  observed_at: 2026-11

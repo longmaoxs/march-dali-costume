@@ -1,0 +1,18 @@
+id: silver-heqing-dianbei
+type: silver
+branch: heqing-dianbei
+name:
+  zh: 银链·银耳环·银手镯
+  en: Silver chain, earrings, bangles
+gender: women
+form:
+  chain: 银链挂新娘右侧领褂的一对扣子上
+  others: 银耳环、银手镯
+claims:
+- field: silver.chain
+  value: 银链挂于新娘右侧领褂扣
+  src: E-L002
+  conf: recorded
+  quote: 其中最有特色的就是银链子，它主要挂在新娘右侧领褂的一对扣子上
+era:
+  observed_at: 2026-11

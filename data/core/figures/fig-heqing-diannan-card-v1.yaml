@@ -1,0 +1,14 @@
+id: fig-heqing-diannan-card-v1
+base: null
+subject: subj-heqing-diannan-bride-head
+kind: illustration
+ai_assisted: true
+license: CC-BY-NC-SA-4.0
+consent_id: null
+alt_zh: 鹤庆甸南·一顶帽隔开姑娘与媳妇
+alt_en: Heqing Diannan Bai bridal cap card (v1)
+caption: 鹤庆甸南·盘盘帽
+legacy_asset: assets/plates/cards-v1/08-heqing-diannan.png
+status: reviewed
+needs_rebase: true
+note: 主图沿用 v0 纸色人物图（3/4 侧脸），不合「正面」口径，待重绘；文字块已按 S004 2.1/2.2 重写

@@ -1,0 +1,18 @@
+id: shoes-heqing-diannan
+type: shoes
+branch: heqing-diannan
+name:
+  zh: 绣花鞋（带鞋颜）
+  en: Embroidered shoes with 'xie yan' heel adjuster
+gender: women
+form:
+  upper: 绸缎面料，刺花草
+  heel: 鞋跟有“鞋颜”，调松紧大小
+claims:
+- field: shoes.feature
+  value: 鞋跟有「鞋颜」可调松紧，他类鞋所无
+  src: E-L002
+  conf: recorded
+  quote: 在鞋跟上有“鞋颜”，鞋颜是用来调节鞋子的松紧、大小，这也是其他鞋类不具备的特色
+era:
+  observed_at: 2026-11

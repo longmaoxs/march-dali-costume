@@ -1,0 +1,19 @@
+id: apron-heqing-diannan
+type: apron
+branch: heqing-diannan
+name:
+  zh: 扇形围腰（飘带往前系）
+  en: Fan-shaped apron, ribbon tied in front
+gender: women
+form:
+  shape: 上窄下宽扇形
+  color: 蓝、藏青
+  ribbon: 碎花，往前系（与甸北最大区别）
+claims:
+- field: apron.ribbon
+  value: 飘带碎花、往前系
+  src: E-L002
+  conf: recorded
+  quote: 围腰是一块上窄下宽的扇形，主要由蓝色和藏青色构成，飘带是碎花，与甸北的最大区别在于飘带是往前系的
+era:
+  observed_at: 2026-11

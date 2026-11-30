@@ -1,0 +1,18 @@
+id: legwear-heqing-dianbei
+type: legwear
+branch: heqing-dianbei
+name:
+  zh: 绑腿布
+  en: Leg wraps
+gender: women
+form:
+  use: 劳作时绑小腿
+  position: 小腿部分
+claims:
+- field: legwear.use
+  value: 劳作时以绑腿布绑小腿
+  src: E-L002
+  conf: recorded
+  quote: 但为了劳作，人们便用绑腿布把小腿部分绑起
+era:
+  observed_at: 2026-11

@@ -1,0 +1,18 @@
+id: outer-robe-heqing-dianbei
+type: outer-robe
+branch: heqing-dianbei
+name:
+  zh: 长衣（前短后长）
+  en: Long robe, short front / long back
+gender: women
+form:
+  length: 前短后长
+  color: 多为蓝色
+claims:
+- field: robe.length
+  value: 前短后长
+  src: E-L002
+  conf: recorded
+  quote: 而长衣则前短后长，颜色多为蓝色
+era:
+  observed_at: 2026-11

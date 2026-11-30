@@ -1,0 +1,29 @@
+id: vest-heqing-dianbei
+type: vest
+branch: heqing-dianbei
+name:
+  zh: 领褂
+  en: Sleeveless over-vest
+gender: women
+form:
+  position: 最外层
+  color: 红、藏青；新娘为一对（藏青＋红，红在外）
+claims:
+- field: vest.color
+  value: 一般红、藏青
+  src: E-L002
+  conf: recorded
+  quote: 领褂是最外层，一般有红色、藏青色
+- field: vest.bride
+  value: 新娘穿藏青与红一对，红色在外
+  src: E-L002
+  conf: recorded
+  quote: 领褂新娘要穿藏青色和红色一对，红色穿在外面，意味这好事成双
+variants:
+- condition:
+    occasion: wedding
+  desc: 藏青＋红一对，红在外
+  src: E-L002
+  conf: recorded
+era:
+  observed_at: 2026-11

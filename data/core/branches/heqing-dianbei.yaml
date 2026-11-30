@@ -2,11 +2,25 @@ id: heqing-dianbei
 level: L3
 parent: heqing
 group: bazi-eryuan-heqing
-names: {zh: 鹤庆·甸北, en: Dianbei, Heqing}
-place: {county: 鹤庆县, township: 草海镇/板桥一带（坝子北）, zone: 坝区}
-status: reviewed
+names:
+  zh: 鹤庆·甸北
+  en: Dianbei
+  Heqing: null
+place:
+  county: 鹤庆县
+  township: 草海镇/板桥一带（坝子北）
+  zone: 坝区
+status: verified
 confidence: A
-aliases: ["dianbei", "甸北"]
+aliases:
+- dianbei
+- 甸北
 superseded_by: null
-gender_scope: ["women", "men"]
-open_questions: ["「24 纵子」的打法（编结还是缝缀）需实物确认", "红头绳 365 圈的具体缠法未见图示"]
+gender_scope:
+- women
+- men
+open_questions:
+- 24 纵子为编结还是缝缀，需实物
+- 365 圈起止点与走线未见图示
+- 狗牙边宽度无记载
+- 黑帕与白头巾、圆帽三者并行年代未定

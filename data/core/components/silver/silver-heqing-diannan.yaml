@@ -1,0 +1,18 @@
+id: silver-heqing-diannan
+type: silver
+branch: heqing-diannan
+name:
+  zh: 玉耳环·银手镯
+  en: Jade earrings, silver bangles
+gender: women
+form:
+  earring: 玉质，多选翠绿
+  bangle: 少数配银手镯
+claims:
+- field: silver.earring
+  value: 玉质耳环，多翠绿，少数配银手镯
+  src: E-L002
+  conf: recorded
+  quote: 新娘装的首饰主要是玉质耳环，多数选用翠绿色，少数配有银手镯
+era:
+  observed_at: 2026-11

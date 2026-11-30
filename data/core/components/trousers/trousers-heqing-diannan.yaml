@@ -1,0 +1,19 @@
+id: trousers-heqing-diannan
+type: trousers
+branch: heqing-diannan
+name:
+  zh: 黑宽腰大裆裤（扎脚带）
+  en: Black wide trousers with ankle bands
+gender: women
+form:
+  color: 黑色
+  cut: 宽腰大裆
+  ankle: 小腿处用扎脚带束紧
+claims:
+- field: trousers.ankle
+  value: 黑宽腰大裆裤，小腿绑扎脚带
+  src: E-L002
+  conf: recorded
+  quote: 裤子则多数为黑色的宽腰大裆裤，穿时在小腿处用扎脚带束紧
+era:
+  observed_at: 2026-11

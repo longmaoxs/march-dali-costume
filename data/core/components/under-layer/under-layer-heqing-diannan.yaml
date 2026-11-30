@@ -1,0 +1,18 @@
+id: under-layer-heqing-diannan
+type: under-layer
+branch: heqing-diannan
+name:
+  zh: 衬衣（方领）
+  en: White shirt, square collar
+gender: women
+form:
+  collar: 方型领
+  color: 白色为主
+claims:
+- field: shirt.collar
+  value: 衣领为方型，白色为主
+  src: E-L002
+  conf: recorded
+  quote: 衬衣以白色为主，衣领为方型
+era:
+  observed_at: 2026-11

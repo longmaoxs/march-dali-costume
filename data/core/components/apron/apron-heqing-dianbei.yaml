@@ -1,0 +1,39 @@
+id: apron-heqing-dianbei
+type: apron
+branch: heqing-dianbei
+name:
+  zh: 扇形黑围腰（缀珠·绣花）
+  en: Fan-shaped black apron with beading
+gender: women
+form:
+  shape: 上窄下宽扇形
+  body: 黑色面料，面底缀珠
+  handle: 彩毛线织长方形为底，丝线上绣花
+  ribbon: 黑底绣花、蝴蝶、龙凤
+claims:
+- field: apron.shape
+  value: 上窄下宽扇形，黑色面料缀珠
+  src: E-L002
+  conf: recorded
+  quote: 围腰由一块上窄下宽的扇形黑色面料做成，扇形面底缀上一些珠子
+- field: apron.handle
+  value: 把手以彩毛线织底、丝线绣花
+  src: E-L002
+  conf: recorded
+  quote: 把手用各种色彩鲜艳的毛线织成的长方形作为底，用丝线在上绣出各种花朵
+- field: apron.ribbon
+  value: 飘带黑底，绣花、蝴蝶、龙凤
+  src: E-L002
+  conf: recorded
+  quote: 围腰的飘带则以黑色为底，在上绣出各种的花、蝴蝶、龙凤等图案
+motifs:
+- 花
+- 蝴蝶
+- 龙凤
+materials:
+- 黑布
+- 彩毛线
+- 丝线
+- 珠子
+era:
+  observed_at: 2026-11

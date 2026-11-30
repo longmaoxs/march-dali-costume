@@ -1,0 +1,14 @@
+id: fig-heqing-dianbei-card-v1
+base: null
+legacy_asset: assets/plates/cards-v1/07-heqing-dianbei.png
+subject: subj-heqing-dianbei-bride-head
+kind: illustration
+ai_assisted: true
+license: CC-BY-NC-SA-4.0
+consent_id: null
+alt_zh: 鹤庆甸北·蓝头巾：蓝为天，白狗牙边为云，红头绳一点红
+alt_en: Heqing Dianbei Bai bridal head-cloth card (v1)
+caption: 鹤庆甸北·蓝天白云一点红
+status: reviewed
+needs_rebase: false
+note: 首张数据驱动生成（renderers/cards/build.py + specs/07）；狗牙边为近似齿状，待实拍复核

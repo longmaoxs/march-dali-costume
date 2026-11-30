@@ -1,0 +1,18 @@
+id: shoes-heqing-dianbei
+type: shoes
+branch: heqing-dianbei
+name:
+  zh: 绣花鞋
+  en: Embroidered shoes
+gender: women
+form:
+  type: 绣花布鞋
+  today: 今多为各色布鞋、皮鞋
+claims:
+- field: shoes.type
+  value: 绣花鞋（与甸南同）
+  src: E-L002
+  conf: recorded
+  quote: 甸南穿的裤子和鞋与甸北穿的是一样的，都为宽腰大裆裤和绣花鞋
+era:
+  observed_at: 2026-11

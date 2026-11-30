@@ -1,0 +1,22 @@
+id: vest-heqing-diannan
+type: vest
+branch: heqing-diannan
+name:
+  zh: 藏青坎肩（右黑镶边·三扣）
+  en: Navy vest with black piping
+gender: women
+form:
+  color: 藏青
+  trim: 右侧缝一道黑色镶边
+  buttons: 右肩一对＋右腰一颗，共三扣固定
+claims:
+- field: vest.trim
+  value: 右侧黑镶边，右肩一对扣、右腰一颗，共三扣
+  src: E-L002
+  conf: recorded
+  quote: 坎肩则大多为藏青色，在坎肩的右侧缝有一道黑色的镶边，扣子在右肩头这有一对，在右腰部位有一颗，坎肩就是被这三个扣子固定
+materials:
+- 藏青布
+- 黑布（镶边）
+era:
+  observed_at: 2026-11
