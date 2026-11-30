@@ -9,6 +9,16 @@ errata:
   date: '2026-11-30'
   impact: 07 卡整卡重绘；head 组件与 girl 套装按照片重写
   status: fixed
+- object: head-heqing-dianbei / P-heqing-dianbei-girl
+  was: 扇面直径「约两倍头宽」
+  become: 实测扇面宽 ≈1.10 H、扇面高 ≈0.71 H、箍高 ≈0.30 H、齿高 ≈0.09 H、齿距 ≈0.10 H、头饰总高 ≈1.01 H
+  evidence:
+  - E-P009
+  - E-P010
+  - E-P012
+  date: '2026-11-30'
+  impact: 07 卡主图按实测比例重绘；drawing_params 齿数 11、簪数 6 入画
+  status: fixed
 - object: head-heqing-dianbei / E-L002
   was: 文献：头巾后打 24 纵子、绣 4 只白蝴蝶
   become: 实拍：褶为扇面密褶不可计数；红箍上为 6 枚银花簪，未见白蝴蝶

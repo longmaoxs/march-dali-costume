@@ -89,4 +89,39 @@ if problems:
     sys.exit(1)
 
 print("[G1.5] PASS")
+
+# ---- G1.6：比例闸（13-proportion-sheet） ----
+pid = pack.get("proportions")
+print(f"[G1.6] 比例闸 sheet={pid or '空'}")
+p_problems = []
+if not pid:
+    p_problems.append("pack 未挂 proportions（无比例测绘不得动笔）")
+else:
+    path = os.path.join(ROOT, "data/core/proportions", f"{pid}.yaml")
+    if not os.path.exists(path):
+        p_problems.append(f"proportions/{pid}.yaml 不存在")
+    else:
+        d = yaml.safe_load(open(path, encoding="utf-8"))
+        if not (d.get("unit") or {}).get("name"):
+            p_problems.append("缺 unit 基准单位（H=头宽）")
+        ms = d.get("measures") or []
+        if len(ms) < 6:
+            p_problems.append(f"measure 仅 {len(ms)} 条（要求 ≥6）")
+        views = {(s.get("view") or "") for s in (d.get("sources") or [])}
+        if len(views) < 2:
+            p_problems.append(f"测绘仅用 {len(views)} 个角度（要求 ≥2）")
+        dp = d.get("drawing_params") or {}
+        for k in ("teeth_count", "pin_count"):
+            if dp.get(k) in (None, ""):
+                p_problems.append(f"drawing_params 缺 {k}（画法输入必须可核）")
+        if d.get("status") not in ("measured", "verified"):
+            p_problems.append(f"status={d.get('status')}（须 measured/verified）")
+
+if p_problems:
+    for pr in p_problems:
+        print(f"FAIL  {pr}")
+    print("[G1.6] BLOCKED  比例未测绘不得开画（standards/13-proportion-sheet.md）")
+    sys.exit(1)
+
+print("[G1.6] PASS")
 sys.exit(0 if ok else 1)

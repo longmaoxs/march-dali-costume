@@ -1,0 +1,103 @@
+id: P-heqing-dianbei-girl
+subject: 鹤庆甸北白族少女（日常盛装）
+outfit: outfit-heqing-dianbei-girl
+method: standards/13-proportion-sheet.md
+date: 2026-11-30
+unit:
+  name: H
+  definition: 头宽（两耳外缘水平距离，不含头饰）
+  proxy: 红箍横向外缘宽度（佩戴背面照中头被头饰全遮，以箍宽代头宽）
+  proxy_error: 箍略宽于头 5–10%，比值偏保守
+sources:
+  - photo: E-P009
+    view: 背面佩戴
+    px_per_H: 435
+    used_for: 扇面宽高、箍高、齿高与齿距、穗长、整体高
+  - photo: E-P010
+    view: 实物平放·侧俯近景
+    px_per_H: null
+    used_for: 交叉校验褶走向、逐齿点数、银簪点数（不入比值）
+  - photo: E-P012
+    view: 正面全身
+    px_per_H: null
+    used_for: 领褂长/衬衣袖长相对面长、正面可见扇缘宽度
+measures:
+  - key: fan_width
+    name: 扇面横向直径
+    ratio: 1.10
+    min: 1.03
+    max: 1.18
+    from: E-P009
+    note: 480px / 435px。**订正此前「约两倍头宽」的判断，实测仅约 1.1 倍**
+  - key: fan_height
+    name: 扇面纵向高（扇顶到白齿谷）
+    ratio: 0.71
+    min: 0.66
+    max: 0.76
+    from: E-P009
+    note: 310px / 435px；扇为圆盘但佩戴后倾，正面看被压扁，比值须按视角修正后再落到正面画
+  - key: band_height
+    name: 红毛线箍高
+    ratio: 0.30
+    min: 0.28
+    max: 0.33
+    from: E-P009
+    note: 130px / 435px
+  - key: tooth_height
+    name: 白锯齿齿高（峰到谷）
+    ratio: 0.092
+    min: 0.085
+    max: 0.10
+    from: E-P009
+    note: 40px / 435px；实物近景侧面测得 0.058–0.09，取佩戴正视值为准
+  - key: tooth_pitch
+    name: 锯齿齿距（峰到峰）
+    ratio: 0.10
+    min: 0.095
+    max: 0.11
+    from: E-P009
+    note: 45px / 435px；据此满圈约 10–11 齿
+  - key: headdress_total_height
+    name: 头饰总高（扇顶到箍底）
+    ratio: 1.01
+    min: 0.95
+    max: 1.08
+    from: E-P009
+    note: 440px / 435px，即头饰与头宽近乎等高
+  - key: tassel_length
+    name: 右侧红穗垂长
+    ratio: 0.41
+    min: 0.36
+    max: 0.46
+    from: E-P009
+    note: 180px / 435px
+  - key: vest_length
+    name: 黑领褂长（肩线到摆）
+    ratio: 1.52
+    min: 1.45
+    max: 1.66
+    unit_ref: 面长（下巴到发际）
+    from: E-P012
+    note: 250px / 165px；仅单张，标 single_photo
+    single_photo: true
+  - key: vest_shoulder_width
+    name: 领褂肩宽
+    ratio: 1.21
+    min: 1.15
+    max: 1.28
+    unit_ref: 面长
+    from: E-P012
+    single_photo: true
+drawing_params:
+  fan_folds_visible: 26
+  fan_folds_note: 近似值；实拍褶密不可逐条计数（文献「24 纵子」与实测不矛盾，按月牙褶方向计）
+  teeth_count: 11
+  teeth_count_note: 由齿距推算满圈 10–11 齿，照片可点 6–8 齿清晰
+  pin_count: 6
+  tassel_hang: 0.41 H
+  band_wraps_note: 红毛线为密排绕线，不逐圈入画，僅以线纹密度示意
+gaps:
+  - 围裙垂长：E-P012 出画，待补全身站姿照再量（文献「盖膝」为文字描述，未测量）
+  - 正面视角下扇面可见宽度：E-P012/E-P013 受头姿影响，未定
+status: measured
+checked_by: measure_grid 40px 格网，E-P009/E-P010/E-P012 三片互校
