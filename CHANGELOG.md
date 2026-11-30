@@ -5,6 +5,20 @@
 - 落地 schema 草案与首个纵向切片（鹤庆·甸南 新娘头饰）
 - 引入 era、errata、glossary、core-derived 分离、ID 规范
 
+## 0.4.0 — 2026-11-30
+
+### 加入
+- **硬规范 `standards/12-photo-first.md`（实拍先行）**：动笔前须有同一支系、同一档次的 ≥3 张、≥2 角度、含关键件近景、≥1 张 A/B 级的实拍；文字只定「有哪些件」，照片定「长成什么样」；照片未拍到的部位不许补想象。
+- **G1.5 实拍闸**（`tools/gate.py`）：照片数量、角度、近景、等级、文件与 url 逐项校验，不达即 BLOCKED。
+- **出图闸**（`renderers/cards/build.py`）：spec 必须带 `photo_refs`（≥3、≥2 角度），否则拒绝渲染。
+- `04-review.md` 增加 G1.5 一行；`03-drawing.md` 在「形制」段置顶实拍前置，禁项新增第 0 条「不凭文字想象补画面」；`01-evidence.md` 照片要求升级为数量＋角度＋等级底线。
+
+### 变更
+- 试点两张 v1 卡（07 甸北、08 甸南）**打回 `draft` + `needs_rebase`**：甸北零实拍、甸南仅 1 张侧面照；`errata` 新增「甸北整卡凭文字想象补画」一条。
+- `P-2026-1201-heqing-dianbei`、`heqing-diannan-bride` 两包 `verdict.drawable` 置 false 并注明 `blocked_by`。
+- `tests/smoke.sh` 改为「闸门必须拦住」的断言：现有包无多角度实拍，若放行即冒烟失败。
+- README 三条硬原则 → 四条，样板段改为「流程试跑，卡暂时打回」。
+
 ## 0.3.0 — 2026-11-30
 
 ### 加入

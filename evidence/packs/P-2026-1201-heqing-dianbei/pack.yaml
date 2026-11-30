@@ -14,10 +14,12 @@ questions_to_resolve:
 - 狗牙边宽度（cm）
 - 纵子是否缝缀
 verdict:
-  drawable: true
-  limits: 24 纵子打法、365 圈走线无图示：只画整体关系（纵子 24 个、红绳缠头），不画圈数与编法
+  drawable: false
+  limits: G1.5 未过：本包零实拍。文献可定「有哪些件」，不能定「长成什么样」；须先补同档次多角度实拍（≥3 张、≥2 角度、后部纵子近景）再开画。
   reviewers:
     form: self-check（2026-11-30，对照 E-L002 全文）
     source: 两源独立（S004 期刊 / S005 腾讯新闻）
     image: absent——无甸北实拍可用，出图为 AI 复原，须标 ai_assisted
     language: verbatim 已入 excerpts/
+  blocked_by: 12-photo-first（无照片禁画）
+photos: []

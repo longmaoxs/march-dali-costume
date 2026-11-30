@@ -3,15 +3,27 @@ target_subject: subj-heqing-diannan-bride-head
 branch: heqing-diannan
 outfit: outfit-heqing-diannan-bride
 evidence:
-  - id: E-L001
-    grade: A
-    use: 帽体结构（平顶+帽口两层、60 褶、篾环、口径 15cm）、帽花在左
-  - id: E-P001
-    grade: B
-    use: 佩戴位置（头顶偏后、额前露发）、檐薄而平、鬓边绢花
+- id: E-L001
+  grade: A
+  use: 帽体结构（平顶+帽口两层、60 褶、篾环、口径 15cm）、帽花在左
+- id: E-P001
+  grade: B
+  use: 佩戴位置（头顶偏后、额前露发）、檐薄而平、鬓边绢花
 questions_to_resolve:
-  - 帽花究竟在「帽墙左侧」还是「鬓边」，两说并存
+- 帽花究竟在「帽墙左侧」还是「鬓边」，两说并存
 verdict:
-  drawable: true
+  drawable: false
   limits: 檐边葵花/孔雀贴片仅旧记述，画简化款并在形制栏注明
-  reviewers: {form: A, source: B, image: C, language: D}
+  reviewers:
+    form: A
+    source: B
+    image: C
+    language: D
+  blocked_by: 12-photo-first（照片 1 张、1 角度，未达 ≥3 张 / ≥2 角度）
+photos:
+- id: E-P001
+  angle: 侧面
+  covers:
+  - 佩戴位置：头顶偏后、额前露发
+  - 檐薄而平
+  near: false

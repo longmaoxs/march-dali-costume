@@ -60,8 +60,28 @@ html,body{background:#E9E4DA;}
 def esc(s):
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
+def check_photos(spec):
+    """G1.5 实拍闸（standards/12-photo-first.md）：无多角度实拍不出图。"""
+    refs = spec.get("photo_refs") or []
+    if len(refs) < 3:
+        raise SystemExit(f"G1.5 BLOCKED：photo_refs 仅 {len(refs)} 条，要求 ≥3 张实拍（不得同张裁切）")
+    angles = set()
+    for r in refs:
+        pid = r if isinstance(r, str) else r.get("id")
+        path = ROOT / "evidence/photos" / f"{pid}.yaml"
+        if not path.exists():
+            raise SystemExit(f"G1.5 BLOCKED：实拍 {pid} 未登记（evidence/photos/{pid}.yaml）")
+        d = yaml.safe_load(path.read_text(encoding="utf-8"))
+        a = (r.get("angle") if isinstance(r, dict) else None) or d.get("angle")
+        if not a:
+            raise SystemExit(f"G1.5 BLOCKED：实拍 {pid} 缺 angle，无法证明角度覆盖")
+        angles.add(a)
+    if len(angles) < 2:
+        raise SystemExit(f"G1.5 BLOCKED：实拍角度仅 {sorted(angles)}，要求 ≥2（正/侧/背/俯）")
+
 def build(spec_path):
     spec = yaml.safe_load(open(spec_path, encoding="utf-8"))
+    check_photos(spec)
     missing = []
     for im in [spec["hero"]["img"]] + [t["img"] for t in spec["thumbs"]]:
         if not (ROOT / im).exists():

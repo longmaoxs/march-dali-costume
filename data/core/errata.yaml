@@ -1,4 +1,13 @@
 errata:
+- object: fig-heqing-dianbei-card-v1（整卡）
+  was: 按文献文字直接生成：头巾包裹方式、领褂叠穿、围腰垂坠、裤型比例均为想象补出
+  become: 须以同档次多角度实拍为准重绘；文献只能定「有哪些件」
+  evidence:
+  - E-L002
+  - E-L003
+  date: '2026-11-30'
+  impact: 第 07 张整卡打回；流程层新增 G1.5 实拍闸
+  status: open
 - object: fig-jianchuan-sanhe-card-v0 / head-jianchuan-sanhe
   was: 卡片 02 将「叠帕八至十层」画作剑川新娘盛装
   become: 该层数出自《白族头巾》「婚后」条；剑川新娘另有两说：省博记为金华白族新娘黑包头，媒体记为兔耳帽（红毛线点缀）

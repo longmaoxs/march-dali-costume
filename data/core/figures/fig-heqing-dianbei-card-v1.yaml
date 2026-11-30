@@ -9,6 +9,6 @@ consent_id: null
 alt_zh: 鹤庆甸北·蓝头巾：蓝为天，白狗牙边为云，红头绳一点红
 alt_en: Heqing Dianbei Bai bridal head-cloth card (v1)
 caption: 鹤庆甸北·蓝天白云一点红
-status: reviewed
-needs_rebase: false
-note: 首张数据驱动生成（renderers/cards/build.py + specs/07）；狗牙边为近似齿状，待实拍复核
+status: draft
+needs_rebase: true
+note: G1.5 未过：本卡零实拍支撑，画面多处凭文字想象补出（领褂层次、围腰垂坠、头巾包裹方式），已打回 draft，待实拍重绘
