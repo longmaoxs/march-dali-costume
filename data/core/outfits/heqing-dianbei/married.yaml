@@ -1,0 +1,30 @@
+id: outfit-heqing-dianbei-married
+branch: heqing-dianbei
+gender: women
+occasion: daily
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 黑长帕（层层盘）
+  src: S005
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S005
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S005
+- n: 4
+  type: apron
+  item: 围腰
+  src: S005
+head:
+  component: head-heqing-dianbei
+silver: []
+sources:
+- S005
+notes: 婚后日常；红头绳不再外露
+status: reviewed

@@ -1,0 +1,12 @@
+id: baoshan-ashizhai
+level: L3
+parent: appendix
+group: zhou-wai
+names: {zh: 保山·阿石寨, en: Ashizhai, Baoshan}
+place: {county: 保山市（州外）, township: 阿石寨, zone: 州外}
+status: draft
+confidence: B
+aliases: ["ashizhai"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["7 米余长白布或黑布作包头，仅一句综述同引，无图"]

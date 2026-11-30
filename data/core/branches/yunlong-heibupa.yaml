@@ -1,0 +1,12 @@
+id: yunlong-heibupa
+level: L3
+parent: yunlong
+group: shanqu-yunlong
+names: {zh: 云龙·黑布帕（山地）, en: Heibupa, Yunlong}
+place: {county: 云龙县, township: 澜沧江流域山村（旧州/宝丰一带）, zone: 山区}
+status: reviewed
+confidence: B
+aliases: ["yunlong-shanqu", "云龙山地"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["头巾长二丈四尺、宽一尺为文献值；「宽扁包头」形态依实拍，二者需合并核"]

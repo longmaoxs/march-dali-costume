@@ -1,0 +1,30 @@
+id: outfit-jianchuan-jinhua-bride
+branch: jianchuan-jinhua
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 黑包头
+  src: S007
+- n: 2
+  type: under-layer
+  item: 青色右衽衬衫
+  src: S007
+- n: 3
+  type: vest
+  item: 黑蓝拼接比甲
+  src: S007
+- n: 4
+  type: apron
+  item: 围腰
+  src: S007
+head:
+  component: head-jianchuan-jinhua
+silver: []
+sources:
+- S007
+notes: 省博展品，四件可确；下装待补
+status: draft

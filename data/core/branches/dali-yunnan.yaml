@@ -1,0 +1,12 @@
+id: dali-yunnan
+level: L1
+parent: null
+group: —
+names: {zh: 大理州, en: Dali Bai Autonomous Prefecture}
+place: {county: —, township: —, zone: —}
+status: index
+confidence: A
+aliases: []
+superseded_by: null
+gender_scope: ["women", "men"]
+open_questions: []

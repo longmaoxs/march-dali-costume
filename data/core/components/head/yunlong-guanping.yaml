@@ -1,0 +1,42 @@
+id: head-yunlong-guanping
+type: head
+branch: yunlong-guanping
+name:
+  zh: 深色包头（关坪）
+  local: 包头
+  en: Dark turban, Guanping
+gender: women
+form:
+  shape: 深色（近黑）包头，体量小于黑布帕，收得更紧
+  palette: 玫粉、亮绿、墨黑撞色
+  skirt: 黑裙满绣红粉花
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 2010s 后经文旅与展演强化，撞色或较早期更艳
+claims:
+- field: head.form.shape
+  value: 深色包头、较黑布帕更扁更小
+  src: E-L010
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.palette
+  value: 玫粉/亮绿/墨黑撞色
+  src: E-L010
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.skirt
+  value: 黑裙满绣红粉花
+  src: E-L010
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+open_questions:
+- 包头层数与系法无记载
+- 撞色比例的年代变化未考
+note: 与「云龙黑布帕」并列，证明云龙县内至少两支

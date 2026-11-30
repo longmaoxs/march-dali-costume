@@ -1,0 +1,21 @@
+id: outfit-heqing-diannan-bride
+branch: heqing-diannan
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+  - {n: 1, type: under-layer, item: under-layer-heqing-diannan-shirt-1, src: E-L001}
+  - {n: 2, type: under-layer, item: under-layer-heqing-diannan-shirt-2, src: E-L001}
+  - {n: 3, type: outer-robe, item: outer-robe-heqing-diannan-changyi, src: E-L001}
+  - {n: 4, type: vest, item: vest-heqing-diannan-black-satin, src: E-L001}
+  - {n: 5, type: vest, item: vest-heqing-diannan-red-corduroy, src: E-L001}
+  - {n: 6, type: apron, item: apron-heqing-diannan, src: E-L001}
+  - {n: 7, type: textile, item: textile-heqing-diannan-triangle-scarf, src: E-L001}
+  - {n: 8, type: sash, item: sash-heqing-diannan, src: E-L001}
+  - {n: 9, type: trousers, item: trousers-heqing-diannan, src: E-L001}
+  - {n: 10, type: legwear, item: legwear-heqing-diannan-jiaotui, src: E-L001}
+head: {component: head-heqing-diannan}
+silver: [silver-heqing-diannan-capflower]
+sources: [S001]
+notes: 传统新娘装从里到外多达十层，俗称「民间的格格装」；帽子一生只戴一次。

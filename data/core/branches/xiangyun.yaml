@@ -1,0 +1,12 @@
+id: xiangyun
+level: L3
+parent: other-counties
+group: other
+names: {zh: 祥云（禾甸/米甸）, en: Xiangyun}
+place: {county: 祥云县, township: 禾甸镇、米甸镇, zone: 坝区}
+status: index
+confidence: C
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["未查到妇女头饰专文"]

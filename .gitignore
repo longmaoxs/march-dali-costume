@@ -1,0 +1,8 @@
+build/
+site/
+evidence/cache/
+assets/raw/
+*.psd
+*.tif
+.DS_Store
+.venv-atlas/

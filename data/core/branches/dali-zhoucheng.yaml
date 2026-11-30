@@ -1,0 +1,12 @@
+id: dali-zhoucheng
+level: L3
+parent: dalishi
+group: bazi-erhai
+names: {zh: 大理·周城, en: Zhoucheng, Dali}
+place: {county: 大理市, township: 喜洲镇周城村, zone: 洱滨}
+status: verified
+confidence: A
+aliases: ["zhoucheng", "周城", "喜洲周城"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["洱滨区内银桥/湾桥/凤仪是否与之同形，文献未分"]

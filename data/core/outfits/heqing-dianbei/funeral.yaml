@@ -1,0 +1,22 @@
+id: outfit-heqing-dianbei-funeral
+branch: heqing-dianbei
+gender: women
+occasion: funeral
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 蓝头巾（绿头绳替换红头绳）
+  src: S004
+- n: 2
+  type: outer-robe
+  item: 素色长衣
+  src: S004
+head:
+  component: head-heqing-dianbei
+silver: []
+sources:
+- S004
+notes: 丧葬改绿头绳；其余尚待田野确认
+status: reviewed

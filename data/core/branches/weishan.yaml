@@ -1,0 +1,12 @@
+id: weishan
+level: L3
+parent: other-counties
+group: other
+names: {zh: 巍山, en: Weishan}
+place: {county: 巍山县, township: —, zone: 坝区}
+status: index
+confidence: C
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["未查到妇女头饰专文"]

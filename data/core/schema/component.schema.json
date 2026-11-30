@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Component",
+  "type": "object",
+  "required": ["id", "type", "branch", "name", "gender", "claims"],
+  "properties": {
+    "id": {"type": "string"},
+    "type": {"enum": ["head", "hair", "under-layer", "outer-robe", "vest", "apron", "sash",
+      "trousers", "legwear", "shoes", "silver", "textile", "carried", "ritual"]},
+    "branch": {"type": "string"},
+    "name": {"type": "object", "required": ["zh"], "properties": {
+      "zh": {"type": "string"}, "local": {"type": "string"}, "en": {"type": "string"}}},
+    "gender": {"enum": ["women", "men", "unisex"]},
+    "form": {"type": "object"},
+    "materials": {"type": "array", "items": {"type": "string"}},
+    "craft": {"type": "array", "items": {"type": "string"}},
+    "motifs": {"type": "array", "items": {"type": "string"}},
+    "variants": {"type": "array", "items": {"type": "object", "required": ["condition", "desc", "src"],
+      "properties": {"condition": {"type": "object"}, "desc": {"type": "string"}, "src": {"type": "string"}, "conf": {"type": "string"}}}},
+    "era": {"type": "object", "required": ["observed_at"], "properties": {
+      "observed_at": {"type": "string"}, "period": {"type": "array"}, "change_note": {"type": "string"}}},
+    "claims": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["field", "src", "conf"],
+      "properties": {"field": {"type": "string"}, "value": {}, "src": {"type": "string"},
+        "quote": {"type": "string"}, "conf": {"enum": ["recorded", "inferred", "unrecorded"]},
+        "note": {"type": "string"}, "conflict": {"type": "boolean"}}}},
+    "scarce": {"type": "array", "items": {"type": "string"}}
+  }
+}

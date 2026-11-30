@@ -1,0 +1,10 @@
+id: subj-yunlong-heibupa-bride-head
+depicts:
+  branch: yunlong-heibupa
+  outfit: outfit-yunlong-heibupa-bride
+  focus: head
+  component: head-yunlong-heibupa
+stage: bride
+evidence_pack: P-2026-1201-yunlong-heibupa
+status: reviewed
+note: v0 卡片已出图（legacy）；证据包尚未逐条装箱，故 status 不高

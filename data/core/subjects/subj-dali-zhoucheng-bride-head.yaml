@@ -1,0 +1,10 @@
+id: subj-dali-zhoucheng-bride-head
+depicts:
+  branch: dali-zhoucheng
+  outfit: outfit-dali-zhoucheng-bride
+  focus: head
+  component: head-dali-zhoucheng
+stage: bride
+evidence_pack: P-2026-1201-dali-zhoucheng
+status: reviewed
+note: v0 卡片已出图（legacy）；证据包尚未逐条装箱，故 status 不高

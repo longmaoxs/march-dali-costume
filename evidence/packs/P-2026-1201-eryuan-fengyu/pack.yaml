@@ -1,0 +1,20 @@
+pack: P-2026-1201-eryuan-fengyu
+target_subject: subj-eryuan-fengyu-bride-head
+branch: eryuan-fengyu
+outfit: outfit-eryuan-fengyu-bride
+evidence:
+- id: E-L006
+  grade: A
+  use: 凤凰帕（鱼尾帽）流行区
+- id: E-L007
+  grade: A
+  use: 省博展品：银饰款与绣花款
+questions_to_resolve: []
+verdict:
+  drawable: true
+  limits: 银饰件数与排布无著录，只画「满缀」的整体关系
+  reviewers:
+    form: 待定
+    source: 待定
+    image: 待定
+    language: 待定

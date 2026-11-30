@@ -1,0 +1,26 @@
+id: outfit-binchuan-bride
+branch: binchuan
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 绣花勒子（红绿绒球垂珠）
+  src: S007
+- n: 2
+  type: outer-robe
+  item: 绿色长衣
+  src: S007
+- n: 3
+  type: trousers
+  item: 阔腿裤
+  src: S007
+head:
+  component: head-binchuan
+silver: []
+sources:
+- S007
+notes: 绿色长衣＋阔腿裤为该支系识别点
+status: reviewed

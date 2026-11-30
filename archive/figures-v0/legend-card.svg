@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 900" width="1240" height="900" role="img" aria-label="图例一：怎么读一张支系卡">
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#EFE8DA"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#DDD2BE" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1240" height="900" fill="#F6F1E7"/>
+  <text x="70" y="34" font-family="'Songti SC',serif" font-size="17" letter-spacing="6" fill="#857B6D">图例 01　怎么读一张卡</text>
+
+  <!-- 卡片示意 -->
+  <rect x="70" y="58" width="560" height="746" fill="#FBF8F1" stroke="#D3C8B5"/>
+  <text x="94" y="104" font-family="'Songti SC',serif" font-size="15" letter-spacing="3" fill="#857B6D">白族女子头饰 · 支系 03　鹤庆 · 甸南</text>
+  <text x="94" y="148" font-family="'Songti SC',serif" font-size="26" fill="#241F1B">盘盘帽，只在新婚那天上头</text>
+  <line x1="94" y1="166" x2="606" y2="166" stroke="#241F1B"/>
+
+  <!-- ① 新娘主图 -->
+  <rect x="94" y="186" width="300" height="366" fill="url(#hatch)" stroke="#C9BCA6"/>
+  <text x="108" y="204" font-size="11" font-family="'Songti SC',serif" fill="#9C2B22">①</text>
+  <text x="244" y="376" text-anchor="middle" font-family="'Songti SC',serif" font-size="12" fill="#9B8F7C">新娘主图（母版裁切）</text>
+  <text x="104" y="580" font-family="'Songti SC',serif" font-size="13" fill="#4A433B">新娘　盘盘帽　盛装 · 全套最重</text>
+
+  <!-- ② 三档头像 -->
+  <rect x="412" y="186" width="194" height="112" fill="url(#hatch)" stroke="#C9BCA6"/>
+  <rect x="412" y="318" width="194" height="112" fill="url(#hatch)" stroke="#C9BCA6"/>
+  <rect x="412" y="450" width="194" height="112" fill="url(#hatch)" stroke="#C9BCA6"/>
+  <text x="426" y="204" font-size="11" font-family="'Songti SC',serif" fill="#9C2B22">②</text>
+  <text x="596" y="290" text-anchor="end" font-family="'Songti SC',serif" font-size="12" fill="#4A433B">挑花帕　姑娘</text>
+  <text x="596" y="422" text-anchor="end" font-family="'Songti SC',serif" font-size="12" fill="#4A433B">黑长帕　媳妇</text>
+  <text x="596" y="554" text-anchor="end" font-family="'Songti SC',serif" font-size="12" fill="#4A433B">土锅帽　老妈妈</text>
+
+  <!-- ③ 地区 ④ 形制 -->
+  <line x1="94" y1="608" x2="606" y2="608" stroke="#D3C8B5"/>
+  <text x="94" y="638" font-family="'Songti SC',serif" font-size="13" letter-spacing="4" fill="#9C2B22">③　地　区</text>
+  <text x="196" y="638" font-family="'Songti SC',serif" font-size="13" fill="#857B6D">鹤庆坝子南端 · 以积德村沙河堤为界</text>
+  <line x1="94" y1="654" x2="606" y2="654" stroke="#D3C8B5"/>
+  <text x="94" y="684" font-family="'Songti SC',serif" font-size="13" letter-spacing="4" fill="#9C2B22">④　形　制</text>
+  <text x="196" y="684" font-family="'Songti SC',serif" font-size="13" fill="#4A433B">檐径约 30cm，檐薄而平，檐口 60 道褶，</text>
+  <text x="196" y="708" font-family="'Songti SC',serif" font-size="13" fill="#4A433B">帽顶浅，戴在头顶偏后，鬓边别绢花。</text>
+
+  <!-- ⑤ 出处 ⑥ 署名 -->
+  <text x="94" y="760" font-family="'Songti SC',serif" font-size="11" fill="#857B6D">⑤ 依据：鹤庆县政府《甸南白族新娘装及其特点》</text>
+  <text x="524" y="748" text-anchor="end" font-family="Georgia,serif" font-size="13" font-style="italic" fill="#4A433B">⑥ march</text>
+  <g transform="translate(536,756) rotate(2)">
+    <rect width="18" height="18" fill="#9C2B22"/>
+    <text x="9" y="14" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#FBF8F1">L</text>
+  </g>
+
+  <!-- 右侧图例 -->
+  <g font-family="'Songti SC',serif" fill="#4A433B">
+    <text x="700" y="96" font-size="14" fill="#9C2B22">① 新娘主图</text>
+    <text x="700" y="122" font-size="13" fill="#857B6D">该支系最完整的一档，占卡面近一半</text>
+    <text x="700" y="180" font-size="14" fill="#9C2B22">② 三档头像</text>
+    <text x="700" y="206" font-size="13" fill="#857B6D">少女／婚后／老年，一律按“有人戴过”画</text>
+    <text x="700" y="264" font-size="14" fill="#9C2B22">③ 地区一栏</text>
+    <text x="700" y="290" font-size="13" fill="#857B6D">写到乡镇、村，写清分界（如沙河堤）</text>
+    <text x="700" y="348" font-size="14" fill="#9C2B22">④ 形制一栏</text>
+    <text x="700" y="374" font-size="13" fill="#857B6D">只写有出处的形制，尺寸不取整</text>
+    <text x="700" y="432" font-size="14" fill="#9C2B22">⑤ 出处</text>
+    <text x="700" y="458" font-size="13" fill="#857B6D">每条断言对应 A/B 级来源，见 evidence/</text>
+    <text x="700" y="516" font-size="14" fill="#9C2B22">⑥ 署名与印记</text>
+    <text x="700" y="542" font-size="13" fill="#857B6D">march ＋ 朱红印；AI 图另标“非实物照片”</text>
+  </g>
+
+  <line x1="700" y1="592" x2="1180" y2="592" stroke="#D3C8B5"/>
+  <text x="700" y="628" font-family="'Songti SC',serif" font-size="14" fill="#241F1B">三个“不”</text>
+  <g font-family="'Songti SC',serif" font-size="13" fill="#4A433B">
+    <text x="700" y="662">不画证据里没有的饰件</text>
+    <text x="700" y="690">不把“婚后”当“新娘”</text>
+    <text x="700" y="718">不把两个支系的部件缝在一身</text>
+    <text x="700" y="746">不在图上写“示意”“复原”等免责话</text>
+  </g>
+</svg>

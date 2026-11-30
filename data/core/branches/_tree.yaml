@@ -1,0 +1,146 @@
+# 支系全树（自动生成，勿手改）：L1 大区 → L2 县域 → L3 乡镇支系
+tree:
+  - id: dali-yunnan
+    level: L1
+    status: index
+    zh: 大理州
+    children:
+      - id: eryuan
+        level: L2
+        status: index
+        zh: 洱源县
+        children:
+          - id: eryuan-fengyu
+            level: L3
+            status: verified
+            zh: 洱源·凤羽
+          - id: eryuan-xishan-qiaohou
+            level: L3
+            status: reviewed
+            zh: 洱源·西山/乔后
+          - id: eryuan-laping
+            level: L3
+            status: reviewed
+            zh: 洱源·腊坪
+          - id: eryuan-dengchuan
+            level: L3
+            status: draft
+            zh: 洱源·邓川/右所
+      - id: jianchuan
+        level: L2
+        status: index
+        zh: 剑川县
+        children:
+          - id: jianchuan-jinhua
+            level: L3
+            status: reviewed
+            zh: 剑川·金华
+          - id: jianchuan-sanhe
+            level: L3
+            status: reviewed
+            zh: 剑川·三河
+          - id: jianchuan-shaxi
+            level: L3
+            status: index
+            zh: 剑川·沙溪（待考）
+      - id: other-counties
+        level: L2
+        status: index
+        zh: 州内其他县（未录）
+        children:
+          - id: weishan
+            level: L3
+            status: index
+            zh: 巍山
+          - id: midu
+            level: L3
+            status: index
+            zh: 弥渡
+          - id: xiangyun
+            level: L3
+            status: index
+            zh: 祥云（禾甸/米甸）
+          - id: yangbi
+            level: L3
+            status: index
+            zh: 漾濞
+      - id: appendix
+        level: L1
+        status: index
+        zh: 州外与散居
+        children:
+          - id: lijiang-jiuhe
+            level: L3
+            status: reviewed
+            zh: 丽江·九河
+          - id: lanping
+            level: L3
+            status: draft
+            zh: 兰坪
+          - id: baoshan-ashizhai
+            level: L3
+            status: draft
+            zh: 保山·阿石寨
+      - id: dalishi
+        level: L2
+        status: index
+        zh: 大理市
+        children:
+          - id: dali-zhoucheng
+            level: L3
+            status: verified
+            zh: 大理·周城
+          - id: dali-haidong
+            level: L3
+            status: reviewed
+            zh: 大理·海东
+          - id: dali-wase
+            level: L3
+            status: draft
+            zh: 大理·挖色
+          - id: dali-xizhou
+            level: L3
+            status: draft
+            zh: 大理·喜洲（待考）
+          - id: dali-shangguan
+            level: L3
+            status: draft
+            zh: 大理·上关/双廊
+          - id: dali-yinqiao
+            level: L3
+            status: index
+            zh: 大理·银桥/湾桥/凤仪（待考）
+      - id: heqing
+        level: L2
+        status: index
+        zh: 鹤庆县
+        children:
+          - id: heqing-diannan
+            level: L3
+            status: verified
+            zh: 鹤庆·甸南
+          - id: heqing-dianbei
+            level: L3
+            status: reviewed
+            zh: 鹤庆·甸北
+          - id: heqing-liuhe
+            level: L3
+            status: index
+            zh: 鹤庆·六合/中江（待考）
+      - id: yunlong
+        level: L2
+        status: index
+        zh: 云龙县
+        children:
+          - id: yunlong-guanping
+            level: L3
+            status: reviewed
+            zh: 云龙·关坪
+          - id: yunlong-heibupa
+            level: L3
+            status: reviewed
+            zh: 云龙·黑布帕（山地）
+          - id: yunlong-baishi
+            level: L3
+            status: index
+            zh: 云龙·白石/长新（待考）

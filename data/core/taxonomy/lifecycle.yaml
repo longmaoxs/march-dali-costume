@@ -1,0 +1,9 @@
+# 年龄档（现有四档为其子集）
+infant: {zh: 幼童, range: 0-3}
+child: {zh: 儿童, range: 4-12}
+adolescent: {zh: 少年, range: 13-17}
+unmarried: {zh: 未婚青年, range: 18-未婚}
+married: {zh: 婚后, note: 含新娘阶段}
+middle: {zh: 中年}
+elder: {zh: 老年}
+widowed: {zh: 丧偶}

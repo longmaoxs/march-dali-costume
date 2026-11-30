@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Outfit",
+  "type": "object",
+  "required": ["id", "branch", "gender", "occasion", "lifecycle", "layers"],
+  "properties": {
+    "id": {"type": "string"},
+    "branch": {"type": "string"},
+    "gender": {"enum": ["women", "men", "unisex"]},
+    "occasion": {"enum": ["wedding", "festival", "daily", "labor", "funeral", "sacrifice", "coming_of_age", "childhood", "stage"]},
+    "lifecycle": {"enum": ["infant", "child", "adolescent", "unmarried", "married", "middle", "elder", "widowed"]},
+    "authenticity": {"enum": ["native", "revived", "staged"]},
+    "layers": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["n", "type", "item"],
+      "properties": {"n": {"type": "integer"}, "type": {"type": "string"}, "item": {"type": "string"},
+        "note": {"type": "string"}, "src": {"type": "string"}}}},
+    "head": {"type": "object", "properties": {"component": {"type": "string"}, "variant": {"type": "string"}}},
+    "silver": {"type": "array", "items": {"type": "string"}},
+    "sources": {"type": "array", "items": {"type": "string"}},
+    "notes": {"type": "string"}
+  }
+}

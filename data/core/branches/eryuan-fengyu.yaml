@@ -1,0 +1,12 @@
+id: eryuan-fengyu
+level: L3
+parent: eryuan
+group: bazi-eryuan-heqing
+names: {zh: 洱源·凤羽, en: Fengyu, Eryuan}
+place: {county: 洱源县, township: 凤羽镇, zone: 坝区}
+status: verified
+confidence: A
+aliases: ["fengyu", "凤羽"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["「鼎吉顶」白语记音需母语者复核"]

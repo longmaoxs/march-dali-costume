@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>拆解 00 · 四阶段</title>
+<style>
+  @page { size: 1080px 1440px; margin: 0; }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#E9E4DA;}
+  :root{--paper:#F6F1E7;--ink:#241F1B;--ink2:#4A433B;--ink3:#857B6D;--red:#9C2B22;}
+  .card{position:relative;width:1080px;height:1440px;background:var(--paper);
+    padding:88px 84px 96px 84px;font-family:"Songti SC","STSong",serif;color:var(--ink);overflow:hidden;margin:0 auto;}
+  .top{display:flex;justify-content:space-between;align-items:baseline;}
+  .kicker{font-size:26px;letter-spacing:.2em;color:var(--ink3);}
+  .num{font-family:Georgia,serif;font-size:24px;letter-spacing:.14em;color:var(--ink3);}
+  .rule{height:3px;background:var(--ink);margin:22px 0 30px;}
+  .h1{font-size:104px;line-height:1.16;letter-spacing:.02em;font-weight:600;}
+  .h2{font-size:72px;line-height:1.24;letter-spacing:.02em;font-weight:600;}
+  .h1 em,.h2 em{font-style:normal;color:var(--red);}
+  .sub{font-size:36px;line-height:1.7;color:var(--ink2);}
+  .photo{background:#FCF9F2;border:1px solid #D8CEBC;overflow:hidden;}
+  .photo img{width:100%;height:100%;object-fit:cover;}
+
+  #c1 .photo{position:absolute;left:270px;top:548px;width:540px;height:720px;}
+  #c1 .photo img{object-fit:contain;}
+  #c1 .foot{position:absolute;left:84px;right:84px;bottom:92px;font-size:25px;color:var(--ink3);letter-spacing:.05em;line-height:1.75;}
+  #c1 .foot .note{text-align:right;margin-top:6px;}
+
+  .three{margin-top:8px;}
+  .item{border-top:2px solid #D8CEBC;padding:30px 0 26px;display:flex;gap:26px;}
+  .item .idx{flex:0 0 74px;font-family:Georgia,serif;font-size:44px;color:var(--red);line-height:1;}
+  .item .tt{font-size:44px;line-height:1.4;letter-spacing:.02em;}
+  .item .ds{font-size:30px;line-height:1.65;color:var(--ink2);margin-top:10px;}
+
+  .stage .photo{height:640px;margin-top:16px;}
+  .stage .photo img{object-fit:cover;}
+  .pts{margin-top:26px;}
+  .pt{display:flex;gap:18px;font-size:32px;line-height:1.6;color:var(--ink2);margin-bottom:16px;}
+  .pt i{flex:0 0 11px;height:11px;background:var(--red);margin-top:21px;}
+
+  .pair{display:flex;gap:34px;margin-top:16px;}
+  .pair .photo{flex:0 0 396px;height:396px;}
+  .pair .tx{flex:1;}
+
+  /* 矩阵 */
+  .mx{margin-top:18px;}
+  .mrow{display:grid;grid-template-columns:1fr 76px 76px 76px 76px;align-items:center;border-bottom:1px solid #E2D8C6;padding:13px 0;}
+  .mrow.hd{border-bottom:2px solid var(--ink);padding:10px 0;}
+  .mrow.hd div{font-size:26px;color:var(--ink3);text-align:center;letter-spacing:.1em;}
+  .mrow.hd div:first-child{text-align:left;}
+  .nm2{font-size:26px;letter-spacing:.02em;}
+  .cellbox{display:flex;justify-content:center;}
+  .dot{width:20px;height:20px;border-radius:50%;}
+  .s{background:var(--red);}
+  .b{background:#4A433B;}
+  .n{border:2px solid #B9AD98;}
+  .lg{display:flex;gap:26px;margin-top:16px;font-size:23px;color:var(--ink2);}
+  .lg span{display:flex;align-items:center;gap:10px;}
+</style>
+</head>
+<body>
+
+<!-- 01 -->
+<div class="card" id="c1">
+  <div class="top"><div class="kicker">白族女子服饰 · 拆解 00</div><div class="num">01 / 08</div></div>
+  <div class="rule"></div>
+  <div class="h1">从少女到老人，<br><em>一根头巾</em>写完了</div>
+  <div class="sub" style="margin-top:22px;">十二个支系，四十八种组合，规律只有三条</div>
+  <div class="photo"><img src="assets/front3.jpg" alt=""></div>
+  <div class="foot">
+    <div class="next">02 三条编码　03 少女　04 新娘　05 婚后　06 老年　07 覆盖率　08 用法</div>
+    <div class="note">图为文献复原示意，非实物照片</div>
+  </div>
+</div>
+
+<!-- 02 三条编码 -->
+<div class="card" id="c2">
+  <div class="top"><div class="kicker">通则层</div><div class="num">02 / 08</div></div>
+  <div class="rule"></div>
+  <div class="h2">换装，<em>换的是编码</em></div>
+  <div class="sub" style="margin-top:18px;">不是换一套更好看的衣服，是在衣服上写年龄</div>
+  <div class="three">
+    <div class="item"><div class="idx">01</div><div><div class="tt">头巾层数＝辈分</div><div class="ds">少女一两层，婚后八到十层，老年减回三到五层。数字是给人看的，不是给自己看的。</div></div></div>
+    <div class="item"><div class="idx">02</div><div><div class="tt">围腰长度＝年龄</div><div class="ds">少女短、单层、镶花边；婚后逐年放长；老年过膝，双层，边饰退成暗色。</div></div></div>
+    <div class="item"><div class="idx">03</div><div><div class="tt">配色由明转暗</div><div class="ds">白、水红、粉蓝起手，中年加素，老年转黑与深蓝。明度一路往下走。</div></div></div>
+  </div>
+  <div style="margin-top:36px;border-left:8px solid #9C2B22;padding:6px 0 6px 26px;font-size:31px;line-height:1.85;color:#4A433B;">说白了，这套衣服不是审美选择，更像一套公开的户籍——谁都能读，谁都改不了。</div>
+</div>
+
+<!-- 03 少女 -->
+<div class="card stage" id="c3">
+  <div class="top"><div class="kicker">周城 · 喜洲　第一档</div><div class="num">03 / 08</div></div>
+  <div class="rule"></div>
+  <div class="h2">少女装：<em>最亮的那一档</em></div>
+  <div class="photo"><img src="assets/front3.jpg" alt=""></div>
+  <div class="pts">
+    <div class="pt"><i></i><span>花头巾压白穗，独辫垂在背后，不盘髻</span></div>
+    <div class="pt"><i></i><span>白衫、红领褂、黑短围腰，围腰只到胯，单层镶花边</span></div>
+  </div>
+</div>
+
+<!-- 04 新娘 -->
+<div class="card stage" id="c4">
+  <div class="top"><div class="kicker">鹤庆 · 甸南　第二档</div><div class="num">04 / 08</div></div>
+  <div class="rule"></div>
+  <div class="h2">新娘装：<em>整套重做</em></div>
+  <div class="photo" style="height:560px;"><img src="assets/head_diannan.jpg" alt=""></div>
+  <div class="pts">
+    <div class="pt"><i></i><span>不是在少女装上做加法，是另起一套：黑丝绒盘盘帽、长衣、坎肩、袖套、方巾</span></div>
+    <div class="pt"><i></i><span>帽檐径约 30cm，帽口 15cm，下层压 60 道褶；围腰上宽 72cm、下宽 96cm</span></div>
+    <div class="pt"><i></i><span>帽子越平、褶越密，越显家底——这是可量、可比的体面</span></div>
+  </div>
+</div>
+
+<!-- 05 婚后 -->
+<div class="card stage" id="c5">
+  <div class="top"><div class="kicker">剑川 · 三河　第三档</div><div class="num">05 / 08</div></div>
+  <div class="rule"></div>
+  <div class="h2">婚后装：<em>那一层蓝底白花</em></div>
+  <div class="photo" style="height:560px;"><img src="assets/head_jianchuan.jpg" alt=""></div>
+  <div class="pts">
+    <div class="pt"><i></i><span>头巾加到八至十层，最上一层必须是蓝底挑白花——这是已婚的公开信号</span></div>
+    <div class="pt"><i></i><span>发辫改挽髻，白绒与彩穗收掉一半，锋芒收进去</span></div>
+    <div class="pt"><i></i><span>围腰开始放长，配色转素，但蓝照旧</span></div>
+  </div>
+</div>
+
+<!-- 06 老年 -->
+<div class="card stage" id="c6">
+  <div class="top"><div class="kicker">第四档</div><div class="num">06 / 08</div></div>
+  <div class="rule"></div>
+  <div class="h2">老年装：<em>开始做减法</em></div>
+  <div class="photo" style="height:560px;"><img src="assets/head_old.jpg" alt=""></div>
+  <div class="pts">
+    <div class="pt"><i></i><span>黑布包头三到五层，挑花改用黑线，白绒与彩穗全部退场</span></div>
+    <div class="pt"><i></i><span>围腰过膝、双层，镶边换暗色；衫子放阔，袖口收利落</span></div>
+    <div class="pt"><i></i><span>颜色收拢到黑与深蓝，但银饰不减——辈分靠银说话</span></div>
+  </div>
+</div>
+
+<!-- 07 矩阵 -->
+<div class="card" id="c7">
+  <div class="top"><div class="kicker">覆盖率　十二支系 × 四阶段</div><div class="num">07 / 08</div></div>
+  <div class="rule" style="margin-bottom:20px;"></div>
+  <div class="h2" style="font-size:64px;">四十八格，<em>逐格标状态</em></div>
+  <div class="mx">
+    <div class="mrow hd"><div>支系</div><div>少女</div><div>新娘</div><div>婚后</div><div>老年</div></div>
+    <div class="mrow"><div class="nm2">周城 · 喜洲</div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot s"></span></div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot b"></span></div></div>
+    <div class="mrow"><div class="nm2">大理古城 · 下关</div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div></div>
+    <div class="mrow"><div class="nm2">海东（挖色 · 双廊）</div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot s"></span></div></div>
+    <div class="mrow"><div class="nm2">上关（鱼尾帽）</div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div></div>
+    <div class="mrow"><div class="nm2">洱源 · 凤羽</div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div></div>
+    <div class="mrow"><div class="nm2">洱源 · 腊坪</div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot s"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div></div>
+    <div class="mrow"><div class="nm2">剑川 · 金华</div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div></div>
+    <div class="mrow"><div class="nm2">剑川 · 三河</div><div class="cellbox"><span class="dot s"></span></div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot s"></span></div><div class="cellbox"><span class="dot s"></span></div></div>
+    <div class="mrow"><div class="nm2">鹤庆 · 甸南</div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot s"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div></div>
+    <div class="mrow"><div class="nm2">鹤庆 · 松桂 · 六合</div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div></div>
+    <div class="mrow"><div class="nm2">云龙 · 关坪</div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div></div>
+    <div class="mrow"><div class="nm2">宾川 · 鸡足山</div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot b"></span></div><div class="cellbox"><span class="dot n"></span></div><div class="cellbox"><span class="dot n"></span></div></div>
+  </div>
+  <div class="lg">
+    <span><span class="dot s"></span>实测：有尺寸或实物测绘</span>
+    <span><span class="dot b"></span>有据：文献有描述</span>
+    <span><span class="dot n"></span>待补：未见明确记载</span>
+  </div>
+  <div style="margin-top:22px;font-size:27px;line-height:1.75;color:#4A433B;border-top:2px solid #D8CEBC;padding-top:18px;">四十八格：实测 7、有据 17、待补 24。这张表的价值不在讲全，而在把"不知道的"也标出来——补一个格子就是一次更新。</div>
+</div>
+
+<!-- 08 用法 -->
+<div class="card" id="c8">
+  <div class="top"><div class="kicker">怎么用这张表</div><div class="num">08 / 08</div></div>
+  <div class="rule"></div>
+  <div class="h2">三步，<em>认到支系和辈分</em></div>
+  <div class="three" style="margin-top:26px;">
+    <div class="item"><div class="idx">一</div><div><div class="tt">先看头巾层数</div><div class="ds">三到五层是长辈，八到十层是已婚，一两层是姑娘。</div></div></div>
+    <div class="item"><div class="idx">二</div><div><div class="tt">再看头巾颜色</div><div class="ds">最上一层蓝底挑白花——已婚的标志；全黑挑黑花——已入老境。</div></div></div>
+    <div class="item"><div class="idx">三</div><div><div class="tt">最后看帽形</div><div class="ds">平、圆、菱、兔耳、凤凰——帽形认地方，配色认辈分，两件事分开看。</div></div></div>
+  </div>
+  <div style="margin-top:34px;background:#9C2B22;color:#F6F1E7;padding:30px 36px;">
+    <div style="font-size:38px;letter-spacing:.04em;line-height:1.5;">存下这张表<br>下一篇拆甸南那顶盘盘帽</div>
+    <div style="font-size:24px;opacity:.78;margin-top:12px;letter-spacing:.05em;">人物为文献复原示意，非实物照片</div>
+  </div>
+</div>
+
+<script>
+  var p = (location.search.match(/p=(\d)/)||[])[1];
+  if (p) { document.querySelectorAll('.card').forEach(function(c,i){ if(i+1!==+p) c.style.display='none'; }); }
+</script>
+</body>
+</html>

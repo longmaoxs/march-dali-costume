@@ -1,0 +1,48 @@
+id: head-dali-haidong
+type: head
+branch: dali-haidong
+name:
+  zh: 鼓钉帽
+  local: 鼓钉帽
+  en: Studded cap
+gender: women
+form:
+  shape: 窄帽帮箍住额头，正面排满银尖齿与银泡钉
+  extra: 前额垂一道银穗排，帽面另覆一层绣花
+  married: 婚后挽髻罩网，外绕挑花帕
+  elder: 蓝布帕外包黑色宽檐帽
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 银钉款 1990s 后渐少；今多为展演与婚礼借戴
+claims:
+- field: head.form.shape
+  value: 窄帽帮箍额，排银尖齿与银泡钉
+  src: E-L009
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.silver_fringe
+  value: 前额垂一道银穗排
+  src: E-P004
+  conf: inferred
+  note: 据实拍判断，非文献描述
+- field: head.form.married
+  value: 婚后挽髻罩网＋挑花帕
+  src: E-L008
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.elder
+  value: 老年蓝帕外包黑宽檐帽
+  src: E-L008
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+open_questions:
+- 「鼓钉帽」是否即邓川/上关鱼尾帽一支，待实物对照
+- 银泡钉数量与排列无记载
+note: 洱海东岸（海东镇）；与双廊、挖色、上关同处鱼尾帽家族边缘

@@ -1,0 +1,14 @@
+id: spec-xhs-1080x1440
+target: xiaohongshu
+size: {w: 1080, h: 1440}
+dpi: 144
+color: sRGB
+font_stack: [SourceHanSerifSC, NotoSerifCJKsc]
+forbid:
+  - 非等比缩放
+  - 图上写维护提示语
+  - 系统商字体
+require:
+  - alt 文本
+  - 署名与版本号
+  - AI 图标注「非实物照片」

@@ -1,0 +1,34 @@
+id: outfit-eryuan-laping-bride
+branch: eryuan-laping
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 挑花绒球包头
+  src: S007
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S007
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S007
+- n: 4
+  type: vest
+  item: 领褂
+  src: S007
+- n: 5
+  type: apron
+  item: 围腰
+  src: S007
+head:
+  component: head-eryuan-laping
+silver: []
+sources:
+- S007
+notes: 省博展品；层序与配色待藏品著录
+status: reviewed

@@ -1,0 +1,20 @@
+pack: P-2026-1201-dali-haidong
+target_subject: subj-dali-haidong-bride-head
+branch: dali-haidong
+outfit: outfit-dali-haidong-bride
+evidence:
+- id: E-L009
+  grade: B
+  use: 大理新娘服饰专题
+- id: E-L008
+  grade: A
+  use: 婚后罩网＋挑花帕、老年蓝帕黑帽
+questions_to_resolve: []
+verdict:
+  drawable: true
+  limits: 鼓钉数量无记载；与鱼尾帽家族的关系未定，画面只画单顶帽不延伸
+  reviewers:
+    form: 待定
+    source: 待定
+    image: 待定
+    language: 待定

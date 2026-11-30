@@ -1,0 +1,48 @@
+id: head-lijiang-jiuhe
+type: head
+branch: lijiang-jiuhe
+name:
+  zh: 彩布头包
+  local: 头包
+  en: Striped cloth head wrap
+gender: women
+form:
+  shape: 12 条彩布叠成头包（喻 12 个月），白线锁边，最外覆深蓝挑花布（喻头顶蓝天）
+  unmarried: 未婚用「册首巾／搿角子」
+  married: 已婚用「如㫃母尕椎」
+  sun: 太阳穴贴太阳膏
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 13 岁行成年礼改戴已婚款；2010s 后青年多简化
+claims:
+- field: head.form.strips
+  value: 12 条彩布、白线锁边、外覆深蓝挑花布
+  src: E-L011
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.sun
+  value: 太阳穴贴太阳膏
+  src: E-L011
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.unmarried
+  value: 未婚「册首巾／搿角子」
+  src: E-L011
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.married
+  value: 已婚「如㫃母尕椎」
+  src: E-L011
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+open_questions:
+- 两档名称均为记音，需母语者核对用字
+- 太阳膏的形制与贴法无图
+note: 州外（丽江玉龙县），与剑川三河同源，是多层头巾系统的西延

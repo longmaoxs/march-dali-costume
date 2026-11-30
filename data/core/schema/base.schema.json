@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Base master asset",
+  "type": "object",
+  "required": ["id", "subject", "style", "master", "variants", "status"],
+  "properties": {
+    "id": {"type": "string"},
+    "subject": {"type": "string"},
+    "style": {"type": "string"},
+    "master": {"type": "object", "required": ["file", "size", "alpha", "safe_area"], "properties": {
+      "file": {"type": "string"}, "size": {"type": "string", "pattern": "^\\d+x\\d+"},
+      "alpha": {"type": "string"}, "safe_area": {"type": "string"}, "hash": {"type": "string"}}},
+    "render": {"type": "object", "properties": {"engine": {"type": "string"}, "params_ref": {"type": "string"}, "ai_assisted": {"type": "boolean"}}},
+    "variants": {"type": "array", "items": {"type": "object", "required": ["crop", "file"],
+      "properties": {"crop": {"type": "string"}, "file": {"type": "string"}}}},
+    "status": {"enum": ["drafted", "reviewed", "approved", "published", "superseded"]}
+  }
+}

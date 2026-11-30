@@ -1,0 +1,10 @@
+id: subj-jianchuan-sanhe-bride-head
+depicts:
+  branch: jianchuan-sanhe
+  outfit: outfit-jianchuan-sanhe-bride
+  focus: head
+  component: head-jianchuan-sanhe
+stage: bride
+evidence_pack: P-2026-1201-jianchuan-sanhe
+status: reviewed
+note: v0 卡片已出图（legacy）；证据包尚未逐条装箱，故 status 不高

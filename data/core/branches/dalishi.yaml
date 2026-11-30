@@ -1,0 +1,12 @@
+id: dalishi
+level: L2
+parent: dali-yunnan
+group: bazi-erhai
+names: {zh: 大理市, en: Dali City}
+place: {county: 大理市, township: —, zone: 洱滨}
+status: index
+confidence: A
+aliases: ["dali-shi"]
+superseded_by: null
+gender_scope: ["women", "men"]
+open_questions: []

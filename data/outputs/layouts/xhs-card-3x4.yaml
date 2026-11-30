@@ -1,0 +1,57 @@
+id: layout-xhs-card-3x4
+spec: specs/spec-xhs-1080x1440.yaml
+canvas:
+  w: 1080
+  h: 1440
+palette: paper
+slots:
+- id: hero
+  x: 52
+  y: 150
+  w: 400
+  h: 520
+  no_cut:
+  - face
+  - hat_crown
+  - brim_ends
+- id: av-young
+  x: 476
+  y: 150
+  w: 552
+  h: 168
+  no_cut:
+  - face
+- id: av-married
+  x: 476
+  y: 330
+  w: 552
+  h: 168
+  no_cut:
+  - face
+- id: av-elder
+  x: 476
+  y: 510
+  w: 552
+  h: 168
+  no_cut:
+  - face
+- id: plate
+  x: 52
+  y: 700
+  w: 976
+  h: 620
+typography:
+  title:
+    font: SourceHanSerifSC-SemiBold
+    size: 64
+    color: ink
+    align: left
+  caption:
+    font: SourceHanSerifSC-Regular
+    size: 30
+    color: sub
+  seal:
+    asset: assets/brand/seal_L.png
+    size: 92
+    note: 转曲 SVG 版待补（standards/10 要求矢量）
+notes: 人脸高度 / 槽高 ≥ 0.42；标题不得压帽檐

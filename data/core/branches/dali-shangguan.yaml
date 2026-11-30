@@ -1,0 +1,12 @@
+id: dali-shangguan
+level: L3
+parent: dalishi
+group: bazi-erhai
+names: {zh: 大理·上关/双廊, en: Shangguan & Shuanglang}
+place: {county: 大理市, township: 上关镇、双廊镇, zone: 洱滨}
+status: draft
+confidence: B
+aliases: ["shangguan", "shuanglang", "江尾"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["鱼尾帽流行区（邓川、右所、上关、江尾、双廊），与凤羽同源而用法不同；尚无本地专文"]

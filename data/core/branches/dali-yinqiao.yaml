@@ -1,0 +1,12 @@
+id: dali-yinqiao
+level: L3
+parent: dalishi
+group: bazi-erhai
+names: {zh: 大理·银桥/湾桥/凤仪（待考）, en: Yinqiao & Wanqiao & Fengyi}
+place: {county: 大理市, township: 银桥镇、湾桥镇、凤仪镇, zone: 洱滨}
+status: index
+confidence: C
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["被「大理一带」笼统说法覆盖，未见分形记载"]

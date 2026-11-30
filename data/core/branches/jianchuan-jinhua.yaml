@@ -1,0 +1,12 @@
+id: jianchuan-jinhua
+level: L3
+parent: jianchuan
+group: bazi-jianchuan
+names: {zh: 剑川·金华, en: Jinhua, Jianchuan}
+place: {county: 剑川县, township: 金华镇（县城）, zone: 坝区}
+status: reviewed
+confidence: A
+aliases: ["jinhua", "金华"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["与三河同县不同形；黑包头的具体层数与系法待实物照"]

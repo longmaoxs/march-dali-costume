@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="march 标志：一轮月，一顶宽檐帽，一点朱">
+  <rect width="512" height="512" fill="#F6F1E7"/>
+  <circle cx="256" cy="262" r="170" fill="none" stroke="#241F1B" stroke-width="13"/>
+  <path d="M138 294 A118 98 0 0 1 374 294" fill="none" stroke="#241F1B" stroke-width="11" stroke-linecap="round"/>
+  <path d="M188 294 A68 46 0 0 1 324 294" fill="none" stroke="#241F1B" stroke-width="8" stroke-linecap="round"/>
+  <rect x="104" y="288" width="304" height="14" rx="7" fill="#241F1B"/>
+  <circle cx="136" cy="295" r="9" fill="#9C2B22"/>
+</svg>

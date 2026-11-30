@@ -1,0 +1,50 @@
+id: head-yunlong-heibupa
+type: head
+branch: yunlong-heibupa
+name:
+  zh: 黑布帕
+  local: 黑布帕
+  en: Black cloth turban
+gender: women
+form:
+  shape: 宽而扁的包头，长布须垂至肩下
+  cloth: 头巾长二丈四尺、宽一尺，两端编网状纹、留二尺长须
+  fold: 折成约两寸宽，在头上裹成包头
+  young: 未婚不露顶，整块包住头发
+  married: 婚后露顶，发分红绳两半分盘头顶，黑网布套住发饰，银双尖簪横插、钗下挂彩珠
+  elder: 老年黑布帽（无专条，依当地老妇通用款）
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 山地款变化慢；1990s 前普遍，2010s 后中青年改简
+claims:
+- field: head.form.cloth
+  value: 长二丈四尺、宽一尺，两端网状纹、留二尺长须
+  src: E-L010
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.fold
+  value: 折约两寸宽，裹成宽扁包头，须垂肩
+  src: E-P006
+  conf: inferred
+  note: 据实拍判断，非文献描述
+- field: head.form.married
+  value: 婚后露顶、红绳分盘、黑网布、银双尖簪挂彩珠
+  src: E-L010
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.young
+  value: 未婚不露顶，整块包住头发
+  src: E-L009
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+open_questions:
+- 文献「二丈四尺」与实拍「宽扁包头」需并核（长度含垂须）
+- 老年一档未见专条
+note: 澜沧江流域山地支系，不走坝区刻度；与关坪不同路

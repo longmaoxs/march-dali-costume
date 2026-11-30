@@ -1,0 +1,10 @@
+id: subj-eryuan-fengyu-bride-head
+depicts:
+  branch: eryuan-fengyu
+  outfit: outfit-eryuan-fengyu-bride
+  focus: head
+  component: head-eryuan-fengyu
+stage: bride
+evidence_pack: P-2026-1201-eryuan-fengyu
+status: reviewed
+note: v0 卡片已出图（legacy）；证据包尚未逐条装箱，故 status 不高

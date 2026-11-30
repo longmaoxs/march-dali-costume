@@ -1,0 +1,12 @@
+id: jianchuan-sanhe
+level: L3
+parent: jianchuan
+group: bazi-jianchuan
+names: {zh: 剑川·三河, en: Sanhe, Jianchuan}
+place: {county: 剑川县, township: 三河村（坝子北端，接丽江九河）, zone: 坝区}
+status: reviewed
+confidence: B
+aliases: ["sanhe", "三河"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["新娘一档口径混用：省博记剑川金华新娘为黑包头、媒体记剑川新娘为兔耳帽，而 8–10 层出自「婚后」条；需拆或并列标注"]

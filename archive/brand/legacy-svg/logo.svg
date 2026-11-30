@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="march · 大理白族服饰图鉴">
+  <rect width="1280" height="320" fill="#F6F1E7"/>
+  <g transform="translate(56,40) scale(0.47)">
+    <circle cx="256" cy="262" r="170" fill="none" stroke="#241F1B" stroke-width="13"/>
+    <path d="M138 294 A118 98 0 0 1 374 294" fill="none" stroke="#241F1B" stroke-width="11" stroke-linecap="round"/>
+    <path d="M188 294 A68 46 0 0 1 324 294" fill="none" stroke="#241F1B" stroke-width="8" stroke-linecap="round"/>
+    <rect x="104" y="288" width="304" height="14" rx="7" fill="#241F1B"/>
+    <circle cx="136" cy="295" r="9" fill="#9C2B22"/>
+  </g>
+  <text x="352" y="182" font-family="Georgia, 'Songti SC', serif" font-size="104" letter-spacing="10" fill="#241F1B">march</text>
+  <line x1="352" y1="206" x2="1180" y2="206" stroke="#241F1B" stroke-width="2"/>
+  <text x="352" y="252" font-family="'Songti SC','Noto Serif CJK SC',serif" font-size="38" letter-spacing="5" fill="#241F1B">大理白族服饰图鉴</text>
+  <text x="354" y="288" font-family="Georgia, serif" font-size="19" letter-spacing="4" fill="#857B6D">DALI BAI COSTUME ATLAS</text>
+</svg>

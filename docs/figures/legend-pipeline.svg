@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 460" width="1240" height="460" role="img" aria-label="图例二：从证据到输出的流水线">
+  <rect width="1240" height="460" fill="#F6F1E7"/>
+  <text x="70" y="34" font-family="'Songti SC',serif" font-size="17" letter-spacing="6" fill="#857B6D">图例 02　一条断言要走完的路</text>
+
+  <g font-family="'Songti SC',serif">
+    <!-- 05 归档 -->
+    <rect x="1010" y="96" width="160" height="120" fill="#FBF8F1" stroke="#C9BCA6"/>
+    <text x="1026" y="130" font-size="15" fill="#241F1B">⑤ 归档</text>
+    <text x="1026" y="158" font-size="12" fill="#857B6D">旧版本只进不出</text>
+    <text x="1026" y="178" font-size="12" fill="#857B6D">勘误留痕</text>
+
+    <!-- 04 输出 -->
+    <rect x="770" y="96" width="200" height="120" fill="#FBF8F1" stroke="#C9BCA6"/>
+    <text x="786" y="130" font-size="15" fill="#241F1B">④ 输出</text>
+    <text x="786" y="158" font-size="12" fill="#857B6D">只裁切、摆放、压字</text>
+    <text x="786" y="178" font-size="12" fill="#857B6D">卡／书／视频各一套规格</text>
+
+    <!-- 03 中间层 -->
+    <rect x="530" y="96" width="200" height="120" fill="#F3EBDC" stroke="#9C2B22"/>
+    <text x="546" y="130" font-size="15" fill="#241F1B">③ 中间（Base）</text>
+    <text x="546" y="158" font-size="12" fill="#4A433B">主体 × 风格，2160×2880</text>
+    <text x="546" y="178" font-size="12" fill="#4A433B">一次画好，反复组装</text>
+
+    <!-- 02 数据 -->
+    <rect x="290" y="96" width="200" height="120" fill="#FBF8F1" stroke="#C9BCA6"/>
+    <text x="306" y="130" font-size="15" fill="#241F1B">② 数据</text>
+    <text x="306" y="158" font-size="12" fill="#857B6D">支系·部件·套装·场合</text>
+    <text x="306" y="178" font-size="12" fill="#857B6D">每条断言带出处与年代</text>
+
+    <!-- 01 证据 -->
+    <rect x="52" y="96" width="200" height="120" fill="#FBF8F1" stroke="#C9BCA6"/>
+    <text x="68" y="130" font-size="15" fill="#241F1B">① 证据</text>
+    <text x="68" y="158" font-size="12" fill="#857B6D">文献／实拍／馆藏／口述</text>
+    <text x="68" y="178" font-size="12" fill="#857B6D">≥2 份独立才算数</text>
+
+    <!-- 箭头 -->
+    <g stroke="#241F1B" stroke-width="1.5" fill="none">
+      <path d="M254 156 H286"/><path d="M280 150 L288 156 L280 162"/>
+      <path d="M492 156 H526"/><path d="M520 150 L528 156 L520 162"/>
+      <path d="M732 156 H766"/><path d="M760 150 L768 156 L760 162"/>
+      <path d="M972 156 H1006"/><path d="M1000 150 L1008 156 L1000 162"/>
+    </g>
+
+    <!-- 闸门 -->
+    <g font-size="11" fill="#9C2B22" text-anchor="middle">
+      <text x="270" y="88">G0—G1</text><text x="508" y="88">G2</text>
+      <text x="748" y="88">G3—G4</text><text x="988" y="88">G5—G6</text>
+    </g>
+  </g>
+
+  <line x1="70" y1="268" x2="1180" y2="268" stroke="#D3C8B5"/>
+  <text x="70" y="306" font-family="'Songti SC',serif" font-size="15" fill="#241F1B">一条断言的一生</text>
+  <g font-family="'Songti SC',serif" font-size="13" fill="#4A433B">
+    <text x="70" y="340">1　找到出处 → 摘原句，记页码、记年代</text>
+    <text x="70" y="368">2　写进 claim：字段、值、出处、原句、置信（recorded / inferred / unrecorded）</text>
+    <text x="70" y="396">3　装箱：一个 subject 一个证据包，冲突并列不取舍</text>
+    <text x="70" y="424">4　动笔前过闸：证据不足、没有 claim-sheet，一律退回</text>
+  </g>
+  <text x="700" y="340" font-family="'Songti SC',serif" font-size="13" fill="#857B6D">输出的三种形态，都从同一份 Base 来：</text>
+  <text x="700" y="368" font-family="'Songti SC',serif" font-size="13" fill="#857B6D">竖版卡（1080×1440）／横版图版（1920×1080）／书页（A4·300dpi）</text>
+  <text x="700" y="396" font-family="'Songti SC',serif" font-size="13" fill="#857B6D">换的是版式，不是形制。</text>
+</svg>

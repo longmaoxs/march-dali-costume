@@ -1,0 +1,12 @@
+id: other-counties
+level: L2
+parent: dali-yunnan
+group: other
+names: {zh: 州内其他县（未录）, en: Other counties (no record yet)}
+place: {county: 祥云/漾濞/弥渡/巍山, township: —, zone: —}
+status: index
+confidence: C
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["仅知有白族聚居，未见妇女头饰专文"]

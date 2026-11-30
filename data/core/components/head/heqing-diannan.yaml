@@ -1,0 +1,30 @@
+id: head-heqing-diannan
+type: head
+branch: heqing-diannan
+name: {zh: 盘盘帽, local: 盘盘帽, en: Panpan hat}
+gender: women
+form:
+  shape: 平顶帽身与帽口两层连体，中夹篾环
+  brim_diameter_cm: 30
+  opening_cm: 15
+  pleats: 60
+  colors: [黑]
+  wear_position: 头顶偏后、略前倾、额前露发
+  fix: 先盘髻，再以长衣针固定
+materials: [黑丝绒/金绒/灯芯绒, 篾环]
+craft: []
+motifs: [kuihua, kongque]
+variants:
+  - condition: {occasion: wedding}
+    desc: 帽花在左，檐边缀葵花与孔雀贴片（今多简化）
+    src: E-L001
+era: {observed_at: 2026-11, period: [2000, 2026], change_note: 面料由手工丝绒转向工业化金绒，贴片多简化}
+claims:
+  - {field: form.brim_diameter_cm, value: 30, src: E-L001, quote: "帽檐径约三十厘米", conf: recorded}
+  - {field: form.opening_cm, value: 15, src: E-L001, quote: "帽口直径只有15厘米", conf: recorded}
+  - {field: form.pleats, value: 60, src: E-L001, quote: "下层有60道褶", conf: recorded}
+  - {field: form.fix, value: "盘髻+长衣针固定", src: E-L001, quote: "必须把头发盘起来，梳成发髻，再用长衣针把帽子固定在头上", conf: recorded}
+  - {field: form.wear_position, value: "头顶偏后、额前露发", src: E-P001, conf: inferred, note: "据实拍判断，非文献描述"}
+  - {field: "variants[0].desc", value: "帽花在左", src: E-L001, quote: "帽花在左", conf: recorded, conflict: true, note: "另有实拍见鬓边绢花，待核"}
+open_questions:
+  - 帽花位置（左帽墙 / 鬓边）需实物再核

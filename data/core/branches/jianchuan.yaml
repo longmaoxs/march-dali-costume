@@ -1,0 +1,12 @@
+id: jianchuan
+level: L2
+parent: dali-yunnan
+group: bazi-jianchuan
+names: {zh: 剑川县, en: Jianchuan County}
+place: {county: 剑川县, township: —, zone: 坝区}
+status: index
+confidence: A
+aliases: ["jianchuan-xian"]
+superseded_by: null
+gender_scope: ["women", "men"]
+open_questions: []

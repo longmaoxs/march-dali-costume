@@ -1,0 +1,36 @@
+id: outfit-jianchuan-sanhe-bride
+branch: jianchuan-sanhe
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 叠帕（层数待定，存疑）
+  src: S003
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S003
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S003
+- n: 4
+  type: vest
+  item: 比甲
+  src: S003
+- n: 5
+  type: apron
+  item: 围腰
+  src: S003
+head:
+  component: head-jianchuan-sanhe
+silver: []
+sources:
+- S003
+- S007
+- S012
+notes: 新娘头部形制本身存疑：黑包头 vs 兔耳帽 vs 叠帕，发布前必须拆清；此条仅登记「待定」
+status: draft

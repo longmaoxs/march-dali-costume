@@ -1,0 +1,12 @@
+id: yunlong
+level: L2
+parent: dali-yunnan
+group: shanqu-yunlong
+names: {zh: 云龙县, en: Yunlong County}
+place: {county: 云龙县, township: —, zone: 山区}
+status: index
+confidence: A
+aliases: ["yunlong-xian"]
+superseded_by: null
+gender_scope: ["women", "men"]
+open_questions: []

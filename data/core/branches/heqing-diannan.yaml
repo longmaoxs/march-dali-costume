@@ -1,0 +1,17 @@
+id: heqing-diannan
+level: L3
+parent: heqing
+group: bazi-eryuan-heqing
+names: {zh: 鹤庆·甸南, local: 甸南, en: Diannan, Heqing}
+place:
+  county: 鹤庆县
+  township: 金墩乡（甸南片区）
+  zone: 坝区
+  boundary_note: 以积德村沙河堤为界，堤南为甸南
+status: verified
+confidence: A
+aliases: [heqing-diannan-xia, 鹤庆甸南, diannan-heqing]
+superseded_by: null
+gender_scope: [women, men]
+open_questions:
+  - 帽花在“帽墙左侧”与“鬓边”两说，需再核实物照片

@@ -1,0 +1,12 @@
+id: appendix
+level: L1
+parent: dali-yunnan
+group: zhou-wai
+names: {zh: 州外与散居, en: Beyond the prefecture}
+place: {county: —, township: —, zone: 州外}
+status: index
+confidence: B
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: []

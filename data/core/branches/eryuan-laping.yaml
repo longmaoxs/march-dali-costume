@@ -1,0 +1,12 @@
+id: eryuan-laping
+level: L3
+parent: eryuan
+group: shanqu-eryuan
+names: {zh: 洱源·腊坪, en: Laping, Eryuan}
+place: {county: 洱源县, township: 西山乡腊坪村, zone: 山区}
+status: reviewed
+confidence: A
+aliases: ["laping", "腊坪"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["省博展品无编号与年代，需补藏品著录"]

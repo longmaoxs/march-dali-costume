@@ -1,0 +1,13 @@
+id: sty-watercolor-19c
+name: 19 世纪博物学图鉴水彩
+medium: watercolor
+rules:
+  paper: "#F6F1E7"
+  line: 细线定形，上色后轮廓弱化
+  palette: 清透淡彩，避免高饱和
+  light: 单一侧向自然光
+  background: 纸底，允许晕染，不留方框
+style_refs: []
+forbidden: [厚涂, 黑描边, 卡通五官, 数码高光]
+popular_era: 2000s-2020s
+version: "1.0"

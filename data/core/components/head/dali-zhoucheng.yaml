@@ -1,0 +1,54 @@
+id: head-dali-zhoucheng
+type: head
+branch: dali-zhoucheng
+name:
+  zh: 满月帕
+  local: 满月帕
+  en: Full-moon head scarf
+gender: women
+form:
+  shape: 绣花头帕束成满月状，帕端竖一排白色绒毛，左侧垂一束白绦穗
+  young: 少女独辫盘在帕外，缠大红绒线
+  married: 婚后挽髻，外包扎染蓝布帕
+  elder: 老年靛蓝扎染，素净无花
+  bride: 凤冠：红绒球堆成小山，间缀金饰，额压一圈银珠，两侧垂金珠串至胸前
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 2000s-2026 定型；扎染帕自 1980s 复兴后成为婚后通用款
+claims:
+- field: head.form.bride_crown
+  value: 红绒球堆成小山+金饰+银珠额圈+金珠串垂胸
+  src: E-P004
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.scarf
+  value: 绣花头帕束成满月，帕端竖白绒毛，左侧白绦穗
+  src: E-L008
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.married
+  value: 婚后挽髻外包扎染蓝布帕
+  src: E-L008
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.elder
+  value: 老年靛蓝扎染、无花
+  src: E-L008
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.young
+  value: 少女独辫盘帕外缠大红绒线
+  src: E-L012
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+open_questions:
+- 旧籍「黄绿小绒球一路」的具体排布无图，暂不画
+- 满月帕的白绒毛是绒线还是羊毛毡，未见记载
+note: 洱海西岸洱滨区代表；周城为全国最大白族村、扎染之乡

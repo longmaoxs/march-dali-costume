@@ -1,0 +1,40 @@
+id: outfit-dali-zhoucheng-bride
+branch: dali-zhoucheng
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: under-layer
+  item: short shirt-1
+  src: S006
+- n: 2
+  type: under-layer
+  item: short shirt-2
+  src: S006
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S006
+- n: 4
+  type: vest
+  item: 领褂（黑绒）
+  src: S006
+- n: 5
+  type: apron
+  item: 围腰（绣花）
+  src: S006
+- n: 6
+  type: sash
+  item: 腰带
+  src: S006
+head:
+  component: head-dali-zhoucheng
+silver: []
+sources:
+- S006
+- S011
+- S012
+notes: 新娘凤冠出 tips 于 E-P004；衣身层序为洱滨区通例，逐件尺寸待补
+status: draft

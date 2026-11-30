@@ -1,0 +1,12 @@
+id: dali-haidong
+level: L3
+parent: dalishi
+group: bazi-erhai
+names: {zh: 大理·海东, en: Haidong, Dali}
+place: {county: 大理市, township: 海东镇, zone: 洱滨}
+status: reviewed
+confidence: B
+aliases: ["haidong", "海东"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["「鼓钉帽」是否即双廊/挖色所戴鱼尾帽一支，需实物对照"]

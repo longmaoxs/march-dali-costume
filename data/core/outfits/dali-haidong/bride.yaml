@@ -1,0 +1,31 @@
+id: outfit-dali-haidong-bride
+branch: dali-haidong
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 鼓钉帽（银钉满额）
+  src: S006
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S006
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S006
+- n: 4
+  type: apron
+  item: 围腰
+  src: S006
+head:
+  component: head-dali-haidong
+silver: []
+sources:
+- S006
+- S012
+notes: 银钉款今多为借戴；层序待补
+status: draft

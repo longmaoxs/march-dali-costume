@@ -1,0 +1,12 @@
+id: jianchuan-shaxi
+level: L3
+parent: jianchuan
+group: bazi-jianchuan
+names: {zh: 剑川·沙溪（待考）, en: Shaxi, Jianchuan}
+place: {county: 剑川县, township: 沙溪镇, zone: 山区}
+status: index
+confidence: C
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["沙溪为茶马古道重镇，服饰或与三河/金华均不同，尚无记载"]

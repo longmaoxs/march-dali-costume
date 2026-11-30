@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Subject",
+  "type": "object",
+  "required": ["id", "depicts", "stage", "evidence_pack", "status"],
+  "properties": {
+    "id": {"type": "string"},
+    "depicts": {"type": "object", "required": ["branch", "outfit", "focus"], "properties": {
+      "branch": {"type": "string"}, "outfit": {"type": "string"},
+      "focus": {"enum": ["head", "full", "component", "detail"]}, "component": {"type": "string"}}},
+    "stage": {"type": "string"},
+    "evidence_pack": {"type": "string"},
+    "status": {"enum": ["idea", "evidenced", "drafted", "reviewed", "approved", "published"]}
+  }
+}

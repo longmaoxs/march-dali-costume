@@ -1,0 +1,12 @@
+id: yangbi
+level: L3
+parent: other-counties
+group: other
+names: {zh: 漾濞, en: Yangbi}
+place: {county: 漾濞县, township: —, zone: 山区}
+status: index
+confidence: C
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["未查到妇女头饰专文"]

@@ -1,0 +1,35 @@
+id: head-jianchuan-jinhua
+type: head
+branch: jianchuan-jinhua
+name:
+  zh: 黑包头
+  local: 黑包头
+  en: Black turban
+gender: women
+form:
+  shape: 黑色布帕包头，配青色右衽衬衫与黑蓝拼接比甲
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 省博展品年代待补
+claims:
+- field: head.form.shape
+  value: 新娘黑色包头
+  src: E-L007
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.pairing
+  value: 配青色右衽衬衫、黑蓝拼接比甲
+  src: E-L007
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+open_questions:
+- 包头的层数与系法无著录
+- 与三河叠帕是否同源待核
+note: 剑川县城（金华镇）；与三河同县不同形，是「剑川新娘」口径冲突的另一半

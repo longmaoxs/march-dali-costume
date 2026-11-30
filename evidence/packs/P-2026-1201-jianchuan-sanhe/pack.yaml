@@ -1,0 +1,26 @@
+pack: P-2026-1201-jianchuan-sanhe
+target_subject: subj-jianchuan-sanhe-bride-head
+branch: jianchuan-sanhe
+outfit: outfit-jianchuan-sanhe-bride
+evidence:
+- id: E-L004
+  grade: A
+  use: 多层头巾层数别长幼（四档）
+- id: E-L012
+  grade: B
+  use: 剑川型按年龄四档
+- id: E-P008
+  grade: B
+  use: 少幼兔耳、青少年双层翻披实拍
+- id: E-L009
+  grade: B
+  use: 剑川新娘兔耳帽（红毛线）
+questions_to_resolve: []
+verdict:
+  drawable: true
+  limits: 新娘一档口径混用，v0 卡片按「叠帕盛装」画，须拆清或并列标注后再发
+  reviewers:
+    form: 待定
+    source: 待定
+    image: 待定
+    language: 待定

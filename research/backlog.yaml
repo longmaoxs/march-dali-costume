@@ -1,0 +1,27 @@
+# 候选支系/部件待办（未入主线，不发布）
+backlog:
+  - id: maybe-eryuan-dengchuan
+    name: 洱源·邓川/右所
+    why: 凤凰帽系统的一部分（鱼尾帽流传区），但文献多指向凤羽
+    priority: 1
+    next: 找《邓川州志》与当地照片
+  - id: maybe-dali-shangguan-jiangwei
+    name: 大理·上关/江尾/双廊
+    why: 凤凰帽系统的东缘
+    priority: 1
+  - id: maybe-dali-taoyi-men
+    name: 大理·太邑乡（男装）
+    why: 男装几乎空白，太邑男装或为孤例
+    priority: 2
+  - id: maybe-yunlong-baishi
+    name: 云龙·白石/长新
+    why: 黑布帕之外的另一种山地形制，口述提到但无图
+    priority: 2
+  - id: maybe-heqing-liuhe
+    name: 鹤庆·六合/中江（彝族白族杂居）
+    why: 服饰边界不清，需先判族属
+    priority: 3
+  - id: maybe-lanping
+    name: 兰坪白族（拉井/金顶）
+    why: 与云龙相接，可能同系统
+    priority: 3

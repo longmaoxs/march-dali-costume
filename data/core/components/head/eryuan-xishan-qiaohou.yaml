@@ -1,0 +1,43 @@
+id: head-eryuan-xishan-qiaohou
+type: head
+branch: eryuan-xishan-qiaohou
+name:
+  zh: 刺绣头巾
+  local: 刺绣头巾
+  en: Embroidered head cloth
+gender: women
+form:
+  shape: 方巾包头，天蓝或浅绿底
+  border: 锯齿形彩线挑花边
+  center: 中间绣山花野草
+  palette: 大红大绿，对比强
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 山区款，变化较慢；具体年代待补
+claims:
+- field: head.form.shape
+  value: 天蓝/浅绿底刺绣头巾
+  src: E-L004
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.border
+  value: 锯齿形彩线挑花边
+  src: E-L004
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.center
+  value: 中间绣山花野草
+  src: E-L004
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+open_questions:
+- 包头系法（对角折还是卷条）无记载
+- 山花野草的具体花名与配色比例无记载
+note: 大理市政府《白族头巾》把「刺绣头巾」列为四类之一，明确流行于西山、乔后

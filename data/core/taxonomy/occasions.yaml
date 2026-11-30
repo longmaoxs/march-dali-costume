@@ -1,0 +1,10 @@
+# 场合枚举
+wedding: {zh: 婚礼, note: 新娘/新郎当日及三日内}
+festival: {zh: 节庆, note: 三月街、火把节、绕三灵、本主会}
+daily: {zh: 日常}
+labor: {zh: 劳作, note: 田间、赶集、家务}
+funeral: {zh: 丧葬, note: 含孝服与头绳换色}
+sacrifice: {zh: 祭祀, note: 本主、祖先}
+coming_of_age: {zh: 成年礼, note: 如九河 13 岁“册首巾”}
+childhood: {zh: 童年}
+stage: {zh: 舞台/演艺, note: 旅游演出、改良款，标 authenticity: staged}

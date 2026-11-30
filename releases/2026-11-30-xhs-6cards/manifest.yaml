@@ -1,0 +1,22 @@
+release: 2026-11-30-xhs-6cards
+channel: xiaohongshu
+part: 上篇（6 支系）+ 首图（含「（上）」，预告下篇）
+layout: layout-xhs-card-3x4
+spec: spec-xhs-1080x1440
+figures:
+- fig-dali-zhoucheng-card-v0
+- fig-jianchuan-sanhe-card-v0
+- fig-heqing-diannan-card-v0
+- fig-eryuan-fengyu-card-v0
+- fig-dali-haidong-card-v0
+- fig-yunlong-heibupa-card-v0
+cover: assets/covers/v0-cover-6cards.png
+cards_dir: assets/plates/cards-v0
+copy: docs/copy/文案_小红书_第1辑.md
+renderer: renderers/html-cards/v0/cards-6.html
+status: published（已于 2026-11-30 定稿）
+known_issues:
+- 02 剑川新娘口径混用（黑包头/兔耳帽/叠帕）
+- 06 云龙老年一档无专条记载
+- 字体仍用系统商字体（Songti SC / Bradley Hand），未替换思源宋体
+next: 按 standards/ 复核形制 → 母版重出 → base 层登记

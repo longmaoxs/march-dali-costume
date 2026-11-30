@@ -1,0 +1,53 @@
+# 变更记录
+
+## [0.1.0] - 2026-11-30
+- 建立六层结构：制度 / 证据 / 数据 / 中间 / 输出 / 归档
+- 落地 schema 草案与首个纵向切片（鹤庆·甸南 新娘头饰）
+- 引入 era、errata、glossary、core-derived 分离、ID 规范
+
+## 0.2.0 — 2026-11-30
+
+### 加入
+- 支系从 2 条扩到 **35 条**（L1 2 / L2 6 / L3 27），含鹤庆甸北、洱源腊坪、洱源西山·乔后、剑川金华、宾川、云龙关坪、丽江九河，以及 8 条 C 级「有差异但未录」占位（祥云、漾濞、弥渡、巍山、鹤庆六合、剑川沙溪、云龙白石、大理银桥等）。
+- 头饰部件 13 条（六大卡 + 甸北 + 六个补漏支系）。
+- 套装 16 条：含甸北 4 档（新娘/婚后/劳作/丧葬）、九河未婚档、剑川新娘存疑档。
+- 来源 13 条（政府 4、博物馆 1、期刊 2、媒体 6），证据 19 条（文献 12 / 实拍 7）。
+- 证据包 7 个，全部过 G1 闸门；`claim-sheet.md` 由组件 claims 自动生成。
+- 素材入仓：v0 六卡成品（2160×2880）、首图、30 张纸色人物图、印章；设计文档 8 篇入 `docs/design/`。
+- 发布台账 `releases/2026-11-30-xhs-6cards/`（含 known_issues）。
+
+### 变更
+- `figures` 增加 `legacy_asset` 通道：v0 成品卡登记为 `legacy` 并标 `needs_rebase`，不当母版用。
+- 甸南 base 降为 `superseded`，指向 v0 卡片，等母版重出。
+- `validate.py` 增加 figures 与素材引用检查；`branches/_tree.yaml` 改为由分支文件自动生成。
+
+### 落实
+- 勘误表录入 4 条：剑川新娘口径混用（open）、云龙黑布筒、周城无垂穗、甸南厚檐。
+
+## 0.2.1 — 2026-11-30
+
+### 加入
+- 标志 `assets/brand/logo.svg`（横版）、`logo-mark.svg`（方标）、`logo-mono.svg`（单色）：一轮月＋宽檐浅顶＋一点朱。
+- 三张说明图例（手写 SVG，含 2× PNG 预览）：`docs/figures/legend-card.svg`、`legend-pipeline.svg`、`legend-status.svg`。
+- `standards/10-visual-identity.md` 补「标志」使用规则（最小尺寸、净空、颜色、禁用）。
+- `tools/validate.py` 增加 README 图片引用存在性检查。
+
+### 变更
+- README 重排：logo 置顶 → 一句话定义 → 流水线图例 → 读卡图例 + 真实卡 → 状态图例 → 硬原则 → 现状 → 校验。
+
+## 0.2.2 — 2026-11-30
+
+### 变更（推翻 0.2.1 的抽象标志）
+- 标志重做为**最典型的白族女子头饰**：侧面包头巾＋盘辫＋鬓边朱花，裁进朱红圆环，底部自然截断成圆章。旧「月＋宽檐帽」三版 SVG 归档到 `archive/brand/legacy-svg/`。
+- 输出四种：`logo-lockup.png`（2480×760）、`logo-mark.png`、`logo-mark-transparent.png`、`logo-mono.png`。字标与中文名改为 `march-dali-costume` 为正式项目名。
+- 新增 `docs/figures/branches-wall.png`：六支系头饰特写两排（3×2），取自六张 v0 卡的新娘档，源图落 `assets/figures/heads/`。
+- 图例 01 重做为真实卡版：以甸南卡为底，①② 引线标注，六条释义＋三个不。源文件 `docs/figures/legend-card.html`。
+- README 重排：组合标置顶 → 六支系墙 → 流水线 → 读卡 → 状态 → 硬原则 → 现状。
+- `assets/brand/README.md` 记录标志含义与用法。
+
+## 0.2.3 — 2026-11-30
+
+### 变更（标志改为具体头饰）
+- 图形换成**周城少女满月帕**：绣花环帕＋白绒线＋盘辫红绳＋右侧垂白纱。取消圆环套壳（头饰本身成环），方标改用朱线细框。旧「侧面包头巾女子」圆章版归档 `archive/brand/legacy-v1/`。
+- 交付 `logo-lockup.png`（2480×800）、`logo-mark.png`（1024）、透明版、单色墨稿。
+- `standards/10-visual-identity.md` 与 `assets/brand/README.md` 同步改写，记录四件部件的出处口径。

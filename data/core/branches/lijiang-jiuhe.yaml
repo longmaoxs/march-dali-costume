@@ -1,0 +1,12 @@
+id: lijiang-jiuhe
+level: L3
+parent: appendix
+group: zhou-wai
+names: {zh: 丽江·九河, en: Jiuhe, Lijiang}
+place: {county: 玉龙县（州外）, township: 九河白族乡, zone: 州外}
+status: reviewed
+confidence: B
+aliases: ["jiuhe", "九河"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["与剑川三河同源，属多层头巾系统的州外延伸；两档名称（册首巾/如㫃母尕椎）为记音，需母语核对"]

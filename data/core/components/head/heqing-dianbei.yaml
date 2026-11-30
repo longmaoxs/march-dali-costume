@@ -1,0 +1,68 @@
+id: head-heqing-dianbei
+type: head
+branch: heqing-dianbei
+name:
+  zh: 蓝头巾
+  local: 蓝头巾
+  en: Blue head cloth
+gender: women
+form:
+  shape: 蓝布包头，后缘狗牙状白镶边
+  cord: 红头绳顺时针缠 365 圈，喻一年顺遂
+  folds: 头巾后打 24 个纵子（喻 24 节气）
+  butterfly: 绣 4 只白蝴蝶（喻四季）
+  married: 出嫁换黑色长头帕，层层盘
+  labor: 田间劳作改轻便白头巾
+  funeral: 丧葬时红头绳改绿头绳
+  today: 今多改戴圆帽
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 1980s-2010s 为主体形态；2020s 后中年以上仍戴，青年改圆帽
+claims:
+- field: head.form.cloth
+  value: 蓝布为天，狗牙状白镶边为云
+  src: E-L002
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.cord
+  value: 红头绳顺时针缠 365 圈
+  src: E-L002
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.folds
+  value: 后打 24 个纵子（24 节气）
+  src: E-L002
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.butterfly
+  value: 绣 4 只白蝴蝶（四季）
+  src: E-L002
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.married
+  value: 婚后黑长帕层层盘
+  src: E-L003
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.labor
+  value: 劳作改白头巾
+  src: E-L003
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.funeral
+  value: 丧葬红头绳改绿头绳
+  src: E-L002
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+open_questions:
+- 24 纵子为编结还是缝缀，需实物
+- 365 圈的具体缠法与起止点未见图示
+- 「狗牙边」宽度无记载
+note: 与甸南构成鹤庆的两套逻辑：甸南宫廷感（盘盘帽，一生一次），甸北生活感（蓝天白云，年年可戴）

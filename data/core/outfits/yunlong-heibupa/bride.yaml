@@ -1,0 +1,35 @@
+id: outfit-yunlong-heibupa-bride
+branch: yunlong-heibupa
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 彩缨帕（盛装款）
+  src: S009
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S009
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S009
+- n: 4
+  type: apron
+  item: 围腰
+  src: S009
+- n: 5
+  type: legwear
+  item: 绞腿
+  src: S009
+head:
+  component: head-yunlong-heibupa
+silver: []
+sources:
+- S009
+- S010
+notes: 新娘盛装款为彩缨帕，日常为黑布帕；两者不得混画
+status: reviewed

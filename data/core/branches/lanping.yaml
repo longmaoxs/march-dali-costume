@@ -1,0 +1,12 @@
+id: lanping
+level: L3
+parent: appendix
+group: zhou-wai
+names: {zh: 兰坪, en: Lanping}
+place: {county: 兰坪县（州外）, township: —, zone: 州外}
+status: draft
+confidence: B
+aliases: ["lanping-xian"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["中老年打包头或线帽，服饰已大幅淡化；仅词条级记载"]

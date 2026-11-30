@@ -1,0 +1,27 @@
+id: outfit-yunlong-guanping-bride
+branch: yunlong-guanping
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 深色包头
+  src: S010
+- n: 2
+  type: under-layer
+  item: 衬衫（撞色）
+  src: S010
+- n: 3
+  type: outer-robe
+  item: 黑裙满绣红粉花
+  src: S010
+head:
+  component: head-yunlong-guanping
+silver: []
+sources:
+- S010
+- S012
+notes: 撞色套装；上装件数待补
+status: draft

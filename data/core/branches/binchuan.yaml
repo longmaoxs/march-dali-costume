@@ -1,0 +1,12 @@
+id: binchuan
+level: L3
+parent: binchuan
+group: bazi-bin
+names: {zh: 宾川, en: Binchuan}
+place: {county: 宾川县, township: —, zone: 坝区}
+status: reviewed
+confidence: A
+aliases: ["binchuan-xian-l3"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["省博展品清晰度不足，绣花勒子的纹样需再核"]

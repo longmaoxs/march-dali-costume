@@ -1,0 +1,30 @@
+id: head-eryuan-laping
+type: head
+branch: eryuan-laping
+name:
+  zh: 挑花绒球包头
+  local: 挑花包头
+  en: Embroidered turban with pom-poms
+gender: women
+form:
+  shape: 多层挑花布包头，前沿缀绒球一列
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 省博展品年代待补
+claims:
+- field: head.form.shape
+  value: 新娘多层挑花带绒球包头
+  src: E-L007
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+open_questions:
+- 层数与绒球数量无著录
+- 底色与挑花纹样未见细部图
+note: 云南省博物馆《白族服饰精品展》展品（无编号，待补藏品著录）

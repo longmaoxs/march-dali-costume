@@ -1,0 +1,30 @@
+id: outfit-eryuan-xishan-bride
+branch: eryuan-xishan-qiaohou
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 刺绣头巾（锯齿边）
+  src: S003
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S003
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S003
+- n: 4
+  type: apron
+  item: 围腰
+  src: S003
+head:
+  component: head-eryuan-xishan-qiaohou
+silver: []
+sources:
+- S003
+notes: 山区款；刺绣头巾为四类之一
+status: reviewed

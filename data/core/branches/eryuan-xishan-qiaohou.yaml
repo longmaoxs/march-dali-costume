@@ -1,0 +1,12 @@
+id: eryuan-xishan-qiaohou
+level: L3
+parent: eryuan
+group: shanqu-eryuan
+names: {zh: 洱源·西山/乔后, en: Xishan & Qiaohou}
+place: {county: 洱源县, township: 西山乡、乔后镇, zone: 山区}
+status: reviewed
+confidence: A
+aliases: ["xishan", "qiaohou"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["「刺绣头巾」为四类之一，但具体纹样与配色仅见文字描述"]

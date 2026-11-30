@@ -1,0 +1,12 @@
+id: dali-wase
+level: L3
+parent: dalishi
+group: bazi-erhai
+names: {zh: 大理·挖色, en: Wase, Dali}
+place: {county: 大理市, township: 挖色镇, zone: 洱滨}
+status: draft
+confidence: B
+aliases: ["wase", "挖色"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["「凤点头」发式＋丝网罩＋绣花巾或黑布包头；与海东镇是否同一支待核（央视报道+实拍，未取得原文 URL）"]

@@ -1,0 +1,23 @@
+pack: P-2026-1201-yunlong-heibupa
+target_subject: subj-yunlong-heibupa-bride-head
+branch: yunlong-heibupa
+outfit: outfit-yunlong-heibupa-bride
+evidence:
+- id: E-L010
+  grade: B
+  use: 云龙山地形制（实拍＋展品）
+- id: E-P006
+  grade: B
+  use: 宽扁包头＋长布须实拍
+- id: E-L009
+  grade: B
+  use: 未婚不露顶
+questions_to_resolve: []
+verdict:
+  drawable: true
+  limits: 「二丈四尺」含垂须，画时按实拍体量而非诗句式尺寸
+  reviewers:
+    form: 待定
+    source: 待定
+    image: 待定
+    language: 待定

@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Source",
+  "type": "object",
+  "required": ["id", "kind", "title", "grade", "evidence"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^S\\d{3}$"},
+    "kind": {"enum": ["gov", "gazetteer", "paper", "museum", "media", "photo", "oral"]},
+    "title": {"type": "string"},
+    "publisher": {"type": "string"},
+    "url": {"type": "string"},
+    "published_at": {"type": "string"},
+    "retrieved_at": {"type": "string"},
+    "grade": {"enum": ["A", "B", "C"]},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "note": {"type": "string"}
+  }
+}

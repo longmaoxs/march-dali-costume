@@ -1,0 +1,11 @@
+id: heqing
+level: L2
+parent: dali-yunnan
+group: bazi-eryuan-heqing
+names: {zh: 鹤庆县, local: 鹤庆, en: Heqing}
+place: {county: 鹤庆县, zone: 坝区}
+status: index
+confidence: A
+aliases: [heqing-xian]
+superseded_by: null
+open_questions: []

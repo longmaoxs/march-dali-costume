@@ -1,0 +1,16 @@
+name: validate
+on:
+  push: {branches: [main]}
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
+      - name: 库内一致性校验
+        run: python tools/validate.py
+      - name: 证据闸门
+        run: python tools/gate.py evidence/packs/heqing-diannan-bride

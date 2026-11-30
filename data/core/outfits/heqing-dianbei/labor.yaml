@@ -1,0 +1,26 @@
+id: outfit-heqing-dianbei-labor
+branch: heqing-dianbei
+gender: women
+occasion: labor
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 白头巾（轻便）
+  src: S005
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S005
+- n: 3
+  type: trousers
+  item: 裤
+  src: S005
+head:
+  component: head-heqing-dianbei
+silver: []
+sources:
+- S005
+notes: 田间劳作款，最简
+status: reviewed

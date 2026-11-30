@@ -1,0 +1,8 @@
+# 金标：甸南新娘头饰最小数据集，用于回归校验
+expect:
+  branch: heqing-diannan
+  brim_diameter_cm: 30
+  pleats: 60
+  opening_cm: 15
+  layers_max: 10
+  evidence_count: 2

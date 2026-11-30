@@ -1,0 +1,82 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Published figure",
+  "type": "object",
+  "required": [
+    "id",
+    "kind",
+    "ai_assisted",
+    "license",
+    "alt_zh",
+    "alt_en"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "base": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "illustration",
+        "photo",
+        "scan"
+      ]
+    },
+    "ai_assisted": {
+      "type": "boolean"
+    },
+    "license": {
+      "type": "string"
+    },
+    "consent_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "alt_zh": {
+      "type": "string"
+    },
+    "alt_en": {
+      "type": "string"
+    },
+    "caption": {
+      "type": "string"
+    },
+    "legacy_asset": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "reviewed",
+        "approved",
+        "published",
+        "legacy"
+      ]
+    },
+    "needs_rebase": {
+      "type": "boolean"
+    }
+  },
+  "anyOf": [
+    {
+      "required": [
+        "base"
+      ]
+    },
+    {
+      "required": [
+        "legacy_asset"
+      ]
+    }
+  ]
+}

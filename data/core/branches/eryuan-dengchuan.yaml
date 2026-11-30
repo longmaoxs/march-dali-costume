@@ -1,0 +1,12 @@
+id: eryuan-dengchuan
+level: L3
+parent: eryuan
+group: bazi-eryuan-heqing
+names: {zh: 洱源·邓川/右所, en: Dengchuan & Yousuo}
+place: {county: 洱源县, township: 邓川镇、右所镇, zone: 坝区}
+status: draft
+confidence: B
+aliases: ["dengchuan", "yousuo"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["鱼尾帽另一流行区，与凤羽/上关的关系未明"]

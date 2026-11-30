@@ -1,0 +1,36 @@
+errata:
+- object: fig-jianchuan-sanhe-card-v0 / head-jianchuan-sanhe
+  was: 卡片 02 将「叠帕八至十层」画作剑川新娘盛装
+  become: 该层数出自《白族头巾》「婚后」条；剑川新娘另有两说：省博记为金华白族新娘黑包头，媒体记为兔耳帽（红毛线点缀）
+  evidence:
+  - E-L004
+  - E-L007
+  - E-L009
+  date: '2026-11-30'
+  impact: 上篇第 02 张；发布前须拆为三河/金华两条，或在卡面并列标注
+  status: open
+- object: head-yunlong-heibupa / fig-yunlong-heibupa-card-v0
+  was: 早期绘为「黑布筒」（圆柱状）
+  become: 实拍为宽而扁的包头，长布须垂肩；已重绘
+  evidence:
+  - E-P006
+  date: '2026-11-30'
+  impact: 第 06 张
+  status: fixed
+- object: head-dali-zhoucheng
+  was: 早期画凤冠无垂穗
+  become: 实拍有金珠串流苏垂至胸前；已补
+  evidence:
+  - E-P004
+  date: '2026-11-30'
+  impact: 第 01 张
+  status: fixed
+- object: head-heqing-diannan
+  was: 早期画成厚檐圆筒帽
+  become: 实为薄平宽檐、帽顶浅、戴在头顶偏后、鬓边别绢花；已重绘
+  evidence:
+  - E-P002
+  - E-P003
+  date: '2026-11-30'
+  impact: 第 03 张
+  status: fixed

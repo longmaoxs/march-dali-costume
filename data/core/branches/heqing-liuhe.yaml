@@ -1,0 +1,12 @@
+id: heqing-liuhe
+level: L3
+parent: heqing
+group: bazi-eryuan-heqing
+names: {zh: 鹤庆·六合/中江（待考）, en: Liuhe & Zhongjiang}
+place: {county: 鹤庆县, township: 六合乡、中江乡, zone: 山区}
+status: index
+confidence: C
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["彝族白族杂居，服饰边界不清，须先判族属再定支系"]

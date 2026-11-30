@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Branch",
+  "type": "object",
+  "required": ["id", "level", "names", "place", "status", "confidence"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "level": {"enum": ["L1", "L2", "L3", "L4"]},
+    "parent": {"type": ["string", "null"]},
+    "group": {"type": "string"},
+    "names": {"type": "object", "required": ["zh"], "properties": {
+      "zh": {"type": "string"}, "local": {"type": "string"}, "en": {"type": "string"}}},
+    "place": {"type": "object", "required": ["county"], "properties": {
+      "county": {"type": "string"}, "township": {"type": "string"},
+      "village": {"type": "string"}, "zone": {"enum": ["坝区", "山区", "洱滨", "州外"]},
+      "boundary_note": {"type": "string"}}},
+    "status": {"enum": ["draft", "reviewed", "verified", "index"]},
+    "confidence": {"enum": ["A", "B", "C"]},
+    "aliases": {"type": "array", "items": {"type": "string"}},
+    "superseded_by": {"type": ["string", "null"]},
+    "gender_scope": {"type": "array", "items": {"enum": ["women", "men", "unisex"]}},
+    "open_questions": {"type": "array", "items": {"type": "string"}}
+  }
+}

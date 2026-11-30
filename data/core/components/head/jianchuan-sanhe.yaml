@@ -1,0 +1,61 @@
+id: head-jianchuan-sanhe
+type: head
+branch: jianchuan-sanhe
+name:
+  zh: 叠帕
+  local: 叠帕
+  en: Layered turban
+gender: women
+form:
+  shape: 挑花布叠成多层箍头，层数与造型别长幼
+  young: 少幼单层，红线扎成兔耳形（俗称鹊尾）
+  adolescent: 青少年双层环扎、翻披在后
+  married: 婚后八至十层
+  elder: 老年三至五层，边挑白花线
+  tails: 两侧垂红或五彩缨穗；布色由亮蓝转靛再转黑
+  bride_status: 口径存疑：省博记剑川金华新娘为黑包头，媒体记剑川新娘戴兔耳帽；8–10 层实为婚后形制
+materials: []
+craft: []
+motifs: []
+variants: []
+era:
+  observed_at: 2026-11
+  period:
+  - 1980
+  - 2026
+  change_note: 1970s-2000s 层数体系稳定；2010s 后节庆多简化两层
+claims:
+- field: head.form.layers.young
+  value: 单层兔耳形（鹊尾）
+  src: E-L004
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.layers.adolescent
+  value: 双层环扎、翻披在后
+  src: E-L004
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.layers.married
+  value: 八至十余层
+  src: E-L004
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.layers.elder
+  value: 三至五层，边挑白花线
+  src: E-L004
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.bride
+  value: 新娘一档口径混用：黑包头 vs 兔耳帽
+  src: E-L009
+  conf: recorded
+  note: 原句待补（见 excerpts/）
+- field: head.form.tails
+  value: 两侧垂红或五彩缨穗
+  src: E-P008
+  conf: inferred
+  note: 据实拍判断，非文献描述
+open_questions:
+- 新娘究竟用叠帕还是兔耳帽/黑包头，须按村分档
+- 「鹊尾」与「兔耳」是否同物异名
+note: 与丽江九河同源（多层头巾系统），坝子北端接纳西区，色受纳西影响；本卡新娘一档须在发布前拆清

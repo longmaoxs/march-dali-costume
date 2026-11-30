@@ -1,0 +1,12 @@
+id: yunlong-baishi
+level: L3
+parent: yunlong
+group: shanqu-yunlong
+names: {zh: 云龙·白石/长新（待考）, en: Baishi & Changxin}
+place: {county: 云龙县, township: 白石镇、长新乡, zone: 山区}
+status: index
+confidence: C
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["云龙九成山区，县内差异大概率存在，仅关坪有图文"]

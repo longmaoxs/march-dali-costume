@@ -1,0 +1,12 @@
+id: yunlong-guanping
+level: L3
+parent: yunlong
+group: shanqu-yunlong
+names: {zh: 云龙·关坪, en: Guanping, Yunlong}
+place: {county: 云龙县, township: 关坪乡, zone: 山区}
+status: reviewed
+confidence: B
+aliases: ["guanping", "关坪"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["撞色配色比例无量化记载，须以实拍为准"]

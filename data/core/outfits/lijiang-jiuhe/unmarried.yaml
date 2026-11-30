@@ -1,0 +1,31 @@
+id: outfit-lijiang-jiuhe-unmarried
+branch: lijiang-jiuhe
+gender: women
+occasion: festival
+lifecycle: unmarried
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 彩布头包（册首巾/搿角子）
+  src: S008
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S008
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S008
+- n: 4
+  type: apron
+  item: 围腰
+  src: S008
+head:
+  component: head-lijiang-jiuhe
+silver: []
+sources:
+- S008
+- S009
+notes: 13 岁行成年礼后改已婚款（如㫃母尕椎）
+status: reviewed

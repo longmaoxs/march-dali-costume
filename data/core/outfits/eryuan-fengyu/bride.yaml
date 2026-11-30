@@ -1,0 +1,35 @@
+id: outfit-eryuan-fengyu-bride
+branch: eryuan-fengyu
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 凤凰帽（银饰款）
+  src: S007
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S007
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S007
+- n: 4
+  type: vest
+  item: 领褂
+  src: S007
+- n: 5
+  type: apron
+  item: 围腰
+  src: S007
+head:
+  component: head-eryuan-fengyu
+silver: []
+sources:
+- S007
+- S011
+notes: 银饰款为新婚专用；婚后改绣花款（不缀银）
+status: reviewed

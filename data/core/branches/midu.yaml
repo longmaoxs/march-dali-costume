@@ -1,0 +1,12 @@
+id: midu
+level: L3
+parent: other-counties
+group: other
+names: {zh: 弥渡, en: Midu}
+place: {county: 弥渡县, township: —, zone: 坝区}
+status: index
+confidence: C
+aliases: []
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["未查到妇女头饰专文"]

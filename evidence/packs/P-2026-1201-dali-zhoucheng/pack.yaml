@@ -1,0 +1,26 @@
+pack: P-2026-1201-dali-zhoucheng
+target_subject: subj-dali-zhoucheng-bride-head
+branch: dali-zhoucheng
+outfit: outfit-dali-zhoucheng-bride
+evidence:
+- id: E-L008
+  grade: A
+  use: 洱滨区头饰通例、婚后扎染帕、老年靛蓝
+- id: E-L011
+  grade: A
+  use: 凤凰帕流行区（含洱源/邓川）
+- id: E-L009
+  grade: B
+  use: 周城新娘高顶绣球帽
+- id: E-P004
+  grade: B
+  use: 凤冠金珠串垂胸实拍
+questions_to_resolve: []
+verdict:
+  drawable: true
+  limits: 旧籍「黄绿小绒球」无图；满月帕白绒毛材质未载，画为绒线并在形制栏注明
+  reviewers:
+    form: 待定
+    source: 待定
+    image: 待定
+    language: 待定

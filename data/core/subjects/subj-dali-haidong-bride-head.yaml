@@ -1,0 +1,10 @@
+id: subj-dali-haidong-bride-head
+depicts:
+  branch: dali-haidong
+  outfit: outfit-dali-haidong-bride
+  focus: head
+  component: head-dali-haidong
+stage: bride
+evidence_pack: P-2026-1201-dali-haidong
+status: reviewed
+note: v0 卡片已出图（legacy）；证据包尚未逐条装箱，故 status 不高

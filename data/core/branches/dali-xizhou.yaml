@@ -1,0 +1,12 @@
+id: dali-xizhou
+level: L3
+parent: dalishi
+group: bazi-erhai
+names: {zh: 大理·喜洲（待考）, en: Xizhou, Dali}
+place: {county: 大理市, township: 喜洲镇, zone: 洱滨}
+status: draft
+confidence: C
+aliases: ["xizhou"]
+superseded_by: null
+gender_scope: ["women"]
+open_questions: ["与周城同处喜洲镇，疑同系统而未分形，暂不单列"]

@@ -1,0 +1,39 @@
+id: outfit-heqing-dianbei-bride
+branch: heqing-dianbei
+gender: women
+occasion: wedding
+lifecycle: married
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 蓝头巾（红头绳 365 圈）
+  src: S004
+- n: 2
+  type: under-layer
+  item: 衬衫
+  src: S004
+- n: 3
+  type: outer-robe
+  item: 长衣
+  src: S004
+- n: 4
+  type: vest
+  item: 领褂
+  src: S004
+- n: 5
+  type: apron
+  item: 围腰
+  src: S004
+- n: 6
+  type: sash
+  item: 腰带
+  src: S004
+head:
+  component: head-heqing-dianbei
+silver: []
+sources:
+- S004
+- S005
+notes: 新娘是否改黑长帕、或仍戴蓝头巾，文献未明；此条按「蓝头巾盛装」登记并标存疑
+status: draft

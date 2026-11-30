@@ -1,0 +1,12 @@
+id: eryuan
+level: L2
+parent: dali-yunnan
+group: bazi-eryuan-heqing
+names: {zh: 洱源县, en: Eryuan County}
+place: {county: 洱源县, township: —, zone: 坝区/山区}
+status: index
+confidence: A
+aliases: ["eryuan-xian"]
+superseded_by: null
+gender_scope: ["women", "men"]
+open_questions: []

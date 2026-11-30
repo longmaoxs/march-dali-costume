@@ -1,0 +1,9 @@
+# 暂不使用 Git LFS：图片累计约 50MB，直接入库以便无 LFS 客户端也能 clone。
+# 若资产总量超过 500MB，再执行 `git lfs migrate import --include="assets/**"` 迁移。
+* text=auto eol=lf
+assets/**/*.png binary
+assets/**/*.jpg binary
+assets/**/*.webp binary
+evidence/photos/** binary
+*.psd binary
+*.tif binary
