@@ -1,3 +1,18 @@
+## 0.7.0 — 2026-11-30
+
+### 流程重构（三面制）
+- `standards/12-photo-first.md`：实拍门槛由「≥2 个角度」改为「**正面／侧面／背面三面必须齐全**」，缺一不得开画。
+- 新增 `standards/16-three-views.md`：主件三视图规范（三面各看什么、命名存放、G1.8 闸）。
+- `tools/gate.py`：G1.5 增加三面校验（角度自动归一：正/侧/背）。
+- `renderers/cards/build.py`：photo_refs 须覆盖三面；新增 **G1.8 三视图闸**（`head_views` 三张齐全才允许出卡）。
+- `standards/03-drawing.md`：顺序改为「实拍三面 → 形制 → 比例 → **三视图** → 人像 → 自检 → 排版」。
+- `standards/14`、`04-review.md`、`checklists`、`README` 同步更新。
+
+### 产出
+- 甸北头饰三视图：`assets/figures/heads/heqing-dianbei-front.png` / `-side.png` / `-back.png`（900×1120 同尺寸），分别对应 E-P012／E-P010+E-P013／E-P009。
+- 07 卡右侧三枚缩略图改为「正面／侧面／背面」头饰三视图。
+- 侧面视图首次呈现「折起后只见一道竖立窄边」的结构：宽约 0.1H、高约 0.7H。
+
 ## 0.6.5 — 2026-11-30
 
 ### 加入

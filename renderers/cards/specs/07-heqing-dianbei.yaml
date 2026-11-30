@@ -10,15 +10,15 @@ hero:
   nm: 少女　折扇包头
   tag: 日常 · 蓝弧／白齿线／红箍
 thumbs:
-- img: assets/figures/heads/13-01-heqing-dianbei-bust.png
-  lab: 正面头肩
-  who: 佩戴
-- img: assets/figures/heads/11-01-heqing-dianbei-back.png
-  lab: 背面圆盘
-  who: 佩戴
-- img: assets/figures/photos/heqing-dianbei/p02-object-side.jpg
-  lab: 实物平放
-  who: 照片
+- img: assets/figures/heads/heqing-dianbei-front.png
+  lab: 正面
+  who: 头饰
+- img: assets/figures/heads/heqing-dianbei-side.png
+  lab: 侧面
+  who: 头饰
+- img: assets/figures/heads/heqing-dianbei-back.png
+  lab: 背面
+  who: 头饰
 blocks:
 - lb: 地　区
   muted: true
@@ -42,3 +42,7 @@ photo_refs:
 - id: E-P012
   angle: 正面
 figure_check: fig-heqing-dianbei-card-v1
+head_views:
+  front: assets/figures/heads/heqing-dianbei-front.png
+  side: assets/figures/heads/heqing-dianbei-side.png
+  back: assets/figures/heads/heqing-dianbei-back.png

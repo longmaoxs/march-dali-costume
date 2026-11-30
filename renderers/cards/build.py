@@ -76,8 +76,12 @@ def check_photos(spec):
         if not a:
             raise SystemExit(f"G1.5 BLOCKED：实拍 {pid} 缺 angle，无法证明角度覆盖")
         angles.add(a)
-    if len(angles) < 2:
-        raise SystemExit(f"G1.5 BLOCKED：实拍角度仅 {sorted(angles)}，要求 ≥2（正/侧/背/俯）")
+    def _norm(a):
+        return "背面" if "背" in (a or "") else ("正面" if "正" in (a or "") else ("侧面" if "侧" in (a or "") else a))
+    angles = {_norm(a) for a in angles}
+    missing = [x for x in ("正面", "侧面", "背面") if x not in angles]
+    if missing:
+        raise SystemExit(f"G1.5 BLOCKED：实拍缺 {'/'.join(missing)}，要求正面/侧面/背面三面齐全")
 
 
 def check_figure(spec):
@@ -96,10 +100,22 @@ def check_figure(spec):
     if hero and d.get("figure") and hero != d["figure"]:
         raise SystemExit(f"G1.7 BLOCKED：自检针对 {d['figure']}，当前主图是 {hero}（换图须重检）")
 
+
+def check_head_views(spec):
+    """G1.8 三视图闸（standards/16）：正面/侧面/背面三张缺一不可。"""
+    hv = spec.get("head_views") or {}
+    missing_keys = [k for k in ("front", "side", "back") if not hv.get(k)]
+    if missing_keys:
+        raise SystemExit(f"G1.8 BLOCKED：head_views 缺 {'/'.join(missing_keys)}（三视图是强制中间产物）")
+    for k in ("front", "side", "back"):
+        if not (ROOT / hv[k]).exists():
+            raise SystemExit(f"G1.8 BLOCKED：{k} 视图文件不存在 {hv[k]}")
+
 def build(spec_path):
     spec = yaml.safe_load(open(spec_path, encoding="utf-8"))
     check_photos(spec)
     check_figure(spec)
+    check_head_views(spec)
     missing = []
     for im in [spec["hero"]["img"]] + [t["img"] for t in spec["thumbs"]]:
         if not (ROOT / im).exists():

@@ -99,3 +99,19 @@ verdict:
   note: 正面结构关系与照片一致；尺寸偏差已知并记录
 figure_art: assets/figures/v1/b_dianbei_front.jpg
 figure_note: 正面全身＋正面头肩像两版；hero 为同一人像等比入框补纸纹
+views:
+  front:
+    img: assets/figures/heads/heqing-dianbei-front.png
+    photo: E-P012
+    pass: true
+    note: 正面：宽蓝弧（外缘一圈）＋极细白锯齿线＋厚红箍＋左垂红穗，无扇面大面
+  side:
+    img: assets/figures/heads/heqing-dianbei-side.png
+    photo: E-P010 / E-P013
+    pass: true
+    note: 侧面：扇面折起后只见一道竖立窄边（宽约 0.1H、高约 0.7H），红箍侧影，穗在脑后
+  back:
+    img: assets/figures/heads/heqing-dianbei-back.png
+    photo: E-P009
+    pass: true
+    note: 背面：整面粉褶圆盘＋白齿＋红箍＋六枚银簪＋右垂穗

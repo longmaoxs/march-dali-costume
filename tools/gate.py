@@ -73,8 +73,13 @@ for ph in photos:
     if (d.get("grade") or "") in ("A", "B"):
         ab_ok = True
 
-if len(angles) < 2:
-    problems.append(f"角度仅 {sorted(angles) or '无'}（要求 ≥2：正/侧/背/俯）")
+def _norm_angle(a):
+    a = a or ""
+    return "背面" if "背" in a else ("正面" if "正" in a else ("侧面" if "侧" in a else a))
+angles = {_norm_angle(a) for a in angles}
+missing = [x for x in ("正面", "侧面", "背面") if x not in angles]
+if missing:
+    problems.append(f"缺角度 {'/'.join(missing)}（要求正面/侧面/背面三面齐全，见 standards/12、16）")
 if len(photos) >= 3 and not near_ok:
     problems.append("无近景照（关键饰件/后部结构须 ≥1 张近景）")
 if photos and not ab_ok:
