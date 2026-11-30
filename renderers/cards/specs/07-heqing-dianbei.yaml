@@ -1,38 +1,43 @@
 name: 07-heqing-dianbei
-serial: "07"
-num: "07"
+serial: '07'
+num: '07'
 kicker: 白族服饰图鉴 · 支系 07　鹤庆 · 甸北
 title:
-  - 蓝天白云，
-  - 一点红
+- 折扇包头，
+- 蓝天白云一点红
 hero:
-  img: assets/figures/v1/b_dianbei_bride.jpg
-  nm: 新娘　双蓝巾
-  tag: 盛装 · 领褂一对，红在外
+  img: assets/figures/v1/b_dianbei_front.jpg
+  nm: 少女　折扇包头
+  tag: 日常 · 蓝扇／白齿／红箍
 thumbs:
-  - img: assets/figures/heads/07-01-heqing-dianbei-girl.png
-    lab: 蓝头巾
-    who: 少女
-  - img: assets/figures/heads/08-01-heqing-dianbei-bride.png
-    lab: 双蓝巾
-    who: 新娘
-  - img: assets/figures/heads/09-01-heqing-dianbei-married.png
-    lab: 黑长帕
-    who: 婚后
+- img: assets/figures/heads/11-01-heqing-dianbei-back.png
+  lab: 背面圆盘
+  who: 佩戴
+- img: assets/figures/heads/12-01-heqing-dianbei-front.png
+  lab: 正面红箍
+  who: 佩戴
+- img: assets/figures/photos/heqing-dianbei/p02-object-side.jpg
+  lab: 实物平放
+  who: 照片
 blocks:
-  - lb: 地　区
-    muted: true
-    tx: 鹤庆坝子北半 · 草海镇、板桥一带　三面环山，漾弓江横穿；与甸南以积德村沙河堤为界。
-  - lb: 头　饰
-    tx: 蓝布包头：蓝为天，白狗牙边为云，合称「吉祥的蓝天白云」。红毛线顺时针缠 365 圈，喻一年顺遂，丧葬改绿绳；头巾后打 24 个纵子应 24 节气，绣 4 只白蝴蝶应四季。新娘用两块蓝底白狗牙边头巾；婚后换黑长头帕层层盘绕；田间劳作改白头巾；今多戴灰、藏青、黑圆帽。
-  - lb: 上　装
-    tx: 白衬衣，领为鸡冠状大披领；蓝长衣前短后长；最外为红、藏青无袖领褂。新娘领褂穿一对，藏青在内、红在外，喻好事成双。
-  - lb: 下　装
-    tx: 宽腰大裆裤，劳作时小腿缠绑腿布，脚穿绣花布鞋。新娘系扇形黑围腰，面底缀珠；彩毛线织把手，黑底绣花飘带；右侧领褂扣挂银链，配银耳环、银手镯。
+- lb: 地　区
+  muted: true
+  tx: 鹤庆坝子北半 · 草海镇、板桥一带　三面环山，漾弓江横穿；与甸南以积德村沙河堤为界。
+- lb: 头　饰
+  tx: 不是缠头巾，是一顶立起来的折扇冠：深蓝布折竖向密褶，在脑后展开成扇面圆盘，直径约两倍头宽，戴在头顶偏后、后倾约 20°。扇面下缘一道白色连续锯齿，再下是红毛线一圈圈绕成的宽红箍，压在前额发际线上；箍上并排六枚银花簪，右侧垂红毛线穗。发中分、编两股盘顶、插小梳。婚后改黑色长头帕层层盘绕；田间劳作换轻便白头巾；近年多改戴灰、藏青、黑圆帽，帽内仍衬旧头巾。
+- lb: 上　装
+  tx: 白尖领衬衫，袖挽至肘；外罩黑色圆领无袖领褂；她右胸挂一条银链，链端银花，下垂长流苏。新娘与节庆另有红、藏青领褂变体。
+- lb: 下　装
+  tx: 黑布宽腰带束腰，下系黑底满绣盖膝围裙，密布紫、绿、玫红大花与亮片；内穿黑布宽腿裤，脚穿黑面绣花鞋。
 sources:
-  - S004 期刊《鹤庆甸南与甸北白族服饰的差异》第 2 节（原句见 E-L002）
-  - S005 腾讯新闻《白族传统已婚服饰再度惊艳重现》2026-04-17（原句见 E-L003）
-credit: 图为水彩复原，非实物照片；纵子与圈数只作整体关系，不计数。
-
-photo_refs: []
-photo_note: G1.5 未过：本卡暂无多角度实拍支撑，出图闸会拒绝渲染；补照后在 photo_refs 里登记 ≥3 条（含 angle）。
+- S014 微信公众号《蓝天白云一点红》实物照与制作口述（E-P009/E-P010/E-P011）
+- S004 期刊《鹤庆甸南与甸北白族服饰的差异》（E-L002）
+- S015 图虫·甸北白族服装组照（E-P012/E-P013/E-P014）
+credit: 头饰结构照实物照片绘制；褶数与红箍圈数不计数；丧葬绿绳无照片、未绘。
+photo_refs:
+- id: E-P009
+  angle: 背面
+- id: E-P010
+  angle: 侧俯
+- id: E-P012
+  angle: 正面

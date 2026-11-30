@@ -2,28 +2,24 @@ id: vest-heqing-dianbei
 type: vest
 branch: heqing-dianbei
 name:
-  zh: 领褂
-  en: Sleeveless over-vest
+  zh: 黑色圆领无袖领褂
+  en: Black round-neck sleeveless waistcoat
 gender: women
 form:
-  position: 最外层
-  color: 红、藏青；新娘为一对（藏青＋红，红在外）
+  neck: 圆领，领口贴颈
+  color: 黑（新娘/节庆见红、藏青变体）
+  length: 及腰，前襟不系扣
 claims:
 - field: vest.color
-  value: 一般红、藏青
-  src: E-L002
+  value: 日常为黑，节庆见红、藏青
+  src: E-P012
   conf: recorded
-  quote: 领褂是最外层，一般有红色、藏青色
-- field: vest.bride
-  value: 新娘穿藏青与红一对，红色在外
-  src: E-L002
+  quote: 【照片观测】正面照：白衬衫外为黑色圆领无袖领褂，红色变体见于节庆/婚礼
+- field: vest.neck
+  value: 圆领，非翻领
+  src: E-P012
   conf: recorded
-  quote: 领褂新娘要穿藏青色和红色一对，红色穿在外面，意味这好事成双
-variants:
-- condition:
-    occasion: wedding
-  desc: 藏青＋红一对，红在外
-  src: E-L002
-  conf: recorded
+  quote: 【照片观测】领口沿颈一圈，衬衣尖领翻在领褂之外
 era:
   observed_at: 2026-11
+note: 文献只写「领褂最外层，有红、藏青」，未写领型；领型取自实拍

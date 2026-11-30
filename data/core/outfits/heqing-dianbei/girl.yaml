@@ -1,0 +1,46 @@
+id: outfit-heqing-dianbei-girl
+branch: heqing-dianbei
+gender: women
+occasion: daily
+lifecycle: unmarried
+authenticity: native
+layers:
+- n: 1
+  type: head
+  item: 折扇包头：蓝扇面＋白锯齿＋红箍＋六银簪＋红穗
+  src: E-P010
+- n: 2
+  type: under-layer
+  item: 白尖领衬衫，袖挽至肘
+  src: E-P012
+- n: 3
+  type: vest
+  item: 黑色圆领无袖领褂
+  src: E-P012
+- n: 4
+  type: apron
+  item: 黑底满绣盖膝围裙＋黑布腰带
+  src: E-P012
+- n: 5
+  type: silver
+  item: 右胸银链，银花坠长流苏
+  src: E-P012
+- n: 6
+  type: trousers
+  item: 黑布宽腿裤
+  src: E-P012
+- n: 7
+  type: shoes
+  item: 黑面绣花鞋
+  src: E-P012
+head:
+  component: head-heqing-dianbei
+  variant: unmarried
+silver:
+- silver-heqing-dianbei
+sources:
+- S014
+- S015
+- E-P012
+notes: 按 E-P012/E-P013 实拍重建；与文献版差异（围裙形制）见 errata
+status: reviewed

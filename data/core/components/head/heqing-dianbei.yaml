@@ -2,40 +2,47 @@ id: head-heqing-dianbei
 type: head
 branch: heqing-dianbei
 name:
-  zh: 蓝头巾（蓝天白云）
+  zh: 甸北折扇包头（蓝天白云一点红）
   local: 包头
-  en: Blue turban, 'blue sky and white cloud'
+  en: Dianbei pleated-fan headdress
 gender: women
 form:
-  shape: 蓝布包头，后缘狗牙状白镶边；长辈原为当日现挽一次性包头，今有内衬加固
-  cord: 红头绳顺时针缠 365 圈，喻一年顺遂；丧葬改绿头绳
-  folds: 头巾后打 24 个纵子（喻 24 节气）
-  butterfly: 绣 4 只白蝴蝶（喻四季）
-  bride: 新娘用两块蓝底、白狗牙状镶边的头巾
-  married: 出嫁当晚由婆婆换黑长头帕，一层层盘绕
+  type: 立式折扇头冠：不是缠在头上的头巾，而是一块折成密褶的深蓝布在脑后立起成扇面/圆盘
+  fan: 深蓝布折竖向密褶，展开成近半圆至整圆的扇面，直径约两倍头宽（与肩宽相近），戴在头顶偏后、向后倾约 20°
+  edge: 扇面下缘一道白色连续锯齿（W 形三角齿）镶边，齿尖朝下
+  band: 红毛线一圈圈绕成的宽红箍，压在前额发际线上，高度约占扇面直径的 1/5
+  pins: 红箍上一排并立银质花簪（照片为 6 枚），每枚坠粉蓝小珠
+  tassel: 右侧垂一束红毛线穗，长过耳
+  hair: 发中分、额前露发，编两股盘于头顶并插小梳，后侧以发夹固定
+  front_view: 正面只见红箍＋白锯齿＋蓝扇顶自头顶后升起，扇面大部分被头挡住
+  back_view: 背面见完整圆盘：上 2/3 蓝扇面、下 1/6 白锯齿、底 1/5 红箍
+  married: 出嫁后改黑色长头帕，一层层盘绕于头顶
   labor: 田间劳作改轻便白头巾
-  today: 今多改戴圆帽，内里仍保留旧头巾
+  today: 今多改戴灰色/藏青/黑色改造圆帽，圆帽内仍衬旧头巾
 materials:
-- 蓝布
-- 白布（狗牙镶边）
+- 深蓝布
+- 白布（锯齿镶边）
 - 红毛线
+- 银（花簪）
+- 彩珠
 craft:
-- 打褶（24 纵子）
-- 绕线（365 圈）
-- 绣（白蝴蝶）
+- 打褶（扇面密褶）
+- 绕线（红箍）
+- 锯齿镶边
+- 银簪錾花
 motifs:
-- 狗牙纹
-- 白蝴蝶
+- 锯齿（狗牙）
+- 银花
 variants:
 - condition:
     lifecycle: unmarried
-  desc: 蓝头巾＋红头绳，24 纵子＋4 白蝴蝶
-  src: E-L002
+  desc: 蓝扇包头＋红箍＋六银簪＋红穗
+  src: E-P010
   conf: recorded
 - condition:
     occasion: wedding
-  desc: 两块蓝底白狗牙边头巾
-  src: E-L002
+  desc: 同一形制，红蓝配色更鲜，胸前另加银链
+  src: E-P016
   conf: recorded
 - condition:
     lifecycle: married
@@ -49,12 +56,12 @@ variants:
   conf: recorded
 - condition:
     occasion: funeral
-  desc: 红头绳改绿头绳
+  desc: 红头绳改绿头绳（文献，未见照片）
   src: E-L002
-  conf: recorded
+  conf: inferred
 - condition:
     era: 2020s
-  desc: 改戴灰色/藏青/黑色改造圆帽（军帽式）
+  desc: 改戴改造圆帽
   src: E-L002
   conf: recorded
 era:
@@ -62,51 +69,68 @@ era:
   period:
   - 1980
   - 2026
-  change_note: 1980s–2010s 蓝头巾为主体；2020s 后中年以上仍戴，青年改圆帽
+  change_note: 1980s 前为素黑包头；近二十年演为蓝白红三色「蓝天白云一点红」；2020s 部分青年改戴圆帽
 claims:
-- field: head.form.cloth
-  value: 蓝布为天，狗牙状白镶边为云，合称「吉祥的蓝天白云」
-  src: E-L002
+- field: head.form.type
+  value: 立式折扇头冠（非缠头巾）
+  src: E-P010
   conf: recorded
-  quote: 其中蓝色的头巾代表了蓝天，头巾狗牙状的白色镶边代表了白云
-- field: head.form.cord
-  value: 红头绳顺时针缠 365 圈，丧葬改绿头绳
-  src: E-L002
+  quote: 【照片观测】包头卸下平放：一块深蓝布折成密褶，展开成半圆扇面，非环绕头部的布条
+- field: head.form.fan
+  value: 扇面直径约两倍头宽，戴于头顶偏后、后倾约 20°
+  src: E-P009
   conf: recorded
-  quote: 头巾上面用红色的毛线顺时针缠绕365圈，蕴含着一年365天都能顺顺利利（在丧葬时，要改红头绳为绿头绳）
-- field: head.form.folds
-  value: 后打 24 个纵子，喻 24 节气
-  src: E-L002
+  quote: 【照片观测】背面：扇面近乎整圆，宽度超肩，底缘落在后颈
+- field: head.form.edge
+  value: 扇面下缘白色连续锯齿（W 形三角齿）
+  src: E-P010
   conf: recorded
-  quote: 在头巾的后面打24个纵子和绣四只白色的蝴蝶，24个纵子代表了24个节气
-- field: head.form.butterfly
-  value: 绣 4 只白蝴蝶，喻四季
-  src: E-L002
+  quote: 【照片观测】蓝扇面与红箍之间为白色连续锯齿带，齿尖朝下
+- field: head.form.band
+  value: 红毛线绕成的宽红箍，压前额发际
+  src: E-P010
   conf: recorded
-  quote: 四个白色的蝴蝶就象征着四季
-- field: head.form.bride
-  value: 新娘头巾为两块蓝底、白狗牙状镶边
-  src: E-L002
+  quote: 【照片观测】红箍由红毛线一圈圈紧密缠绕，厚而鼓，高约扇面直径五分之一
+- field: head.form.pins
+  value: 红箍上并排 6 枚银花簪，坠粉蓝小珠
+  src: E-P009
   conf: recorded
-  quote: 新娘的头巾由两块蓝色为底，白色的狗牙状镶边组成
+  quote: 【照片观测】红箍上一列六枚银质花形簪，大小一致，间缀粉蓝珠
+- field: head.form.tassel
+  value: 右侧垂红毛线穗
+  src: E-P009
+  conf: recorded
+  quote: 【照片观测】扇面右侧一束红毛线穗，垂至耳下
+- field: head.form.hair
+  value: 发中分、编两股盘顶、插小梳
+  src: S014
+  conf: recorded
+  quote: 佩戴包头时，需要将头发编成两股辫子盘在头顶，头顶要插上一把小梳子
 - field: head.form.married
-  value: 婚后换黑色长头帕，层层盘绕
+  value: 婚后换黑色长头帕层层盘绕
   src: E-L003
   conf: recorded
   quote: 成家之后，则换上黑色长头帕，一层层盘绕于头顶
-- field: head.form.labor
-  value: 劳作改轻便白头巾
-  src: E-L003
-  conf: recorded
-  quote: 甸北的妇女们渐渐将厚重的黑巾，换成了轻便的白头巾
-- field: head.form.married_hat
-  value: 已婚亦戴改造「军帽」，灰/藏青/黑
+- field: head.form.funeral
+  value: 丧葬红头绳改绿头绳（仅文献，未见照片）
   src: E-L002
+  conf: inferred
+  quote: 在丧葬时，要改红头绳为绿头绳
+- field: head.conflict.pins_vs_butterfly
+  value: 文献记「4 只白蝴蝶」，实拍为 6 枚银花簪
+  src: E-P009
   conf: recorded
-  quote: 甸北已婚妇女则穿戴经过改造的“军帽”，帽子的颜色主要有灰色、藏青色、黑色等几种
+  quote: 【照片观测】实拍为六枚银花簪，未见白蝴蝶；两者关系待田野确认
+  conflict: true
+- field: head.conflict.folds
+  value: 文献「24 纵子」＝扇面褶，实拍不可计数
+  src: E-P010
+  conf: recorded
+  quote: 【照片观测】褶数密集，肉眼不可数；只能画褶的密度，不能画出 24 道
+  conflict: false
 open_questions:
-- 24 纵子为编结还是缝缀，需实物
-- 365 圈的起止点与走线未见图示
-- 狗牙边宽度无记载
-- 圆帽与黑帕并行的时段未定
-note: 与甸南构成鹤庆两套逻辑：甸南宫廷感（盘盘帽，一生一次），甸北生活感（蓝天白云，年年可戴）
+- 银花簪与文献「4 只白蝴蝶」是否同一物
+- 扇面褶实际道数
+- 红箍绕线圈数与文献 365 圈是否对应
+- 圆帽普及的年代
+note: 文献把「蓝头巾、狗牙边、24 纵子、365 圈」写成包头，易被误读为缠头巾；实拍证明是立式折扇冠。绘前必须看照片。

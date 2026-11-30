@@ -1,4 +1,32 @@
 errata:
+- object: head-heqing-dianbei / fig-heqing-dianbei-card-v1
+  was: 按文献字面理解为「蓝布缠头巾」：布绕头一圈、后缘狗牙白边、绣白蝴蝶
+  become: 实拍为「立式折扇冠」：深蓝布折密褶展开成扇面圆盘立于脑后，下缘白锯齿，再下红毛线宽箍压额，箍上六枚银花簪，右侧红毛线穗；并非缠绕头巾
+  evidence:
+  - E-P009
+  - E-P010
+  - E-P011
+  date: '2026-11-30'
+  impact: 07 卡整卡重绘；head 组件与 girl 套装按照片重写
+  status: fixed
+- object: head-heqing-dianbei / E-L002
+  was: 文献：头巾后打 24 纵子、绣 4 只白蝴蝶
+  become: 实拍：褶为扇面密褶不可计数；红箍上为 6 枚银花簪，未见白蝴蝶
+  evidence:
+  - E-P009
+  - E-P010
+  date: '2026-11-30'
+  impact: 绘制时不计数；「白蝴蝶」与银花簪是否同物待田野确认
+  status: open
+- object: apron-heqing-dianbei / E-L002
+  was: 文献：扇形黑围腰，面底缀珠，彩毛线织把手，黑底绣花飘带
+  become: 实拍：整幅黑底满绣盖膝围裙＋黑布宽腰带，未见扇形与垂带
+  evidence:
+  - E-P012
+  - E-P013
+  date: '2026-11-30'
+  impact: 围裙按实拍绘；文献版可能是另一变体（新娘/盛装）
+  status: open
 - object: fig-heqing-dianbei-card-v1（整卡）
   was: 按文献文字直接生成：头巾包裹方式、领褂叠穿、围腰垂坠、裤型比例均为想象补出
   become: 须以同档次多角度实拍为准重绘；文献只能定「有哪些件」

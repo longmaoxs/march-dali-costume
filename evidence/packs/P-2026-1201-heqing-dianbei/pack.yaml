@@ -14,12 +14,33 @@ questions_to_resolve:
 - 狗牙边宽度（cm）
 - 纵子是否缝缀
 verdict:
-  drawable: false
-  limits: G1.5 未过：本包零实拍。文献可定「有哪些件」，不能定「长成什么样」；须先补同档次多角度实拍（≥3 张、≥2 角度、后部纵子近景）再开画。
+  drawable: true
+  limits: 褶数、红箍圈数不计数；丧葬绿绳无照片，不得绘；银簪与文献「4 白蝴蝶」的对应关系未定
   reviewers:
-    form: self-check（2026-11-30，对照 E-L002 全文）
-    source: 两源独立（S004 期刊 / S005 腾讯新闻）
-    image: absent——无甸北实拍可用，出图为 AI 复原，须标 ai_assisted
-    language: verbatim 已入 excerpts/
-  blocked_by: 12-photo-first（无照片禁画）
-photos: []
+    form: self-check（对照 E-P009/E-P010 逐条）
+    source: S014 实物照＋S004 文献
+    image: 照片 3 张 / 3 角度 / 含近景
+    language: 观测句已入 claim
+photos:
+- id: E-P009
+  angle: 背面
+  near: false
+  covers:
+  - 扇面圆盘整体
+  - 红箍宽度
+  - 六枚银簪
+  - 红穗位置
+- id: E-P010
+  angle: 侧俯
+  near: true
+  covers:
+  - 褶的走向
+  - 白锯齿齿形
+  - 红箍绕法
+  - 银簪细节
+- id: E-P012
+  angle: 正面
+  near: false
+  covers:
+  - 正面被遮挡关系
+  - 着装配配（衬衫/领褂/围裙/银链）

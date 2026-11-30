@@ -2,38 +2,29 @@ id: apron-heqing-dianbei
 type: apron
 branch: heqing-dianbei
 name:
-  zh: 扇形黑围腰（缀珠·绣花）
-  en: Fan-shaped black apron with beading
+  zh: 黑底满绣盖膝围裙
+  en: Black heavily-embroidered apron
 gender: women
 form:
-  shape: 上窄下宽扇形
-  body: 黑色面料，面底缀珠
-  handle: 彩毛线织长方形为底，丝线上绣花
-  ribbon: 黑底绣花、蝴蝶、龙凤
+  body: 黑布底，通身密绣大朵花卉与亮片
+  length: 自腰至膝下
+  waist: 黑布宽腰带束腰
+  edge: 裙缘一圈细花边
 claims:
-- field: apron.shape
-  value: 上窄下宽扇形，黑色面料缀珠
-  src: E-L002
+- field: apron.body
+  value: 黑底满绣（紫、绿、玫红大花＋亮片）
+  src: E-P012
   conf: recorded
-  quote: 围腰由一块上窄下宽的扇形黑色面料做成，扇形面底缀上一些珠子
-- field: apron.handle
-  value: 把手以彩毛线织底、丝线绣花
-  src: E-L002
+  quote: 【照片观测】围裙正面：黑地上密布绣花，亮片反光，花径约一掌
+- field: apron.length
+  value: 自腰垂至膝下，宽过胯
+  src: E-P013
   conf: recorded
-  quote: 把手用各种色彩鲜艳的毛线织成的长方形作为底，用丝线在上绣出各种花朵
-- field: apron.ribbon
-  value: 飘带黑底，绣花、蝴蝶、龙凤
-  src: E-L002
-  conf: recorded
-  quote: 围腰的飘带则以黑色为底，在上绣出各种的花、蝴蝶、龙凤等图案
+  quote: 【照片观测】站姿照：裙摆落在膝下，两侧露黑裤
 motifs:
-- 花
-- 蝴蝶
-- 龙凤
-materials:
-- 黑布
-- 彩毛线
-- 丝线
-- 珠子
+- 牡丹/茶花类大花
+- 缠枝
+- 亮片
 era:
   observed_at: 2026-11
+note: 文献称「扇形黑围腰，面底缀珠、彩毛线把手、黑底绣花飘带」；实拍为整幅满绣围裙，未见扇形与垂带——以照片为准，冲突记 errata
