@@ -38,10 +38,10 @@ html,body{background:#E9E4DA;}
 .heroCap{border-top:1px solid #C9BCA6;margin-top:9px;padding-top:8px;}
 .heroCap .nm{font-size:24px;letter-spacing:.04em;}
 .heroCap .tag{font-size:16px;letter-spacing:.1em;color:var(--ink3);margin-left:14px;}
-.right{flex:1;display:flex;flex-direction:column;justify-content:space-between;}
-.it .ph{width:100%;height:232px;}
-.it .ph img{object-position:50% 12%;}
-.lab{font-size:19px;letter-spacing:.03em;color:var(--ink2);margin-top:6px;text-align:right;}
+.right{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:30px 14px;align-content:center;}
+.it .ph{width:100%;height:187px;}
+.it .ph img{object-position:50% 14%;}
+.lab{font-size:17px;letter-spacing:.03em;color:var(--ink2);margin-top:6px;text-align:right;}
 .lab .who{font-size:16px;color:var(--ink3);margin-left:8px;}
 .blocks{margin-top:20px;}
 .blk{display:flex;gap:16px;border-top:1px solid #D3C8B5;padding:9px 0 8px;}
@@ -102,12 +102,12 @@ def check_figure(spec):
 
 
 def check_head_views(spec):
-    """G1.8 三视图闸（standards/16）：正面/侧面/背面三张缺一不可。"""
+    """G1.8 四视图闸（standards/16）：正面/侧面/背面/斜侧四张缺一不可。"""
     hv = spec.get("head_views") or {}
-    missing_keys = [k for k in ("front", "side", "back") if not hv.get(k)]
+    missing_keys = [k for k in ("front", "side", "back", "three_quarter") if not hv.get(k)]
     if missing_keys:
-        raise SystemExit(f"G1.8 BLOCKED：head_views 缺 {'/'.join(missing_keys)}（三视图是强制中间产物）")
-    for k in ("front", "side", "back"):
+        raise SystemExit(f"G1.8 BLOCKED：head_views 缺 {'/'.join(missing_keys)}（正/侧/背/斜侧四视图是强制中间产物）")
+    for k in ("front", "side", "back", "three_quarter"):
         if not (ROOT / hv[k]).exists():
             raise SystemExit(f"G1.8 BLOCKED：{k} 视图文件不存在 {hv[k]}")
 

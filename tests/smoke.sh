@@ -32,16 +32,20 @@ PY
 if [ $? -ne 0 ]; then exit 1; fi
 echo "SMOKE OK (2)"
 
-# G1.8 三视图闸反向断言：摘掉 head_views 必须拒绝出卡
+# G1.8 四视图闸反向断言：摘掉 head_views 或只摘斜侧，都必须拒绝出卡
 /Users/louis/project/.venv-atlas/bin/python - <<'PY'
 import yaml, pathlib, subprocess, sys
 spec = yaml.safe_load(open("renderers/cards/specs/07-heqing-dianbei.yaml", encoding="utf-8"))
-spec.pop("head_views", None)
-tmp = pathlib.Path("/tmp/smoke-07-no3view.yaml"); tmp.write_text(yaml.dump(spec, allow_unicode=True, sort_keys=False), encoding="utf-8")
-r = subprocess.run(["/Users/louis/project/.venv-atlas/bin/python", "renderers/cards/build.py", str(tmp)], capture_output=True, text=True)
-if r.returncode == 0 or "G1.8 BLOCKED" not in (r.stdout + r.stderr):
-    print("SMOKE FAIL: G1.8 未拦住缺三视图的卡"); sys.exit(1)
-print("GATE BLOCKED as expected（G1.8 三视图闸生效）")
+cases = {"缺全部": lambda d: d.pop("head_views", None),
+         "只缺斜侧": lambda d: d["head_views"].pop("three_quarter", None)}
+for label, mut in cases.items():
+    spec = yaml.safe_load(open("renderers/cards/specs/07-heqing-dianbei.yaml", encoding="utf-8"))
+    mut(spec)
+    tmp = pathlib.Path(f"/tmp/smoke-07-{label}.yaml"); tmp.write_text(yaml.dump(spec, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    r = subprocess.run(["/Users/louis/project/.venv-atlas/bin/python", "renderers/cards/build.py", str(tmp)], capture_output=True, text=True)
+    if r.returncode == 0 or "G1.8 BLOCKED" not in (r.stdout + r.stderr):
+        print(f"SMOKE FAIL: G1.8 未拦住（{label}）"); sys.exit(1)
+print("GATE BLOCKED as expected（G1.8 四视图闸生效，含只缺斜侧）")
 PY
 if [ $? -ne 0 ]; then exit 1; fi
 echo "SMOKE OK (3)"
