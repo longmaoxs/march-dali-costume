@@ -1,0 +1,14 @@
+id: fig-jianchuan-sanhe-card-v0
+base: null
+legacy_asset: archive/legacy/cards-v0/02-jianchuan-sanhe.png
+subject: subj-jianchuan-sanhe-bride-head
+kind: illustration
+ai_assisted: true
+license: CC-BY-NC-SA-4.0
+consent_id: null
+alt_zh: 剑川三河·叠帕：层数别长幼（新娘一档存疑）
+alt_en: jianchuan-sanhe bride headwear card, v0 legacy plate
+caption: 剑川三河·叠帕：层数别长幼（新娘一档存疑）
+status: legacy
+needs_rebase: true
+note: v0 成品卡：版式与形制仍需按 00-standards/ 复核；非母版，不入 base 层

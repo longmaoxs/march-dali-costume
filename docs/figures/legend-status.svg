@@ -3,7 +3,7 @@
   <text x="70" y="34" font-family="'Songti SC',serif" font-size="17" letter-spacing="6" fill="#857B6D">图例 03　怎么读目录里的状态</text>
 
   <g font-family="'Songti SC',serif">
-    <text x="70" y="86" font-size="15" fill="#241F1B">支系状态（data/core/branches）</text>
+    <text x="70" y="86" font-size="15" fill="#241F1B">支系状态（02-form/branches）</text>
     <!-- verified -->
     <rect x="70" y="110" width="26" height="16" fill="#241F1B"/>
     <text x="108" y="124" font-size="13" fill="#241F1B">verified　3</text>
@@ -23,7 +23,7 @@
 
     <line x1="70" y1="270" x2="1180" y2="270" stroke="#D3C8B5"/>
 
-    <text x="70" y="306" font-size="15" fill="#241F1B">证据等级（standards/01）</text>
+    <text x="70" y="306" font-size="15" fill="#241F1B">证据等级（00-standards/01）</text>
     <text x="70" y="340" font-size="13" fill="#4A433B">A　政府文件／县志／学术论文／有编号的馆藏</text>
     <text x="70" y="366" font-size="13" fill="#4A433B">B　地方媒体专题／非遗说明／传承人口述</text>
     <text x="70" y="392" font-size="13" fill="#4A433B">C　游客照／自媒体／电商图　→ 只作配色参考，不作形制断言</text>

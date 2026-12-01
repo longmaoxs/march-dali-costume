@@ -1,6 +1,6 @@
 # 复盘：甸北正面像为什么把「冠背」画成了「帽」
 
-日期：2026-11-30 ｜ 对象：`assets/figures/v1/b_dianbei_front.jpg`、卡 07
+日期：2026-11-30 ｜ 对象：`archive/legacy/figures/b_dianbei_front.jpg`、卡 07
 
 ## 一、错在哪
 
@@ -18,10 +18,10 @@
 ## 三、已经改了什么
 
 - 顺序改为：实拍 → 形制 → 比例 → 绘人像 → **自检（G1.7）** → 返工 → 通过后才编排卡。
-- 新增 `standards/14-figure-check.md`：视角可见性、成图复量比例、计数、画风四组检查；`renderers/cards/build.py` 渲染前强制读 `data/core/checks/*.yaml`，未过即拒绝出卡；换主图须重检。
+- 新增 `00-standards/14-figure-check.md`：视角可见性、成图复量比例、计数、画风四组检查；`system/renderers/cards/build.py` 渲染前强制读 `qc/checks/*.yaml`，未过即拒绝出卡；换主图须重检。
 - 比例表补了视角投影说明：背面量的圆径不能直接画正面。
-- 本图四轮记录全部留在 `data/core/checks/fig-heqing-dianbei-card-v1.yaml`（r1 视角错 → r2 比例超差 → r3 白齿过细 → r4 通过）。
-- 正、背、侧三个视角的可见件清单写进 `data/core/components/head/heqing-dianbei.yaml` 的 `views` 段。
+- 本图四轮记录全部留在 `qc/checks/fig-heqing-dianbei-card-v1.yaml`（r1 视角错 → r2 比例超差 → r3 白齿过细 → r4 通过）。
+- 正、背、侧三个视角的可见件清单写进 `02-form/components/head/head-heqing-dianbei.yaml` 的 `views` 段。
 
 ## 四、还没解决的
 

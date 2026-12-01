@@ -9,8 +9,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
-      - run: pip install -r requirements.txt
+      - run: pip install -r system/requirements.txt
       - name: 库内一致性校验
-        run: python tools/validate.py
-      - name: 证据闸门
-        run: python tools/gate.py evidence/packs/heqing-diannan-bride
+        run: python system/tools/validate.py
+      - name: 目录说明检查（每个目录必须有 README）
+        run: python system/tools/check_dirs.py
+      - name: 证据闸门（反向断言：应当拦住）
+        run: python system/tools/gate.py 01-evidence/packs/heqing-diannan-bride

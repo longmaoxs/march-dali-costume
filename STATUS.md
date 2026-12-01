@@ -1,0 +1,92 @@
+# STATUS · 现在做到哪了
+
+> 由 `system/tools/status.py` 从文件事实生成，**不许手改**。最后生成：见 git 提交时间。
+
+**支系 36 · 部件槽位 14 · 有部件的支系 13 · 进度格 31 · 已出图格 1 · 风格系列 1**
+
+图例：`✓` 完成 ｜ `…` 进行中 ｜ `·` 未开始 ｜ `✘` 卡闸 ｜ `—` 不适用／该支系确无此件
+
+## 一 · 支系 × 变体
+
+| 支系 | 变体（identity/occasion） | 形制部件 | 出图件 | 质检过 | 版式 |
+|---|---|---|---|---|---|
+| binchuan | bride(married/wedding) | 1 | 0 | 0 | 0 |
+| dali-haidong | bride(married/wedding) | 1 | 0 | 0 | 0 |
+| dali-zhoucheng | bride(married/wedding) | 1 | 0 | 0 | 0 |
+| eryuan-fengyu | bride(married/wedding) | 1 | 0 | 0 | 0 |
+| eryuan-laping | bride(married/wedding) | 1 | 0 | 0 | 0 |
+| eryuan-xishan-qiaohou | bride(married/wedding) | 1 | 0 | 0 | 0 |
+| heqing-dianbei | married(married/daily)、labor(married/labor)、funeral(married/funeral)、girl(unmarried/daily)、bride(married/wedding) | 9 | 6 | 1 | 1 |
+| heqing-diannan | women-wedding(married/wedding) | 7 | 0 | 0 | 1 |
+| jianchuan-jinhua | bride(married/wedding) | 1 | 0 | 0 | 0 |
+| jianchuan-sanhe | bride(married/wedding) | 1 | 0 | 0 | 0 |
+| lijiang-jiuhe | unmarried(unmarried/festival) | 1 | 0 | 0 | 0 |
+| yunlong-guanping | bride(married/wedding) | 1 | 0 | 0 | 0 |
+| yunlong-heibupa | bride(married/wedding) | 1 | 0 | 0 | 0 |
+
+## 二 · 产出进度（支系 × 变体 × 部件）
+
+| 支系 | 变体 | 部件 | 形制 | 比例 | 骨架 | 出图 | 质检 | 版式 |
+|---|---|---|---|---|---|---|---|---|
+| heqing-dianbei | shared | apron | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-diannan | shared | apron | ✓ | · | · | · | · | ✓ |
+| binchuan | shared | head | ✓ | · | · | · | · | · |
+| dali-haidong | shared | head | ✓ | · | · | · | · | · |
+| dali-zhoucheng | shared | head | ✓ | · | · | · | · | · |
+| eryuan-fengyu | shared | head | ✓ | · | · | · | · | · |
+| eryuan-laping | shared | head | ✓ | · | · | · | · | · |
+| eryuan-xishan-qiaohou | shared | head | ✓ | · | · | · | · | · |
+| heqing-dianbei | married | head | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-dianbei | labor | head | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-dianbei | funeral | head | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-dianbei | girl | head | ✓ | ✓ | · | ✓ | ✓ | ✓ |
+| heqing-dianbei | bride | head | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-diannan | women-wedding | head | ✓ | · | · | · | · | ✓ |
+| jianchuan-jinhua | shared | head | ✓ | · | · | · | · | · |
+| jianchuan-sanhe | shared | head | ✓ | · | · | · | · | · |
+| lijiang-jiuhe | shared | head | ✓ | · | · | · | · | · |
+| yunlong-guanping | shared | head | ✓ | · | · | · | · | · |
+| yunlong-heibupa | shared | head | ✓ | · | · | · | · | · |
+| heqing-dianbei | shared | legwear | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-dianbei | shared | outer-robe | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-dianbei | shared | shoes | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-diannan | shared | shoes | ✓ | · | · | · | · | ✓ |
+| heqing-dianbei | shared | silver | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-diannan | shared | silver | ✓ | · | · | · | · | ✓ |
+| heqing-dianbei | shared | trousers | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-diannan | shared | trousers | ✓ | · | · | · | · | ✓ |
+| heqing-dianbei | shared | under-layer | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-diannan | shared | under-layer | ✓ | · | · | · | · | ✓ |
+| heqing-dianbei | shared | vest | ✓ | ✓ | · | · | ✓ | ✓ |
+| heqing-diannan | shared | vest | ✓ | · | · | · | · | ✓ |
+
+## 三 · 证据视角
+
+| 支系 | 正面 | 侧面 | 背面 | 近景 | 备注 |
+|---|---|---|---|---|---|
+| binchuan | · | · | · | · | 无实拍 |
+| dali-haidong | · | · | · | · | 无实拍 |
+| dali-zhoucheng | · | · | · | · | 无实拍 |
+| eryuan-fengyu | · | · | · | · | 无实拍 |
+| eryuan-laping | · | · | · | · | 无实拍 |
+| eryuan-xishan-qiaohou | · | · | · | · | 无实拍 |
+| heqing-dianbei | ✓ | ✓ | ✓ | · |  |
+| heqing-diannan | · | · | · | · | 无实拍 |
+| jianchuan-jinhua | · | · | · | · | 无实拍 |
+| jianchuan-sanhe | · | · | · | · | 无实拍 |
+| lijiang-jiuhe | · | · | · | · | 无实拍 |
+| yunlong-guanping | · | · | · | · | 无实拍 |
+| yunlong-heibupa | · | · | · | · | 无实拍 |
+
+## 判定依据
+
+| 列 | 判定依据 |
+|---|---|
+| 形制 | `02-form/components/<部件>/<支系>.yaml` 存在 |
+| 比例 | `02-form/proportions/` 有该支系的表 |
+| 骨架 | `02-form/drawing/<支系>/<部件>/sketch.png` 存在 |
+| 出图 | `03-plate/<风格>/parts/<部件>/` 有该支系四视图，或 `figure/` 有人像 |
+| 质检 | `qc/checks/*.yaml` 中该支系 `verdict.pass: true` |
+| 版式 | `04-package/card/<风格>/` 有该支系的卡面 |
+
+已知口径缺口：`E-Pxxx.yaml` 尚无 `parts:`／`variants:` 字段，证据表暂按支系聚合，部件级视角待补（见 `00-standards/18-structure.md` 第十节）。

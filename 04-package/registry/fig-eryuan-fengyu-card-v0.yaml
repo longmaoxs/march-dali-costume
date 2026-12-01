@@ -1,0 +1,14 @@
+id: fig-eryuan-fengyu-card-v0
+base: null
+legacy_asset: archive/legacy/cards-v0/04-eryuan-fengyu.png
+subject: subj-eryuan-fengyu-bride-head
+kind: illustration
+ai_assisted: true
+license: CC-BY-NC-SA-4.0
+consent_id: null
+alt_zh: 洱源凤羽·凤凰帽：两片鱼尾缝成一冠
+alt_en: eryuan-fengyu bride headwear card, v0 legacy plate
+caption: 洱源凤羽·凤凰帽：两片鱼尾缝成一冠
+status: legacy
+needs_rebase: true
+note: v0 成品卡：版式与形制仍需按 00-standards/ 复核；非母版，不入 base 层

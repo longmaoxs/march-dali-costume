@@ -1,4 +1,4 @@
-![march-dali-costume · 大理白族服饰图鉴](assets/brand/logo-lockup.png)
+![march-dali-costume · 大理白族服饰图鉴](docs/figures/brand/logo-lockup.png)
 
 # march-dali-costume
 
@@ -19,25 +19,27 @@
 
 ## 两条支系的流程试跑（v1 卡暂时打回）
 
-甸北从零建档（原句→部件→新绘→出卡），甸南补上装群后复用同一模板；这两张检验的是**流水线**能不能通，不是形制对不对。结果是：流程通了，画面不通——两张卡都缺多角度实拍支撑，已按 `standards/12-photo-first.md` 打回 `draft`，等实拍重绘。
+甸北从零建档（原句→部件→新绘→出卡），甸南补上装群后复用同一模板；这两张检验的是**流水线**能不能通，不是形制对不对。结果是：流程通了，画面不通——两张卡都缺多角度实拍支撑，已按 `00-standards/12-photo-first.md` 打回 `draft`，等实拍重绘。
 
-![鹤庆·甸北：蓝天白云一点红](out/heqing-dianbei/card/07-heqing-dianbei.png)
+![鹤庆·甸北：蓝天白云一点红](04-package/card/watercolor/07-heqing-dianbei.png)
 
-![鹤庆·甸南：一顶帽隔开姑娘与媳妇](out/heqing-diannan/card/08-heqing-diannan.png)
+![鹤庆·甸南：一顶帽隔开姑娘与媳妇](04-package/card/watercolor/08-heqing-diannan.png)
 
 ```bash
-.venv/bin/python renderers/cards/build.py renderers/cards/specs/07-heqing-dianbei.yaml
+.venv/bin/python system/renderers/cards/build.py 04-package/specs/watercolor/07-heqing-dianbei.yaml
 ```
 
 过程记录（含偏差与踩坑、以及为什么会画错）：`docs/pilot/2026-11-30-heqing.md`。
 
 ## 这个库在做什么
 
-**六层结构：⓪制度打底，①证据 → ②数据 → ③母版 → ④输出 → ⑤归档，一条链走到底。**
+**五段出土 ＋ 四个后台：⓪`00-standards` 打底，①`01-evidence` 收证据 → ②`02-form` 定形制与画法 → ③`03-plate` 出图 → ④`04-package` 组装封装；后台是 `qc`（质检）／`archive`（归档）／`docs`（文档）／`system`（工具）。**
+
+四根轴贯穿全库：**支系 × 部件 × 变体 × 风格**。目录规范与每层说明见 [`00-standards/18-structure.md`](00-standards/18-structure.md)。
 
 ![图例 02：六层结构与一条断言要走完的路](docs/figures/legend-pipeline.svg)
 
-这张是**分层图**（东西放在哪一层）；至于每层里先做什么后做什么，看 [`standards/PIPELINE.md`](standards/PIPELINE.md) 的八段工序图 `docs/figures/png/pipeline-v1.png`。
+这张是**分层图**（东西放在哪一层）；至于每层里先做什么后做什么，看 [`00-standards/PIPELINE.md`](00-standards/PIPELINE.md) 的八段工序图 `docs/figures/png/pipeline-v1.png`。
 
 不是作品集：小红书图文、系列专辑、图书、视频、动画，都只是这套数据的输出形式；换的是版式，不是形制。图没过自检，就不进版式。
 
@@ -53,13 +55,13 @@
 
 ## 七条硬原则
 
-> 全流程总图见 [`standards/PIPELINE.md`](standards/PIPELINE.md)（八段 S0–S9 与六道闸）。
+> 全流程总图见 [`00-standards/PIPELINE.md`](00-standards/PIPELINE.md)（八段 S0–S9 与六道闸）。
 
-1. **证据不到，笔不下。** 一个母版对应一个证据包（`evidence/packs/`），形制证据 ≥2 份独立来源才可 `verified`；文献只定「有哪些件」，照片才定「长成什么样」。详见 `standards/12-photo-first.md`。
+1. **证据不到，笔不下。** 一个母版对应一个证据包（`01-evidence/packs/`），形制证据 ≥2 份独立来源才可 `verified`；文献只定「有哪些件」，照片才定「长成什么样」。详见 `00-standards/12-photo-first.md`。
 2. **三面拍照。** 同一支系、同一档次必须有正面/侧面/背面**三面齐全**＋关键件近景、至少 1 张 A/B 级，过 G1.5 实拍闸才准动笔；缺一面不许画。
 3. **先分层，再量。** 测量之前先读片分层（正面到底是「整面 / 一圈边 / 一条线」），再矫正、再按同图头宽量比值，过 G1.6 比例闸；尺寸不交给形容词。
-4. **四面画。** 主件必须出正/侧/背/斜侧**四张**（肩头胸像，斜侧加长到腰）：前三张是证据，斜侧是输出张；缺一张 `G1.8 BLOCKED`（`standards/16`）。
-5. **画完必须自检，不过返工。** 视角可见性＋成图复量比例＋计数＋画风，四项过 G1.7 才准进版（`standards/14`）。
+4. **四面画。** 主件必须出正/侧/背/斜侧**四张**（肩头胸像，斜侧加长到腰）：前三张是证据，斜侧是输出张；缺一张 `G1.8 BLOCKED`（`00-standards/16`）。
+5. **画完必须自检，不过返工。** 视角可见性＋成图复量比例＋计数＋画风，四项过 G1.7 才准进版（`00-standards/14`）。
 6. **先画人、后排版。** 版式只排列已被检查过的图，不用排版遮掩画面错误。
 7. **AI 辅助复原图不得冒充实物照片。** 一律标 `ai_assisted: true` 与「非实物照片」；形制不带 `era` 即为错。
 
@@ -91,37 +93,65 @@
 | 支系 | 35 条：L1 2（含州外附录）、L2 6、L3 27。`verified` 4（周城、甸南、凤羽、甸北）、`reviewed` 9、`draft` 6、`index` 16 |
 | 部件 | 27 条：头饰 13、上装/下装/围腰/银饰 14（鹤庆两支系已按文献逐条带原句） |
 | 套装 | 16 条：含甸北新娘/婚后/劳作/丧葬四档、九河未婚档 |
-| 证据 | 来源 16、文献 12、实拍 15（甸北 8 张多角度已入库，`evidence/photos/heqing-dianbei/`）、证据包 7 |
+| 证据 | 来源 16、文献 12、实拍 15（甸北 8 张多角度已入库，`01-evidence/photos/heqing-dianbei/`）、证据包 7 |
 | 中间层 | 风格 1（19C 博物水彩）、base 1（`superseded`）、v0 成品卡 6、v1 卡 2（07 已按实拍重绘 `reviewed`；08 为 `draft`）、头饰特写 12 |
 | 输出 | 版式 2（v0 手拼 / v1 spec 驱动）、平台规格 1、发布台账 1 |
 
 未闭合五处：**其余支系仍卡在 G1.5**（只有甸北备齐 8 张多角度实拍）、**剑川新娘口径混用**、**甸北「白蝴蝶」与「六银簪」是否同物待田野**、**甸南 v1 主图仍用 v0 侧脸**、**字体未换思源宋体**。
 
+## 现在做到哪了
+
+下面这张表由 `system/tools/status.py` 从文件事实生成，**不手抄**：每行是一个支系，列是部件数、变体数、已出图、质检过、版式数。
+
+<!-- STATUS:BEGIN -->
+| 支系 | 部件 | 变体 | 已出图 | 质检过 | 版式 |
+|---|---|---|---|---|---|
+| binchuan | 1 | 1 | 0 | 0 | 0 |
+| dali-haidong | 1 | 1 | 0 | 0 | 0 |
+| dali-zhoucheng | 1 | 1 | 0 | 0 | 0 |
+| eryuan-fengyu | 1 | 1 | 0 | 0 | 0 |
+| eryuan-laping | 1 | 1 | 0 | 0 | 0 |
+| eryuan-xishan-qiaohou | 1 | 1 | 0 | 0 | 0 |
+| heqing-dianbei | 9 | 5 | 1 | 1 | 1 |
+| heqing-diannan | 7 | 1 | 0 | 0 | 1 |
+| jianchuan-jinhua | 1 | 1 | 0 | 0 | 0 |
+| jianchuan-sanhe | 1 | 1 | 0 | 0 | 0 |
+| lijiang-jiuhe | 1 | 1 | 0 | 0 | 0 |
+| yunlong-guanping | 1 | 1 | 0 | 0 | 0 |
+| yunlong-heibupa | 1 | 1 | 0 | 0 | 0 |
+
+完整分部件进度见 [`STATUS.md`](STATUS.md) · 由 `system/tools/status.py` 生成
+<!-- STATUS:END -->
+
 ## 快速导航
 
 | 你想找 | 去哪 |
 |---|---|
-| 总流程与闸门 | `standards/PIPELINE.md`（八段 + 六闸），图见 `docs/figures/png/pipeline-v1.png` |
-| 存储、目录与命名（含设计/扩展性/架构优化） | `standards/17-storage.md` |
-| 生产规范（证据/绘制/审核/输出/伦理） | `standards/` |
-| 文献原文快照（不只链接） | `evidence/raw/<来源ID>/`（`meta.yaml`＋`text.md`） |
-| 文献、实拍原图、馆藏、口述、证据包 | `evidence/`（原图在 `evidence/photos/<支系>/`） |
-| 支系、部件、套装、术语、年代 | `data/core/` |
-| 母版与风格 | `data/core/bases/`、`data/core/styles/` |
-| **成品（四视图／人像／卡面）** | **`out/<支系>/{head,figure,card}/`**：只由脚本写，不许手改 |
-| 版式与平台规格 | `data/outputs/` |
-| 发布台账与勘误 | `releases/`、`data/core/errata.yaml` |
+| 总流程与闸门 | `00-standards/PIPELINE.md`（八段 + 六闸），图见 `docs/figures/png/pipeline-v1.png` |
+| 存储、目录与命名（含设计/扩展性/架构优化） | `00-standards/17-storage.md` |
+| 生产规范（证据/绘制/审核/输出/伦理） | `00-standards/` |
+| 文献原文快照（不只链接） | `01-evidence/raw/<来源ID>/`（`meta.yaml`＋`text.md`） |
+| 文献、实拍原图、馆藏、口述、证据包 | `01-evidence/`（原图在 `01-evidence/photos/<支系>/<部件>/`） |
+| 支系、部件形制、套装变体、比例、骨架 | `02-form/`（部件词表 `02-form/parts-schema.yaml`） |
+| 母版与风格 | `02-form/bases/`、`02-form/styles/` |
+| 目录结构与四根轴 | `00-standards/18-structure.md` |
+| **出图成品（单件四视图／人像）** | **`03-plate/<风格>/{parts/<部件>,figure}/`**：只由脚本写，不许手改 |
+| **组装成品（卡面／成套图文／书页）** | **`04-package/<风格>/{card,xhs,book}/`** |
+| 进度总表（做到哪一步） | `STATUS.md`，由 `system/tools/status.py` 生成 |
+| 质检记录（闸门与自检） | `qc/runs/`、`qc/checks/` |
+| 版式配方 | `04-package/specs/<风格>/` |
+| 发布台账与勘误 | `archive/releases/`、`qc/errata.yaml` |
 | 设计过程（v1–v7） | `docs/design/` |
-| 候选支系与待办 | `research/backlog.yaml` |
-| 标志与图例 | `assets/brand/`、`docs/figures/` |
-| 实拍先行硬规 | `standards/12-photo-first.md` |
+| 候选支系与待办 | `02-form/candidates.yaml` |
+| 标志与图例 | `docs/figures/brand/`、`docs/figures/` |
+| 实拍先行硬规 | `00-standards/12-photo-first.md` |
 
 ## 校验
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python tools/validate.py
-.venv/bin/python tools/gate.py evidence/packs/P-2026-1201-heqing-dianbei
+.venv/bin/python system/tools/validate.py
+.venv/bin/python system/tools/gate.py 01-evidence/packs/P-2026-1201-heqing-dianbei
 ```
 
 CI：`.github/workflows/validate.yml`，每次 PR 都跑这两条。

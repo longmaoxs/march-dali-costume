@@ -1,0 +1,89 @@
+id: P-heqing-dianbei-girl
+subject: 鹤庆甸北白族少女（日常盛装）
+outfit: outfit-heqing-dianbei-girl
+method: 00-standards/13-proportion-sheet.md
+date: 2026-11-30
+unit:
+  name: H
+  definition: 头宽（两耳外缘水平距离，不含头饰）
+  proxy: 正面照（E-P012/E-P013）量两耳外缘，不代用；背面照因头被全遮，只用于量裙盘直径并以红箍宽为中间参考
+  proxy_error: 此前用「红箍宽」代头宽，箍宽约 1.05 H，导致所有比值被压低约 15%
+sources:
+- photo: E-P009
+  view: 背面佩戴
+  px_per_H: 435
+  used_for: 扇面宽高、箍高、齿高与齿距、穗长、整体高
+- photo: E-P010
+  view: 实物平放·侧俯近景
+  px_per_H: null
+  used_for: 交叉校验褶走向、逐齿点数、银簪点数（不入比值）
+- photo: E-P012
+  view: 正面全身
+  px_per_H: null
+  used_for: 领褂长/衬衣袖长相对面长、正面可见扇缘宽度
+measures:
+- key: fan_width_front
+  name: 正面看蓝弧外缘总宽
+  ratio: 1.5
+  min: 1.4
+  max: 1.6
+  from: E-P012/E-P013
+  note: 正面照上直接量：蓝弧外缘 180px，头宽 120px。蓝弧包住头两侧，下延至耳前
+- key: band_width
+  name: 红箍横向宽（正面）
+  ratio: 1.05
+  min: 1.0
+  max: 1.1
+  from: E-P012
+  note: 127px/120px
+- key: blue_rim_thickness
+  name: 蓝弧在红箍上方可见的厚度
+  ratio: 0.21
+  min: 0.18
+  max: 0.24
+  from: E-P012
+  note: 蓝弧只露外缘，不见扇面大面；顶端可见极淡的摺棱弧纹
+- key: band_height
+  name: 红毛线箍高
+  ratio: 0.3
+  min: 0.28
+  max: 0.33
+  from: E-P012/E-P019
+  note: 压住眉上半，两侧下延至耳前
+- key: white_line
+  name: 白齿线（正面呈细锯齿线）
+  ratio: 0.02
+  min: 0.015
+  max: 0.03
+  from: E-P012
+  note: 齿在正面是极窄的白色锯齿线，不是宽带
+- key: fan_width_back
+  name: 背面看扇面直径
+  ratio: 1.16
+  min: 1.1
+  max: 1.24
+  from: E-P009
+  note: 480px/约415px；与正面 1.50 差 30%，属视角与遮挡差异，记 open
+- key: tassel_length
+  name: 右侧红穗垂长
+  ratio: 0.41
+  min: 0.36
+  max: 0.46
+  from: E-P009
+- key: body_height_heads
+  name: 身高（头长计）
+  ratio: 7.3
+  min: 7.0
+  max: 7.6
+  from: E-P012
+drawing_params:
+  fan_folds_visible: 26
+  teeth_count: 11
+  pin_count: 6
+  tassel_hang: 0.41 H
+  front_rule: 正面只画「蓝弧外缘 1.5H ＋ 细白锯齿线 ＋ 宽红箍」；不得画扇面大面，也不得只画一条细边
+gaps:
+- 围裙垂长：E-P012 出画，待补全身站姿照再量（文献「盖膝」为文字描述，未测量）
+- 正面视角下扇面可见宽度：E-P012/E-P013 受头姿影响，未定
+status: measured
+checked_by: E-P012/E-P013（正面头宽与蓝弧）、E-P009（背面直径）三片互校；正面口径为准

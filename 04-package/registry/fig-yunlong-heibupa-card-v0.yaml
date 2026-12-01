@@ -1,0 +1,14 @@
+id: fig-yunlong-heibupa-card-v0
+base: null
+legacy_asset: archive/legacy/cards-v0/06-yunlong-heibupa.png
+subject: subj-yunlong-heibupa-bride-head
+kind: illustration
+ai_assisted: true
+license: CC-BY-NC-SA-4.0
+consent_id: null
+alt_zh: 云龙·黑布帕：一整块布裹成一方
+alt_en: yunlong-heibupa bride headwear card, v0 legacy plate
+caption: 云龙·黑布帕：一整块布裹成一方
+status: legacy
+needs_rebase: true
+note: v0 成品卡：版式与形制仍需按 00-standards/ 复核；非母版，不入 base 层

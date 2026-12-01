@@ -1,0 +1,14 @@
+id: fig-dali-zhoucheng-card-v0
+base: null
+legacy_asset: archive/legacy/cards-v0/01-zhoucheng.png
+subject: subj-dali-zhoucheng-bride-head
+kind: illustration
+ai_assisted: true
+license: CC-BY-NC-SA-4.0
+consent_id: null
+alt_zh: 周城·满月帕：新娘凤冠与少女/婚后/老年三档
+alt_en: dali-zhoucheng bride headwear card, v0 legacy plate
+caption: 周城·满月帕：新娘凤冠与少女/婚后/老年三档
+status: legacy
+needs_rebase: true
+note: v0 成品卡：版式与形制仍需按 00-standards/ 复核；非母版，不入 base 层

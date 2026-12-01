@@ -1,0 +1,16 @@
+id: base-heqing-diannan-bride-head__sty-watercolor-19c
+subject: subj-heqing-diannan-bride-head
+style: sty-watercolor-19c
+master:
+  file: archive/legacy/cards-v0/03-heqing-diannan.png
+  size: 2160x2880
+  alpha: none（v0 成品卡未出 Alpha 版）
+  safe_area: 12%（待按母版规范重出）
+render:
+  engine: seedream-5.5
+  params_ref: null
+  ai_assisted: true
+variants: []
+status: superseded
+legacy: true
+note: v0 成品卡直接登记，用于链路演示；母版须按 00-standards/03 重出后再升 approved

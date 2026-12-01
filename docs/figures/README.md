@@ -7,7 +7,7 @@ README 用的示意图。01 为栅格（真实卡面 + 标注）；02、03 为�
 | `png/legend-card.png` | 怎么读一张卡：真实甸南卡 + ①② 引线标注 + 六条释义 | HTML 渲染（源在同目录 `legend-card.html`） |
 | `legend-pipeline.svg` / `png/` | 证据→数据→母版→输出的流水线与 G0–G6 闸门 | SVG |
 | `legend-status.svg` / `png/` | 支系状态、证据等级、断言置信 | SVG |
-| `branches-wall.png` | 六个支系头饰两排对照（README 头图下方） | Pillow 拼版，源图 `assets/figures/heads/` |
-| `png/logo*.png` | 标志预览 | `assets/brand/` |
+| `branches-wall.png` | 六个支系头饰两排对照（README 头图下方） | Pillow 拼版，源图 `archive/legacy/heads/` |
+| `png/logo*.png` | 标志预览 | `docs/figures/brand/` |
 
 改图规矩：图里的数字（支系数、状态数）必须与 `README.md` 现状表一致；改数要同时改两处。

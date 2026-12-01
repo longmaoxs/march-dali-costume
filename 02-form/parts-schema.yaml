@@ -1,0 +1,173 @@
+version: '1.0'
+note: 部件槽位受控词表：全库同一套 id，别名只做映射不另立 id。variant_scope=per-variant 表示该部件随身份/场合变化，需在组件文件内写
+  variants。
+groups:
+- 头组
+- 上装
+- 下装
+- 腰腹
+- 足部
+- 配饰
+- 材质
+- 其他
+identities:
+  child: 儿童
+  girl: 少女
+  young: 青年
+  married: 已婚
+  elder: 老年
+occasions:
+  daily: 日常
+  festival: 节庆
+  wedding: 婚礼
+  mourning: 丧葬
+  labor: 劳作
+  stage: 舞台/景区
+parts:
+  apron:
+    name_zh: 围腰/围裙
+    group: 腰腹
+    aliases:
+    - 围裙
+    - 系腰
+    - 围腰布
+    branches_covered:
+    - apron-heqing-dianbei
+    - apron-heqing-diannan
+    variant_scope: per-variant
+  carried:
+    name_zh: 携持物
+    group: 配饰
+    aliases:
+    - 挎包
+    - 背扇
+    - 竹篮
+    branches_covered: []
+    variant_scope: shared
+  hair:
+    name_zh: 束发
+    group: 头组
+    aliases:
+    - 发式
+    - 盘发
+    branches_covered: []
+    variant_scope: shared
+  head:
+    name_zh: 头饰
+    group: 头组
+    aliases:
+    - headdress
+    - 包头
+    - 头巾
+    branches_covered:
+    - binchuan
+    - dali-haidong
+    - dali-zhoucheng
+    - eryuan-fengyu
+    - eryuan-laping
+    - eryuan-xishan-qiaohou
+    - heqing-dianbei
+    - heqing-diannan
+    - jianchuan-jinhua
+    - jianchuan-sanhe
+    - lijiang-jiuhe
+    - yunlong-guanping
+    - yunlong-heibupa
+    variant_scope: per-variant
+  legwear:
+    name_zh: 绑腿/腿套
+    group: 下装
+    aliases:
+    - 绑腿布
+    - 脚套
+    branches_covered:
+    - legwear-heqing-dianbei
+    variant_scope: shared
+  outer-robe:
+    name_zh: 外层长衣
+    group: 上装
+    aliases:
+    - 长衣
+    - 罩衣
+    - 外衣
+    branches_covered:
+    - outer-robe-heqing-dianbei
+    variant_scope: per-variant
+  ritual:
+    name_zh: 仪式性组件
+    group: 头组
+    aliases:
+    - 孝布
+    - 礼巾
+    branches_covered: []
+    variant_scope: shared
+  sash:
+    name_zh: 腰带/飘带
+    group: 腰腹
+    aliases:
+    - 腰带
+    - 飘带
+    - 系带
+    branches_covered: []
+    variant_scope: shared
+  shoes:
+    name_zh: 鞋
+    group: 足部
+    aliases:
+    - 绣花鞋
+    - 布鞋
+    branches_covered:
+    - shoes-heqing-dianbei
+    - shoes-heqing-diannan
+    variant_scope: shared
+  silver:
+    name_zh: 银饰
+    group: 配饰
+    aliases:
+    - 银链
+    - 银耳环
+    - 银手镯
+    branches_covered:
+    - silver-heqing-dianbei
+    - silver-heqing-diannan
+    variant_scope: shared
+  textile:
+    name_zh: 织物/面料
+    group: 材质
+    aliases:
+    - 土布
+    - 绸缎
+    branches_covered: []
+    variant_scope: shared
+  trousers:
+    name_zh: 裤
+    group: 下装
+    aliases:
+    - 宽腰大裆裤
+    - 长裤
+    branches_covered:
+    - trousers-heqing-dianbei
+    - trousers-heqing-diannan
+    variant_scope: shared
+  under-layer:
+    name_zh: 内层上衣·衬衣
+    group: 上装
+    aliases:
+    - 衬衣
+    - 内衣
+    - 底衣
+    branches_covered:
+    - under-layer-heqing-dianbei
+    - under-layer-heqing-diannan
+    variant_scope: per-variant
+  vest:
+    name_zh: 领褂/坎肩
+    group: 上装
+    aliases:
+    - 坎肩
+    - 领褂
+    - 马甲
+    branches_covered:
+    - vest-heqing-dianbei
+    - vest-heqing-diannan
+    variant_scope: per-variant

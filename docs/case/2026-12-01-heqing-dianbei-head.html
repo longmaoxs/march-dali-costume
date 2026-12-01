@@ -13,7 +13,7 @@ pre{background:#efeae0;padding:14px;overflow-x:auto;border-radius:4px}
 blockquote{border-left:4px solid #c0392b;margin:16px 0;padding:6px 16px;color:#555}
 </style></head><body><h1 id="01-s0s9">实例 01 · 鹤庆·甸北 头饰：一条支系走完 S0–S9</h1>
 <blockquote>
-<p>日期：2026-12-01 ｜ 对象：<code>head-heqing-dianbei</code>（甸北折扇包头）｜ 流程：<code>standards/PIPELINE.md</code>
+<p>日期：2026-12-01 ｜ 对象：<code>head-heqing-dianbei</code>（甸北折扇包头）｜ 流程：<code>00-standards/PIPELINE.md</code>
 图片打不开时改看自带内嵌图的 <a href="2026-12-01-heqing-dianbei-head.html"><code>2026-12-01-heqing-dianbei-head.html</code></a>。
 用途：这是<strong>流程样板</strong>。后面每一条支系的头饰都照这条路走，产出物路径与闸门判定照这份对。</p>
 </blockquote>
@@ -33,55 +33,55 @@ blockquote{border-left:4px solid #c0392b;margin:16px 0;padding:6px 16px;color:#5
 <tr>
 <td>S0</td>
 <td>定边界：谁算甸北</td>
-<td><code>data/core/branches/heqing-dianbei.yaml</code></td>
+<td><code>02-form/branches/heqing-dianbei.yaml</code></td>
 <td>建档</td>
 </tr>
 <tr>
 <td>S1</td>
 <td>收资料：文献＋口述＋原文</td>
-<td><code>data/core/sources/S014</code>…<code>S016</code>、<code>S004</code>；<code>components/head/heqing-dianbei.yaml</code> 的 <code>claims</code></td>
+<td><code>02-form/sources/S014</code>…<code>S016</code>、<code>S004</code>；<code>components/head/head-heqing-dianbei.yaml</code> 的 <code>claims</code></td>
 <td>G2 双来源 → <code>verified</code></td>
 </tr>
 <tr>
 <td>S2</td>
 <td>找实拍：正/侧/背三面</td>
-<td><code>evidence/photos/E-P009</code>（背）、<code>E-P010</code>（侧·器物）、<code>E-P012</code>/<code>E-P013</code>（正）</td>
+<td><code>01-evidence/photos/E-P009</code>（背）、<code>E-P010</code>（侧·器物）、<code>E-P012</code>/<code>E-P013</code>（正）</td>
 <td><strong>G1.5 PASS</strong></td>
 </tr>
 <tr>
 <td>S3</td>
 <td>读片＋矫正＋量比值</td>
-<td><code>data/core/proportions/P-heqing-dianbei-girl.yaml</code>＋<code>assets/plates/measure/*.png</code></td>
+<td><code>02-form/proportions/P-heqing-dianbei-girl.yaml</code>＋<code>02-form/measure/heqing-dianbei/*.png</code></td>
 <td><strong>G1.6 PASS</strong></td>
 </tr>
 <tr>
 <td>S4</td>
 <td>定形制</td>
-<td><code>data/core/components/head/heqing-dianbei.yaml</code>（含 <code>views</code> 三面）</td>
+<td><code>02-form/components/head/head-heqing-dianbei.yaml</code>（含 <code>views</code> 三面）</td>
 <td>形制审通过</td>
 </tr>
 <tr>
 <td>S5</td>
 <td>定画法（参数化）</td>
-<td><code>assets/figures/sketch/heqing-dianbei-front.png</code>＋<code>drawing_params</code></td>
+<td><code>02-form/drawing/_legacy/heqing-dianbei-front.png</code>＋<code>drawing_params</code></td>
 <td>参数可核</td>
 </tr>
 <tr>
 <td>S6</td>
 <td>出图：四视图</td>
-<td><code>out/heqing-dianbei/head/heqing-dianbei-head-{front,side,back,three-quarter}.png</code></td>
+<td><code>03-plate/watercolor/parts/head/heqing-dianbei-head-girl-{front,side,back,three-quarter}.png</code></td>
 <td><strong>G1.8 PASS</strong></td>
 </tr>
 <tr>
 <td>S7</td>
 <td>成图自检</td>
-<td><code>data/core/checks/fig-heqing-dianbei-card-v1.yaml</code>（13 轮）</td>
+<td><code>qc/checks/fig-heqing-dianbei-card-v1.yaml</code>（13 轮）</td>
 <td><strong>G1.7 PASS（pass_with_gap）</strong></td>
 </tr>
 <tr>
 <td>S8</td>
 <td>版式组装</td>
-<td><code>renderers/cards/specs/07-heqing-dianbei.yaml</code> → <code>out/heqing-dianbei/card/07-heqing-dianbei.png</code></td>
+<td><code>04-package/specs/watercolor/07-heqing-dianbei.yaml</code> → <code>04-package/card/watercolor/07-heqing-dianbei.png</code></td>
 <td>G3 出处审</td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@ blockquote{border-left:4px solid #c0392b;margin:16px 0;padding:6px 16px;color:#5
 <hr />
 <h2 id="s0">S0 定边界</h2>
 <p><strong>动作</strong>：先把「谁算甸北」写死，再谈穿戴。甸北与甸南只隔一道沙河堤，边界不定死，部件必然串支系。</p>
-<p><strong>产出</strong>：<code>data/core/branches/heqing-dianbei.yaml</code></p>
+<p><strong>产出</strong>：<code>02-form/branches/heqing-dianbei.yaml</code></p>
 <table>
 <thead>
 <tr>
@@ -213,7 +213,7 @@ blockquote{border-left:4px solid #c0392b;margin:16px 0;padding:6px 16px;color:#5
 <li><strong>矫正</strong>：正面对正、去透视倾斜；量头宽取「两耳外缘」，全表只用这一个 H。</li>
 <li><strong>量比值</strong>：格网叠图逐点取数，写成比值区间。</li>
 </ol>
-<p><strong>产出</strong>：<code>data/core/proportions/P-heqing-dianbei-girl.yaml</code></p>
+<p><strong>产出</strong>：<code>02-form/proportions/P-heqing-dianbei-girl.yaml</code></p>
 <table>
 <thead>
 <tr>
@@ -279,7 +279,7 @@ blockquote{border-left:4px solid #c0392b;margin:16px 0;padding:6px 16px;color:#5
 <p><strong>曾踩的坑（保留在 <code>proxy_error</code>）</strong>：早期用「红箍宽」代头宽，箍宽恰约 1.05 H，导致所有比值被系统性压低约 15%，据此画成「正面只有一条细边」。</p>
 <hr />
 <h2 id="s4">S4 定形制</h2>
-<p><strong>产出</strong>：<code>data/core/components/head/heqing-dianbei.yaml</code></p>
+<p><strong>产出</strong>：<code>02-form/components/head/head-heqing-dianbei.yaml</code></p>
 <pre><code>type: 立式折扇头冠——不是缠头巾，是深蓝布折密褶后在脑后立起的扇面
 fan:   深蓝布竖褶展开成半圆～整圆扇面，脑后、后倾约 20°
 edge:  下缘白连续锯齿（W 形），齿尖朝下
@@ -293,7 +293,7 @@ views: 正面＝蓝弧外缘＋白齿＋红箍；侧面＝蓝板窄边＋红箍�
 <p><strong>形制审要点</strong>：每条结构都能指回某张照片的某个位置；指不出来的进 <code>open_questions</code>。甸北最后留 4 条未决，不硬画。</p>
 <hr />
 <h2 id="s5">S5 定画法（参数化，不定风格）</h2>
-<p><strong>产出</strong>：<code>assets/figures/sketch/heqing-dianbei-front.png</code>（<code>tools/sketch.py</code> 按比例表画，比例由代码保证，不靠手估）</p>
+<p><strong>产出</strong>：<code>02-form/drawing/_legacy/heqing-dianbei-front.png</code>（<code>system/tools/sketch.py</code> 按比例表画，比例由代码保证，不靠手估）</p>
 <p><strong>三条写法（已验证有效）</strong>：</p>
 <ol>
 <li><strong>尺寸不交给形容词</strong>。写「蓝弧 1.5H、箍高 0.3H」，不写「小一点、像小折扇」。实测：形容词控制连续 5 版失效，主件稳定放大 1.3–1.8 倍。</li>
@@ -340,7 +340,7 @@ views: 正面＝蓝弧外缘＋白齿＋红箍；侧面＝蓝板窄边＋红箍�
 <p><strong>G1.8 判定：PASS</strong>（<code>head_views</code> 四键齐全）。smoke 里两例反向断言：缺全部、只缺斜侧，都必须 BLOCKED。</p>
 <hr />
 <h2 id="s7-13">S7 成图自检（13 轮）</h2>
-<p><strong>产出</strong>：<code>data/core/checks/fig-heqing-dianbei-card-v1.yaml</code>，逐轮记 <code>what / verdict / issue_type</code>。</p>
+<p><strong>产出</strong>：<code>qc/checks/fig-heqing-dianbei-card-v1.yaml</code>，逐轮记 <code>what / verdict / issue_type</code>。</p>
 <table>
 <thead>
 <tr>
@@ -393,7 +393,7 @@ views: 正面＝蓝弧外缘＋白齿＋红箍；侧面＝蓝板窄边＋红箍�
 <p><strong><code>gaps</code> 如实记</strong>：头饰整体仍偏大 1.3–1.4 倍（蓝弧 1.80H vs 1.50H、箍高 0.66H vs 0.30H）→ <code>pass_with_gap</code>，不是 pass。这比假称合格诚实，也给下一版留了口子。</p>
 <hr />
 <h2 id="s8">S8 版式组装</h2>
-<p><strong>产出</strong>：<code>renderers/cards/specs/07-heqing-dianbei.yaml</code> → <code>out/heqing-dianbei/card/07-heqing-dianbei.png</code>（2160×2880）</p>
+<p><strong>产出</strong>：<code>04-package/specs/watercolor/07-heqing-dianbei.yaml</code> → <code>04-package/card/watercolor/07-heqing-dianbei.png</code>（2160×2880）</p>
 <ul>
 <li>左：正面全身主图（预合成为 660:718 入框，避免 cover 裁掉头饰）；</li>
 <li>右：<strong>2×2 四格</strong>——正面／侧面／背面／斜侧·出图；</li>
@@ -417,7 +417,7 @@ views: 正面＝蓝弧外缘＋白齿＋红箍；侧面＝蓝板窄边＋红箍�
 </tr>
 <tr>
 <td>勘误</td>
-<td><code>data/core/errata.yaml</code> 13 条（fixed 与 open 并列，open 不隐藏）</td>
+<td><code>qc/errata.yaml</code> 13 条（fixed 与 open 并列，open 不隐藏）</td>
 </tr>
 <tr>
 <td>图—证据双向 ID</td>
@@ -449,32 +449,32 @@ views: 正面＝蓝弧外缘＋白齿＋红箍；侧面＝蓝板窄边＋红箍�
 <tbody>
 <tr>
 <td>S0</td>
-<td><code>data/core/branches/</code></td>
+<td><code>02-form/branches/</code></td>
 <td><code>heqing-dianbei.yaml</code></td>
 </tr>
 <tr>
 <td>S1</td>
-<td><code>data/core/sources/</code> ＋ <strong>原文快照 <code>evidence/raw/&lt;sid&gt;/</code></strong></td>
+<td><code>02-form/sources/</code> ＋ <strong>原文快照 <code>01-evidence/raw/&lt;sid&gt;/</code></strong></td>
 <td>S004 <code>excerpt</code>（期刊正文照录）、S014 <code>failed</code>（微信反爬）、S016 <code>excerpt</code>（截 6401/21215）</td>
 </tr>
 <tr>
 <td>S2</td>
-<td><code>evidence/photos/E-Pxxx.yaml</code> ＋ <strong>原图 <code>evidence/photos/&lt;支系&gt;/</code></strong></td>
+<td><code>01-evidence/photos/E-Pxxx.yaml</code> ＋ <strong>原图 <code>01-evidence/photos/&lt;支系&gt;/</code></strong></td>
 <td>p01–p10 共 10 张（背 3／正 4／近景 2／合影 1）</td>
 </tr>
 <tr>
 <td>S3</td>
-<td><code>data/core/proportions/</code> ＋ 测量叠图 <code>assets/plates/measure/</code></td>
+<td><code>02-form/proportions/</code> ＋ 测量叠图 <code>02-form/measure/heqing-dianbei/</code></td>
 <td><code>P-heqing-dianbei-girl.yaml</code>（px_per_H 435）</td>
 </tr>
 <tr>
 <td>S4</td>
-<td><code>data/core/components/</code></td>
+<td><code>02-form/components/</code></td>
 <td><code>head/heqing-dianbei.yaml</code>（含 <code>views</code> 三面）</td>
 </tr>
 <tr>
 <td>S5</td>
-<td><code>assets/figures/sketch/</code> ＋ <code>drawing_params</code></td>
+<td><code>02-form/drawing/_legacy/</code> ＋ <code>drawing_params</code></td>
 <td>骨架稿＋26 褶／11 齿／6 簪</td>
 </tr>
 <tr>
@@ -484,19 +484,19 @@ views: 正面＝蓝弧外缘＋白齿＋红箍；侧面＝蓝板窄边＋红箍�
 </tr>
 <tr>
 <td>S7</td>
-<td><code>data/core/checks/</code></td>
+<td><code>qc/checks/</code></td>
 <td><code>fig-heqing-dianbei-card-v1.yaml</code>（13 轮）</td>
 </tr>
 <tr>
 <td>S8</td>
-<td><code>renderers/cards/specs/</code> → <strong><code>out/heqing-dianbei/card/</code></strong></td>
+<td><code>04-package/specs/watercolor/</code> → <strong><code>out/heqing-dianbei/card/</code></strong></td>
 <td><code>07-heqing-dianbei.png</code> 2160×2880</td>
 </tr>
 <tr>
 <td>S9</td>
-<td><code>CHANGELOG.md</code>／<code>errata.yaml</code>／<code>releases/</code></td>
+<td><code>CHANGELOG.md</code>／<code>errata.yaml</code>／<code>archive/releases/</code></td>
 <td>版本 0.8.4、13 条勘误</td>
 </tr>
 </tbody>
 </table>
-<p>两条口径要记住：<strong>过程稿在 <code>assets/</code>，成品在 <code>out/</code></strong>；<strong>原文在 <code>evidence/raw/</code>，链接只是索引。</strong></p><footer style="margin-top:60px;color:#888;font-size:13px">march-dali-costume · 自包含预览（图片已内嵌）</footer></body></html>
+<p>两条口径要记住：<strong>过程稿在 <code>assets/</code>，成品在 <code>out/</code></strong>；<strong>原文在 <code>01-evidence/raw/</code>，链接只是索引。</strong></p><footer style="margin-top:60px;color:#888;font-size:13px">march-dali-costume · 自包含预览（图片已内嵌）</footer></body></html>

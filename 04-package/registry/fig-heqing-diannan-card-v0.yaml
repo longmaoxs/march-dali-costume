@@ -1,0 +1,14 @@
+id: fig-heqing-diannan-card-v0
+base: null
+legacy_asset: archive/legacy/cards-v0/03-heqing-diannan.png
+subject: subj-heqing-diannan-bride-head
+kind: illustration
+ai_assisted: true
+license: CC-BY-NC-SA-4.0
+consent_id: null
+alt_zh: 鹤庆甸南·盘盘帽：一生只戴一次
+alt_en: heqing-diannan bride headwear card, v0 legacy plate
+caption: 鹤庆甸南·盘盘帽：一生只戴一次
+status: legacy
+needs_rebase: true
+note: v0 成品卡：版式与形制仍需按 00-standards/ 复核；非母版，不入 base 层

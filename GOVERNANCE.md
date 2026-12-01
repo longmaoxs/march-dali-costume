@@ -10,8 +10,8 @@
 
 ## 放行规则
 - `verified` 门槛：≥2 份独立证据 + 形制审 + 出处审。
-- 任一审未过，figure/base 保持 `reviewed`，不得进入发布（`tools/gate.py` 硬拦）。
-- 勘误：任何公开更正写入 `data/core/errata.yaml` 并在 `ERRATA.md` 同步；旧图不删，标 `superseded`。
+- 任一审未过，figure/base 保持 `reviewed`，不得进入发布（`system/tools/gate.py` 硬拦）。
+- 勘误：任何公开更正写入 `qc/errata.yaml` 并在 `ERRATA.md` 同步；旧图不删，标 `superseded`。
 
 ## 决策记录
 重大结构调整（层级、ID 规则、许可变更）须在 `docs/decisions/` 留一份 ADR。
