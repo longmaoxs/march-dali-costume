@@ -18,9 +18,9 @@
 | S3 | 读片＋矫正＋量比值 | `data/core/proportions/P-heqing-dianbei-girl.yaml`＋`assets/plates/measure/*.png` | **G1.6 PASS** |
 | S4 | 定形制 | `data/core/components/head/heqing-dianbei.yaml`（含 `views` 三面） | 形制审通过 |
 | S5 | 定画法（参数化） | `assets/figures/sketch/heqing-dianbei-front.png`＋`drawing_params` | 参数可核 |
-| S6 | 出图：四视图 | `assets/figures/heads/heqing-dianbei-{front,side,back,three-quarter}.png` | **G1.8 PASS** |
+| S6 | 出图：四视图 | `out/heqing-dianbei/head/heqing-dianbei-head-{front,side,back,three-quarter}.png` | **G1.8 PASS** |
 | S7 | 成图自检 | `data/core/checks/fig-heqing-dianbei-card-v1.yaml`（13 轮） | **G1.7 PASS（pass_with_gap）** |
-| S8 | 版式组装 | `renderers/cards/specs/07-heqing-dianbei.yaml` → `assets/plates/cards-v1/07-heqing-dianbei.png` | G3 出处审 |
+| S8 | 版式组装 | `renderers/cards/specs/07-heqing-dianbei.yaml` → `out/heqing-dianbei/card/07-heqing-dianbei.png` | G3 出处审 |
 | S9 | 归档发布 | `CHANGELOG.md` 0.8.0、`errata.yaml` 13 条 | 进行中（缺 LICENSE／alt 文本） |
 
 ---
@@ -179,7 +179,7 @@ views: 正面＝蓝弧外缘＋白齿＋红箍；侧面＝蓝板窄边＋红箍�
 
 ## S8 版式组装
 
-**产出**：`renderers/cards/specs/07-heqing-dianbei.yaml` → `assets/plates/cards-v1/07-heqing-dianbei.png`（2160×2880）
+**产出**：`renderers/cards/specs/07-heqing-dianbei.yaml` → `out/heqing-dianbei/card/07-heqing-dianbei.png`（2160×2880）
 
 - 左：正面全身主图（预合成为 660:718 入框，避免 cover 裁掉头饰）；
 - 右：**2×2 四格**——正面／侧面／背面／斜侧·出图；
@@ -208,3 +208,20 @@ views: 正面＝蓝弧外缘＋白齿＋红箍；侧面＝蓝板窄边＋红箍�
 3. **能开源的底气来自「可指回」**：每张图能指回照片，每句话能指回来源，每个数能指回格网。
 
 **下一步照抄这份的，是甸南**——它现在卡在 S2（只有 1 张侧照），必须先补三面实拍。
+
+## 附 · 各段落盘位置（v0.8.4 口径）
+
+| 段 | 落盘位置 | 甸北这条的实例 |
+|---|---|---|
+| S0 | `data/core/branches/` | `heqing-dianbei.yaml` |
+| S1 | `data/core/sources/` ＋ **原文快照 `evidence/raw/<sid>/`** | S004 `excerpt`（期刊正文照录）、S014 `failed`（微信反爬）、S016 `excerpt`（截 6401/21215） |
+| S2 | `evidence/photos/E-Pxxx.yaml` ＋ **原图 `evidence/photos/<支系>/`** | p01–p10 共 10 张（背 3／正 4／近景 2／合影 1） |
+| S3 | `data/core/proportions/` ＋ 测量叠图 `assets/plates/measure/` | `P-heqing-dianbei-girl.yaml`（px_per_H 435） |
+| S4 | `data/core/components/` | `head/heqing-dianbei.yaml`（含 `views` 三面） |
+| S5 | `assets/figures/sketch/` ＋ `drawing_params` | 骨架稿＋26 褶／11 齿／6 簪 |
+| S6 | **`out/heqing-dianbei/head/`** | `heqing-dianbei-head-{front,side,back,three-quarter}.png` |
+| S7 | `data/core/checks/` | `fig-heqing-dianbei-card-v1.yaml`（13 轮） |
+| S8 | `renderers/cards/specs/` → **`out/heqing-dianbei/card/`** | `07-heqing-dianbei.png` 2160×2880 |
+| S9 | `CHANGELOG.md`／`errata.yaml`／`releases/` | 版本 0.8.4、13 条勘误 |
+
+两条口径要记住：**过程稿在 `assets/`，成品在 `out/`**；**原文在 `evidence/raw/`，链接只是索引。**

@@ -8,7 +8,7 @@ consent_id: null
 alt_zh: 鹤庆甸南·一顶帽隔开姑娘与媳妇
 alt_en: Heqing Diannan Bai bridal cap card (v1)
 caption: 鹤庆甸南·盘盘帽
-legacy_asset: assets/plates/cards-v1/08-heqing-diannan.png
+asset: out/heqing-diannan/card/08-heqing-diannan.png
 status: draft
 needs_rebase: true
 note: G1.5 未过：主图为 3/4 侧脸旧图，仅 1 张侧面照可依，已打回 draft，待多角度实拍重绘

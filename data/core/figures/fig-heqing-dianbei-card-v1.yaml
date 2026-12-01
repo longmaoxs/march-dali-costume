@@ -1,6 +1,6 @@
 id: fig-heqing-dianbei-card-v1
 base: null
-legacy_asset: assets/plates/cards-v1/07-heqing-dianbei.png
+asset: out/heqing-dianbei/card/07-heqing-dianbei.png
 subject: subj-heqing-dianbei-bride-head
 kind: illustration
 ai_assisted: true

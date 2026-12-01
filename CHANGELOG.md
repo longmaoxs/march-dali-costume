@@ -1,3 +1,25 @@
+## 0.8.4 — 2026-12-01
+
+### 交付物出 assets，进顶层 `out/`
+- 新建 `out/<支系>/{head,figure,card}/`：四视图、人像、卡面全部迁入并改名 `<支系>-<部位>-<视角>.png`（`heqing-dianbei-head-front.png` 等），`assets/` 从此只放可重画的中间物。
+- `renderers/cards/build.py` 输出改 `out/<branch>/card/<name>.png`，**spec 缺 `branch` 直接报错退出**，不再猜路径；07/08 两个 spec 已补 `branch`。
+- 连改 spec 07、`data/core/checks/fig-heqing-dianbei-card-v1.yaml`、`data/core/figures/*`、README、案例文档的图片引用；重出 07 卡并复核：`smoke.sh` 3 条全过、`validate.py` sources=16 / evidence=27。
+- 新增 `out/README.md`（写清"只由脚本写、不许手改、进这里之前必须过闸"）与 `assets/README.md`。
+
+### 原图搬到登记旁边
+- `assets/figures/photos/heqing-dianbei/` → `evidence/photos/heqing-dianbei/`：登记（`E-Pxxx.yaml`）与影像不再隔三层目录。
+
+### 原文快照 `evidence/raw/`
+- 新建 `evidence/raw/<来源ID>/{meta.yaml,text.md}`，完整度分 `full` / `excerpt` / `failed` 三档；`sources/*.yaml` 增 `snapshot:` 字段指回。
+- 首批落地：S004（期刊正文 2.1/2.2 与已婚段照录，excerpt）、S016（头条正文截 6401/21215，excerpt）、S014（微信反爬返回"环境异常"，**failed**，留待人工 PDF）。
+- 新增 `evidence/raw/README.md`：只存链接等于没存；`failed` 也要建目录，把缺口变成待办。
+
+### 新规范 `standards/17-storage.md`
+- 六层目录按"能不能改"分层（制度/证据/数据/中间/输出/归档），一条铁律：③ 可删了重画，④ 不许手改。
+- 命名规范 `<支系>-<部位>-<视角>`，四视图视角词是保留字；`out/` 顶层理由；每类文件的格式与理由（YAML/PNG/JPG/MD/HTML/SVG 各自为何）。
+- 自查四处结构缺口：claims 无独立目录、原图与登记分裂（已修）、`research/` 三目录空壳、S9 缺 LICENSE 与 alt。
+- 优化方向分设计／扩展性／架构三层：支系单入口、spec 与 checks 双向绑定、`out/` MANIFEST、比例表模板、画法参数库（`render-profiles`）、闸门状态机、`tools` 纯函数化、文档生成器、证据包=审查快照。
+
 ## 0.8.3 — 2026-12-01
 
 ### 换图例 02
@@ -107,7 +129,7 @@
 ## 0.5.0 — 2026-11-30
 
 ### 加入
-- **甸北实拍入库 8 张**（`assets/figures/photos/heqing-dianbei/`，E-P009–E-P016）：背面佩戴 2、实物近景 1（可数褶与银簪）、正面 3、3/4 侧 1、五人合影 1、新娘合影 1；新增来源 S014（公众号实物照＋手艺人董塘秀口述）、S015（图虫组照）、S016（头条）。
+- **甸北实拍入库 8 张**（`evidence/photos/heqing-dianbei/`，E-P009–E-P016）：背面佩戴 2、实物近景 1（可数褶与银簪）、正面 3、3/4 侧 1、五人合影 1、新娘合影 1；新增来源 S014（公众号实物照＋手艺人董塘秀口述）、S015（图虫组照）、S016（头条）。
 - **形制按照片重建**：甸北包头不是缠头巾，而是**立式折扇冠**——深蓝布折密褶展开成扇面圆盘立于脑后、下缘白色连续锯齿、再下红毛线宽箍压额、箍上六枚银花簪、右侧红毛线穗。
 - 07 卡按实拍重绘（正面倾斜扇面＋背面圆盘＋实物平放对照），状态 `reviewed`；旧文字想象版归档 `archive/rejected/2026-11-30-textonly/`。
 

@@ -1,4 +1,5 @@
 name: 07-heqing-dianbei
+branch: heqing-dianbei
 serial: '07'
 num: '07'
 kicker: 白族服饰图鉴 · 支系 07　鹤庆 · 甸北
@@ -6,20 +7,20 @@ title:
 - 折扇包头，
 - 蓝天白云一点红
 hero:
-  img: assets/figures/v1/b_dianbei_front_hero.jpg
+  img: out/heqing-dianbei/figure/heqing-dianbei-girl-hero.jpg
   nm: 少女　折扇包头
   tag: 日常 · 蓝弧／白齿线／红箍
 thumbs:
-- img: assets/figures/heads/heqing-dianbei-front.png
+- img: out/heqing-dianbei/head/heqing-dianbei-head-front.png
   lab: 正面
   who: 头饰
-- img: assets/figures/heads/heqing-dianbei-side.png
+- img: out/heqing-dianbei/head/heqing-dianbei-head-side.png
   lab: 侧面
   who: 头饰
-- img: assets/figures/heads/heqing-dianbei-back.png
+- img: out/heqing-dianbei/head/heqing-dianbei-head-back.png
   lab: 背面
   who: 头饰
-- img: assets/figures/heads/heqing-dianbei-three-quarter.png
+- img: out/heqing-dianbei/head/heqing-dianbei-head-three-quarter.png
   lab: 斜侧
   who: 出图
 blocks:
@@ -46,7 +47,7 @@ photo_refs:
   angle: 正面
 figure_check: fig-heqing-dianbei-card-v1
 head_views:
-  front: assets/figures/heads/heqing-dianbei-front.png
-  side: assets/figures/heads/heqing-dianbei-side.png
-  back: assets/figures/heads/heqing-dianbei-back.png
-  three_quarter: assets/figures/heads/heqing-dianbei-three-quarter.png
+  front: out/heqing-dianbei/head/heqing-dianbei-head-front.png
+  side: out/heqing-dianbei/head/heqing-dianbei-head-side.png
+  back: out/heqing-dianbei/head/heqing-dianbei-head-back.png
+  three_quarter: out/heqing-dianbei/head/heqing-dianbei-head-three-quarter.png

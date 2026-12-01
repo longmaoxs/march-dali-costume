@@ -1,0 +1,10 @@
+id: S004
+url: https://www.chinaqikan.com/thesis/view/3804203
+title: 鹤庆甸南与甸北白族服饰的差异
+publisher: 期刊网（chinaqikan）
+fetched_at: 2026-12-01
+method: web_fetch（正文抽取）
+completeness: excerpt
+scope: 2.1 青年女子服饰差异 / 2.2 新娘装差异 / 已婚妇女段
+missing: 文首摘要、作者与刊物卷期、参考文献
+next: 补刊物封面与版权页截图；卷期入 sources.published_at

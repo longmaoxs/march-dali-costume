@@ -1,7 +1,7 @@
 # PIPELINE · 白族服饰图鉴总流程（v1.0 · 2026-12-01）
 
 > 这份是**总图**：一条支系从「有这个村」到「能出书的一页」，中间经过哪些步骤、每步的产出物是什么、卡在哪道闸上。
-> 各步的细则在编号规范里（`01`–`16`），这里只定**顺序、输入、产出、闸门**。
+> 各步的细则在编号规范里（`01`–`17`；存储与命名见 `17-storage.md`），这里只定**顺序、输入、产出、闸门**。
 > 一句话：**证据不到，形制不定；形制不定，比例不量；比例不量，笔不下；四视图不齐、自检不过，不进版。**
 
 ---
@@ -11,15 +11,15 @@
 | 段 | 名称 | 干什么 | 产出物（必须落盘） | 闸门 |
 |---|---|---|---|---|
 | S0 | 定边界 | 这一支是谁：行政村/自然村、年龄档、场景档、与邻支的界 | `data/core/branches/<id>.yaml` | — |
-| S1 | 收资料 | 文献、志书、论文、公众号、口述；**原文快照一并存** | `sources/S0xx.yaml`＋原文 PDF/截图＋`claims` | G2 双来源 |
-| S2 | 找实拍 | 正面/侧面/背面三面 + 关键件近景 + 元数据 | `evidence/photos/E-Pxxx.yaml`＋原图（不裁） | **G1.5** |
-| S3 | 读片与测量 | 先分层读片，再矫正，再量比值 | 比例表 `proportions/<id>.yaml`＋测量叠图 | **G1.6** |
+| S1 | 收资料 | 文献、志书、论文、公众号、口述；**原文快照一并存** | `data/core/sources/S0xx.yaml`＋**原文快照** `evidence/raw/<sid>/{meta.yaml,text.md}`＋`claims` | G2 双来源 |
+| S2 | 找实拍 | 正面/侧面/背面三面 + 关键件近景 + 元数据 | `evidence/photos/E-Pxxx.yaml`＋原图 `evidence/photos/<branch>/`（不裁） | **G1.5** |
+| S3 | 读片与测量 | 先分层读片，再矫正，再量比值 | 比例表 `data/core/proportions/<id>.yaml`＋测量叠图 `assets/plates/measure/` | **G1.6** |
 | S4 | 定形制 | 把 claims 写成部件结构：可见件、材质、系结、左右、垂件 | `components/**/<id>.yaml`（含 `views` 三面） | 形制审 |
-| S5 | 定画法 | 参数化：骨架稿＋物理关系句＋反例＋参考图分工 | `sketch/<id>.png`＋`drawing_params` | — |
-| S6 | 出图 | 正/侧/背/斜侧**四视图**；斜侧为输出张 | `figures/heads/<id>-{front,side,back,three-quarter}.png` | **G1.8** |
+| S5 | 定画法 | 参数化：骨架稿＋物理关系句＋反例＋参考图分工 | `assets/figures/sketch/<id>.png`＋`drawing_params`（可复用参数抽入 `render-profiles`） | — |
+| S6 | 出图 | 正/侧/背/斜侧**四视图**；斜侧为输出张 | **`out/<branch>/head/<branch>-head-{front,side,back,three-quarter}.png`** | **G1.8** |
 | S7 | 成图自检 | 视角可见性＋复量比例＋计数＋画风；不过返工重画 | `checks/<figure-id>.yaml`（含 rounds） | **G1.7** |
-| S8 | 版式组装 | 只在过检图上排版：卡面／小红书／图册 | `renderers/cards/specs/*.yaml` → 成品图 | **G3** |
-| S9 | 归档发布 | 版本、变更、勘误、许可、alt 文本、图—证据双向 ID | CHANGELOG／`errata.yaml`／license | — |
+| S8 | 版式组装 | 只在过检图上排版：卡面／小红书／图册 | `renderers/cards/specs/*.yaml` → **`out/<branch>/card/<序号>-<branch>.png`** | **G3** |
+| S9 | 归档发布 | 版本、变更、勘误、许可、alt 文本、图—证据双向 ID | `CHANGELOG.md`／`data/core/errata.yaml`／`LICENSE`／`releases/` | — |
 
 **S0→S9 是一条闭环**：出图或校对中发现的形制/比例问题，要回写到 S3 的比例表、S4 的形制文件、`errata.yaml`，不能只在图上改。
 

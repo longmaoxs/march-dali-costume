@@ -5,7 +5,7 @@
   python renderers/cards/build.py renderers/cards/specs/07-heqing-dianbei.yaml
 输出：
   renderers/cards/out/<name>.html
-  assets/plates/cards-v1/<name>.png   （2160×2880）
+  out/<branch>/card/<name>.png   （2160×2880，交付物）
 
 契约：
   - spec 里的每张图必须真实存在，缺图直接报错，不静默降级；
@@ -161,7 +161,10 @@ def build(spec_path):
     out_html.parent.mkdir(parents=True, exist_ok=True)
     out_html.write_text(html, encoding="utf-8")
 
-    out_png = ROOT / "assets/plates/cards-v1" / f"{name}.png"
+    branch = spec.get("branch")
+    if not branch:
+        raise SystemExit("spec 缺 branch 字段：交付物必须落到 out/<branch>/ 下")
+    out_png = ROOT / "out" / branch / "card" / f"{name}.png"
     out_png.parent.mkdir(parents=True, exist_ok=True)
     cmd = [CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars",
            "--force-device-scale-factor=2", "--window-size=1080,1440",

@@ -21,9 +21,9 @@
 
 甸北从零建档（原句→部件→新绘→出卡），甸南补上装群后复用同一模板；这两张检验的是**流水线**能不能通，不是形制对不对。结果是：流程通了，画面不通——两张卡都缺多角度实拍支撑，已按 `standards/12-photo-first.md` 打回 `draft`，等实拍重绘。
 
-![鹤庆·甸北：蓝天白云一点红](assets/plates/cards-v1/07-heqing-dianbei.png)
+![鹤庆·甸北：蓝天白云一点红](out/heqing-dianbei/card/07-heqing-dianbei.png)
 
-![鹤庆·甸南：一顶帽隔开姑娘与媳妇](assets/plates/cards-v1/08-heqing-diannan.png)
+![鹤庆·甸南：一顶帽隔开姑娘与媳妇](out/heqing-diannan/card/08-heqing-diannan.png)
 
 ```bash
 .venv/bin/python renderers/cards/build.py renderers/cards/specs/07-heqing-dianbei.yaml
@@ -91,7 +91,7 @@
 | 支系 | 35 条：L1 2（含州外附录）、L2 6、L3 27。`verified` 4（周城、甸南、凤羽、甸北）、`reviewed` 9、`draft` 6、`index` 16 |
 | 部件 | 27 条：头饰 13、上装/下装/围腰/银饰 14（鹤庆两支系已按文献逐条带原句） |
 | 套装 | 16 条：含甸北新娘/婚后/劳作/丧葬四档、九河未婚档 |
-| 证据 | 来源 16、文献 12、实拍 15（甸北 8 张多角度已入库，`assets/figures/photos/heqing-dianbei/`）、证据包 7 |
+| 证据 | 来源 16、文献 12、实拍 15（甸北 8 张多角度已入库，`evidence/photos/heqing-dianbei/`）、证据包 7 |
 | 中间层 | 风格 1（19C 博物水彩）、base 1（`superseded`）、v0 成品卡 6、v1 卡 2（07 已按实拍重绘 `reviewed`；08 为 `draft`）、头饰特写 12 |
 | 输出 | 版式 2（v0 手拼 / v1 spec 驱动）、平台规格 1、发布台账 1 |
 
@@ -102,10 +102,13 @@
 | 你想找 | 去哪 |
 |---|---|
 | 总流程与闸门 | `standards/PIPELINE.md`（八段 + 六闸），图见 `docs/figures/png/pipeline-v1.png` |
+| 存储、目录与命名（含设计/扩展性/架构优化） | `standards/17-storage.md` |
 | 生产规范（证据/绘制/审核/输出/伦理） | `standards/` |
-| 文献、实拍、馆藏、口述、证据包 | `evidence/` |
+| 文献原文快照（不只链接） | `evidence/raw/<来源ID>/`（`meta.yaml`＋`text.md`） |
+| 文献、实拍原图、馆藏、口述、证据包 | `evidence/`（原图在 `evidence/photos/<支系>/`） |
 | 支系、部件、套装、术语、年代 | `data/core/` |
 | 母版与风格 | `data/core/bases/`、`data/core/styles/` |
+| **成品（四视图／人像／卡面）** | **`out/<支系>/{head,figure,card}/`**：只由脚本写，不许手改 |
 | 版式与平台规格 | `data/outputs/` |
 | 发布台账与勘误 | `releases/`、`data/core/errata.yaml` |
 | 设计过程（v1–v7） | `docs/design/` |
