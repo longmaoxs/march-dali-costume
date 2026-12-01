@@ -5,7 +5,7 @@
 - `renderers/cards/build.py`：G1.8 校验键增加 `three_quarter`，缺一张即 `G1.8 BLOCKED`；卡面右侧改为 **2×2 四格**（正面／侧面／背面／斜侧·出图）。
 - 裁切口径统一：四张均为**肩头胸像**（到胸线、双肩入画），斜侧为**加长到腰**的肩头照；统一 900×1200 三比四。
 - `tests/smoke.sh`：G1.8 反向断言扩为两例（缺全部、只缺斜侧）。
-- `standards/03`、`04`、`checklists`、`README` 同步为「三面拍照、四面画」。
+- `standards/03`、`04`、`checklists`、`README` 同步为「三面拍照、四面画」；03/04 残留的「≥2 角度」旧口径一并改为「正/侧/背三面齐全」。
 
 ### 产出
 - `assets/figures/heads/heqing-dianbei-{front,side,back,three-quarter}.png`（四张 900×1200）。
