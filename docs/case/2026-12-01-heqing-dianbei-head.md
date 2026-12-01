@@ -1,6 +1,7 @@
 # 实例 01 · 鹤庆·甸北 头饰：一条支系走完 S0–S9
 
 > 日期：2026-12-01 ｜ 对象：`head-heqing-dianbei`（甸北折扇包头）｜ 流程：`standards/PIPELINE.md`
+> 图片打不开时改看自带内嵌图的 [`2026-12-01-heqing-dianbei-head.html`](2026-12-01-heqing-dianbei-head.html)。
 > 用途：这是**流程样板**。后面每一条支系的头饰都照这条路走，产出物路径与闸门判定照这份对。
 
 ![从三面实拍到四视图](../figures/png/case-dianbei-head-board.png)

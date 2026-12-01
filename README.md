@@ -2,6 +2,9 @@
 
 # march-dali-costume
 
+> 图片打不开时：本文的图用**仓库相对路径**（GitHub 上正常显示）。若用不支持相对路径的 Markdown 预览器打开，请改看自带内嵌图的 [`docs/preview/README.html`](docs/preview/README.html)。
+
+
 **大理白族服饰图鉴 · Dali Bai Costume Atlas** — 一个以证据为基础的白族服饰资料库。
 
 > march：三月，也是「启程／行进」。这是 march 项目族里第一个服饰专项：把「哪个村的白族女子，什么年纪，什么场合，从头到脚穿什么」一条一条记下来，每条都注明出处与年代。
