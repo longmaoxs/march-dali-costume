@@ -9,6 +9,15 @@ evidence:
 - id: E-P001
   grade: B
   use: 佩戴位置（头顶偏后、额前露发）、檐薄而平、鬓边绢花
+- id: E-L013
+  grade: A
+  use: 甸南新娘装逐件尺寸：帽 60 褶/篾环衬、袖口 24、围腰 72×96、飘带 58、方巾 43
+- id: E-L015
+  grade: B
+  use: 省博展签：甸南新娘服四件衬衫＋双比甲＋大围腰＋三角方巾
+- id: E-L016
+  grade: B
+  use: 甸南五村范围、绣法五种、云肩 2016 复原
 questions_to_resolve:
 - 帽花究竟在「帽墙左侧」还是「鬓边」，两说并存
 verdict:

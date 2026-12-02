@@ -15,6 +15,9 @@ evidence:
 - id: E-L009
   grade: B
   use: 剑川新娘兔耳帽（红毛线）
+- id: E-L017
+  grade: B
+  use: 多层头巾流行剑川三河、丽江九河；层数＝长幼
 questions_to_resolve: []
 verdict:
   drawable: true

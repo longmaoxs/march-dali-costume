@@ -1,0 +1,21 @@
+id: E-L017
+type: literature
+grade: B
+title: 政府门户词条·白族头巾四类／绣鞋三类／头饰年龄序列
+source: S018
+license: reference-only
+excerpt: excerpts/E-L017.md
+locator: 词条「白族头巾」「白族绣鞋」「白族头饰」三条
+observed_at: '2026-12-02'
+era_note: 头巾分挑花／刺绣／扎染／多层四类，多层头巾对应剑川三河与丽江九河；船型绣花鞋盛行海东、下关山区、洱源；阿石寨包头长 7 米余
+links:
+- branch: jianchuan-sanhe
+  parts: [head]
+- branch: lijiang-jiuhe
+  parts: [head]
+- branch: eryuan-xishan-qiaohou
+  parts: [head]
+- branch: dali-haidong
+  parts: [shoes]
+- branch: baoshan-ashizhai
+  parts: [head]

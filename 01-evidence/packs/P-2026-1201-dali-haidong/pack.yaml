@@ -9,6 +9,9 @@ evidence:
 - id: E-L008
   grade: A
   use: 婚后罩网＋挑花帕、老年蓝帕黑帽
+- id: E-L017
+  grade: B
+  use: 船型绣花鞋盛行海东——鞋型第一条依据
 questions_to_resolve: []
 verdict:
   drawable: true

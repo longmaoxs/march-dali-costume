@@ -9,6 +9,12 @@ evidence:
 - id: E-L007
   grade: A
   use: 省博展品：银饰款与绣花款
+- id: E-L014
+  grade: A
+  use: 凤凰帽结构、六个别名、流布含邓川右所上关江尾双廊
+- id: E-L015
+  grade: B
+  use: 省博展签另有腊坪新娘服整段（同县对照）
 questions_to_resolve: []
 verdict:
   drawable: true

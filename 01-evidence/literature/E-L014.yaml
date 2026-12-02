@@ -1,0 +1,18 @@
+id: E-L014
+type: literature
+grade: A
+title: 县政府门户·洱源凤凰帽（别名与流布范围）
+source: S018
+license: reference-only
+excerpt: excerpts/E-L014.md
+locator: 全文（结构段＋流布段）
+observed_at: '2026-12-02'
+era_note: 凤凰帽＝鱼尾帽＝凤冠帽＝姑姑帽＝底弟帽＝鼓钉帽；两片鱼尾形帽帮合成凤头、后沿翘起如鸟尾；缀银饰玉珠或绣花两式；曾流行于邓川、右所、上关、江尾、双廊
+links:
+- branch: eryuan-fengyu
+  outfit: girl
+  parts: [head]
+- branch: dali-shangguan
+  outfit: girl
+  parts: [head]
+  note: 上关／双廊的鱼尾帽线索（原为待考）

@@ -1,0 +1,14 @@
+id: E-L016
+type: literature
+grade: B
+title: 媒体·鹤庆甸南白族服饰（五村范围／绣法／云肩复原）
+source: S018
+license: reference-only
+excerpt: excerpts/E-L016.md
+locator: 全文（范围段、绣法段、云肩段）
+observed_at: '2026-12-02'
+era_note: 甸南＝金墩乡最南端化龙、金墩、银河、邑头、孝廉五村；2005 州级非遗、2017 联合申报省级；绣法以平绣为底叠绣/锁绣/盘金绣/夹金绣/变体绣；云肩 2016 年由杨文焕据老绣品复原
+links:
+- branch: heqing-diannan
+  outfit: bride
+  parts: [cloud-collar, embroidery]
