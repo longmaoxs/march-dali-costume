@@ -77,7 +77,7 @@ data/           CSV 出口    branches / coverage / evidence（由 system/tools/
 | 变体 | `02-form/outfits/<支系>/<变体>.yaml`（身份 × 场合：少女/新娘/已婚/劳作/丧葬） | 02 组合 / 03 人像 / 04 整套卡 |
 | 风格 | `02-form/styles/` | 03 与 04 的系列目录 |
 
-**支系认定到哪一步了，先看 [`docs/branches-report.md`](docs/branches-report.md)**（35 条支系：位置、人口、白族占比、生计、形制分档，2026-12-02）。分布图见 **[`docs/figures/branches-map.html`](docs/figures/branches-map.html)**。
+**支系认定到哪一步了，先看 [`docs/branches-report.md`](docs/branches-report.md)**（35 条支系：位置、人口、白族占比、生计、形制分档，2026-12-02）。**分组与推进顺序看 [`docs/branches-groups.md`](docs/branches-groups.md)**（官方的坝区/山区二分 → G1–G7 七个地理单元 → P1–P5 五个证据批次）。分布图见 **[`docs/figures/branches-map.html`](docs/figures/branches-map.html)**。
 
 下一步做什么见 **[`docs/ROADMAP.md`](docs/ROADMAP.md)**。
 
