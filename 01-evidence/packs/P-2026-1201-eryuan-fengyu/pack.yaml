@@ -15,12 +15,46 @@ evidence:
 - id: E-L015
   grade: B
   use: 省博展签另有腊坪新娘服整段（同县对照）
+- id: E-L023
+  grade: A
+  use: 州政府口径：洱源属坝区代表县，服饰以冷色调为主
 questions_to_resolve: []
 verdict:
   drawable: true
-  limits: 银饰件数与排布无著录，只画「满缀」的整体关系
+  limits: 银饰件数与排布无著录，只画「满缀」的整体关系；照片由 0 增至 6 张（含 2 张帽体特写），全为网络转载、不可分发；上装以下仍只有群体远景
   reviewers:
     form: 待定
     source: 待定
     image: 待定
     language: 待定
+photos:
+- id: E-P032
+  angle: 斜前 45°
+  license_class: internal-only
+  wear_state: object
+  covers: 见 photos/E-P032.yaml
+- id: E-P033
+  angle: 正面
+  license_class: internal-only
+  wear_state: object
+  covers: 见 photos/E-P033.yaml
+- id: E-P034
+  angle: 斜侧
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P034.yaml
+- id: E-P035
+  angle: 正面
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P035.yaml
+- id: E-P036
+  angle: 正面（群体）
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P036.yaml
+- id: E-P037
+  angle: 正面
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P037.yaml

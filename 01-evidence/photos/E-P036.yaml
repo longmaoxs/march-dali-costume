@@ -1,0 +1,35 @@
+id: E-P036
+type: photo
+branch: eryuan-fengyu
+title: 凤羽·群体白蓝服（全身多角度）
+source: S019
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面（群体）
+parts:
+- head
+- blouse
+- vest
+- apron
+- trousers
+- shoes
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 全身比例
+- 裤长与鞋
+- 群体一致性
+storage: local
+local_path: 01-evidence/photos/eryuan-fengyu/f05-group-dance.jpg
+url: http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/content_1988831137840074752.html
+width_px: 648
+height_px: 432
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: festival
+age_group: mixed

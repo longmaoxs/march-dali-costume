@@ -1,0 +1,28 @@
+id: E-P033
+type: photo
+branch: eryuan-fengyu
+title: 凤羽凤凰帽·正面银饰特写
+source: S019
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面
+parts:
+- head
+variants: []
+distance: close
+wear_state: object
+staged: false
+occlusion: 0.0
+use_for:
+- 帽花垂坠
+- 前沿银泡排布
+- 顶部丛花
+storage: local
+local_path: 01-evidence/photos/eryuan-fengyu/f02-hat-silver-front.jpg
+url: http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/content_1988831137840074752.html
+width_px: 648
+height_px: 461
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'

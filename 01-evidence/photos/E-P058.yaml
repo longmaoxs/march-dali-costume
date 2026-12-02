@@ -1,0 +1,34 @@
+id: E-P058
+type: photo
+branch: binchuan
+title: 宾川·白族新娘服全身（省博展品）
+source: S018
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面
+parts:
+- head
+- coat
+- trousers
+- shoes
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 新娘全身比例
+- 滚边与裤脚
+- 勒子
+storage: local
+local_path: 01-evidence/photos/binchuan/p01-bride-full.jpg
+url: https://m.toutiao.com/group/6836231636133085710/
+width_px: 600
+height_px: 900
+note: 省博「蝴蝶泉边好梳妆」展品；图注位置在甸南段之后，但服色（绿色右衽长衣＋绿阔腿裤＋粉色鞋）与甸南文字（黑缎＋红灯芯绒）不符、与宾川文字吻合，故归宾川。
+  媒体转载图，仅作形制核对与画稿参照，不可分发。
+occasion: wedding
+age_group: young

@@ -1,0 +1,29 @@
+id: E-L023
+type: literature
+grade: A
+title: 大理州政府·「穿在身上的风花雪月」（坝区/山区二分与甸南新娘装）
+source: S023
+license: reference-only
+excerpt: excerpts/E-L023.md
+locator: 全文（网络页，已存快照）
+observed_at: '2026-12-02'
+era_note: 官方口径：白族服饰按生活环境分坝区/山区两大类；坝区以大理市郊与洱源、鹤庆为代表，山区以云龙、剑川、洱源山区为代表；鹤庆甸南新娘装「最为瑰丽华美，具有宫廷之韵，被称为民间的格格装」；金花基本款＝包头＋搭襟旁扣内衣＋领褂＋有飘带围腰＋直筒吊裆裤＋绣花布鞋；挑花纹样以蝴蝶纹、菊花纹、梅花纹为主
+links:
+- branch: heqing-diannan
+  outfit: bride
+  parts:
+  - head
+  - shirt
+  - vest
+  - apron
+  - trousers
+  - shoes
+- branch: dali-yunnan
+  outfit: girl
+  parts:
+  - head
+  - shirt
+  - vest
+  - apron
+  - trousers
+  - shoes

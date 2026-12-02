@@ -1,0 +1,30 @@
+id: E-P047
+type: photo
+branch: dali-zhoucheng
+title: 周城·「风花雪月」包头背面特写（两组）
+source: S023
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 背面
+parts:
+- head
+variants: []
+distance: close
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 背面白绒球排布
+- 缨须长度
+- 盘发与帕脚
+storage: local
+local_path: 01-evidence/photos/dali-zhoucheng/p05-toupa-back.jpg
+url: https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886790038327296/content_1968886790038327296.html
+width_px: 1000
+height_px: 1500
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: festival
+age_group: young

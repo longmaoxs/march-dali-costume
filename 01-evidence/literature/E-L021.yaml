@@ -1,0 +1,20 @@
+id: E-L021
+type: literature
+grade: B
+title: 云南网·云龙山地白族服饰（构件与围腰工艺）
+source: S022
+license: reference-only
+excerpt: excerpts/E-L021.md
+locator: 全文（网络页，已存快照）
+observed_at: '2026-12-02'
+era_note: 云龙山地通层：绿长袖窄身内衫＋红斜襟领褂＋深色绣花围腰＋深色直筒裤＋深色包头＋绣花鞋，斜襟衬彩色小珠，腰带缀小毛线球；围腰以黑布为底、等腰梯形、多色布片对称拼接，分中绣/底绣/边绣
+links:
+- branch: yunlong-shandi
+  outfit: daily
+  parts:
+  - head
+  - shirt
+  - vest
+  - apron
+  - trousers
+  - shoes

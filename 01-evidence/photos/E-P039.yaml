@@ -1,0 +1,28 @@
+id: E-P039
+type: photo
+branch: heqing-dianbei
+title: 甸北·两套并置（红底／黑底围腰对照）
+source: S025
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面
+parts:
+- shirt
+- vest
+- apron
+variants: []
+distance: full
+wear_state: object
+staged: false
+occlusion: 0.0
+use_for:
+- 两种围腰底色与绣样对照
+storage: local
+local_path: 01-evidence/photos/heqing-dianbei/p10-two-sets.jpg
+url: https://m.sohu.com/a/1033616289_121106902/
+width_px: 1080
+height_px: 1440
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'

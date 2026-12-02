@@ -1,0 +1,33 @@
+id: E-P050
+type: photo
+branch: yunlong-guanping
+title: 关坪·刺绣妇女群像（侧面／斜侧）
+source: S022
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 斜侧（群体）
+parts:
+- head
+- shirt
+- vest
+- apron
+variants: []
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 包头侧面
+- 围腰展开面
+- 群体配色差
+storage: local
+local_path: 01-evidence/photos/yunlong-guanping/p02-seated-embroidery.jpg
+url: http://m.toutiao.com/group/6644512843032953351/
+width_px: 600
+height_px: 400
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: daily
+age_group: middle

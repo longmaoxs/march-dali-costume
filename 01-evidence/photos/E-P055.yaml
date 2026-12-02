@@ -1,0 +1,32 @@
+id: E-P055
+type: photo
+branch: yunlong-shandi
+title: 云龙山地·整理领褂（半身）
+source: S022
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 斜侧
+parts:
+- head
+- shirt
+- vest
+- apron
+variants: []
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 包头体量
+- 领褂与袖口层次
+storage: local
+local_path: 01-evidence/photos/yunlong-shandi/s03-dressing.jpg
+url: https://m.yunnan.cn/system/2026/01/30/033850749.shtml
+width_px: 1080
+height_px: 607
+note: 云龙山地通层，未定位到村。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: young

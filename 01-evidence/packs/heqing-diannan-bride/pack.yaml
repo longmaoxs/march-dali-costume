@@ -20,16 +20,8 @@ evidence:
   use: 甸南五村范围、绣法五种、云肩 2016 复原
 questions_to_resolve:
 - 帽花究竟在「帽墙左侧」还是「鬓边」，两说并存
-- id: E-P002
-  angle: 正面
-  license_class: internal-only
-  covers: 见 photos/E-P002.yaml
-- id: E-P003
-  angle: 侧面
-  license_class: internal-only
-  covers: 见 photos/E-P003.yaml
 verdict:
-  drawable: false   # 形制已由 E-L013 补到「文献可核」；不能绘的唯一原因是没有照片
+  drawable: false
   limits: 檐边葵花/孔雀贴片仅旧记述，画简化款并在形制栏注明
   reviewers:
     form: A

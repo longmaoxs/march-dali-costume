@@ -1,0 +1,31 @@
+id: E-P034
+type: photo
+branch: eryuan-fengyu
+title: 凤羽·编毛线场景中的戴帽妇女
+source: S019
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 斜侧
+parts:
+- head
+- shirt
+- vest
+variants: []
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 帽与发髻关系
+- 领褂色
+storage: local
+local_path: 01-evidence/photos/eryuan-fengyu/f03-women-knitting.jpg
+url: http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/content_1988831137840074752.html
+width_px: 648
+height_px: 386
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: daily
+age_group: middle

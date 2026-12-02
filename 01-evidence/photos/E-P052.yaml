@@ -1,0 +1,32 @@
+id: E-P052
+type: photo
+branch: yunlong-guanping
+title: 关坪·两妇人正面（包头与领褂）
+source: S022
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面
+parts:
+- head
+- shirt
+- vest
+- apron
+variants: []
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 包头形状
+- 领褂滚边
+storage: local
+local_path: 01-evidence/photos/yunlong-guanping/p04-pair-front.jpg
+url: https://page.om.qq.com/page/OE4RkbeWQnWpsgx0kKovvARg0
+width_px: 641
+height_px: 427
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: festival
+age_group: middle

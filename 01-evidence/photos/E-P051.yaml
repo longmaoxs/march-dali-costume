@@ -1,0 +1,32 @@
+id: E-P051
+type: photo
+branch: yunlong-guanping
+title: 关坪·集市群像（正面近景）
+source: S022
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面（群体）
+parts:
+- head
+- shirt
+- vest
+- apron
+variants: []
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 包头正面
+- 围腰绣样
+storage: local
+local_path: 01-evidence/photos/yunlong-guanping/p03-fair-group.jpg
+url: http://m.toutiao.com/group/6644512843032953351/
+width_px: 600
+height_px: 400
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: festival
+age_group: elder

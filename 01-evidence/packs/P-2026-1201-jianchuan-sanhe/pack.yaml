@@ -18,16 +18,27 @@ evidence:
 - id: E-L017
   grade: B
   use: 多层头巾流行剑川三河、丽江九河；层数＝长幼
+- id: E-L020
+  grade: B
+  use: 三河少女装与中老年装：喜鹊尾、肩缨穗、前短后长、背披、挂巾
 questions_to_resolve: []
-- id: E-P008
-  angle: 正面
-  license_class: internal-only
-  covers: 见 photos/E-P008.yaml
 verdict:
   drawable: true
-  limits: 新娘一档口径混用，v0 卡片按「叠帕盛装」画，须拆清或并列标注后再发
+  limits: 新娘一档口径混用，v0 卡片按「叠帕盛装」画，须拆清或并列标注后再发；仅补排面照 1 张且非三河现场，层数仍不可数；衣/裙/裤已由 E-L020
+    补到文献可写
   reviewers:
     form: 待定
     source: 待定
     image: 待定
     language: 待定
+photos:
+- id: E-P008
+  angle: 正面
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P008.yaml
+- id: E-P048
+  angle: 正面
+  license_class: internal-only
+  wear_state: object
+  covers: 见 photos/E-P048.yaml

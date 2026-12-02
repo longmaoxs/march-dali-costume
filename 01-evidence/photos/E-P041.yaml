@@ -1,0 +1,27 @@
+id: E-P041
+type: photo
+branch: heqing-dianbei
+title: 甸北·围腰平铺按花色排列
+source: S025
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面
+parts:
+- apron
+variants: []
+distance: medium
+wear_state: object
+staged: false
+occlusion: 0.0
+use_for:
+- 绣样分类
+- 边饰宽窄
+storage: local
+local_path: 01-evidence/photos/heqing-dianbei/p12-apron-row.jpg
+url: https://m.sohu.com/a/1033616289_121106902/
+width_px: 1080
+height_px: 1440
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'

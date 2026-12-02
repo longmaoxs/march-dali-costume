@@ -1,0 +1,30 @@
+id: E-P045
+type: photo
+branch: dali-zhoucheng
+title: 周城·老年妇女群像（扎染包头）
+source: S020
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 斜侧（群体）
+parts:
+- head
+- coat
+variants: []
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 扎染包头包法
+- 老年黑衣配色
+storage: local
+local_path: 01-evidence/photos/dali-zhoucheng/p03-elderly-group.jpg
+url: https://m.yunnan.cn/system/2019/12/19/030548211.shtml
+width_px: 600
+height_px: 337
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: daily
+age_group: elder

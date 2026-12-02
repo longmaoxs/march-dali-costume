@@ -1,0 +1,35 @@
+id: E-P049
+type: photo
+branch: yunlong-guanping
+title: 关坪·妇女全身（黑菱包头）
+source: S022
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面
+parts:
+- head
+- shirt
+- vest
+- apron
+- trousers
+- shoes
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 包头体量
+- 围腰长至膝
+- 鞋
+storage: local
+local_path: 01-evidence/photos/yunlong-guanping/p01-front-full.jpg
+url: http://m.toutiao.com/group/6644512843032953351/
+width_px: 512
+height_px: 763
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: daily
+age_group: young

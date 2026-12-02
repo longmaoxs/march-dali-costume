@@ -1,0 +1,31 @@
+id: E-P053
+type: photo
+branch: yunlong-shandi
+title: 云龙山地·围腰与绒球腰带特写（两人并列）
+source: S022
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 背面（局部）
+parts:
+- apron
+- ribbon
+variants: []
+distance: medium
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 围腰满绣纹样
+- 腰带绒球
+- 斜襟珠饰
+storage: local
+local_path: 01-evidence/photos/yunlong-shandi/s01-two-women-apron.jpg
+url: https://m.yunnan.cn/system/2026/01/30/033850749.shtml
+width_px: 1080
+height_px: 607
+note: 云龙山地白族通层，未定位到村；不可直接用作黑布帕证据。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: young

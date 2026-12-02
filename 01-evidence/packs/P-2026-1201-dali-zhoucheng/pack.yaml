@@ -21,20 +21,41 @@ evidence:
 - id: E-L017
   grade: B
   use: 头巾四类中的「扎染头巾」正是周城
+- id: E-L018
+  grade: B
+  use: 周城四档：少女风花雪月／老年扎染包头＋分头鞋／新娘绒球花冠＋扯前襟＋镜＋墨镜
 questions_to_resolve: []
-- id: E-P004
-  angle: 正面
-  license_class: internal-only
-  covers: 见 photos/E-P004.yaml
-- id: E-P005
-  angle: 正面
-  license_class: internal-only
-  covers: 见 photos/E-P005.yaml
 verdict:
   drawable: true
-  limits: 旧籍「黄绿小绒球」无图；满月帕白绒毛材质未载，画为绒线并在形制栏注明
+  limits: 旧籍「黄绿小绒球」无图；满月帕白绒毛材质未载，画为绒线并在形制栏注明；首次有背面照 E-P047，满月帕与绒球的背面关系可核；仍无可分发
   reviewers:
     form: 待定
     source: 待定
     image: 待定
     language: 待定
+photos:
+- id: E-P004
+  angle: 正面
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P004.yaml
+- id: E-P005
+  angle: 正面
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P005.yaml
+- id: E-P045
+  angle: 斜侧（群体）
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P045.yaml
+- id: E-P046
+  angle: 斜侧（群体）
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P046.yaml
+- id: E-P047
+  angle: 背面
+  license_class: internal-only
+  wear_state: worn
+  covers: 见 photos/E-P047.yaml

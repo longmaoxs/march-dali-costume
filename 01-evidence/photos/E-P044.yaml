@@ -1,0 +1,30 @@
+id: E-P044
+type: photo
+branch: heqing-dianbei
+title: 甸北·两位妇女坐姿织腰带（正面／斜侧）
+source: S027
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 斜侧
+parts:
+- head
+- shirt
+- vest
+- apron
+variants: []
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 包头体量
+- 领褂层次
+- 围腰垂坠
+storage: external
+url: https://tuchong.com/16997355/tags/%E6%B0%91%E6%97%8F%E6%9C%8D%E8%A3%85/
+note: 图虫图集「云南大理鹤庆甸北白族服装 14 张」中的一张；图集页需登录取原图，未存本地快照，故 storage 记 external。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+occasion: daily
+age_group: elder

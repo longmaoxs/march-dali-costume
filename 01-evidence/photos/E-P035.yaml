@@ -1,0 +1,30 @@
+id: E-P035
+type: photo
+branch: eryuan-fengyu
+title: 凤羽·母亲与幼儿（凤凰帽正面）
+source: S019
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面
+parts:
+- head
+variants: []
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 帽正面轮廓
+- 白须垂落
+- 下沿贴髻
+storage: local
+local_path: 01-evidence/photos/eryuan-fengyu/f04-mother-child.jpg
+url: https://m.yunnan.cn/system/2024/10/10/033260639.shtml
+width_px: 1080
+height_px: 533
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: daily
+age_group: middle

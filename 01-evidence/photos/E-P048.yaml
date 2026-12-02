@@ -1,0 +1,32 @@
+id: E-P048
+type: photo
+branch: jianchuan-sanhe
+title: 三河·服饰排面（人台，多色并置）
+source: S021
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 正面
+parts:
+- head
+- blouse
+- vest
+- apron
+- trousers
+variants: []
+distance: full
+wear_state: object
+staged: false
+occlusion: 0.0
+use_for:
+- 袖箍道数
+- 前短后长下摆
+- 配色谱
+storage: local
+local_path: 01-evidence/photos/jianchuan-sanhe/p02-rows-mannequins.jpg
+url: https://m.sohu.com/a/832764372_121911048/
+width_px: 600
+height_px: 400
+note: 原图注为「图源网络」，非三河现场，配色与袖箍可参照，细节须再核。 媒体转载图，仅作形制核对与画稿参照，不可分发。

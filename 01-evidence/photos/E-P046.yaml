@@ -1,0 +1,33 @@
+id: E-P046
+type: photo
+branch: dali-zhoucheng
+title: 周城·老年妇女列队（挑花头巾）
+source: S023
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-02'
+angle: 斜侧（群体）
+parts:
+- head
+- coat
+- trousers
+- shoes
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 全身比例
+- 头巾挑花
+- 鞋型
+storage: local
+local_path: 01-evidence/photos/dali-zhoucheng/p04-elderly-lineup.jpg
+url: https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886790038327296/content_1968886790038327296.html
+width_px: 1000
+height_px: 664
+note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+occasion: festival
+age_group: elder
