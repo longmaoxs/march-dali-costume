@@ -44,4 +44,40 @@ photos:
   covers:
   - 正面被遮挡关系
   - 着装配配（衬衫/领褂/围裙/银链）
+- id: E-P011
+  angle: 背面
+  license_class: internal-only
+  covers: 见 photos/E-P011.yaml
+- id: E-P013
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P013.yaml
+- id: E-P014
+  angle: 斜侧
+  license_class: internal-only
+  covers: 见 photos/E-P014.yaml
+- id: E-P015
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P015.yaml
+- id: E-P016
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P016.yaml
+- id: E-P017
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P017.yaml
+- id: E-P018
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P018.yaml
+- id: E-P019
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P019.yaml
+- id: E-P020
+  angle: 斜侧
+  license_class: internal-only
+  covers: 见 photos/E-P020.yaml
 proportions: P-heqing-dianbei-girl

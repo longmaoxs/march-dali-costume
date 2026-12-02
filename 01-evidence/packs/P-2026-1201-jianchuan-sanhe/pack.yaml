@@ -19,6 +19,10 @@ evidence:
   grade: B
   use: 多层头巾流行剑川三河、丽江九河；层数＝长幼
 questions_to_resolve: []
+- id: E-P008
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P008.yaml
 verdict:
   drawable: true
   limits: 新娘一档口径混用，v0 卡片按「叠帕盛装」画，须拆清或并列标注后再发

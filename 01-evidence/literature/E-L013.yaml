@@ -6,6 +6,7 @@ source: S018
 license: reference-only
 excerpt: excerpts/E-L013.md
 locator: 全文（帽／上衣／裤／围腰／方巾五节）
+same_source_as: E-L001   # 同一篇的全文补录，计数时不重复计
 observed_at: '2026-12-02'
 era_note: 甸南新娘装全套十件；帽檐径30cm、帽口15cm、60褶、篾环衬、葵花饰7cm；长衣袖口24cm、袖套22×25cm；围腰72×96cm、飘带58cm；方巾43cm
 links:

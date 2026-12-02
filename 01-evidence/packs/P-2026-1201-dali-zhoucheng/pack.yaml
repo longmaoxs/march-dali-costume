@@ -22,6 +22,14 @@ evidence:
   grade: B
   use: 头巾四类中的「扎染头巾」正是周城
 questions_to_resolve: []
+- id: E-P004
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P004.yaml
+- id: E-P005
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P005.yaml
 verdict:
   drawable: true
   limits: 旧籍「黄绿小绒球」无图；满月帕白绒毛材质未载，画为绒线并在形制栏注明

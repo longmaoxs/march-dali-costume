@@ -13,6 +13,14 @@ evidence:
   grade: B
   use: 未婚不露顶
 questions_to_resolve: []
+- id: E-P006
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P006.yaml
+- id: E-P007
+  angle: 正面
+  license_class: internal-only
+  covers: 见 photos/E-P007.yaml
 verdict:
   drawable: true
   limits: 「二丈四尺」含垂须，画时按实拍体量而非诗句式尺寸
