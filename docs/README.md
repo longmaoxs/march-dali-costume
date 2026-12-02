@@ -12,3 +12,4 @@
 
 已成篇：
 - [benchmark.md](benchmark.md) —— GitHub 同类项目对标（2026-12-02）
+- [licensing.md](licensing.md) —— 许可矩阵（文字/数据/图像/字体/出书注意）

@@ -18,7 +18,7 @@
 | S3 | 读片＋矫正＋量比值 | `02-form/proportions/P-heqing-dianbei-girl.yaml`＋`02-form/measure/heqing-dianbei/*.png` | **G1.6 PASS** |
 | S4 | 定形制 | `02-form/components/head/head-heqing-dianbei.yaml`（含 `views` 三面） | 形制审通过 |
 | S5 | 定画法（参数化） | `02-form/drawing/_legacy/heqing-dianbei-front.png`＋`drawing_params` | 参数可核 |
-| S6 | 出图：四视图 | `03-plate/watercolor/parts/head/heqing-dianbei-head-girl-{front,side,back,three-quarter}.png` | **G1.8 PASS** |
+| S6 | 出图：四视图 | `03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-{front,side,back,three-quarter}.png` | **G1.8 PASS** |
 | S7 | 成图自检 | `qc/checks/fig-heqing-dianbei-card-v1.yaml`（13 轮） | **G1.7 PASS（pass_with_gap）** |
 | S8 | 版式组装 | `04-package/specs/watercolor/07-heqing-dianbei.yaml` → `04-package/card/watercolor/07-heqing-dianbei.png` | G3 出处审 |
 | S9 | 归档发布 | `CHANGELOG.md` 0.8.0、`errata.yaml` 13 条 | 进行中（缺 LICENSE／alt 文本） |

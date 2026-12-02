@@ -3,49 +3,52 @@
 > 本规范的立场：**目录本身就是流程的产物。** 一个支系走到第几步，看文件夹就知道；一张图能不能用，看它住在哪个目录就知道。
 > 违反本规范最常见的表现不是"文件丢了"，而是"素材、中间物、交付物混在一个筐里"，然后拿错了那张。
 
-## 一、六层目录：按"能不能改"分层，而不是按"是什么文件"分层
+## 一、七类目录：按"能不能改"分层，而不是按"是什么文件"分层
 
 | 层 | 目录 | 可改吗 | 里面是什么 | 判定口诀 |
 |---|---|---|---|---|
-| ⓪ 制度 | `00-standards/` `system/tools/` `system/tests/` `system/renderers/` | 走评审 | 规范、闸门脚本、回归断言、渲染器 | 改这里影响所有支系 |
-| ① 证据 | `01-evidence/raw/` `01-evidence/literature/` `01-evidence/oral/` `01-evidence/photos/` `01-evidence/packs/` | 只增不改 | 原文快照、文献摘录、口述、原图、证据包 | **不可再生的，住这里** |
-| ② 数据 | `02-form/{branches,sources,components,outfits,proportions,subjects,bases,figures,checks,errata}` | 走闸门 | 支系定义、来源登记、构件、比例表、成图登记、自检 | 用来驱动出图的结构化事实 |
-| ③ 中间 | `assets/plates/{measure,sketch}/` `assets/figures/{sketch,heads}/` | 自由改 | 格网测量图、骨架稿、生成稿迭代 | **可重画、可丢弃的，住这里** |
-| ④ 输出 | `out/<branch>/{head,figure,card}/` | **只由脚本写** | 四视图、人像、卡面 | 别人会拿去用的成品 |
-| ⑤ 归档 | `archive/` `archive/releases/` `CHANGELOG.md` `errata.yaml` | 只追加 | 废弃版、发行包、版本史、勘误 | 时间轴上的东西 |
+| ⓪ 制度 | `00-standards/` `system/tools/` `system/tests/` `system/renderers/` `qc/rules/` | 走评审 | 规范、闸门阈值、回归断言、渲染器 | 改这里影响所有支系 |
+| ① 证据 | `01-evidence/{raw,literature,oral,photos,objects,style-refs,packs}/` | 只增不改 | 原文快照、文献摘录、口述、原图、器物照、证据包 | **不可再生的，住这里** |
+| ② 形制 | `02-form/{branches,sources,components,outfits,proportions,drawing,measure,subjects,bases,styles,parts-schema}` | 走闸门 | 支系定义、构件、变体、比例表、骨架、风格 | 用来驱动出图的结构化事实 |
+| ③ 出图 | `03-plate/<风格>/{parts/<部件>,figure}/{full,thumb}` ＋ `index.json` | 只由脚本写 | 四视图、人像、双层缩略图、清单 | 别人会拿去用的成品 |
+| ④ 封装 | `04-package/{specs,card,assets,registry}` | 只由脚本写 | 卡面 spec、卡面、hero、登记 | 拿去发布的那一层 |
+| ⑤ 质检 | `qc/{checks,rules,runs,errata.yaml}` | 只增不改 | 人工自检、闸门阈值、闸门运行记录、勘误 | **"这张图过没过闸"的档案** |
+| ⑥ 后台 | `archive/` `docs/` `system/` | 按规矩 | 废弃版、文档与预览、脚本 | 时间轴与工具 |
 
-一条铁律：**③ 里的东西可以删了重画，④ 里的东西不许手改。** 手改过的成品没有可追溯链，下一轮闸门对不上，等于白画。
+一条铁律：**②里可重画，③④里不许手改。** 手改过的成品没有可追溯链，下一轮闸门对不上，等于白画。
 
-## 二、`out/` 为什么必须是顶层
+## 二、出图为什么分 `full/` 与 `thumb/`
 
 `assets` 一词在所有人心里都是"素材"——可以裁、可以压、可以覆盖。四视图和卡面不是素材，是交付物：它们要进 README、进小红书、进书稿、被别人引用。放在 `archive/legacy/cards-v1/` 的后果已经发生过一次：路径一改，README 八张图全断。
 
 ```
-out/
-  heqing-dianbei/
-    head/    heqing-dianbei-head-{front,side,back,three-quarter}.png   900×1200
-    figure/  heqing-dianbei-girl-{front,bust,hero}.jpg
-    card/    07-heqing-dianbei.png                                     2160×2880
-  heqing-diannan/
-    card/    08-heqing-diannan.png
+03-plate/watercolor/
+  parts/head/
+    full/heqing-dianbei-head-girl-front.png      900×1200，交付与印刷用
+    thumb/heqing-dianbei-head-girl-front.webp    长边 480，页面与列表用
+    index.json                                   清单：支系/部件/变体/视角/两档路径
+  figure/
+    full/…  thumb/…  index.json
 ```
 
-规则三条：
+规则四条：
 
-1. **`out/` 里只有成品**，不放过程稿、不放参考图、不放测量图。
-2. **`out/` 的写入权归 `system/renderers/cards/build.py`** 与出图流程，人不直接覆盖。
-3. **`out/` 的路径由 spec 决定**：`spec.branch` → `out/<branch>/card/<name>.png`。spec 缺 `branch` 字段，构建直接报错退出——不允许猜。
+1. **`03-plate/` 里只有成品**，不放过程稿、不放参考图、不放测量图（测量图在 `02-form/measure/`，骨架在 `02-form/drawing/`）。
+2. **写入权归脚本**：`system/tools/plates.py` 负责分层与缩略图，`build.py` 负责卡面。人不直接覆盖。
+3. **同一张图两档尺寸必须同源**：`thumb` 只由 `full` 缩放生成，禁止单独修一张 thumb。
+4. **Web 只读 `thumb`**：`docs/preview` 与未来的站点一律引用 `.webp`；`full` 留给印刷与下载。
 
 ## 三、命名：一条路径就该读出"谁、什么部位、哪个角度"
 
 ```
-<branch>-<part>-<view>.png
-heqing-dianbei-head-side.png
+<branch>-<part>-<variant>-<view>.png
+heqing-dianbei-head-girl-side.png
 ```
 
 - `<branch>`：支系 id，与 `02-form/branches/` 一致，全小写连字符。
 - `<part>`：`head` / `figure` / `card` / `block`（下装）/ `apron`（围腰）。
-- `<view>`：`front` / `side` / `back` / `three-quarter`。**四视图制**下这四个词是保留字，不许换同义词（不许 `profile`、不许 `3q`）。
+- `<variant>`：套装变体词（`girl` / `bride` / `married` / `labor` / `funeral`），与 `02-form/outfits/<支系>/` 的文件名一致。
+- `<view>`：`front` / `side` / `back` / `three-quarter` / `bust` / `half` / `full` / `ghost`。**四视图制**下这四个词是保留字，不许换同义词（不许 `profile`、不许 `3q`）。
 
 卡片目录里的编号前缀（`07-`）是**版面序号**，跟着 `04-package/registry/` 的登记走，不跟着支系走。序号唯一，永不复用。
 
@@ -56,17 +59,21 @@ heqing-dianbei-head-side.png
 | 内容 | 格式 | 为什么 |
 |---|---|---|
 | 结构化事实（支系/构件/比例/登记） | YAML | 人能 diff、能手改、能注释；比例表要写 `proxy_error` 这种带解释的字段，JSON 写不下注释 |
-| 校验与闸门结果 | YAML（`checks/*.yaml`） | 要和构件、比例同库同审；是"证据"，不是日志 |
+| 人工自检 | YAML（`qc/checks/*.yaml`） | 要和构件、比例同库同审；是"证据"，不是日志 |
+| 闸门阈值 | YAML（`qc/rules/G1.x.yaml`） | 阈值只写一处，脚本读表；规范正文不写数字 |
+| 闸门运行记录 | JSON（`qc/runs/**`） | 机器落盘、只增不改、可 diff；人看的摘要另在 checks |
+| 出图清单 | JSON（`03-plate/**/index.json`） | 页面与脚本直接读，不必扫目录 |
 | 原文快照 | `text.md` + `meta.yaml` | 纯文本可 grep、可 diff、无版权争议；`meta` 记抓取时间与完整度 |
 | 原图 | JPEG/TIFF，长边 ≤ 3000 | 原始分辨率是测量的本钱，但不能失控 |
 | 测量辅助 | PNG（白底格网） | 网格线要锐利，JPEG 会把线糊掉 |
 | 骨架稿 | PNG | 同上，且要能跟四视图逐层比对 |
-| 四视图 | PNG 900×1200 | 统一尺寸才能拼版、才能做宽高比核对 |
+| 四视图 | PNG 900×1200（`full/`） | 统一尺寸才能拼版、才能做宽高比核对 |
+| 缩略图 | WebP 长边 480（`thumb/`） | 体积约为 PNG 的 1/10，页面首屏快 |
 | 卡面 | PNG 2160×2880 | 1080×1440 布局 × 2 倍缩放，小红书竖图标准 |
 | 网页预览 | HTML（base64 内嵌图片） | 本地 Markdown 预览器不解析相对路径，这是唯一能让图"一定能打开"的形态 |
 | 图表 | SVG 源 + PNG 导出 | SVG 可改字改色，PNG 保证任何地方都能显示 |
 
-**一条硬规矩：图片一律进 Git，不做 LFS。** 现在全库图 < 60 MB，LFS 会让 clone 变成两段式，反而提高门槛。等 `out/` 里成品超过 300 个再议，届时按 `out/` 单独走 LFS。
+**一条硬规矩：图片一律进 Git，不做 LFS。** 缩略图与 `full` 同源，不额外引入一套原图；现在全库图 < 60 MB，LFS 会让 clone 变成两段式，反而提高门槛。等 `out/` 里成品超过 300 个再议，届时按 `out/` 单独走 LFS。
 
 ## 五、原文快照：只存链接等于没存
 

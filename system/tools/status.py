@@ -52,7 +52,8 @@ for f in (ROOT / "02-form/drawing").rglob("sketch*.png"):
 plates = {}
 for st in styles:
     for f in (ROOT / "03-plate" / st / "parts").rglob("*.png"):
-        part = f.parent.name
+        rel = f.relative_to(ROOT / "03-plate" / st / "parts").parts
+        part = rel[0]          # <part>/full/<file>.png
         for b in branches:
             if f.name.startswith(b + "-"):
                 plates.setdefault((st, b, part), []).append(f.name)

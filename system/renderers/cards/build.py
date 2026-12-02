@@ -15,6 +15,8 @@ import sys, subprocess, pathlib, textwrap
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "system/tools"))
+import rules   # noqa: E402  闸门阈值读 qc/rules/*.yaml
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 CSS = """
@@ -61,10 +63,11 @@ def esc(s):
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
 def check_photos(spec):
-    """G1.5 实拍闸（00-standards/12-photo-first.md）：无多角度实拍不出图。"""
+    """G1.5 实拍闸（00-standards/12-photo-first.md）：无多角度实拍不出图。阈值见 qc/rules/G1.5.yaml。"""
+    p = rules.params("G1.5")
     refs = spec.get("photo_refs") or []
-    if len(refs) < 3:
-        raise SystemExit(f"G1.5 BLOCKED：photo_refs 仅 {len(refs)} 条，要求 ≥3 张实拍（不得同张裁切）")
+    if len(refs) < p["min_photos"]:
+        raise SystemExit(f"G1.5 BLOCKED：photo_refs 仅 {len(refs)} 条，要求 ≥{p['min_photos']} 张实拍（不得同张裁切）")
     angles = set()
     for r in refs:
         pid = r if isinstance(r, str) else r.get("id")
@@ -79,43 +82,61 @@ def check_photos(spec):
     def _norm(a):
         return "背面" if "背" in (a or "") else ("正面" if "正" in (a or "") else ("侧面" if "侧" in (a or "") else a))
     angles = {_norm(a) for a in angles}
-    missing = [x for x in ("正面", "侧面", "背面") if x not in angles]
+    missing = [x for x in p["required_angles"] if x not in angles]
     if missing:
-        raise SystemExit(f"G1.5 BLOCKED：实拍缺 {'/'.join(missing)}，要求正面/侧面/背面三面齐全")
+        raise SystemExit(f"G1.5 BLOCKED：实拍缺 {'/'.join(missing)}，要求{'/'.join(p['required_angles'])}三面齐全")
 
 
 def check_figure(spec):
-    """G1.7 成图闸（00-standards/14-figure-check.md）：人像未通过自检不出卡。"""
+    """G1.7 成图闸（00-standards/14-figure-check.md）：人像未通过自检不出卡。阈值见 qc/rules/G1.7.yaml。"""
+    p = rules.params("G1.7")
     cid = spec.get("figure_check")
-    if not cid:
+    if p.get("require_figure_check") and not cid:
         raise SystemExit("G1.7 BLOCKED：spec 未挂 figure_check（先画人、再自检、后排版）")
     path = ROOT / "qc/checks" / f"{cid}.yaml"
     if not path.exists():
         raise SystemExit(f"G1.7 BLOCKED：自检记录 qc/checks/{cid}.yaml 不存在")
     d = yaml.safe_load(path.read_text(encoding="utf-8"))
-    if not (d.get("verdict") or {}).get("pass"):
-        rounds = d.get("rounds") or []
+    rounds = d.get("rounds") or []
+    if p.get("min_rounds") and len(rounds) < p["min_rounds"]:
+        raise SystemExit("G1.7 BLOCKED：自检记录没有任何一轮，等于没检")
+    if p.get("require_pass") and not (d.get("verdict") or {}).get("pass"):
         raise SystemExit(f"G1.7 BLOCKED：成图自检未通过（最后一轮 {rounds[-1].get('issue_type') if rounds else '无记录'}），先返工再排版")
     hero = spec.get("hero", {}).get("img")
-    if hero and d.get("figure") and hero != d["figure"]:
+    if p.get("require_same_hero") and hero and d.get("figure") and hero != d["figure"]:
         raise SystemExit(f"G1.7 BLOCKED：自检针对 {d['figure']}，当前主图是 {hero}（换图须重检）")
 
 
 def check_head_views(spec):
-    """G1.8 四视图闸（00-standards/16）：正面/侧面/背面/斜侧四张缺一不可。"""
+    """G1.8 四视图闸（00-standards/16）：正面/侧面/背面/斜侧四张缺一不可。阈值见 qc/rules/G1.8.yaml。"""
+    p = rules.params("G1.8")
     hv = spec.get("head_views") or {}
-    missing_keys = [k for k in ("front", "side", "back", "three_quarter") if not hv.get(k)]
+    missing_keys = [k for k in p["required_views"] if not hv.get(k)]
     if missing_keys:
         raise SystemExit(f"G1.8 BLOCKED：head_views 缺 {'/'.join(missing_keys)}（正/侧/背/斜侧四视图是强制中间产物）")
-    for k in ("front", "side", "back", "three_quarter"):
-        if not (ROOT / hv[k]).exists():
-            raise SystemExit(f"G1.8 BLOCKED：{k} 视图文件不存在 {hv[k]}")
+    mode = (spec.get("view_mode") or "person")
+    if p.get("allowed_view_modes") and mode not in p["allowed_view_modes"]:
+        raise SystemExit(f"G1.8 BLOCKED：view_mode={mode} 不在允许值 {'/'.join(p['allowed_view_modes'])}")
+    if p.get("require_file_exists"):
+        for k in p["required_views"]:
+            if not (ROOT / hv[k]).exists():
+                raise SystemExit(f"G1.8 BLOCKED：{k} 视图文件不存在 {hv[k]}")
 
 def build(spec_path):
     spec = yaml.safe_load(open(spec_path, encoding="utf-8"))
-    check_photos(spec)
-    check_figure(spec)
-    check_head_views(spec)
+    gates = [("G1.5", check_photos), ("G1.7", check_figure), ("G1.8", check_head_views)]
+    results = []
+    try:
+        for rid, fn in gates:
+            fn(spec)
+            results.append({"rule": rid, "status": "PASS", "fails": []})
+    except SystemExit as e:
+        msg = str(e)
+        rid = msg.split()[0].replace("：", "") if msg else "G1"
+        results.append({"rule": rid, "status": "BLOCKED", "fails": [msg]})
+        rules.record("cards", spec.get("name", "unknown"), results)
+        raise
+    rules.record("cards", spec.get("name", "unknown"), results)
     missing = []
     for im in [spec["hero"]["img"]] + [t["img"] for t in spec["thumbs"]]:
         if not (ROOT / im).exists():

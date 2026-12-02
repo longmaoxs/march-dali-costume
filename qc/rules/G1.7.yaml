@@ -1,0 +1,10 @@
+rule: G1.7
+title: 成图闸（自检不过不出卡）
+standard: 00-standards/14-figure-check.md
+severity: block
+object: card-spec
+params:
+  require_figure_check: true
+  require_pass: true
+  require_same_hero: true       # 自检的 figure 必须等于当前 hero
+  min_rounds: 1

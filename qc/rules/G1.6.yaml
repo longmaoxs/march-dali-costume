@@ -1,0 +1,11 @@
+rule: G1.6
+title: 比例闸（未测绘不得动笔）
+standard: 00-standards/13-proportion-sheet.md
+severity: block
+object: proportion-sheet
+params:
+  require_unit: true
+  min_measures: 6
+  min_source_views: 2
+  required_drawing_params: ["teeth_count", "pin_count"]
+  allowed_status: ["measured", "verified"]

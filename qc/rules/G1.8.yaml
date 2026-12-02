@@ -1,0 +1,9 @@
+rule: G1.8
+title: 四视图闸（正/侧/背/斜侧缺一不出卡）
+standard: 00-standards/16-three-views.md
+severity: block
+object: card-spec
+params:
+  required_views: ["front", "side", "back", "three_quarter"]
+  require_file_exists: true
+  allowed_view_modes: ["person", "ghost"]   # ghost＝无头穿着展示

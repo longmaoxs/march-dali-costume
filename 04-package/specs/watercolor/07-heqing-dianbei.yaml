@@ -12,16 +12,16 @@ hero:
   nm: 少女　折扇包头
   tag: 日常 · 蓝弧／白齿线／红箍
 thumbs:
-- img: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-front.png
+- img: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-front.png
   lab: 正面
   who: 头饰
-- img: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-side.png
+- img: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-side.png
   lab: 侧面
   who: 头饰
-- img: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-back.png
+- img: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-back.png
   lab: 背面
   who: 头饰
-- img: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-three-quarter.png
+- img: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-three-quarter.png
   lab: 斜侧
   who: 出图
 blocks:
@@ -48,7 +48,7 @@ photo_refs:
   angle: 正面
 figure_check: fig-heqing-dianbei-card-v1
 head_views:
-  front: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-front.png
-  side: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-side.png
-  back: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-back.png
-  three_quarter: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-three-quarter.png
+  front: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-front.png
+  side: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-side.png
+  back: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-back.png
+  three_quarter: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-three-quarter.png

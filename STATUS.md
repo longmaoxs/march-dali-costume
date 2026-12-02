@@ -16,7 +16,7 @@
 | eryuan-fengyu | bride(married/wedding) | 1 | 0 | 0 | 0 |
 | eryuan-laping | bride(married/wedding) | 1 | 0 | 0 | 0 |
 | eryuan-xishan-qiaohou | bride(married/wedding) | 1 | 0 | 0 | 0 |
-| heqing-dianbei | married(married/daily)、labor(married/labor)、funeral(married/funeral)、girl(unmarried/daily)、bride(married/wedding) | 9 | 6 | 1 | 1 |
+| heqing-dianbei | married(married/daily)、labor(married/labor)、funeral(married/funeral)、girl(unmarried/daily)、bride(married/wedding) | 9 | 4 | 1 | 1 |
 | heqing-diannan | women-wedding(married/wedding) | 7 | 0 | 0 | 1 |
 | jianchuan-jinhua | bride(married/wedding) | 1 | 0 | 0 | 0 |
 | jianchuan-sanhe | bride(married/wedding) | 1 | 0 | 0 | 0 |

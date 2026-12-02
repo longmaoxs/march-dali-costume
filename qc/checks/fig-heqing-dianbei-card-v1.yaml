@@ -101,22 +101,22 @@ figure_art: 03-plate/watercolor/figure/heqing-dianbei-girl-half.jpg
 figure_note: 正面全身＋正面头肩像两版；hero 为同一人像等比入框补纸纹
 views:
   front:
-    img: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-front.png
+    img: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-front.png
     photo: E-P012
     pass: true
     note: 正面：宽蓝弧（外缘一圈）＋极细白锯齿线＋厚红箍＋左垂红穗，无扇面大面
   side:
-    img: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-side.png
+    img: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-side.png
     photo: E-P010 / E-P013
     pass: true
     note: 侧面：蓝板平面与脸平行，故只见红箍外缘一圈窄蓝边（宽约两指）＋红箍侧影＋垂穗；无佩戴侧面实拍，依据 E-P010 器物侧视与 E-P013 正面推演（限制已登记）
   back:
-    img: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-back.png
+    img: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-back.png
     photo: E-P009
     pass: true
     note: 背面：整面粉褶圆盘＋白齿＋红箍＋六枚银簪＋右垂穗
   three_quarter:
-    img: 03-plate/watercolor/parts/head/heqing-dianbei-head-girl-three-quarter.png
+    img: 03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-three-quarter.png
     photo: E-P012 / E-P013
     pass: true
     note: 斜侧（出图）：3/4 角，红箍包额包耳＋蓝弧顶侧露出＋耳侧垂穗；加长到腰，肩头与上臂袖子入画

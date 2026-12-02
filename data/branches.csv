@@ -1,0 +1,35 @@
+branch,name,name_en,place,zone,level,status,parts,variants,plates,checks,cards
+baoshan-ashizhai,保山·阿石寨,Ashizhai,保山市（州外）·阿石寨,州外,L3,draft,0,0,0,0,0
+binchuan,宾川,Binchuan,宾川县,坝区,L3,reviewed,1,1,0,0,0
+dali-haidong,大理·海东,Haidong,大理市·海东镇,洱滨,L3,reviewed,1,1,0,0,0
+dali-shangguan,大理·上关/双廊,Shangguan & Shuanglang,大理市·上关镇、双廊镇,洱滨,L3,draft,0,0,0,0,0
+dali-wase,大理·挖色,Wase,大理市·挖色镇,洱滨,L3,draft,0,0,0,0,0
+dali-xizhou,大理·喜洲（待考）,Xizhou,大理市·喜洲镇,洱滨,L3,draft,0,0,0,0,0
+dali-yinqiao,大理·银桥/湾桥/凤仪（待考）,Yinqiao & Wanqiao & Fengyi,大理市·银桥镇、湾桥镇、凤仪镇,洱滨,L3,index,0,0,0,0,0
+dali-yunnan,大理州,Dali Bai Autonomous Prefecture,,—,L1,index,0,0,0,0,0
+dali-zhoucheng,大理·周城,Zhoucheng,大理市·喜洲镇周城村,洱滨,L3,verified,1,1,0,0,0
+dalishi,大理市,Dali City,大理市,洱滨,L2,index,0,0,0,0,0
+eryuan-dengchuan,洱源·邓川/右所,Dengchuan & Yousuo,洱源县·邓川镇、右所镇,坝区,L3,draft,0,0,0,0,0
+eryuan-fengyu,洱源·凤羽,Fengyu,洱源县·凤羽镇,坝区,L3,verified,1,1,0,0,0
+eryuan-laping,洱源·腊坪,Laping,洱源县·西山乡腊坪村,山区,L3,reviewed,1,1,0,0,0
+eryuan-xishan-qiaohou,洱源·西山/乔后,Xishan & Qiaohou,洱源县·西山乡、乔后镇,山区,L3,reviewed,1,1,0,0,0
+eryuan,洱源县,Eryuan County,洱源县,坝区/山区,L2,index,0,0,0,0,0
+heqing-dianbei,鹤庆·甸北,Dianbei,鹤庆县·草海镇/板桥一带（坝子北）,坝区,L3,verified,9,5,4,1,1
+heqing-diannan,鹤庆·甸南,Diannan,鹤庆县·金墩乡（甸南片区）,坝区,L3,verified,7,1,0,0,1
+heqing-liuhe,鹤庆·六合/中江（待考）,Liuhe & Zhongjiang,鹤庆县·六合乡、中江乡,山区,L3,index,0,0,0,0,0
+heqing,鹤庆县,Heqing,鹤庆县,坝区,L2,index,0,0,4,1,2
+jianchuan-jinhua,剑川·金华,Jinhua,剑川县·金华镇（县城）,坝区,L3,reviewed,1,1,0,0,0
+jianchuan-sanhe,剑川·三河,Sanhe,剑川县·三河村（坝子北端，接丽江九河）,坝区,L3,reviewed,1,1,0,0,0
+jianchuan-shaxi,剑川·沙溪（待考）,Shaxi,剑川县·沙溪镇,山区,L3,index,0,0,0,0,0
+jianchuan,剑川县,Jianchuan County,剑川县,坝区,L2,index,0,0,0,0,0
+lanping,兰坪,Lanping,兰坪县（州外）,州外,L3,draft,0,0,0,0,0
+lijiang-jiuhe,丽江·九河,Jiuhe,玉龙县（州外）·九河白族乡,州外,L3,reviewed,1,1,0,0,0
+midu,弥渡,Midu,弥渡县,坝区,L3,index,0,0,0,0,0
+other-counties,州内其他县（未录）,Other counties (no record yet),祥云/漾濞/弥渡/巍山,—,L2,index,0,0,0,0,0
+weishan,巍山,Weishan,巍山县,坝区,L3,index,0,0,0,0,0
+xiangyun,祥云（禾甸/米甸）,Xiangyun,祥云县·禾甸镇、米甸镇,坝区,L3,index,0,0,0,0,0
+yangbi,漾濞,Yangbi,漾濞县,山区,L3,index,0,0,0,0,0
+yunlong-baishi,云龙·白石/长新（待考）,Baishi & Changxin,云龙县·白石镇、长新乡,山区,L3,index,0,0,0,0,0
+yunlong-guanping,云龙·关坪,Guanping,云龙县·关坪乡,山区,L3,reviewed,1,1,0,0,0
+yunlong-heibupa,云龙·黑布帕（山地）,Heibupa,云龙县·澜沧江流域山村（旧州/宝丰一带）,山区,L3,reviewed,1,1,0,0,0
+yunlong,云龙县,Yunlong County,云龙县,山区,L2,index,0,0,0,0,0

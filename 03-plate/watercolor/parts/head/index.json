@@ -1,0 +1,46 @@
+{
+  "dir": "03-plate/watercolor/parts/head",
+  "count": 4,
+  "items": [
+    {
+      "branch": "heqing-dianbei",
+      "part": "head",
+      "variant": "girl",
+      "view": "back",
+      "view_cn": "背面",
+      "kind": "part",
+      "full": "03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-back.png",
+      "thumb": "03-plate/watercolor/parts/head/thumb/heqing-dianbei-head-girl-back.webp"
+    },
+    {
+      "branch": "heqing-dianbei",
+      "part": "head",
+      "variant": "girl",
+      "view": "front",
+      "view_cn": "正面",
+      "kind": "part",
+      "full": "03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-front.png",
+      "thumb": "03-plate/watercolor/parts/head/thumb/heqing-dianbei-head-girl-front.webp"
+    },
+    {
+      "branch": "heqing-dianbei",
+      "part": "head",
+      "variant": "girl",
+      "view": "side",
+      "view_cn": "侧面",
+      "kind": "part",
+      "full": "03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-side.png",
+      "thumb": "03-plate/watercolor/parts/head/thumb/heqing-dianbei-head-girl-side.webp"
+    },
+    {
+      "branch": "heqing-dianbei",
+      "part": "head-girl",
+      "variant": "three",
+      "view": "quarter",
+      "view_cn": "quarter",
+      "kind": "part",
+      "full": "03-plate/watercolor/parts/head/full/heqing-dianbei-head-girl-three-quarter.png",
+      "thumb": "03-plate/watercolor/parts/head/thumb/heqing-dianbei-head-girl-three-quarter.webp"
+    }
+  ]
+}

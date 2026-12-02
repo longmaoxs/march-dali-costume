@@ -1,0 +1,14 @@
+{
+  "object": "cards/08-heqing-diannan",
+  "ran_at": "2026-12-02T10:09:56",
+  "rules": [
+    {
+      "rule": "G1.5",
+      "status": "BLOCKED",
+      "fails": [
+        "G1.5 BLOCKED：photo_refs 仅 0 条，要求 ≥3 张实拍（不得同张裁切）"
+      ]
+    }
+  ],
+  "verdict": "BLOCKED"
+}

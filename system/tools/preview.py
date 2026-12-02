@@ -35,6 +35,11 @@ blockquote{border-left:4px solid #c0392b;margin:16px 0;padding:6px 16px;color:#5
 
 def embed(src: str, base: pathlib.Path) -> str:
     p = (base / src).resolve()
+    # 出图有 full/ 与 thumb/ 两档：页面优先用 thumb（长边 480 的 webp），体积差一个数量级
+    if "/full/" in p.as_posix():
+        cand = pathlib.Path(p.as_posix().replace("/full/", "/thumb/")).with_suffix(".webp")
+        if cand.exists():
+            p = cand
     if not p.exists():
         print(f"!! 缺图 {src}", file=sys.stderr)
         return src

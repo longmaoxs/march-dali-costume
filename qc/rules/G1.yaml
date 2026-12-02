@@ -1,0 +1,13 @@
+rule: G1
+title: 证据装箱闸（可画/不可画）
+standard: 00-standards/04-review.md
+severity: block
+object: evidence-pack
+params:
+  min_independent_sources: 2
+  require_claim_sheet: true
+  require_drawable: true
+  require_grade_a: false        # 无 A 级只降级标注，不拦
+  source_dirs: ["01-evidence/literature", "01-evidence/photos", "01-evidence/objects"]
+rejects:
+  - "01-evidence/packs/heqing-diannan-bride（单向来源，应 BLOCKED）"

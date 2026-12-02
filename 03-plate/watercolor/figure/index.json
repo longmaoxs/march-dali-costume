@@ -1,0 +1,26 @@
+{
+  "dir": "03-plate/watercolor/figure",
+  "count": 2,
+  "items": [
+    {
+      "branch": "heqing-dianbei",
+      "part": "girl",
+      "variant": "",
+      "view": "bust",
+      "view_cn": "胸像",
+      "kind": "figure",
+      "full": "03-plate/watercolor/figure/full/heqing-dianbei-girl-bust.jpg",
+      "thumb": "03-plate/watercolor/figure/thumb/heqing-dianbei-girl-bust.webp"
+    },
+    {
+      "branch": "heqing-dianbei",
+      "part": "girl",
+      "variant": "",
+      "view": "half",
+      "view_cn": "半身",
+      "kind": "figure",
+      "full": "03-plate/watercolor/figure/full/heqing-dianbei-girl-half.jpg",
+      "thumb": "03-plate/watercolor/figure/thumb/heqing-dianbei-girl-half.webp"
+    }
+  ]
+}

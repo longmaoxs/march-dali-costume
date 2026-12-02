@@ -43,12 +43,13 @@
 00-standards/   ⓪ 制度     规范、闸门、清单、模板、命名与 ID
 01-evidence/    ① 收证据   S1 收资料 · S2 找实拍（原文快照、原图、口述、证据包）
 02-form/        ② 定形制    S0 边界 · S3 比例 · S4 形制 · S5 画法（结构化事实）
-03-plate/       ③ 出图      S6，按风格分系列：<风格>/parts/<部件>/ 与 <风格>/figure/
+03-plate/       ③ 出图      S6，按风格分系列：<风格>/parts/<部件>/ 与 <风格>/figure/，各含 full/ 与 thumb/
 04-package/     ④ 组装      S8，按风格分系列：specs / card / xhs / book / cover
-qc/             质检记录    runs（闸门运行）· checks（成图自检）· rework · errata
+qc/             质检记录    rules（闸门阈值）· runs（闸门运行）· checks（成图自检）· errata
 archive/        归档发布    releases（发行包）· legacy（旧版与未过闸）· rejected（判死留证）
 docs/           文档与图    case / figures / preview / design / copy
 system/         机器        renderers（出卡）· tools（闸门校验状态表）· tests（回归）
+data/           CSV 出口    branches / coverage / evidence（由 system/tools/index.py 生成）
 ```
 
 四根轴贯穿全库：**支系 × 部件 × 变体 × 风格**。
@@ -59,6 +60,8 @@ system/         机器        renderers（出卡）· tools（闸门校验状态
 | 部件 | `02-form/parts-schema.yaml`（14 槽位：头饰、束发、衬衣、长衣、领褂、围腰、腰带、裤、绑腿、鞋、银饰…） | 01 近景照 / 02 形制比例 / 03 单件图 |
 | 变体 | `02-form/outfits/<支系>/<变体>.yaml`（身份 × 场合：少女/新娘/已婚/劳作/丧葬） | 02 组合 / 03 人像 / 04 整套卡 |
 | 风格 | `02-form/styles/` | 03 与 04 的系列目录 |
+
+全库入口一览（支系、部件、变体、风格）见 **[`INDEX.md`](INDEX.md)**；可下载的结构化数据见 **[`data/`](data/)**。
 
 逐目录细则、`variant_scope` 口径与优化方向：**[`00-standards/18-structure.md`](00-standards/18-structure.md)**。工序的先后（谁在谁之前、卡在哪道闸）：**[`00-standards/PIPELINE.md`](00-standards/PIPELINE.md)** 与 `docs/figures/png/pipeline-v1.png`。
 
@@ -107,7 +110,7 @@ system/         机器        renderers（出卡）· tools（闸门校验状态
 
 三句中肯话：闸门有反向测试、能真拦住人；错误全部留档（13 轮＋13 条勘误）；`pass_with_gap` 如实标了「头饰仍偏大 1.3–1.4 倍」。
 
-## 现状（v0.9.0 · 2026-12-02）
+## 现状（v0.9.1 · 2026-12-02）
 
 | 层 | 已有 |
 |---|---|
@@ -160,6 +163,11 @@ system/         机器        renderers（出卡）· tools（闸门校验状态
 | **出图成品（单件四视图／人像）** | **`03-plate/<风格>/{parts/<部件>,figure}/`**：只由脚本写，不许手改 |
 | **组装成品（卡面／成套图文／书页）** | **`04-package/<风格>/{card,xhs,book}/`** |
 | 进度总表（做到哪一步） | `STATUS.md`，由 `system/tools/status.py` 生成 |
+| 总索引（谁能点进去） | [`INDEX.md`](INDEX.md) |
+| 许可矩阵与引用 | [`docs/licensing.md`](docs/licensing.md)、`CITATION.cff` |
+| 参与方式 | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| 外部对标 | [`docs/benchmark.md`](docs/benchmark.md) |
+| 实拍扩量方案 | [`docs/PLAN-evidence-expansion.md`](docs/PLAN-evidence-expansion.md) |
 | 质检记录（闸门与自检） | `qc/runs/`、`qc/checks/` |
 | 版式配方 | `04-package/specs/<风格>/` |
 | 发布台账与勘误 | `archive/releases/`、`qc/errata.yaml` |

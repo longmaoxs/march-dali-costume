@@ -38,12 +38,13 @@ blockquote{border-left:4px solid #c0392b;margin:16px 0;padding:6px 16px;color:#5
 <pre><code>00-standards/   ⓪ 制度     规范、闸门、清单、模板、命名与 ID
 01-evidence/    ① 收证据   S1 收资料 · S2 找实拍（原文快照、原图、口述、证据包）
 02-form/        ② 定形制    S0 边界 · S3 比例 · S4 形制 · S5 画法（结构化事实）
-03-plate/       ③ 出图      S6，按风格分系列：&lt;风格&gt;/parts/&lt;部件&gt;/ 与 &lt;风格&gt;/figure/
+03-plate/       ③ 出图      S6，按风格分系列：&lt;风格&gt;/parts/&lt;部件&gt;/ 与 &lt;风格&gt;/figure/，各含 full/ 与 thumb/
 04-package/     ④ 组装      S8，按风格分系列：specs / card / xhs / book / cover
-qc/             质检记录    runs（闸门运行）· checks（成图自检）· rework · errata
+qc/             质检记录    rules（闸门阈值）· runs（闸门运行）· checks（成图自检）· errata
 archive/        归档发布    releases（发行包）· legacy（旧版与未过闸）· rejected（判死留证）
 docs/           文档与图    case / figures / preview / design / copy
 system/         机器        renderers（出卡）· tools（闸门校验状态表）· tests（回归）
+data/           CSV 出口    branches / coverage / evidence（由 system/tools/index.py 生成）
 </code></pre>
 <p>四根轴贯穿全库：<strong>支系 × 部件 × 变体 × 风格</strong>。</p>
 <table>
@@ -77,6 +78,7 @@ system/         机器        renderers（出卡）· tools（闸门校验状态
 </tr>
 </tbody>
 </table>
+<p>全库入口一览（支系、部件、变体、风格）见 <strong><a href="INDEX.md"><code>INDEX.md</code></a></strong>；可下载的结构化数据见 <strong><a href="data/"><code>data/</code></a></strong>。</p>
 <p>逐目录细则、<code>variant_scope</code> 口径与优化方向：<strong><a href="00-standards/18-structure.md"><code>00-standards/18-structure.md</code></a></strong>。工序的先后（谁在谁之前、卡在哪道闸）：<strong><a href="00-standards/PIPELINE.md"><code>00-standards/PIPELINE.md</code></a></strong> 与 <code>docs/figures/png/pipeline-v1.png</code>。</p>
 <p>不是作品集：小红书图文、系列专辑、图书、视频、动画，都只是这套数据的输出形式；换的是版式，不是形制。图没过自检，就不进版式。</p>
 <h2 id="_4">一张卡怎么读</h2>
@@ -378,6 +380,26 @@ system/         机器        renderers（出卡）· tools（闸门校验状态
 <tr>
 <td>进度总表（做到哪一步）</td>
 <td><code>STATUS.md</code>，由 <code>system/tools/status.py</code> 生成</td>
+</tr>
+<tr>
+<td>总索引（谁能点进去）</td>
+<td><a href="INDEX.md"><code>INDEX.md</code></a></td>
+</tr>
+<tr>
+<td>许可矩阵与引用</td>
+<td><a href="docs/licensing.md"><code>docs/licensing.md</code></a>、<code>CITATION.cff</code></td>
+</tr>
+<tr>
+<td>参与方式</td>
+<td><a href="CONTRIBUTING.md"><code>CONTRIBUTING.md</code></a></td>
+</tr>
+<tr>
+<td>外部对标</td>
+<td><a href="docs/benchmark.md"><code>docs/benchmark.md</code></a></td>
+</tr>
+<tr>
+<td>实拍扩量方案</td>
+<td><a href="docs/PLAN-evidence-expansion.md"><code>docs/PLAN-evidence-expansion.md</code></a></td>
 </tr>
 <tr>
 <td>质检记录（闸门与自检）</td>

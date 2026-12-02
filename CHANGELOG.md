@@ -1,3 +1,26 @@
+## 0.9.1 — 2026-12-02
+
+### 闸门从散文变成规则表
+- 新增 `qc/rules/`：`G1` / `G1.5` / `G1.6` / `G1.7` / `G1.8` 各一份 YAML，阈值只写这一处；`gate.py` 与 `build.py` 读表执行，规范正文只解释「为什么」。`G1.8` 新增 `view_mode` 校验（`person` / `ghost`）。
+- 新增 `qc/runs/`：每次闸门运行自动落盘一份 JSON（跑了哪些规则、PASS/BLOCKED、失败原因原文）。冒烟测试设 `NO_RECORD=1`，不产生假记录。
+- `smoke.sh` 三条反向断言、`validate.py`、`check_dirs.py` 全过。
+
+### 总索引与结构化出口
+- 新增 `system/tools/index.py` → `INDEX.md`（支系 34 / 部件 14 / 变体 / 风格 / 文档入口，全部可点）＋ `data/{branches,coverage,evidence}.csv`。数字不手抄。
+
+### 出图双层
+- 新增 `system/tools/plates.py`：`03-plate/**` 的图收进 `full/`，同源生成 `thumb/*.webp`（长边 480）与 `index.json`（支系/部件/变体/视角/两档路径）。`preview.py` 自动优先用 thumb。
+- 规范 `16-three-views.md`（路径改新结构、新增第七节「ghost 无头穿着」）、`17-storage.md`（七类目录、双层图、闸门规则与运行记录的格式）同步。
+
+### 开源三件套
+- 新增 `CONTRIBUTING.md`（贡献什么、新增支系八步、PR 必须带什么、别做什么）。
+- 新增 `docs/licensing.md` 许可矩阵（代码 MIT / 数据 CC BY 4.0 / 出图 CC BY-NC-SA 4.0 / 实拍按来源 / 字体 / 品牌），并写明出书的版权链注意事项。
+- `CITATION.cff` 补真实仓库地址与版本号。
+
+### 对标与扩图
+- 新增 `docs/benchmark.md`：GitHub 同类项目对标（结论：白族服饰无同行；方法论学 Moon-shiyue 的规则机器化、工程学 south-china-ethnic-archive、版式学 chinese-dynasty-costumes 的无头穿着）。
+- 新增 `docs/PLAN-evidence-expansion.md`：实拍从 10 张/支系 提到 39 张/支系（A 结构 12 ／ B 细节 10 ／ C 解构 6 ／ D 语境 5 ／ E 人群 6），闸门拆 G1.5a 开工线与 G1.5b 出书线。
+
 ## 0.9.0 — 2026-12-02
 
 ### 目录按流程重排（五段出土 ＋ 四个后台）

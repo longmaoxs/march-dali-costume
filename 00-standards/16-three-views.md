@@ -23,8 +23,9 @@
 
 ## 三、命名与存放
 
-- 部件图：`archive/legacy/heads/<component-id>-front.png / -side.png / -back.png / -three-quarter.png`
-- 人物图：`archive/legacy/figures/<outfit>-front / -side / -back / -three-quarter`
+- 部件图：`03-plate/<风格>/parts/<部件>/full/<支系>-<部件>-<变体>-<视角>.png`（视角词：`front / side / back / three-quarter`）
+- 人物图：`03-plate/<风格>/figure/full/<支系>-<变体>-<胸像 bust / 半身 half / 全身 full>.<png|jpg>`
+- 同目录下 `thumb/*.webp`（长边 480，Web 用）与 `index.json`（清单）由 `system/tools/plates.py` 生成，**不许手改**
 - 四张一律同宽、裁切为 3:4（900×1200），同底色、同笔触，可 2×2 拼排对比
 - 登记：`qc/checks/<figure-id>.yaml` 的 `views:` 段写四条路径 + 各自依据的实拍 ID
 
@@ -39,9 +40,25 @@
 
 ## 五、闸门
 
-**G1.8 四视图闸**：`system/renderers/cards/build.py` 渲染前检查 spec 的 `head_views`（`front / side / back / three_quarter` 四条）齐全、文件存在。缺任一张，拒绝出卡（`G1.8 BLOCKED`）。卡面右侧以 2×2 排布，标签写「正面 头饰／侧面 头饰／背面 头饰／斜侧 出图」。
+**G1.8 四视图闸**：`system/renderers/cards/build.py` 渲染前检查 spec 的 `head_views`（`front / side / back / three_quarter` 四条）齐全、文件存在。缺任一张，拒绝出卡（`G1.8 BLOCKED`）。卡面右侧以 2×2 排布，标签写「正面 头饰／侧面 头饰／背面 头饰／斜侧 出图」。阈值在 `qc/rules/G1.8.yaml`。
 
-## 六、顺序
+## 六、第五种画法：ghost（无头穿着）
+
+人像的脸是我们最没有证据的地方——文献不写脸，实拍多为侧脸或低分辨率正面照，凭想象画脸必然滑向「网红脸」（用户已明确否决）。解法不是硬画，而是**换一种展示制度**：
+
+| 模式 | `view_mode` | 画什么 | 何时用 |
+|---|---|---|---|
+| 人像 | `person`（默认） | 头、脸、手、姿态俱全 | 有正面实拍可核、且要为小红书做封面时 |
+| 无头穿着 | `ghost` | **衣服自己撑出穿着形状**：无头、无脸、无手、无模特、无衣架、无图上文字；浅灰或米纸底、正面全身、袖口与裙摆自然垂坠 | 部件齐全但脸无证据、或做图鉴/出书版式时 |
+
+- `ghost` 是一等公民，不是「画不出脸」的退路：它把读者的注意力从「像不像这个人」移到「形制对不对」，也让不同支系之间可以直接横比。
+- 与 `person` 同一套闸门：`head_views` 四视图照旧要齐（正面/侧面/背面/斜侧），G1.7 自检照旧要做。
+- 登记：spec 里写 `view_mode: ghost`，`qc/checks/` 的 `views:` 段注明 `ghost`，卡面标签写「全身 穿着」而不是人名。
+- 参考做法：`JasonChiang1916/chinese-dynasty-costumes` 的 760 张全部用这一制度，见 `docs/benchmark.md`。
+
+同一件衣服的 ghost 版与原人像版**并存不冲突**：人像版给社媒，ghost 版给图鉴与出书，两者共享同一份四视图与比例表。
+
+## 七、顺序
 
 实拍三面（G1.5）→ 形制三面（views 段）→ 比例表 → **四视图（G1.8）** → 斜侧长幅 → 人像与卡面（G1.7 → 排版）。
 

@@ -2,6 +2,7 @@
 set -euo pipefail
 PY=${PY:-/Users/louis/project/.venv-atlas/bin/python}
 cd "$(dirname "$0")/../.."
+export NO_RECORD=1   # 冒烟测试故意制造 BLOCKED，不写 qc/runs（避免假记录污染质检留痕）
 $PY system/tools/validate.py
 
 # G1.5 实拍闸：当前所有证据包都还没有「≥3 张、≥2 角度、含近景」的实拍，
