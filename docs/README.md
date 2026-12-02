@@ -11,6 +11,7 @@
 6. 常见错误二十例（都是本项目真实踩过的）
 
 已成篇：
+- [branches-report.md](branches-report.md) —— **支系报告（第一阶段：认定）**：35 条支系的位置/人口/白族占比/生计/形制三档、冠形谱系、缺口清单（2026-12-02）→ [可读版](preview/branches-report.html)
 - [ROADMAP.md](ROADMAP.md) —— **现行路线图**：先定支系（主册 12 支）→ 撑部件骨架 → 按批次收证据 → 出图（2026-12-02）
 - [ONLINE-SOURCING.md](ONLINE-SOURCING.md) —— **网上优先**：四条来源通道、许可两档、Commons 检索 playbook、首批 11 张台账（2026-12-02）
 - [benchmark.md](benchmark.md) —— GitHub 同类项目对标（2026-12-02）

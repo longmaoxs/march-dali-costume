@@ -61,7 +61,9 @@ data/           CSV 出口    branches / coverage / evidence（由 system/tools/
 | 变体 | `02-form/outfits/<支系>/<变体>.yaml`（身份 × 场合：少女/新娘/已婚/劳作/丧葬） | 02 组合 / 03 人像 / 04 整套卡 |
 | 风格 | `02-form/styles/` | 03 与 04 的系列目录 |
 
-下一步做什么（先定 12 支主册、再按批次收证据）见 **[`docs/ROADMAP.md`](docs/ROADMAP.md)**。
+**支系认定到哪一步了，先看 [`docs/branches-report.md`](docs/branches-report.md)**（35 条支系：位置、人口、白族占比、生计、形制分档，2026-12-02）。
+
+下一步做什么见 **[`docs/ROADMAP.md`](docs/ROADMAP.md)**。
 
 全库入口一览（支系、部件、变体、风格）见 **[`INDEX.md`](INDEX.md)**；可下载的结构化数据见 **[`data/`](data/)**。
 
