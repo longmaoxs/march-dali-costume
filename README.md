@@ -168,6 +168,7 @@ data/           CSV 出口    branches / coverage / evidence（由 system/tools/
 | 参与方式 | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 | 外部对标 | [`docs/benchmark.md`](docs/benchmark.md) |
 | 实拍扩量方案 | [`docs/PLAN-evidence-expansion.md`](docs/PLAN-evidence-expansion.md) |
+| 田野拍摄任务书 | [`docs/fieldwork/`](docs/fieldwork/) |
 | 质检记录（闸门与自检） | `qc/runs/`、`qc/checks/` |
 | 版式配方 | `04-package/specs/<风格>/` |
 | 发布台账与勘误 | `archive/releases/`、`qc/errata.yaml` |
