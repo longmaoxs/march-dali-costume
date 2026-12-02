@@ -1,0 +1,33 @@
+generated_by: system/tools/photos.py
+note: 变体 → 支系 → 证据；_shared 为跨变体通用证据
+by_variant:
+  _shared:
+    yunlong-heibupa:
+    - E-P006
+    - E-P007
+    heqing-dianbei:
+    - E-P009
+    - E-P010
+    - E-P011
+    - E-P015
+    - E-P019
+    - E-P020
+  bride:
+    heqing-diannan:
+    - E-P001
+    - E-P002
+    - E-P003
+    dali-zhoucheng:
+    - E-P004
+    - E-P005
+    heqing-dianbei:
+    - E-P016
+  girl:
+    jianchuan-sanhe:
+    - E-P008
+    heqing-dianbei:
+    - E-P012
+    - E-P013
+    - E-P014
+    - E-P017
+    - E-P018

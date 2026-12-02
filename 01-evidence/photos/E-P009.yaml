@@ -1,14 +1,25 @@
 id: E-P009
 type: photo
-grade: B
+branch: heqing-dianbei
 title: 甸北包头佩戴背面（蓝折扇面＋白锯齿＋红箍＋六银簪＋红穗）
 source: S014
+grade: B
 license: reference-only
-consent_id: null
 observed_at: 2024–2026
 angle: 背面
+parts:
+- head
+- silver
+variants: []
+occasion: daily
+age_group: young
+distance: half
+wear_state: worn
 near: false
 staged: false
+occlusion: 0.05
+width_px: 1080
+phash: 0034e38708884239
 use_for:
 - 扇面为整圆盘
 - 白锯齿连续

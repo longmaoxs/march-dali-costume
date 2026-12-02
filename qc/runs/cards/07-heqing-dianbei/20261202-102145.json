@@ -1,0 +1,25 @@
+{
+  "object": "cards/07-heqing-dianbei",
+  "ran_at": "2026-12-02T10:21:45",
+  "rules": [
+    {
+      "rule": "G1.5",
+      "status": "PASS",
+      "fails": []
+    },
+    {
+      "rule": "G1.7",
+      "status": "PASS",
+      "fails": []
+    },
+    {
+      "rule": "G1.8",
+      "status": "PASS",
+      "fails": []
+    }
+  ],
+  "inputs": {
+    "04-package/specs/watercolor/07-heqing-dianbei.yaml": "58ec37f401a6c4cb"
+  },
+  "verdict": "PASS"
+}

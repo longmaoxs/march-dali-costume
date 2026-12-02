@@ -1,14 +1,29 @@
 id: E-P012
 type: photo
-grade: C
+branch: heqing-dianbei
 title: 甸北少女正面全身（白衬衫＋黑领褂＋银链流苏＋绣花围裙）
 source: S015
+grade: C
 license: reference-only
-consent_id: null
 observed_at: 2024–2026
 angle: 正面
+parts:
+- head
+- under-layer
+- vest
+- apron
+- silver
+variants:
+- girl
+occasion: daily
+age_group: young
+distance: full
+wear_state: worn
 near: false
 staged: false
+occlusion: 0.05
+width_px: 900
+phash: 009a0eab1246b948
 use_for:
 - 头饰正面只见红箍与扇顶
 - 银链流苏挂右胸

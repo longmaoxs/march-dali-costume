@@ -66,6 +66,22 @@ for kind, keys in REQ.items():
             if k not in d:
                 warns.append(f"{os.path.relpath(p, ROOT)}: 缺字段 {k}")
 
+# 实拍登记：新九字段（缺则警告，缺 branch/parts 记 error）
+for f in glob.glob(os.path.join(ROOT, "01-evidence/photos/E-P*.yaml")):
+    d = yaml.safe_load(open(f, encoding="utf-8")) or {}
+    for k in ("branch", "parts"):
+        if not d.get(k):
+            errs.append(f"{os.path.relpath(f, ROOT)}: 缺 {k}（实拍必须标明支系与可见部件）")
+    for k in ("variants", "distance", "wear_state"):
+        if k not in d:
+            warns.append(f"{os.path.relpath(f, ROOT)}: 缺字段 {k}")
+    if d.get("wear_state") == "worn":
+        for k in ("occasion", "age_group"):
+            if not d.get(k):
+                warns.append(f"{os.path.relpath(f, ROOT)}: 穿着照缺 {k}")
+    if d.get("storage") == "local" and not d.get("width_px"):
+        warns.append(f"{os.path.relpath(f, ROOT)}: 缺 width_px（本地原图必须可判分辨率）")
+
 # 交叉引用
 for cid, paths in comps.items():
     d = yaml.safe_load(open(paths[0], encoding="utf-8"))

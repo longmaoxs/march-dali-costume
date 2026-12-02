@@ -1,13 +1,23 @@
 id: E-P006
 type: photo
-grade: B
+branch: yunlong-heibupa
 title: 云龙山地包头实拍
 source: S010
+grade: B
 license: reference-only
-consent_id: null
-observed_at: "2026-11-29"
+observed_at: '2026-11-29'
+parts:
+- head
+variants: []
+occasion: daily
+age_group: young
+distance: half
+wear_state: worn
 staged: false
-use_for: [宽扁包头＋长黑布须垂肩（修正「黑布筒」误绘）]
+occlusion: 0.1
+use_for:
+- 宽扁包头＋长黑布须垂肩（修正「黑布筒」误绘）
 storage: external
 url: https://aka.doubaocdn.com/l/qTaTXp04h3
 note: 仅作形制参照，不入库分发；引用前须核原站授权
+angle: 正面

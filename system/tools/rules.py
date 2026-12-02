@@ -3,7 +3,7 @@
 
 阈值不在脚本里，在 qc/rules/<rule>.yaml 的 params 段（见 qc/rules/README.md）。
 """
-import json, os, datetime
+import json, os, datetime, hashlib
 import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -22,7 +22,15 @@ def params(rule_id):
     return load(rule_id).get("params") or {}
 
 
-def record(kind, name, results):
+def _sha(path):
+    try:
+        with open(path, "rb") as f:
+            return hashlib.sha256(f.read()).hexdigest()[:16]
+    except Exception:
+        return ""
+
+
+def record(kind, name, results, inputs=None):
     """把一次闸门运行落盘到 qc/runs/<kind>/<name>/<时间戳>.json。
 
     results: [{"rule": "G1.5", "status": "BLOCKED"|"PASS", "fails": [...]}]
@@ -36,6 +44,7 @@ def record(kind, name, results):
         "object": f"{kind}/{name}",
         "ran_at": ts.isoformat(timespec="seconds"),
         "rules": results,
+        "inputs": {os.path.relpath(p, ROOT): _sha(p) for p in (inputs or []) if os.path.exists(p)},
         "verdict": "PASS" if all(r["status"] == "PASS" for r in results) else "BLOCKED",
     }
     out = os.path.join(d, ts.strftime("%Y%m%d-%H%M%S") + ".json")

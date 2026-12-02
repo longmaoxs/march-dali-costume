@@ -3,6 +3,7 @@ title: 实拍闸（无多角度实拍不得开画）
 standard: 00-standards/12-photo-first.md
 severity: block
 object: evidence-pack
+tier: a
 params:
   min_photos: 3
   required_angles: ["正面", "侧面", "背面"]

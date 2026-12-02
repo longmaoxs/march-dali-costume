@@ -60,23 +60,45 @@
 | heqing-dianbei | shared | vest | ✓ | ✓ | · | · | ✓ | ✓ |
 | heqing-diannan | shared | vest | ✓ | · | · | · | · | ✓ |
 
-## 三 · 证据视角
+## 三 · 证据视角（支系聚合）
 
 | 支系 | 正面 | 侧面 | 背面 | 近景 | 备注 |
 |---|---|---|---|---|---|
 | binchuan | · | · | · | · | 无实拍 |
 | dali-haidong | · | · | · | · | 无实拍 |
-| dali-zhoucheng | · | · | · | · | 无实拍 |
+| dali-zhoucheng | ✓ | · | · | · |  |
 | eryuan-fengyu | · | · | · | · | 无实拍 |
 | eryuan-laping | · | · | · | · | 无实拍 |
 | eryuan-xishan-qiaohou | · | · | · | · | 无实拍 |
 | heqing-dianbei | ✓ | ✓ | ✓ | · |  |
-| heqing-diannan | · | · | · | · | 无实拍 |
+| heqing-diannan | ✓ | ✓ | · | · |  |
 | jianchuan-jinhua | · | · | · | · | 无实拍 |
-| jianchuan-sanhe | · | · | · | · | 无实拍 |
+| jianchuan-sanhe | ✓ | · | · | · |  |
 | lijiang-jiuhe | · | · | · | · | 无实拍 |
 | yunlong-guanping | · | · | · | · | 无实拍 |
-| yunlong-heibupa | · | · | · | · | 无实拍 |
+| yunlong-heibupa | ✓ | · | · | · |  |
+
+## 四 · 证据覆盖（支系 × 部件 × 视角）
+
+| 支系 | 部件 | 正面 | 侧面 | 背面 | 近景 | 张数 |
+|---|---|---|---|---|---|---|
+| dali-zhoucheng | head | ✓ | · | · | ✓ | 2 |
+| dali-zhoucheng | silver | ✓ | · | · | ✓ | 1 |
+| heqing-dianbei | apron | ✓ | · | · | · | 4 |
+| heqing-dianbei | hair | · | · | ✓ | · | 1 |
+| heqing-dianbei | head | ✓ | ✓ | ✓ | ✓ | 12 |
+| heqing-dianbei | legwear | ✓ | · | · | · | 1 |
+| heqing-dianbei | shoes | ✓ | · | · | · | 1 |
+| heqing-dianbei | silver | ✓ | ✓ | ✓ | ✓ | 4 |
+| heqing-dianbei | textile | · | ✓ | · | · | 1 |
+| heqing-dianbei | trousers | ✓ | · | · | · | 1 |
+| heqing-dianbei | under-layer | ✓ | · | · | · | 1 |
+| heqing-dianbei | vest | ✓ | ✓ | · | · | 5 |
+| heqing-diannan | head | ✓ | ✓ | · | ✓ | 3 |
+| jianchuan-sanhe | head | ✓ | · | · | · | 1 |
+| yunlong-heibupa | head | ✓ | · | · | · | 2 |
+| yunlong-heibupa | outer-robe | ✓ | · | · | · | 1 |
+| yunlong-heibupa | textile | ✓ | · | · | · | 1 |
 
 ## 判定依据
 
@@ -89,4 +111,4 @@
 | 质检 | `qc/checks/*.yaml` 中该支系 `verdict.pass: true` |
 | 版式 | `04-package/card/<风格>/` 有该支系的卡面 |
 
-已知口径缺口：`E-Pxxx.yaml` 尚无 `parts:`／`variants:` 字段，证据表暂按支系聚合，部件级视角待补（见 `00-standards/18-structure.md` 第十节）。
+口径：第四张表按 `E-Pxxx.yaml` 的 `parts` 字段聚合，标「裁切」的件不计独立角度；出书线（G1.5b）按 `qc/rules/G1.5b.yaml` 判。

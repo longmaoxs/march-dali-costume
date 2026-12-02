@@ -1,13 +1,24 @@
 id: E-P005
 type: photo
-grade: B
+branch: dali-zhoucheng
 title: 白族新娘红绒球高冠实拍
 source: S012
+grade: B
 license: reference-only
-consent_id: null
-observed_at: "2026-11-29"
+observed_at: '2026-11-29'
+parts:
+- head
+variants:
+- bride
+occasion: wedding
+age_group: young
+distance: close
+wear_state: worn
 staged: false
-use_for: [高冠体量参照]
+occlusion: 0.1
+use_for:
+- 高冠体量参照
 storage: external
 url: https://aka.doubaocdn.com/l/Qey02Fs4fF
-note: 仅作形制参照，不入库分发；引用前须核原站授权
+note: 仅作形制参照，不入库分发；引用前须核原站授权；支系归属待核（同源 S012）
+angle: 正面

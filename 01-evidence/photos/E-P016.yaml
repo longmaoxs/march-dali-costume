@@ -1,14 +1,27 @@
 id: E-P016
 type: photo
-grade: C
+branch: heqing-dianbei
 title: 甸北新娘与新郎合影
 source: S016
+grade: C
 license: reference-only
-consent_id: null
 observed_at: 2024–2026
 angle: 正面
+parts:
+- head
+- silver
+- vest
+variants:
+- bride
+occasion: wedding
+age_group: young
+distance: half
+wear_state: worn
 near: false
 staged: false
+occlusion: 0.1
+width_px: 1504
+phash: 00879b352a712a52
 use_for:
 - 新娘头饰红蓝配色
 - 胸前银饰

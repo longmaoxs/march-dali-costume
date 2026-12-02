@@ -4,7 +4,8 @@
 
 ## 规矩
 
-- 文件名 = 闸门号：`G1.yaml`、`G1.5.yaml`、`G1.6.yaml`、`G1.7.yaml`、`G1.8.yaml`。
+- 文件名 = 闸门号：`G1.yaml`、`G1.5.yaml`、`G1.5b.yaml`、`G1.6.yaml`、`G1.7.yaml`、`G1.8.yaml`。
+- 两级实拍闸：`G1.5`（a，开工线，≥3 张即可动笔）／`G1.5b`（b，出书线，按证据矩阵计数）。
 - 每条规则必须写 `rule` / `title` / `standard` / `severity` / `params`，`params` 是脚本真正读的字段。
 - 改阈值＝改这里，不许改脚本、不许改规范正文（否则三处不一致）。
 - `rejects` 段登记**已知的反例**（真实踩过的错，指向 `qc/errata.yaml` 或 snapshot），用于冒烟回归。
@@ -13,7 +14,8 @@
 ## 执行
 
 ```bash
-python system/tools/gate.py 01-evidence/packs/<pack>   # 读 G1 / G1.5 / G1.6
+python system/tools/gate.py 01-evidence/packs/<pack>            # G1 / G1.5 / G1.6
+python system/tools/gate.py 01-evidence/packs/<pack> --tier-b   # 追加出书线 G1.5b
 python system/renderers/cards/build.py <spec>          # 读 G1.7 / G1.8
 ```
 

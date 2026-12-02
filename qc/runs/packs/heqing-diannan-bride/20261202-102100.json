@@ -1,0 +1,26 @@
+{
+  "object": "packs/heqing-diannan-bride",
+  "ran_at": "2026-12-02T10:21:00",
+  "rules": [
+    {
+      "rule": "G1",
+      "status": "BLOCKED",
+      "fails": [
+        "verdict.drawable = false"
+      ]
+    },
+    {
+      "rule": "G1.5",
+      "status": "BLOCKED",
+      "fails": [
+        "实拍 1 张，要求 ≥3（不得为同张裁切）",
+        "E-P001 缺 url，无法核对",
+        "缺角度 正面/背面（要求正面/侧面/背面三面齐全，见 00-standards/12、16）"
+      ]
+    }
+  ],
+  "inputs": {
+    "01-evidence/packs/heqing-diannan-bride/pack.yaml": "8321dda54bde0752"
+  },
+  "verdict": "BLOCKED"
+}

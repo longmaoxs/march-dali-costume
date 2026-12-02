@@ -14,19 +14,19 @@
 | [`dali-xizhou`](02-form/branches/dali-xizhou.yaml) | 大理·喜洲（待考） | 大理市·喜洲镇 | L3 | 0 | 0 | 0 | 0 | draft |
 | [`dali-yinqiao`](02-form/branches/dali-yinqiao.yaml) | 大理·银桥/湾桥/凤仪（待考） | 大理市·银桥镇、湾桥镇、凤仪镇 | L3 | 0 | 0 | 0 | 0 | index |
 | [`dali-yunnan`](02-form/branches/dali-yunnan.yaml) | 大理州 |  | L1 | 0 | 0 | 0 | 0 | index |
-| [`dali-zhoucheng`](02-form/branches/dali-zhoucheng.yaml) | 大理·周城 | 大理市·喜洲镇周城村 | L3 | 1 | 1 | 0 | 0 | verified |
+| [`dali-zhoucheng`](02-form/branches/dali-zhoucheng.yaml) | 大理·周城 | 大理市·喜洲镇周城村 | L3 | 1 | 1 | 2 | 0 | verified |
 | [`dalishi`](02-form/branches/dalishi.yaml) | 大理市 | 大理市 | L2 | 0 | 0 | 0 | 0 | index |
 | [`eryuan-dengchuan`](02-form/branches/eryuan-dengchuan.yaml) | 洱源·邓川/右所 | 洱源县·邓川镇、右所镇 | L3 | 0 | 0 | 0 | 0 | draft |
 | [`eryuan-fengyu`](02-form/branches/eryuan-fengyu.yaml) | 洱源·凤羽 | 洱源县·凤羽镇 | L3 | 1 | 1 | 0 | 0 | verified |
 | [`eryuan-laping`](02-form/branches/eryuan-laping.yaml) | 洱源·腊坪 | 洱源县·西山乡腊坪村 | L3 | 1 | 1 | 0 | 0 | reviewed |
 | [`eryuan-xishan-qiaohou`](02-form/branches/eryuan-xishan-qiaohou.yaml) | 洱源·西山/乔后 | 洱源县·西山乡、乔后镇 | L3 | 1 | 1 | 0 | 0 | reviewed |
 | [`eryuan`](02-form/branches/eryuan.yaml) | 洱源县 | 洱源县 | L2 | 0 | 0 | 0 | 0 | index |
-| [`heqing-dianbei`](02-form/branches/heqing-dianbei.yaml) | 鹤庆·甸北 | 鹤庆县·草海镇/板桥一带（坝子北） | L3 | 9 | 5 | 0 | 4 | verified |
-| [`heqing-diannan`](02-form/branches/heqing-diannan.yaml) | 鹤庆·甸南 | 鹤庆县·金墩乡（甸南片区） | L3 | 7 | 1 | 0 | 0 | verified |
+| [`heqing-dianbei`](02-form/branches/heqing-dianbei.yaml) | 鹤庆·甸北 | 鹤庆县·草海镇/板桥一带（坝子北） | L3 | 9 | 5 | 12 | 4 | verified |
+| [`heqing-diannan`](02-form/branches/heqing-diannan.yaml) | 鹤庆·甸南 | 鹤庆县·金墩乡（甸南片区） | L3 | 7 | 1 | 3 | 0 | verified |
 | [`heqing-liuhe`](02-form/branches/heqing-liuhe.yaml) | 鹤庆·六合/中江（待考） | 鹤庆县·六合乡、中江乡 | L3 | 0 | 0 | 0 | 0 | index |
 | [`heqing`](02-form/branches/heqing.yaml) | 鹤庆县 | 鹤庆县 | L2 | 0 | 0 | 0 | 4 | index |
 | [`jianchuan-jinhua`](02-form/branches/jianchuan-jinhua.yaml) | 剑川·金华 | 剑川县·金华镇（县城） | L3 | 1 | 1 | 0 | 0 | reviewed |
-| [`jianchuan-sanhe`](02-form/branches/jianchuan-sanhe.yaml) | 剑川·三河 | 剑川县·三河村（坝子北端，接丽江九河） | L3 | 1 | 1 | 0 | 0 | reviewed |
+| [`jianchuan-sanhe`](02-form/branches/jianchuan-sanhe.yaml) | 剑川·三河 | 剑川县·三河村（坝子北端，接丽江九河） | L3 | 1 | 1 | 1 | 0 | reviewed |
 | [`jianchuan-shaxi`](02-form/branches/jianchuan-shaxi.yaml) | 剑川·沙溪（待考） | 剑川县·沙溪镇 | L3 | 0 | 0 | 0 | 0 | index |
 | [`jianchuan`](02-form/branches/jianchuan.yaml) | 剑川县 | 剑川县 | L2 | 0 | 0 | 0 | 0 | index |
 | [`lanping`](02-form/branches/lanping.yaml) | 兰坪 | 兰坪县（州外） | L3 | 0 | 0 | 0 | 0 | draft |
@@ -38,7 +38,7 @@
 | [`yangbi`](02-form/branches/yangbi.yaml) | 漾濞 | 漾濞县 | L3 | 0 | 0 | 0 | 0 | index |
 | [`yunlong-baishi`](02-form/branches/yunlong-baishi.yaml) | 云龙·白石/长新（待考） | 云龙县·白石镇、长新乡 | L3 | 0 | 0 | 0 | 0 | index |
 | [`yunlong-guanping`](02-form/branches/yunlong-guanping.yaml) | 云龙·关坪 | 云龙县·关坪乡 | L3 | 1 | 1 | 0 | 0 | reviewed |
-| [`yunlong-heibupa`](02-form/branches/yunlong-heibupa.yaml) | 云龙·黑布帕（山地） | 云龙县·澜沧江流域山村（旧州/宝丰一带） | L3 | 1 | 1 | 0 | 0 | reviewed |
+| [`yunlong-heibupa`](02-form/branches/yunlong-heibupa.yaml) | 云龙·黑布帕（山地） | 云龙县·澜沧江流域山村（旧州/宝丰一带） | L3 | 1 | 1 | 2 | 0 | reviewed |
 | [`yunlong`](02-form/branches/yunlong.yaml) | 云龙县 | 云龙县 | L2 | 0 | 0 | 0 | 0 | index |
 
 ## 二 · 部件槽位（14）

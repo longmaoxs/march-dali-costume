@@ -1,13 +1,24 @@
 id: E-P003
 type: photo
-grade: B
+branch: heqing-diannan
 title: 甸南新娘侧面近景
 source: S002
+grade: B
 license: reference-only
-consent_id: null
-observed_at: "2026-11-29"
+observed_at: '2026-11-29'
+angle: 侧面
+parts:
+- head
+variants:
+- bride
+occasion: wedding
+age_group: young
+distance: close
+wear_state: worn
 staged: false
-use_for: [帽身与帽口两层关系、檐口细褶]
+occlusion: 0.05
+use_for:
+- 帽身与帽口两层关系、檐口细褶
 storage: external
 url: https://aka.doubaocdn.com/l/RiIlV2oWV9
 note: 仅作形制参照，不入库分发；引用前须核原站授权

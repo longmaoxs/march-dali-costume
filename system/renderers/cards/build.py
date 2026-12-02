@@ -134,9 +134,9 @@ def build(spec_path):
         msg = str(e)
         rid = msg.split()[0].replace("：", "") if msg else "G1"
         results.append({"rule": rid, "status": "BLOCKED", "fails": [msg]})
-        rules.record("cards", spec.get("name", "unknown"), results)
+        rules.record("cards", spec.get("name", "unknown"), results, inputs=[spec_path])
         raise
-    rules.record("cards", spec.get("name", "unknown"), results)
+    rules.record("cards", spec.get("name", "unknown"), results, inputs=[spec_path])
     missing = []
     for im in [spec["hero"]["img"]] + [t["img"] for t in spec["thumbs"]]:
         if not (ROOT / im).exists():

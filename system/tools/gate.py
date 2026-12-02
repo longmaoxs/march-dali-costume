@@ -6,14 +6,16 @@
 
 规范依据：00-standards/04-review.md、12-photo-first.md、13-proportion-sheet.md
 """
-import sys, os
+import sys, os, pathlib
 import yaml
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rules
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-pack_dir = sys.argv[1] if len(sys.argv) > 1 else None
+ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
+TIER_B = "--tier-b" in sys.argv
+pack_dir = ARGS[0] if ARGS else None
 if not pack_dir:
     sys.exit("用法: gate.py 01-evidence/packs/<name>")
 pack_dir = pack_dir if os.path.isabs(pack_dir) else os.path.join(ROOT, pack_dir)
@@ -48,7 +50,8 @@ for it in items:
     else:
         print(f"ERROR 证据 {it['id']} 文件不存在")
         rules.record("packs", pack_name, [{"rule": "G1", "status": "BLOCKED",
-                                            "fails": [f"证据 {it['id']} 文件不存在"]}])
+                                            "fails": [f"证据 {it['id']} 文件不存在"]}],
+                         inputs=[os.path.join(pack_dir, "pack.yaml")])
         sys.exit(1)
 
 if len(srcs) < p["min_independent_sources"]:
@@ -116,7 +119,7 @@ for f_ in FAILS:
     print(f"FAIL  {f_}")
 if finish("G1.5") == "BLOCKED":
     print("[G1.5] BLOCKED  无实拍不得开画（00-standards/12-photo-first.md）")
-    out = rules.record("packs", pack_name, results)
+    out = rules.record("packs", pack_name, results, inputs=[os.path.join(pack_dir, "pack.yaml")])
     print(f"记录已落盘：{os.path.relpath(out, ROOT)}")
     sys.exit(1)
 print("[G1.5] PASS")
@@ -153,10 +156,70 @@ for f_ in FAILS:
     print(f"FAIL  {f_}")
 if finish("G1.6") == "BLOCKED":
     print("[G1.6] BLOCKED  比例未测绘不得开画（00-standards/13-proportion-sheet.md）")
-    out = rules.record("packs", pack_name, results)
+    out = rules.record("packs", pack_name, results, inputs=[os.path.join(pack_dir, "pack.yaml")])
     print(f"记录已落盘：{os.path.relpath(out, ROOT)}")
     sys.exit(1)
 print("[G1.6] PASS")
-out = rules.record("packs", pack_name, results)
+
+# ---- G1.5b：出书线（证据矩阵） ----
+if TIER_B:
+    p = rules.params("G1.5b")
+    print(f"[G1.5b] 出书线  （阈值 qc/rules/G1.5b.yaml）")
+    FAILS = []
+    branches = [f.stem for f in (pathlib.Path(ROOT) / "02-form/branches").glob("*.yaml") if not f.stem.startswith("_")]
+    branch = pack.get("branch") or next((b for b in branches if pack_name.endswith(b)), None)
+    if not branch:
+        FAILS.append("无法从 pack 判定支系：请在 pack.yaml 写 branch: <支系 id>")
+    else:
+        def norm(a):
+            a = a or ""
+            if "斜" in a or "3/4" in a or "四分之三" in a: return "斜侧"
+            if "背" in a: return "背面"
+            if "正" in a: return "正面"
+            if "侧" in a: return "侧面"
+            return a or "未知"
+
+        own = []
+        for f in (pathlib.Path(ROOT) / "01-evidence/photos").glob("E-P*.yaml"):
+            d = yaml.safe_load(open(f, encoding="utf-8"))
+            if d.get("branch") == branch:
+                d["_angle"] = norm(d.get("angle"))
+                own.append(d)
+        cropped = [d for d in own if p.get("exclude_cropped") and "裁切" in (d.get("note") or "")]
+        clean = [d for d in own if d not in cropped]
+        if len(own) < p["min_total"]:
+            FAILS.append(f"实拍 {len(own)} 张，出书线要求 ≥{p['min_total']}")
+        angles = {d["_angle"] for d in clean}
+        miss = [x for x in p["required_angles"] if x not in angles]
+        if miss:
+            FAILS.append(f"缺角度 {'/'.join(miss)}（裁切件不计）")
+        close = sum(1 for d in own if d.get("distance") in ("close", "macro"))
+        if close < p["min_close"]:
+            FAILS.append(f"局部/微距仅 {close} 张，要求 ≥{p['min_close']}")
+        unworn = sum(1 for d in own if d.get("wear_state") in ("flat", "inside_out"))
+        if unworn < p["min_unworn"]:
+            FAILS.append(f"未穿戴平铺/翻里仅 {unworn} 张，要求 ≥{p['min_unworn']}")
+        occ = {d.get("occasion") for d in own if d.get("occasion")}
+        if len(occ) < p["min_occasions"]:
+            FAILS.append(f"场合仅 {len(occ)} 类（{'/'.join(sorted(occ)) or '无'}），要求 ≥{p['min_occasions']}")
+        ages = {d.get("age_group") for d in own if d.get("age_group")}
+        if len(ages) < p["min_age_groups"]:
+            FAILS.append(f"人群仅 {len(ages)} 类（{'/'.join(sorted(ages)) or '无'}），要求 ≥{p['min_age_groups']}")
+        comps = {c.name for c in (pathlib.Path(ROOT) / "02-form/components").iterdir() if c.is_dir()
+                 and any(f.stem.endswith("-" + branch) for f in c.glob("*.yaml"))}
+        parts = {x for d in own for x in (d.get("parts") or [])}
+        ratio = (len(comps & parts) / len(comps)) if comps else 1.0
+        if comps and ratio < p["min_part_coverage"]:
+            FAILS.append(f"部件实拍覆盖 {len(comps & parts)}/{len(comps)}（{ratio:.0%}），要求 ≥{p['min_part_coverage']:.0%}")
+    for f_ in FAILS:
+        print(f"FAIL  {f_}")
+    if finish("G1.5b") == "BLOCKED":
+        print("[G1.5b] BLOCKED  只够发小红书，不进书稿（docs/PLAN-evidence-expansion.md）")
+        out = rules.record("packs", pack_name, results, inputs=[os.path.join(pack_dir, "pack.yaml")])
+        print(f"记录已落盘：{os.path.relpath(out, ROOT)}")
+        sys.exit(1)
+    print("[G1.5b] PASS")
+
+out = rules.record("packs", pack_name, results, inputs=[os.path.join(pack_dir, "pack.yaml")])
 print(f"记录已落盘：{os.path.relpath(out, ROOT)}")
 sys.exit(0)

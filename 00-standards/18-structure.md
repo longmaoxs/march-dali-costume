@@ -210,8 +210,8 @@ README 顶部只嵌**按支系聚合的一行**，数字由 `docgen` 从 STATUS.
 1. `proportions/<branch>.yaml` 拆成 `index.yaml + <part>.yaml`（现在仍是单文件混合）。
 2. `components/*.yaml` 补 `variant_scope` 与 `variants:`（现在只有 head 有 `views`）。
 3. `outfits/*.yaml` 补 `identity` / `occasion` 字段。
-4. `E-Pxxx.yaml` 补 `parts:` / `variants:` 多值字段，并生成两份索引。
+4. ~~`E-Pxxx.yaml` 补 `parts:` / `variants:` 多值字段，并生成两份索引。~~ 已完成（v0.9.2：字段扩到十项，`photos.py` 生成两份索引）。
 5. `claims/` 独立目录与索引（现在内嵌 components）。
-6. `qc/runs/` 自动留档：`gate.py` 落盘而不是只打印。
+6. ~~`qc/runs/` 自动留档：`gate.py` 落盘而不是只打印。~~ 已完成（v0.9.1：`gate.py`/`build.py` 落 JSON，绑定输入 hash）。
 7. `system/tools/status.py`、`system/tools/check_dirs.py`、`system/tools/docgen.py` 三个生成器。
 8. LICENSE 在根目录已有，卡面 `img alt` 仍为空。

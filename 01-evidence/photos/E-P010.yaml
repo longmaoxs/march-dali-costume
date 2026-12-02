@@ -1,14 +1,23 @@
 id: E-P010
 type: photo
-grade: B
+branch: heqing-dianbei
 title: 甸北包头实物近景（卸下平放）
 source: S014
+grade: B
 license: reference-only
-consent_id: null
 observed_at: 2024–2026
 angle: 侧面
+parts:
+- head
+- silver
+variants: []
+distance: close
+wear_state: flat
 near: true
 staged: false
+occlusion: 0.0
+width_px: 1080
+phash: 00848d0e09b6a6aa
 use_for:
 - 扇面褶为竖向放射
 - 白锯齿为 W 形三角齿

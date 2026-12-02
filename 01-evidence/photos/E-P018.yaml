@@ -1,0 +1,32 @@
+id: E-P018
+type: photo
+branch: heqing-dianbei
+title: 甸北少女正面蹲姿（全身）
+source: S014
+grade: C
+license: reference-only
+observed_at: 2024–2026
+angle: 正面
+parts:
+- head
+- apron
+- legwear
+- shoes
+variants:
+- girl
+occasion: daily
+age_group: young
+distance: full
+wear_state: worn
+near: true
+staged: false
+occlusion: 0.15
+width_px: 900
+phash: 005a87a31eb6a630
+use_for:
+- 蹲姿下裙摆与绑腿关系
+- 鞋面
+storage: local
+local: 01-evidence/photos/heqing-dianbei/p09-front-squat.jpg
+url: 见 S014 / S015 原文页（照片转存于 local）
+note: 仅作形制参照，不入库分发；引用前须核原站授权

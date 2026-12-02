@@ -1,14 +1,27 @@
 id: E-P013
 type: photo
-grade: C
+branch: heqing-dianbei
 title: 甸北少女正面半身（日常街景）
 source: S015
+grade: C
 license: reference-only
-consent_id: null
 observed_at: 2024–2026
 angle: 正面
+parts:
+- head
+- vest
+- apron
+variants:
+- girl
+occasion: daily
+age_group: young
+distance: half
+wear_state: worn
 near: false
 staged: false
+occlusion: 0.1
+width_px: 900
+phash: 002e51a2deb52e52
 use_for:
 - 扇面后倾
 - 围裙长度盖膝

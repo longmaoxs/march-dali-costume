@@ -1,14 +1,25 @@
 id: E-P011
 type: photo
-grade: B
+branch: heqing-dianbei
 title: 甸北包头佩戴背面（另一拍摄对象）
 source: S014
+grade: B
 license: reference-only
-consent_id: null
 observed_at: 2024–2026
 angle: 背面
+parts:
+- head
+- hair
+variants: []
+occasion: daily
+age_group: young
+distance: half
+wear_state: worn
 near: false
 staged: false
+occlusion: 0.05
+width_px: 1080
+phash: 003468ed9345244c
 use_for:
 - 盘面直径约两倍头宽
 - 下方可见盘发与白领

@@ -1,0 +1,29 @@
+id: E-P019
+type: photo
+branch: heqing-dianbei
+title: 甸北头饰正面近景（裁切自街头照）
+source: S014
+grade: C
+license: reference-only
+observed_at: 2024–2026
+angle: 正面
+parts:
+- head
+variants: []
+occasion: daily
+age_group: young
+distance: close
+wear_state: worn
+near: true
+staged: false
+occlusion: 0.0
+width_px: 990
+phash: 00ebcf64c9d9b67a
+use_for:
+- 红箍正面高度
+- 扇顶外露宽度
+storage: local
+local: 01-evidence/photos/heqing-dianbei/p05-head-detail.jpg
+url: 见 S014 / S015 原文页（照片转存于 local）
+note: 仅作形制参照，不入库分发；引用前须核原站授权
+note_extra: 由 p05 裁切，不得单独计为独立角度

@@ -1,14 +1,24 @@
 id: E-P015
 type: photo
-grade: C
+branch: heqing-dianbei
 title: 甸北女子五人合影（多角度并置）
 source: S014
+grade: C
 license: reference-only
-consent_id: null
 observed_at: 2024–2026
 angle: 正面
+parts:
+- head
+variants: []
+occasion: daily
+age_group: young
+distance: full
+wear_state: worn
 near: false
 staged: false
+occlusion: 0.2
+width_px: 600
+phash: 0024a374ac316aac
 use_for:
 - 同一头饰在不同人身上的一致结构
 storage: local

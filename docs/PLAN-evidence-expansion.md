@@ -94,7 +94,7 @@ consent_id: ...
 | **G1.5a 开工线**（现有） | 允许动笔 | ≥3 张、正/侧/背齐、≥1 近景、≥1 A/B 级 | 不过＝不许画 |
 | **G1.5b 出书线**（新增） | 允许进书稿/发行包 | A 组 12 + B 组 10 + C 组 6 + D 组 5 + E 组 6，且 `parts` 覆盖该变体全部可见层 | 不过＝只能发小红书，不能进书 |
 
-实现方式：`qc/rules/G1.5.yaml` 加 `tier: a`，新建 `qc/rules/G1.5b.yaml`（`tier: b`，按矩阵计数），`gate.py` 支持 `--tier b`。这样流水线不被卡，出书有硬标准。
+实现方式：`qc/rules/G1.5.yaml` 加 `tier: a`，新建 `qc/rules/G1.5b.yaml`（`tier: b`，按矩阵计数），`gate.py` 支持 `--tier-b`。这样流水线不被卡，出书有硬标准。
 
 ---
 
@@ -110,16 +110,13 @@ consent_id: ...
 
 ---
 
-## 七、配套脚本（本次已落地 / 待补）
+## 七、配套脚本（v0.9.2 已全部落地）
 
-已落地：`qc/rules/`（阈值可改）、`qc/runs/`（闸门留痕）、`data/evidence.csv`（证据结构化出口）、`03-plate` 双层图。
-
-待补（按顺序）：
-
-1. `system/tools/photos.py` —— 生成 `_index-by-part.yaml`、`_index-by-variant.yaml`（`01-evidence/photos/README.md` 早就承诺过，还没实现）；顺带算 `phash` 与缺格清单。
-2. `01-evidence/photos/E-Pxxx.yaml` 批量补九个字段（从 `local` 路径读 `width_px`、从文件名推 `view`）。
-3. `qc/rules/G1.5b.yaml` + `gate.py --tier b`。
-4. `STATUS.md` 第四张表：**支系 × 变体 × 部件 ×（正/侧/背/近景）** 的证据覆盖格，直接暴露「老年装缺正面」这类洞。
+- `system/tools/photos.py`：生成 `_index-by-part.yaml` / `_index-by-variant.yaml`，算 `phash` 查重，打印每支系的缺格清单。
+- 20 条登记（原 16 条 + 补登 4 条此前漏登记的图）全部补齐十项字段。
+- `qc/rules/G1.5b.yaml` + `gate.py --tier-b`：出书线闸门（当前甸北 12 张、人群 1 类，判 BLOCKED 是正确的）。
+- `STATUS.md` 第四张表：支系 × 部件 × 正/侧/背/近景 的证据覆盖格。
+- `data/evidence.csv` 扩到 16 列，外部研究者可直接统计。
 
 ---
 

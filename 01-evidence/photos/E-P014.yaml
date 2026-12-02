@@ -1,14 +1,27 @@
 id: E-P014
 type: photo
-grade: C
+branch: heqing-dianbei
 title: 甸北少女 3/4 侧身（夜拍，云鹤楼前）
 source: S015
+grade: C
 license: reference-only
-consent_id: null
 observed_at: 2024–2026
-angle: 3/4 正面
+angle: 斜侧
+parts:
+- head
+- vest
+- textile
+variants:
+- girl
+occasion: daily
+age_group: young
+distance: half
+wear_state: worn
 near: false
 staged: false
+occlusion: 0.1
+width_px: 1067
+phash: 001c4d7f22abbc7d
 use_for:
 - 扇面偏斜
 - 披白点纱巾

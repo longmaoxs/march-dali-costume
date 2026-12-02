@@ -159,6 +159,32 @@ for b in sorted(comp_branches):
     note = "无实拍" if not a else ("角度字段待统一" if f_ == "·" else "")
     t3.append(f"| {b} | {f_} | {s_} | {bk} | {cl} | {note} |")
 
+# 表四：支系 × 部件 × 视角（证据覆盖格）
+ph_recs = []
+for f in (ROOT / "01-evidence/photos").glob("E-P*.yaml"):
+    doc = load(f)
+    if doc.get("branch"):
+        ph_recs.append(doc)
+
+
+def n_angle(docs, key):
+    for d in docs:
+        a = d.get("angle") or ""
+        if key == "正" and "正" in a: return True
+        if key == "侧" and "侧" in a: return True
+        if key == "背" and "背" in a: return True
+        if key == "近" and d.get("distance") in ("close", "macro"): return True
+    return False
+
+
+t4 = ["| 支系 | 部件 | 正面 | 侧面 | 背面 | 近景 | 张数 |", "|---|---|---|---|---|---|---|"]
+for b in sorted({d["branch"] for d in ph_recs}):
+    docs = [d for d in ph_recs if d["branch"] == b]
+    for part in sorted({p for d in docs for p in (d.get("parts") or [])}):
+        sub = [d for d in docs if part in (d.get("parts") or [])]
+        t4.append("| {} | {} | {} | {} | {} | {} | {} |".format(
+            b, part, *["✓" if n_angle(sub, k) else "·" for k in ("正", "侧", "背", "近")], len(sub)))
+
 total_cells = len(rows)
 done_cells = sum(1 for r in rows if r[3][O] == "done")
 summary = (f"支系 {len(branches)} · 部件槽位 {len(parts)} · 有部件的支系 {len(comp_branches)} · "
@@ -180,9 +206,13 @@ body = f"""# STATUS · 现在做到哪了
 
 {chr(10).join(t2)}
 
-## 三 · 证据视角
+## 三 · 证据视角（支系聚合）
 
 {chr(10).join(t3)}
+
+## 四 · 证据覆盖（支系 × 部件 × 视角）
+
+{chr(10).join(t4)}
 
 ## 判定依据
 
@@ -195,7 +225,7 @@ body = f"""# STATUS · 现在做到哪了
 | 质检 | `qc/checks/*.yaml` 中该支系 `verdict.pass: true` |
 | 版式 | `04-package/card/<风格>/` 有该支系的卡面 |
 
-已知口径缺口：`E-Pxxx.yaml` 尚无 `parts:`／`variants:` 字段，证据表暂按支系聚合，部件级视角待补（见 `00-standards/18-structure.md` 第十节）。
+口径：第四张表按 `E-Pxxx.yaml` 的 `parts` 字段聚合，标「裁切」的件不计独立角度；出书线（G1.5b）按 `qc/rules/G1.5b.yaml` 判。
 """
 
 (ROOT / "STATUS.md").write_text(body, encoding="utf-8")

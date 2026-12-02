@@ -1,3 +1,21 @@
+## 0.9.2 — 2026-12-02
+
+### 实拍登记补齐十项字段
+- `E-Pxxx.yaml` 新增 `branch` / `parts` / `variants` / `occasion` / `age_group` / `distance` / `wear_state` / `occlusion` / `width_px` / `phash`，全部 20 条登记补齐（原 16 条 + 补登此前漏登记的 p04 / p09 / 两张 head-detail）。
+- `validate.py` 对实拍登记加校验：缺 `branch` / `parts` 记 error，其余按场景 warn。
+
+### 索引与查重
+- 新增 `system/tools/photos.py`：生成 `_index-by-part.yaml`、`_index-by-variant.yaml`（按部件槽位与变体聚合），算 dhash 查重（防「同张裁切冒充独立角度」），打印每支系缺角度 / 缺部件 / 缺未穿戴 / 场合与人群不足。
+
+### 出书线闸门
+- 新增 `qc/rules/G1.5b.yaml` + `gate.py --tier-b`：≥30 张、四角度齐、局部 ≥10、未穿戴 ≥4、场合 ≥3 类、人群 ≥2 类、部件覆盖 ≥50%。`G1.5` 标注 `tier: a`（开工线）。
+- 当前甸北 12 张 / 人群 1 类，G1.5b 如实 BLOCKED——这就是「能发小红书、不能进书」的边界。
+
+### 可见性
+- `STATUS.md` 增第四张表：支系 × 部件 × 正/侧/背/近景的证据覆盖格（直接暴露「老年装缺正面」）。
+- `data/evidence.csv` 扩到 16 列。
+- `qc/runs/` 记录绑定输入 hash（`pack.yaml` / spec 的 sha256 前 16 位），补上「改完图再补记录」的漏洞。
+
 ## 0.9.1 — 2026-12-02
 
 ### 闸门从散文变成规则表

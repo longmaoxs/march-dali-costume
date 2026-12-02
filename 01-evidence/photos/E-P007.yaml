@@ -1,13 +1,25 @@
 id: E-P007
 type: photo
-grade: B
+branch: yunlong-heibupa
 title: 云龙关坪黑布包头全身照
 source: S010
+grade: B
 license: reference-only
-consent_id: null
-observed_at: "2026-11-29"
+observed_at: '2026-11-29'
+parts:
+- head
+- outer-robe
+- textile
+variants: []
+occasion: daily
+age_group: young
+distance: full
+wear_state: worn
 staged: false
-use_for: [撞色搭配、黑裙满绣]
+occlusion: 0.1
+use_for:
+- 撞色搭配、黑裙满绣
 storage: external
 url: https://aka.doubaocdn.com/l/bL5A7pccuM
 note: 仅作形制参照，不入库分发；引用前须核原站授权
+angle: 正面

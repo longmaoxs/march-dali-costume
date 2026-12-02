@@ -106,9 +106,12 @@ for f in sorted((ROOT / "01-evidence/photos").glob("E-P*.yaml")):
     d = load(f)
     photos.append({
         "id": f.stem, "branch": d.get("branch", ""), "parts": "/".join(d.get("parts") or []),
-        "variant": d.get("variant", ""), "angle": d.get("angle", ""), "grade": d.get("grade", ""),
-        "license": d.get("license", ""), "near": "1" if d.get("near") else "0",
-        "staged": "1" if d.get("staged") else "0",
+        "variants": "/".join(d.get("variants") or []), "angle": d.get("angle", ""),
+        "occasion": d.get("occasion", ""), "age_group": d.get("age_group", ""),
+        "distance": d.get("distance", ""), "wear_state": d.get("wear_state", ""),
+        "occlusion": d.get("occlusion", ""), "width_px": d.get("width_px", ""),
+        "grade": d.get("grade", ""), "license": d.get("license", ""),
+        "near": "1" if d.get("near") else "0", "staged": "1" if d.get("staged") else "0",
         "local": d.get("local", ""),
     })
 
@@ -145,8 +148,9 @@ with open(DATA / "coverage.csv", "w", newline="", encoding="utf-8") as f:
                             "1" if hits else "0", "1" if checks.get(b) else "0", "1" if cards.get(b) else "0"])
 
 with open(DATA / "evidence.csv", "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=["id", "branch", "parts", "variant", "angle", "grade",
-                                      "license", "near", "staged", "local"])
+    w = csv.DictWriter(f, fieldnames=["id", "branch", "parts", "variants", "angle", "occasion",
+                                      "age_group", "distance", "wear_state", "occlusion", "width_px",
+                                      "grade", "license", "near", "staged", "local"])
     w.writeheader()
     for p in photos:
         w.writerow(p)
