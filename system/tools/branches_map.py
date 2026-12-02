@@ -2,8 +2,9 @@
 
 数据：
     docs/figures/geo/dali-counties.json   大理州 12 县市行政边界（阿里 DataV）
+    docs/figures/geo/neighbor-*.json      州外邻县边界：玉龙 530721、兰坪 533325、隆阳 530502
     docs/figures/geo/erhai-osm.json       洱海水面（OpenStreetMap，ODbL，外环由 49 段拼接）
-    docs/figures/branches-map-points.yaml 支系点位与标签偏移（人工标定）
+    docs/figures/branches-map-points.yaml 支系点位（OSM place 节点坐标）与标签偏移
 
 用法：
     python system/tools/branches_map.py            # 生成 HTML
@@ -13,7 +14,7 @@
       --force-device-scale-factor=2 --screenshot=docs/figures/png/branches-map.png \
       --window-size=1500,2000 --hide-scrollbars "file://$PWD/docs/figures/branches-map.html"
 
-注意：点位不是测绘坐标，是「支系所在乡镇的大致位置」，精度 2–5 km，只用于示意分布。
+注意：点位是「支系所在乡镇／县城驻地」的 OSM 地名节点坐标（精度约 1 km），不是支系村坐标，只用于示意分布。
 """
 import json
 import math
@@ -30,6 +31,16 @@ OUT = ROOT / "docs/figures/branches-map.html"
 W, H = 1500, 2000
 FRAME = (56, 236, 1444, 1600)
 LAT0 = 25.85
+# 州外三支要上图，投影范围在州界外扩一点（度）：北为九河，西为阿石寨
+PAD = {"w": 0.03, "e": 0.02, "s": 0.02, "n": 0.105}
+
+# 邻县（州外）底图：极浅底 + 虚线边界，只为交代「这三个点在州外哪个方向」
+NEIGHBOR_FILES = {530721: "玉龙县", 533325: "兰坪县", 530502: "隆阳区"}
+NEIGHBOR_LABELS = {
+    530721: None,  # 玉龙一支已用「丽江·九河」自述，不再重复标县名
+    533325: (99.185, 26.618, "兰坪县 · 怒江"),
+    530502: (98.960, 25.145, "隆阳区 · 保山"),
+}
 
 # 白族占比分档（县级，来源见 docs/branches-report.md）
 BAI = {
@@ -43,12 +54,12 @@ TIER_COLOR = {"A": "#8b2e1f", "B": "#b4763a", "C": "#5c6b72"}
 
 # 县名标注位置（lon, lat）与字号，人工避让
 COUNTY_LABEL = {
-    532901: (100.352, 25.575, 25), 532922: (99.985, 25.455, 19),
-    532923: (100.615, 25.372, 20), 532924: (100.700, 25.830, 20),
-    532925: (100.662, 25.172, 19), 532926: (100.530, 24.955, 18),
-    532927: (100.205, 25.075, 20), 532928: (99.455, 25.534, 18),
-    532929: (99.215, 26.010, 20), 532930: (100.105, 26.235, 20),
-    532931: (99.700, 26.470, 20), 532932: (100.398, 26.520, 20),
+    532901: (100.380, 25.560, 33), 532922: (99.985, 25.455, 25),
+    532923: (100.640, 25.372, 26), 532924: (100.650, 25.905, 26),
+    532925: (100.680, 25.172, 25), 532926: (100.530, 24.955, 24),
+    532927: (100.205, 25.062, 26), 532928: (99.455, 25.520, 24),
+    532929: (99.215, 26.010, 26), 532930: (100.112, 26.245, 26),
+    532931: (99.700, 26.490, 26), 532932: (100.398, 26.545, 26),
 }
 
 
@@ -67,14 +78,16 @@ def rings(feature):
 
 
 def project(lon, lat, box):
-    """等距圆柱投影（按纬度压缩），等比放进 box。"""
+    """等距圆柱投影（按纬度压缩），等比放进 box；范围＝州界外扩 PAD。"""
     xs, ys = [], []
     for f in COUNTIES:
         for ring in rings(f):
             for lo, la in ring:
                 xs.append(lo * math.cos(math.radians(LAT0)))
                 ys.append(-la)
-    minx, maxx, miny, maxy = min(xs), max(xs), min(ys), max(ys)
+    k = math.cos(math.radians(LAT0))
+    minx, maxx = min(xs) - PAD["w"] * k, max(xs) + PAD["e"] * k
+    miny, maxy = min(ys) - PAD["n"], max(ys) + PAD["s"]
     x0, y0, x1, y1 = box
     s = min((x1 - x0) / (maxx - minx), (y1 - y0) / (maxy - miny))
     ox = x0 + ((x1 - x0) - (maxx - minx) * s) / 2
@@ -139,6 +152,8 @@ def inside(lon, lat, feature):
 
 
 COUNTIES = json.loads((GEO / "dali-counties.json").read_text())["features"]
+NEIGHBORS = [json.loads((GEO / f"neighbor-{ad}.json").read_text())["features"][0]
+             for ad in NEIGHBOR_FILES]
 ERHAI = json.loads((GEO / "erhai-osm.json").read_text())
 DATA = yaml.safe_load(PTS.read_text(encoding="utf-8"))
 
@@ -185,10 +200,10 @@ def name_of(ad):
 
 def check():
     bad = 0
+    nei = {f["properties"]["adcode"]: f for f in NEIGHBORS}
     for b in DATA["branches"]:
-        if b.get("outside"):
-            continue
-        f = next(x for x in COUNTIES if x["properties"]["adcode"] == b["county"])
+        pool = nei if b.get("outside") else {x["properties"]["adcode"]: x for x in COUNTIES}
+        f = pool[b["county"]]
         ok = inside(b["lon"], b["lat"], f)
         print(f"{'OK ' if ok else 'OUT'}  {b['n']:>2} {b['full']:<22} {f['properties']['name']}")
         bad += 0 if ok else 1
@@ -258,6 +273,28 @@ def build_svg():
         for f in COUNTIES for r in rings(f)
     )
 
+    # ── 州外邻区：极浅底 + 虚线界，只为交代三个州外支系的方向 ──
+    fx0, fy0, fx1, fy1 = box
+    neighbor_svg = (f'<clipPath id="mapbox"><rect x="{fx0}" y="{fy0}" '
+                    f'width="{fx1 - fx0}" height="{fy1 - fy0}"/></clipPath>'
+                    f'<g clip-path="url(#mapbox)">')
+    for f in NEIGHBORS:
+        for r in rings(f):
+            d = path_d(r, box, eps=0.004)
+            neighbor_svg += (f'<g filter="url(#wash2)"><path d="{d}" fill="#e9e3d6" '
+                             f'opacity="0.9"/></g>')
+            neighbor_svg += (f'<path d="{d}" fill="none" stroke="#bda98a" stroke-width="1.15" '
+                             f'opacity="0.55" stroke-dasharray="8 6"/>')
+    for ad, conf in NEIGHBOR_LABELS.items():
+        if not conf:
+            continue
+        lo, la, txt = conf
+        x, y = project(lo, la, box)
+        neighbor_svg += (f'<text x="{x:.0f}" y="{y:.0f}" text-anchor="middle" font-size="22" '
+                         f'font-family="Kaiti SC,STKaiti,serif" fill="#a8977c" opacity="0.85" '
+                         f'letter-spacing="4">{txt}</text>')
+    neighbor_svg += '</g>'
+
     county_svg = ""
     for f in COUNTIES:
         ad = f["properties"]["adcode"]
@@ -306,78 +343,63 @@ def build_svg():
                         f'font-family="Kaiti SC,STKaiti,serif" fill="#5b4a33" opacity="0.66" '
                         f'letter-spacing="3">{name_of(ad)}</text>')
 
-    lx, ly = project(100.198, 25.700, FRAME)
-    water_lab = (f'<text x="{lx:.0f}" y="{ly:.0f}" text-anchor="middle" font-size="12" '
-                 f'font-family="Kaiti SC,STKaiti,serif" fill="#2f5568" opacity="0.9" '
-                 f'letter-spacing="1">洱海</text>')
-    cx, cy = project(100.108, 25.855, box)
-    cang = (f'<g transform="translate({cx:.0f},{cy:.0f}) rotate(-74)" opacity="0.5">'
-            f'<text x="0" y="0" text-anchor="middle" font-size="14" '
-            f'font-family="Kaiti SC,STKaiti,serif" fill="#6b5334" letter-spacing="5">苍 山</text></g>')
+    lx, ly = project(100.172, 25.800, FRAME)
+    water_lab = (f'<g transform="translate({lx:.0f},{ly:.0f}) rotate(-77)">'
+                 f'<text x="0" y="0" text-anchor="middle" font-size="15" '
+                 f'font-family="Kaiti SC,STKaiti,serif" fill="#2f5568" opacity="0.92" '
+                 f'letter-spacing="6">洱海</text></g>')
+    cang = ""  # 苍山不再单独标注，避免与喜洲/银桥一带标签挤在一起
 
     dots = ""
     for b in DATA["branches"]:
-        if b.get("outside"):
-            continue
         x, y = project(b["lon"], b["lat"], box)
         col = TIER_COLOR[b["tier"]]
-        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="10" fill="{col}" opacity="0.14"/>'
-        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.4" fill="{col}" filter="url(#dot)"/>'
+        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="15" fill="{col}" opacity="0.13"/>'
+        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.4" fill="{col}" filter="url(#dot)"/>'
+        if b.get("outside"):
+            dots += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="11.5" fill="none" stroke="{col}" '
+                     f'stroke-width="1.2" opacity="0.7" stroke-dasharray="3.5 3.5"/>')
         lx2, ly2 = x + b["dx"], y + b["dy"]
         if b.get("leader"):
             dots += (f'<path d="M{x:.1f} {y:.1f} L{lx2:.1f} {ly2:.1f}" stroke="{col}" '
-                     f'stroke-width="0.65" opacity="0.5" fill="none"/>')
+                     f'stroke-width="0.7" opacity="0.45" fill="none"/>')
         anchor = "end" if b["dx"] < 0 else "start" if b["dx"] > 0 else "middle"
-        dots += (f'<text x="{lx2:.1f}" y="{ly2 + 5:.1f}" text-anchor="{anchor}" font-size="17" '
+        dots += (f'<text x="{lx2:.1f}" y="{ly2 + 7.5:.1f}" text-anchor="{anchor}" font-size="22" '
                  f'font-family="Kaiti SC,STKaiti,serif" fill="#3b2c1c">'
-                 f'<tspan font-size="13.5" fill="{col}">{b["n"]}</tspan> {b["name"]}</text>')
+                 f'<tspan font-size="16.5" fill="{col}">{b["n"]}</tspan> {b["name"]}</text>')
 
     # ── 右上角图例 ───────────────────────────────
     lg = ""
-    ax, ay = 1010, 100
-    lg += (f'<text x="{ax}" y="{ay}" font-size="14" font-family="PingFang SC,sans-serif" '
+    ax, ay = 900, 84
+    lg += (f'<text x="{ax}" y="{ay}" font-size="17" font-family="PingFang SC,sans-serif" '
            f'fill="#8b7a5f" letter-spacing="3">档案三档</text>')
     for i, (k, txt) in enumerate([("A", "A 可写"), ("B", "B 缺证据"), ("C", "C 只有坐标")]):
-        cx2 = ax + i * 132
-        lg += (f'<circle cx="{cx2 + 4}" cy="{ay + 26}" r="4.4" fill="{TIER_COLOR[k]}"/>'
-               f'<text x="{cx2 + 16}" y="{ay + 31}" font-size="13.5" fill="#4a3a28" '
+        cx2 = ax + i * 168
+        lg += (f'<circle cx="{cx2 + 5}" cy="{ay + 30}" r="5.6" fill="{TIER_COLOR[k]}"/>'
+               f'<text x="{cx2 + 20}" y="{ay + 37}" font-size="18" fill="#4a3a28" '
                f'font-family="Kaiti SC,STKaiti,serif">{txt}</text>')
-    ay2 = ay + 62
-    lg += (f'<text x="{ax}" y="{ay2}" font-size="14" font-family="PingFang SC,sans-serif" '
+    ay2 = ay + 64
+    lg += (f'<text x="{ax}" y="{ay2}" font-size="17" font-family="PingFang SC,sans-serif" '
            f'fill="#8b7a5f" letter-spacing="3">县级白族人口占比</text>')
     for i in range(5):
-        lg += (f'<rect x="{ax + i * 62}" y="{ay2 + 12}" width="56" height="15" fill="{FILL[i]}"'
+        lg += (f'<rect x="{ax + i * 74}" y="{ay2 + 12}" width="68" height="17" fill="{FILL[i]}"'
                f'{" stroke=\"#b9ae99\"" if i == 0 else ""}/>')
-        lg += (f'<text x="{ax + i * 62 + 28}" y="{ay2 + 44}" text-anchor="middle" font-size="11.5" '
+        lg += (f'<text x="{ax + i * 74 + 34}" y="{ay2 + 46}" text-anchor="middle" font-size="14" '
                f'fill="#5b4a33" font-family="PingFang SC,sans-serif">'
                f'{["无数据", "<20%", "20–60%", "60–80%", "≥80%"][i]}</text>')
 
-    # ── 州外三支说明框（图外，不落点）─────────────
-    outs = [b for b in DATA["branches"] if b.get("outside")]
-    px, py = 58, 1148
-    outside = (f'<g font-family="Kaiti SC,STKaiti,serif">'
-               f'<rect x="{px}" y="{py}" width="330" height="{72 + len(outs) * 25}" fill="#f7f0de" '
-               f'opacity="0.68" stroke="#c4b191" stroke-width="0.9" stroke-dasharray="5 4"/>'
-               f'<text x="{px + 14}" y="{py + 24}" font-size="13" font-family="PingFang SC,sans-serif" '
-               f'fill="#8b7a5f" letter-spacing="3">州外三支（不在本州境内）</text>')
-    for i, b in enumerate(outs):
-        yy = py + 48 + i * 25
-        outside += (f'<circle cx="{px + 18}" cy="{yy - 5}" r="3.4" fill="{TIER_COLOR[b["tier"]]}"/>'
-                    f'<text x="{px + 30}" y="{yy}" font-size="14.5" fill="#3b2c1c">'
-                    f'<tspan font-size="11.5" fill="{TIER_COLOR[b["tier"]]}">{b["n"]}</tspan> {b["name"]}</text>'
-                    f'<text x="{px + 318}" y="{yy}" text-anchor="end" font-size="11" '
-                    f'font-family="PingFang SC,sans-serif" fill="#8b7a5f">{b.get("where", "")}</text>')
-    outside += (f'<text x="{px + 14}" y="{py + 62 + len(outs) * 25}" font-size="10.5" '
-                f'font-family="PingFang SC,sans-serif" fill="#a2947c">点位在州界以外，未落于州图</text></g>')
+
+    # ── 州外三支已直接落点（虚线圆），不再另设说明框 ──
+    outside = ""
 
     title = f"""
 <g font-family="Songti SC,STSong,serif">
   <text x="56" y="118" font-size="50" fill="#3b2c1c" letter-spacing="9">大理白族服饰支系图</text>
-  <text x="60" y="160" font-size="17" fill="#7b6a52" letter-spacing="3" font-family="Kaiti SC,STKaiti,serif">
+  <text x="60" y="160" font-size="18" fill="#7b6a52" letter-spacing="2.5" font-family="Kaiti SC,STKaiti,serif">
     {DATA['meta']['subtitle']}　·　全库 35 条 = 27 条 L3 支系 + 6 条县域 + 2 条州域
   </text>
-  <text x="60" y="190" font-size="15" fill="#8b7a5f" letter-spacing="1.5" font-family="Kaiti SC,STKaiti,serif">
-    编号与下方名录对应；圆点颜色＝档案三档；底色＝县级白族人口占比。坝区尚白、山区尚黑，生计决定细节
+  <text x="60" y="190" font-size="16" fill="#8b7a5f" letter-spacing="1.5" font-family="Kaiti SC,STKaiti,serif">
+    编号与下方名录对应；圆点颜色＝档案三档；底色＝县级白族人口占比
   </text>
 </g>
 <path d="M56 210 L1444 210" stroke="#b9a683" stroke-width="0.9"/>
@@ -391,39 +413,40 @@ def build_svg():
         [22, 23, 24, 25, 26, 27],
     ]
     groups = {1: "大理市", 7: "鹤庆县", 10: "洱源县", 14: "剑川县",
-              17: "云龙县", 20: "宾川 / 祥云", 22: "弥渡 / 巍山 / 漾濞", 25: "州外（图外）"}
+              17: "云龙县", 20: "宾川 / 祥云", 22: "弥渡 / 巍山 / 漾濞", 25: "州外（图上）"}
     by_no = {b["n"]: b for b in DATA["branches"]}
     lst = ""
     xs = [56, 416, 776, 1136]
     for ci, col in enumerate(cols):
-        y = 1656
-        lst += (f'<text x="{xs[ci]}" y="{y - 26}" font-size="13" font-family="PingFang SC,sans-serif" '
+        y = 1650
+        lst += (f'<text x="{xs[ci]}" y="{y - 32}" font-size="15" font-family="PingFang SC,sans-serif" '
                 f'fill="#a2947c" letter-spacing="4">支系名录</text>' if ci == 0 else "")
         for n in col:
             b = by_no[n]
             if n in groups:
-                lst += (f'<text x="{xs[ci]}" y="{y}" font-size="12.5" '
+                lst += (f'<text x="{xs[ci]}" y="{y}" font-size="14.5" '
                         f'font-family="PingFang SC,sans-serif" fill="#9c8a6d" letter-spacing="3">'
                         f'{groups[n]}</text>')
-                y += 20
+                y += 24.5
             colr = TIER_COLOR[b["tier"]]
-            lst += f'<circle cx="{xs[ci] + 4}" cy="{y - 5}" r="3.2" fill="{colr}"/>'
-            lst += (f'<text x="{xs[ci] + 16}" y="{y}" font-size="15" '
+            lst += f'<circle cx="{xs[ci] + 5}" cy="{y - 6}" r="4" fill="{colr}"/>'
+            lst += (f'<text x="{xs[ci] + 20}" y="{y}" font-size="18" '
                     f'font-family="Kaiti SC,STKaiti,serif" fill="#3b2c1c">'
-                    f'<tspan font-size="12" fill="{colr}">{b["n"]:>2}</tspan>  {b["full"]}</text>')
-            y += 23
+                    f'<tspan font-size="14" fill="{colr}">{b["n"]:>2}</tspan>  {b["full"]}</text>')
+            y += 24
 
     src = f"""
 <g font-family="PingFang SC,sans-serif" fill="#8b7a5f">
   <path d="M56 1926 L1444 1926" stroke="#d8c9ab" stroke-width="0.7"/>
-  <text x="56" y="1952" font-size="11.5">底图　大理州 12 县市行政边界（阿里 DataV）· 洱海水面（OpenStreetMap，ODbL）</text>
-  <text x="56" y="1972" font-size="11.5">点位　支系所在乡镇的大致位置（精度 2–5 km），仅示意分布，不作地理量测依据</text>
-  <text x="56" y="1992" font-size="11.5">数据　人口占比见 docs/branches-report.md 总表；三档定义见该报告第六节　·　图版 v1 · 2026-12-02 · march-dali-costume</text>
+  <text x="56" y="1952" font-size="12.5">底图　大理州 12 县市行政边界、州外邻县（玉龙 / 兰坪 / 隆阳）（阿里 DataV）· 洱海水面（OpenStreetMap，ODbL）</text>
+  <text x="56" y="1972" font-size="12.5">点位　支系所在乡镇／县城的 OSM 地名节点坐标（非支系村坐标，精度约 1 km）· 阿石寨取瓦房乡驻地 · 仅示意分布</text>
+  <text x="56" y="1992" font-size="12.5">数据　人口占比见 docs/branches-report.md 总表；三档定义见该报告第六节　·　图版 v2 · 2026-12-02 · march-dali-costume</text>
 </g>
 """
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 {paper}
 {paper_rects}
+{neighbor_svg}
 {shadow}
 {county_svg}
 {gran}
