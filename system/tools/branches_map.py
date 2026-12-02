@@ -375,24 +375,24 @@ def build_svg():
 
     # ── 右上角图例 ───────────────────────────────
     lg = ""
-    ax, ay = 858, 72
-    lg += (f'<text x="{ax}" y="{ay}" font-size="18" font-family="PingFang SC,sans-serif" '
+    ax, ay = 852, 56
+    lg += (f'<text x="{ax}" y="{ay}" font-size="21" font-family="PingFang SC,sans-serif" '
            f'fill="#8b7a5f" letter-spacing="3">档案三档</text>')
     for i, (k, txt) in enumerate([("A", "A 可写"), ("B", "B 缺证据"), ("C", "C 只有坐标")]):
         cx2 = ax + i * 156
         lg += (f'<circle cx="{cx2 + 6}" cy="{ay + 27}" r="6" fill="{TIER_COLOR[k]}"/>'
-               f'<text x="{cx2 + 22}" y="{ay + 34}" font-size="19" fill="#4a3a28" '
+               f'<text x="{cx2 + 22}" y="{ay + 34}" font-size="21" fill="#4a3a28" '
                f'font-family="Kaiti SC,STKaiti,serif">{txt}</text>')
     lg += (f'<circle cx="{ax + 6}" cy="{ay + 56}" r="5.4" fill="#f8f2e2" stroke="#5c6b72" stroke-width="2.4"/>'
-           f'<text x="{ax + 22}" y="{ay + 63}" font-size="15.5" fill="#6b5a42" '
+           f'<text x="{ax + 22}" y="{ay + 63}" font-size="17.5" fill="#6b5a42" '
            f'font-family="Kaiti SC,STKaiti,serif">空心＝县域级待考，只有县名、没有村点</text>')
-    ay2 = ay + 86
-    lg += (f'<text x="{ax}" y="{ay2}" font-size="18" font-family="PingFang SC,sans-serif" '
+    ay2 = ay + 108
+    lg += (f'<text x="{ax}" y="{ay2}" font-size="21" font-family="PingFang SC,sans-serif" '
            f'fill="#8b7a5f" letter-spacing="3">县级白族人口占比</text>')
     for i in range(5):
-        lg += (f'<rect x="{ax + i * 74}" y="{ay2 + 10}" width="68" height="16" fill="{FILL[i]}"'
+        lg += (f'<rect x="{ax + i * 74}" y="{ay2 + 8}" width="68" height="16" fill="{FILL[i]}"'
                f'{" stroke=\"#b9ae99\"" if i == 0 else ""}/>')
-        lg += (f'<text x="{ax + i * 74 + 34}" y="{ay2 + 44}" text-anchor="middle" font-size="14" '
+        lg += (f'<text x="{ax + i * 74 + 34}" y="{ay2 + 42}" text-anchor="middle" font-size="16" '
                f'fill="#5b4a33" font-family="PingFang SC,sans-serif">'
                f'{["无数据", "<20%", "20–60%", "60–80%", "≥80%"][i]}</text>')
 
@@ -425,13 +425,13 @@ def build_svg():
     lst = ""
     xs = [56, 416, 776, 1136]
     for ci, col in enumerate(cols):
-        y = 1648
-        lst += (f'<text x="{xs[ci]}" y="{y - 34}" font-size="16" font-family="PingFang SC,sans-serif" '
+        y = 1606
+        lst += (f'<text x="{xs[ci]}" y="{y - 32}" font-size="19" font-family="PingFang SC,sans-serif" '
                 f'fill="#a2947c" letter-spacing="4">支系名录</text>' if ci == 0 else "")
         for n in col:
             b = by_no[n]
             if n in groups:
-                lst += (f'<text x="{xs[ci]}" y="{y}" font-size="16" '
+                lst += (f'<text x="{xs[ci]}" y="{y}" font-size="18" '
                         f'font-family="PingFang SC,sans-serif" fill="#9c8a6d" letter-spacing="3">'
                         f'{groups[n]}</text>')
                 y += 26
@@ -441,17 +441,18 @@ def build_svg():
                         f'stroke="{colr}" stroke-width="2"/>')
             else:
                 lst += f'<circle cx="{xs[ci] + 6}" cy="{y - 7}" r="4.6" fill="{colr}"/>'
-            lst += (f'<text x="{xs[ci] + 22}" y="{y}" font-size="20" '
+            lst += (f'<text x="{xs[ci] + 22}" y="{y}" font-size="22" '
                     f'font-family="Kaiti SC,STKaiti,serif" fill="#3b2c1c">'
-                    f'<tspan font-size="15" fill="{colr}">{b["n"]:>2}</tspan>  {b["full"]}</text>')
-            y += 25
+                    f'<tspan font-size="17" fill="{colr}">{b["n"]:>2}</tspan>  {b["full"]}</text>')
+            y += 24
 
     src = f"""
 <g font-family="PingFang SC,sans-serif" fill="#8b7a5f">
-  <path d="M56 1926 L1444 1926" stroke="#d8c9ab" stroke-width="0.7"/>
-  <text x="56" y="1952" font-size="12.5">底图　大理州 12 县市行政边界、州外邻县（玉龙 / 兰坪 / 隆阳）（阿里 DataV）· 洱海水面（OpenStreetMap，ODbL）</text>
-  <text x="56" y="1972" font-size="12.5">点位　支系所在乡镇／县城的 OSM 地名节点坐标（非支系村坐标，精度约 1 km）· 阿石寨取瓦房乡驻地 · 仅示意分布</text>
-  <text x="56" y="1992" font-size="12.5">数据　全库 35 条 = 27 条 L3 支系 + 6 条县域 + 2 条州域；人口占比与三档定义见 docs/branches-report.md　·　图版 v3 · 2026-12-02</text>
+  <path d="M56 1892 L1026 1892" stroke="#d8c9ab" stroke-width="0.7"/>
+  <text x="56" y="1918" font-size="15">底图　12 县市界 + 邻县（玉龙 / 永胜 / 兰坪 / 隆阳）· 阿里 DataV · 洱海水面 OSM（ODbL）</text>
+  <text x="56" y="1942" font-size="15">点位　支系所在乡镇／县城的 OSM 地名节点，非村坐标，精度约 1 km；阿石寨取瓦房乡驻地</text>
+  <text x="56" y="1966" font-size="15">数据　35 条 = 27 条 L3 支系 + 6 条县域 + 2 条州域　·　图版 v3 · 2026-12-02</text>
+  <text x="56" y="1990" font-size="15">口径　三档定义与县级白族占比的来源、算法见 docs/branches-report.md</text>
 </g>
 """
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
@@ -470,7 +471,7 @@ def build_svg():
 {lg}
 {lst}
 {src}
-  <image href="brand/logo-lockup-clear.png" x="1252" y="1918" width="196" height="63"/>
+  <image href="brand/logo-lockup-clear.png" x="1058" y="1868" width="386" height="123"/>
 </svg>"""
 
 
