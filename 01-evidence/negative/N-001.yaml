@@ -1,0 +1,8 @@
+id: N-001
+claim: 省博「蝴蝶泉边好梳妆」展品页中那张青绿长衣全身照，不是鹤庆甸南新娘服，是宾川白族新娘服
+against: heqing-diannan
+basis: 昆明信息港展品页图注顺序；服色（绿色右衽长衣＋绿阔腿裤＋粉鞋）与甸南文字（黑缎面比甲＋红色灯芯绒）不符，与宾川文字逐项吻合
+confidence: settled
+observed_at: '2026-12-02'
+action: 照片改归 binchuan（E-P058），甸南不留此图
+type: negative

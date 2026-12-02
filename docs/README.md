@@ -11,6 +11,7 @@
 6. 常见错误二十例（都是本项目真实踩过的）
 
 已成篇：
+- [coverage-matrix.md](coverage-matrix.md) —— **证据覆盖十二轴**：支系×部件×场合×年龄×性别×变体×视角×景别×穿着状态×年代×地域层级×反证；含 P1 六支体检表与按轴的补料清单（2026-12-03）→ [可读版](preview/coverage-matrix.html)
 - [branches-report.md](branches-report.md) —— **支系报告（第一阶段：认定）**：35 条支系的位置/人口/白族占比/生计/形制三档、州庆官方口径校核、冠形谱系、缺口清单（2026-12-02）→ [可读版](preview/branches-report.html)
 - [ROADMAP.md](ROADMAP.md) —— **现行路线图**：先定支系（主册 12 支）→ 撑部件骨架 → 按批次收证据 → 出图（2026-12-02）
 - [ONLINE-SOURCING.md](ONLINE-SOURCING.md) —— **网上优先**：四条来源通道、许可两档、Commons 检索 playbook、首批 11 张台账（2026-12-02）

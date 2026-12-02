@@ -1,0 +1,8 @@
+id: N-004
+claim: 甸南常服与甸南新娘装不是同一套，不能共用同一组照片
+against: heqing-diannan
+basis: E-L013 逐件尺寸全为新娘装；E-P001–E-P003 未标婚否与场合，实为混档
+confidence: open
+observed_at: '2026-12-02'
+action: 现有 3 张须重新标注场合与变体，或分套补拍
+type: negative

@@ -1,0 +1,333 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>coverage-matrix</title><style>
+body{max-width:960px;margin:0 auto;padding:32px 24px 80px;background:#faf8f4;color:#1c1c1c;
+font-family:"PingFang SC","Hiragino Sans GB","Source Han Serif SC",serif;line-height:1.75;font-size:16px}
+h1{font-size:30px;border-bottom:2px solid #1c1c1c;padding-bottom:12px}
+h2{font-size:22px;margin-top:40px;border-left:6px solid #c0392b;padding-left:12px}
+h3{font-size:18px;margin-top:28px}
+img{max-width:100%;display:block;margin:16px auto;border:1px solid #e2ddd2;background:#fff}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14px}
+th,td{border:1px solid #ddd6c8;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f0ebdf}
+code{background:#efeae0;padding:2px 5px;border-radius:3px;font-size:13px}
+pre{background:#efeae0;padding:14px;overflow-x:auto;border-radius:4px}
+blockquote{border-left:4px solid #c0392b;margin:16px 0;padding:6px 16px;color:#555}
+</style></head><body><h1 id="_1">证据覆盖矩阵（十二轴）</h1>
+<blockquote>
+<p>一份证据"全不全"，不是看总张数，是看<strong>十二个轴上的格子有没有填</strong>。同一张照片只能落一格；某轴一整列是空的，就说明这一类形制我们压根没见过。
+数据来源：<code>01-evidence/photos/E-P*.yaml</code>、<code>02-form/{branches,components,outfits}</code>；本表由 <code>system/tools/matrix.py --csv</code> 生成（<code>data/matrix-cells.csv</code>、<code>data/matrix-axes.csv</code>）。
+统计口径：2026-12-02 收盘，实拍 58 张、构件 27 个、套 17 套、支系 35 条。</p>
+</blockquote>
+<h2 id="_2">一 · 十二个轴</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>轴</th>
+<th>取值</th>
+<th>为什么必须有这一轴</th>
+<th>现有字段</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>支系</td>
+<td>35 条（L1 州 / L2 县 / L3 乡镇）</td>
+<td>支系是全库的第一坐标</td>
+<td><code>branch</code> ✅</td>
+</tr>
+<tr>
+<td>2</td>
+<td>部件</td>
+<td>19 类（head／shirt／vest／apron／trousers／shoes…）</td>
+<td>缺一件就等于这套衣服画不全</td>
+<td><code>parts</code> ✅</td>
+</tr>
+<tr>
+<td>3</td>
+<td>场合</td>
+<td>日常／劳作／节庆／婚礼／丧葬／祭祀／舞台</td>
+<td>同一支系在不同场合<strong>换整套</strong>（如周城新娘 vs 老年）</td>
+<td><code>occasion</code> ✅</td>
+</tr>
+<tr>
+<td>4</td>
+<td>年龄／生命阶段</td>
+<td>幼童／少女／新婚／中年／老年</td>
+<td>白族服饰几乎<strong>用衣服标年龄</strong>（三河层数、周城独辫 vs 挽髻）</td>
+<td><code>age_group</code> ✅</td>
+</tr>
+<tr>
+<td>5</td>
+<td>性别</td>
+<td>女／男</td>
+<td>男装（三滴水、白羊皮褂）是独立体系，现在一张没有</td>
+<td><strong>缺</strong>，须补 <code>gender</code></td>
+</tr>
+<tr>
+<td>6</td>
+<td>变体</td>
+<td>常服／少女装／新娘装／盛装／丧服</td>
+<td>与"场合"交叉但不重合：新娘装有"穿前／穿后"之分</td>
+<td><code>variants</code>，大量空</td>
+</tr>
+<tr>
+<td>7</td>
+<td>视角</td>
+<td>正面／斜侧／侧面／背面／俯视</td>
+<td>后脑是白族头饰的<strong>识别面</strong>（满月帕绒球、黑布帕长须）</td>
+<td><code>angle</code> ✅</td>
+</tr>
+<tr>
+<td>8</td>
+<td>景别</td>
+<td>近景／半身／全身／中景</td>
+<td>全身给比例，近景给针法与件数，缺一不可</td>
+<td><code>distance</code> ✅</td>
+</tr>
+<tr>
+<td>9</td>
+<td>穿着状态</td>
+<td>穿着／实物（人台、馆藏）／平铺（布料、绣片）</td>
+<td>平铺是唯一能数褶、数珠、看针法的形态</td>
+<td><code>wear_state</code> ✅</td>
+</tr>
+<tr>
+<td>10</td>
+<td>年代</td>
+<td>今制／1980 前／民国以前</td>
+<td>消失的形制只能靠老照片（如甸北黑巾、白头巾）</td>
+<td><strong>缺</strong>，须补 <code>era</code></td>
+</tr>
+<tr>
+<td>11</td>
+<td>地域层级</td>
+<td>村／乡／县／州／跨州</td>
+<td>只到县的材料不能写成某村的形制</td>
+<td><strong>缺</strong>，须补 <code>locality_level</code></td>
+</tr>
+<tr>
+<td>12</td>
+<td>证据性质</td>
+<td>正证／反证（明确"没有"）</td>
+<td>「关坪不是黑布帕」这类结论，必须有地方落</td>
+<td><strong>缺</strong>，另立 <code>01-evidence/negative/</code></td>
+</tr>
+</tbody>
+</table>
+<p>另有两个横向标记，不算轴但决定能不能用：<strong>证据等级</strong>（A 政府/期刊、B 媒体/展签、C 百科）与<strong>许可</strong>（redistributable／internal-only）。</p>
+<h2 id="p1">二 · P1 六支 × 部件（照片张数）</h2>
+<table>
+<thead>
+<tr>
+<th>支系</th>
+<th>head</th>
+<th>hair</th>
+<th>shirt</th>
+<th>under</th>
+<th>vest</th>
+<th>robe</th>
+<th>apron</th>
+<th>ribbon</th>
+<th>trousers</th>
+<th>legwear</th>
+<th>shoes</th>
+<th>silver</th>
+<th>textile</th>
+<th>合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>甸北</td>
+<td>14</td>
+<td>1</td>
+<td>3</td>
+<td>1</td>
+<td>8</td>
+<td>·</td>
+<td>10</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>47</td>
+</tr>
+<tr>
+<td>甸南</td>
+<td>3</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>3</td>
+</tr>
+<tr>
+<td>周城</td>
+<td>5</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>1</td>
+<td>·</td>
+<td>1</td>
+<td>1</td>
+<td>·</td>
+<td>10</td>
+</tr>
+<tr>
+<td>凤羽</td>
+<td>6</td>
+<td>·</td>
+<td>2</td>
+<td>·</td>
+<td>3</td>
+<td>·</td>
+<td>1</td>
+<td>·</td>
+<td>1</td>
+<td>·</td>
+<td>1</td>
+<td>·</td>
+<td>·</td>
+<td>15</td>
+</tr>
+<tr>
+<td>三河</td>
+<td>2</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>1</td>
+<td>·</td>
+<td>1</td>
+<td>·</td>
+<td>1</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>6</td>
+</tr>
+<tr>
+<td>黑布帕</td>
+<td>2</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>1</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>·</td>
+<td>1</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<p>一眼可见的病：<strong>头重脚轻</strong>。全库构件 27 个里 13 个是 head，其余每类 0–2 个；照片同理，head 34 张（多张重复计），裤 3、鞋 3、绑腿 1。</p>
+<h2 id="_3">三 · 各轴现状（张数）</h2>
+<table>
+<thead>
+<tr>
+<th>轴</th>
+<th>已填</th>
+<th>空</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>场合</td>
+<td>日常 24、节庆 7、婚礼 7、舞台 2</td>
+<td><strong>劳作 0、丧葬 0、祭祀 0</strong></td>
+<td>白族服饰最能分辨支系的恰是劳作装与丧服，现在为零</td>
+</tr>
+<tr>
+<td>年龄</td>
+<td>青年 25、老年 8、中年 5、幼童 1</td>
+<td><strong>少女 0</strong></td>
+<td>少女装（凤凰帽、兔耳帕、喜鹊尾）是命名起点，居然没有一张专门的少女照</td>
+</tr>
+<tr>
+<td>变体</td>
+<td>新娘 6、少女 6</td>
+<td><strong>常服 0、节庆 0、老年 0</strong></td>
+<td>变体字段 46/58 为空，等于没登记</td>
+</tr>
+<tr>
+<td>视角</td>
+<td>正面 38、斜侧 11、侧面 4、<strong>背面 4</strong></td>
+<td>—</td>
+<td>背面仅周城 1、甸北 2、云龙 1；黑布帕"露顶"必须看背面，一张也没有</td>
+</tr>
+<tr>
+<td>景别</td>
+<td>半身 20、全身 17、近景 17、中景 4</td>
+<td>—</td>
+<td>尚可，但近景几乎全在甸北围腰</td>
+</tr>
+<tr>
+<td>穿着状态</td>
+<td>穿着 39、实物 12、<strong>平铺 7</strong></td>
+<td>—</td>
+<td>扎染布、挑花布没有一张平铺，纹样无法复刻</td>
+</tr>
+<tr>
+<td>性别</td>
+<td>女 17 套 / 27 构件</td>
+<td><strong>男 0</strong></td>
+<td>男装（三滴水、羊皮褂、剪刀口鞋）整条线空白</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_4">四 · 还缺的四个轴（建议加）</h2>
+<ol>
+<li><strong>性别</strong>——现在 17 套、27 件全是 women。男装不是"附属"，是另一套裁剪体系（三滴水三层、羊皮褂、剪刀口鞋、八角巾）。要么明确写"本册只做女装"，要么补。</li>
+<li><strong>年代</strong>——甸北的黑巾、白头巾"一度只留在老照片和长辈的回忆里"（腾讯 2026-04 那篇的原话），这类<strong>已消失形制</strong>只有老照片能证；没有年代轴，新旧形制会被画成同一件。</li>
+<li><strong>地域层级</strong>——现在大量材料只到县（"云龙山地""剑川四档"）。只到县的材料写进某村条目，就是把县级共性冒充村级形制。</li>
+<li><strong>反证</strong>——库里有几条重要结论是"这支不是那样"：关坪与黑布帕不同路、甸南常服与新娘装不是一套、省博那张图不是甸南。这些现在散在 pack 的 <code>limits</code> 里，没有独立位置，下次容易被推翻或被忘掉。</li>
+</ol>
+<h2 id="_5">五 · 按轴列出的补料清单（直接可执行）</h2>
+<p><strong>部件</strong>（最急）
+- 甸南：衣、围腰、方巾、鞋、绑腿，全套穿着照（现在只有头）
+- 周城：上装、围腰、扎染布平铺
+- 黑布帕：围腰、裤、鞋；头巾两端的网状纹近景
+- 三河：层数可数的侧面近景、背披、挂巾</p>
+<p><strong>场合</strong>
+- 劳作装：甸北白头巾劳作、周城扎染作坊、云龙山地背篓
+- 丧葬：全库只有 1 套 outfit（无照片），且此前已定"绿绳禁绘"，须取文献口径而非照片
+- 祭祀／本主会：可与绕三灵材料合并找</p>
+<p><strong>年龄</strong>
+- 少女专门照：凤羽（凤凰帽本为十三四岁而设）、三河（兔耳形单层）、周城（独辫盘帕）</p>
+<p><strong>视角</strong>
+- 背面：黑布帕婚后"露顶"、凤羽凤凰帽后沿翘起、甸南盘盘帽后箍</p>
+<p><strong>穿着状态</strong>
+- 平铺：周城扎染（板蓝根染）、甸北飘带、三河挑花头巾、甸南方巾</p>
+<p><strong>性别</strong>
+- 男装：三滴水、羊皮褂、剪刀口鞋、白/蓝包头（州政府 E-L023 有文字，缺图）</p>
+<h2 id="g15c">六 · 建议加一道闸：G1.5c 覆盖闸</h2>
+<p>现有 G1.5b 只查"张数／角度／可分发"，会放过"12 张全是头"这种假达标（甸北就是）。建议：</p>
+<ul>
+<li>进 <code>02-form</code> 画稿前，该支系必须满足：<strong>部件 ≥4 类</strong>、<strong>场合 ≥2 种</strong>、<strong>年龄 ≥2 档</strong>、<strong>视角含背面或侧面</strong>、<strong>至少 1 张平铺或实物</strong>。</li>
+<li><code>matrix.py</code> 直接输出这份体检单，进 <code>qc/runs/</code> 存档，不达标不出卡。</li>
+</ul>
+<hr />
+<p><strong>下一步只做一件事</strong>：按第五节的清单去补"部件"和"场合"两轴——这是目前最空的，也最容易靠一次田野或一次馆藏申请解决。</p><footer style="margin-top:60px;color:#888;font-size:13px">march-dali-costume · 自包含预览（图片已内嵌）</footer></body></html>
