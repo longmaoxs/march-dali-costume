@@ -35,9 +35,10 @@ LAT0 = 25.85
 PAD = {"w": 0.03, "e": 0.02, "s": 0.02, "n": 0.105}
 
 # 邻县（州外）底图：极浅底 + 虚线边界，只为交代「这三个点在州外哪个方向」
-NEIGHBOR_FILES = {530721: "玉龙县", 533325: "兰坪县", 530502: "隆阳区"}
+NEIGHBOR_FILES = {530721: "玉龙县", 530722: "永胜县", 533325: "兰坪县", 530502: "隆阳区"}
 NEIGHBOR_LABELS = {
     530721: None,  # 玉龙一支已用「丽江·九河」自述，不再重复标县名
+    530722: (100.618, 26.712, "永胜县 · 丽江"),
     533325: (99.185, 26.618, "兰坪县 · 怒江"),
     530502: (98.960, 25.145, "隆阳区 · 保山"),
 }
@@ -54,12 +55,12 @@ TIER_COLOR = {"A": "#8b2e1f", "B": "#b4763a", "C": "#5c6b72"}
 
 # 县名标注位置（lon, lat）与字号，人工避让
 COUNTY_LABEL = {
-    532901: (100.380, 25.560, 33), 532922: (99.985, 25.455, 25),
-    532923: (100.640, 25.372, 26), 532924: (100.650, 25.905, 26),
-    532925: (100.680, 25.172, 25), 532926: (100.530, 24.955, 24),
-    532927: (100.205, 25.062, 26), 532928: (99.455, 25.520, 24),
-    532929: (99.215, 26.010, 26), 532930: (100.112, 26.245, 26),
-    532931: (99.700, 26.490, 26), 532932: (100.398, 26.545, 26),
+    532901: (100.380, 25.560, 40), 532922: (99.985, 25.450, 30),
+    532923: (100.640, 25.372, 30), 532924: (100.650, 25.905, 30),
+    532925: (100.688, 25.168, 29), 532926: (100.530, 24.950, 28),
+    532927: (100.205, 25.058, 30), 532928: (99.455, 25.515, 28),
+    532929: (99.215, 26.010, 30), 532930: (100.112, 26.245, 30),
+    532931: (99.700, 26.490, 30), 532932: (100.398, 26.545, 30),
 }
 
 
@@ -354,8 +355,12 @@ def build_svg():
     for b in DATA["branches"]:
         x, y = project(b["lon"], b["lat"], box)
         col = TIER_COLOR[b["tier"]]
-        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="15" fill="{col}" opacity="0.13"/>'
-        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.4" fill="{col}" filter="url(#dot)"/>'
+        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="17" fill="{col}" opacity="0.13"/>'
+        if b.get("level") == "county":
+            dots += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.4" fill="#f8f2e2" '
+                     f'stroke="{col}" stroke-width="2.4"/>')
+        else:
+            dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6.2" fill="{col}" filter="url(#dot)"/>'
         if b.get("outside"):
             dots += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="11.5" fill="none" stroke="{col}" '
                      f'stroke-width="1.2" opacity="0.7" stroke-dasharray="3.5 3.5"/>')
@@ -364,30 +369,32 @@ def build_svg():
             dots += (f'<path d="M{x:.1f} {y:.1f} L{lx2:.1f} {ly2:.1f}" stroke="{col}" '
                      f'stroke-width="0.7" opacity="0.45" fill="none"/>')
         anchor = "end" if b["dx"] < 0 else "start" if b["dx"] > 0 else "middle"
-        dots += (f'<text x="{lx2:.1f}" y="{ly2 + 7.5:.1f}" text-anchor="{anchor}" font-size="22" '
+        dots += (f'<text x="{lx2:.1f}" y="{ly2 + 9:.1f}" text-anchor="{anchor}" font-size="26" '
                  f'font-family="Kaiti SC,STKaiti,serif" fill="#3b2c1c">'
-                 f'<tspan font-size="16.5" fill="{col}">{b["n"]}</tspan> {b["name"]}</text>')
+                 f'<tspan font-size="19" fill="{col}">{b["n"]}</tspan> {b["name"]}</text>')
 
     # ── 右上角图例 ───────────────────────────────
     lg = ""
-    ax, ay = 900, 84
-    lg += (f'<text x="{ax}" y="{ay}" font-size="17" font-family="PingFang SC,sans-serif" '
+    ax, ay = 858, 72
+    lg += (f'<text x="{ax}" y="{ay}" font-size="18" font-family="PingFang SC,sans-serif" '
            f'fill="#8b7a5f" letter-spacing="3">档案三档</text>')
     for i, (k, txt) in enumerate([("A", "A 可写"), ("B", "B 缺证据"), ("C", "C 只有坐标")]):
-        cx2 = ax + i * 168
-        lg += (f'<circle cx="{cx2 + 5}" cy="{ay + 30}" r="5.6" fill="{TIER_COLOR[k]}"/>'
-               f'<text x="{cx2 + 20}" y="{ay + 37}" font-size="18" fill="#4a3a28" '
+        cx2 = ax + i * 156
+        lg += (f'<circle cx="{cx2 + 6}" cy="{ay + 27}" r="6" fill="{TIER_COLOR[k]}"/>'
+               f'<text x="{cx2 + 22}" y="{ay + 34}" font-size="19" fill="#4a3a28" '
                f'font-family="Kaiti SC,STKaiti,serif">{txt}</text>')
-    ay2 = ay + 64
-    lg += (f'<text x="{ax}" y="{ay2}" font-size="17" font-family="PingFang SC,sans-serif" '
+    lg += (f'<circle cx="{ax + 6}" cy="{ay + 56}" r="5.4" fill="#f8f2e2" stroke="#5c6b72" stroke-width="2.4"/>'
+           f'<text x="{ax + 22}" y="{ay + 63}" font-size="15.5" fill="#6b5a42" '
+           f'font-family="Kaiti SC,STKaiti,serif">空心＝县域级待考，只有县名、没有村点</text>')
+    ay2 = ay + 86
+    lg += (f'<text x="{ax}" y="{ay2}" font-size="18" font-family="PingFang SC,sans-serif" '
            f'fill="#8b7a5f" letter-spacing="3">县级白族人口占比</text>')
     for i in range(5):
-        lg += (f'<rect x="{ax + i * 74}" y="{ay2 + 12}" width="68" height="17" fill="{FILL[i]}"'
+        lg += (f'<rect x="{ax + i * 74}" y="{ay2 + 10}" width="68" height="16" fill="{FILL[i]}"'
                f'{" stroke=\"#b9ae99\"" if i == 0 else ""}/>')
-        lg += (f'<text x="{ax + i * 74 + 34}" y="{ay2 + 46}" text-anchor="middle" font-size="14" '
+        lg += (f'<text x="{ax + i * 74 + 34}" y="{ay2 + 44}" text-anchor="middle" font-size="14" '
                f'fill="#5b4a33" font-family="PingFang SC,sans-serif">'
                f'{["无数据", "<20%", "20–60%", "60–80%", "≥80%"][i]}</text>')
-
 
     # ── 州外三支已直接落点（虚线圆），不再另设说明框 ──
     outside = ""
@@ -396,7 +403,7 @@ def build_svg():
 <g font-family="Songti SC,STSong,serif">
   <text x="56" y="118" font-size="50" fill="#3b2c1c" letter-spacing="9">大理白族服饰支系图</text>
   <text x="60" y="160" font-size="18" fill="#7b6a52" letter-spacing="2.5" font-family="Kaiti SC,STKaiti,serif">
-    {DATA['meta']['subtitle']}　·　全库 35 条 = 27 条 L3 支系 + 6 条县域 + 2 条州域
+    {DATA['meta']['subtitle']}
   </text>
   <text x="60" y="190" font-size="16" fill="#8b7a5f" letter-spacing="1.5" font-family="Kaiti SC,STKaiti,serif">
     编号与下方名录对应；圆点颜色＝档案三档；底色＝县级白族人口占比
@@ -418,29 +425,33 @@ def build_svg():
     lst = ""
     xs = [56, 416, 776, 1136]
     for ci, col in enumerate(cols):
-        y = 1650
-        lst += (f'<text x="{xs[ci]}" y="{y - 32}" font-size="15" font-family="PingFang SC,sans-serif" '
+        y = 1648
+        lst += (f'<text x="{xs[ci]}" y="{y - 34}" font-size="16" font-family="PingFang SC,sans-serif" '
                 f'fill="#a2947c" letter-spacing="4">支系名录</text>' if ci == 0 else "")
         for n in col:
             b = by_no[n]
             if n in groups:
-                lst += (f'<text x="{xs[ci]}" y="{y}" font-size="14.5" '
+                lst += (f'<text x="{xs[ci]}" y="{y}" font-size="16" '
                         f'font-family="PingFang SC,sans-serif" fill="#9c8a6d" letter-spacing="3">'
                         f'{groups[n]}</text>')
-                y += 24.5
+                y += 26
             colr = TIER_COLOR[b["tier"]]
-            lst += f'<circle cx="{xs[ci] + 5}" cy="{y - 6}" r="4" fill="{colr}"/>'
-            lst += (f'<text x="{xs[ci] + 20}" y="{y}" font-size="18" '
+            if b.get("level") == "county":
+                lst += (f'<circle cx="{xs[ci] + 6}" cy="{y - 7}" r="4.4" fill="#f8f2e2" '
+                        f'stroke="{colr}" stroke-width="2"/>')
+            else:
+                lst += f'<circle cx="{xs[ci] + 6}" cy="{y - 7}" r="4.6" fill="{colr}"/>'
+            lst += (f'<text x="{xs[ci] + 22}" y="{y}" font-size="20" '
                     f'font-family="Kaiti SC,STKaiti,serif" fill="#3b2c1c">'
-                    f'<tspan font-size="14" fill="{colr}">{b["n"]:>2}</tspan>  {b["full"]}</text>')
-            y += 24
+                    f'<tspan font-size="15" fill="{colr}">{b["n"]:>2}</tspan>  {b["full"]}</text>')
+            y += 25
 
     src = f"""
 <g font-family="PingFang SC,sans-serif" fill="#8b7a5f">
   <path d="M56 1926 L1444 1926" stroke="#d8c9ab" stroke-width="0.7"/>
   <text x="56" y="1952" font-size="12.5">底图　大理州 12 县市行政边界、州外邻县（玉龙 / 兰坪 / 隆阳）（阿里 DataV）· 洱海水面（OpenStreetMap，ODbL）</text>
   <text x="56" y="1972" font-size="12.5">点位　支系所在乡镇／县城的 OSM 地名节点坐标（非支系村坐标，精度约 1 km）· 阿石寨取瓦房乡驻地 · 仅示意分布</text>
-  <text x="56" y="1992" font-size="12.5">数据　人口占比见 docs/branches-report.md 总表；三档定义见该报告第六节　·　图版 v2 · 2026-12-02 · march-dali-costume</text>
+  <text x="56" y="1992" font-size="12.5">数据　全库 35 条 = 27 条 L3 支系 + 6 条县域 + 2 条州域；人口占比与三档定义见 docs/branches-report.md　·　图版 v3 · 2026-12-02</text>
 </g>
 """
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
@@ -459,6 +470,7 @@ def build_svg():
 {lg}
 {lst}
 {src}
+  <image href="brand/logo-lockup-clear.png" x="1252" y="1918" width="196" height="63"/>
 </svg>"""
 
 

@@ -6,6 +6,7 @@
 |---|---|---|---|
 | `dali-counties.json` | 大理州 12 县市行政边界（FeatureCollection，含 adcode / center / centroid） | 阿里 DataV `geo.datav.aliyun.com/areas_v3/bound/532900_full.json` | 数据来自阿里云 DataV.GeoAtlas，使用时保留出处 |
 | `neighbor-530721.json` | 玉龙纳西族自治县（丽江）边界，只用于画州外邻区浅底 | 阿里 DataV `areas_v3/bound/530721.json` | 同上 |
+| `neighbor-530722.json` | 永胜县（丽江）边界，仅作邻区方位浅底（永胜不属大理，无白族支系条目） | 阿里 DataV `areas_v3/bound/530722.json` | 同上 |
 | `neighbor-533325.json` | 兰坪白族普米族自治县（怒江）边界 | 阿里 DataV `areas_v3/bound/533325.json` | 同上 |
 | `neighbor-530502.json` | 保山市隆阳区边界 | 阿里 DataV `areas_v3/bound/530502.json` | 同上 |
 | `erhai-osm.json` | 洱海水面（relation 254433，外环被切成 49 段，需拼接） | OpenStreetMap，经 Overpass API 取 `natural=water` | ODbL，出图必须署名 © OpenStreetMap contributors |
