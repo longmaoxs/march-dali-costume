@@ -39,7 +39,7 @@ NEIGHBOR_FILES = {530721: "玉龙县", 530722: "永胜县", 533325: "兰坪县",
 NEIGHBOR_LABELS = {
     530721: None,  # 玉龙一支已用「丽江·九河」自述，不再重复标县名
     530722: (100.618, 26.712, "永胜县 · 丽江"),
-    533325: (99.185, 26.618, "兰坪县 · 怒江"),
+    533325: (99.185, 26.618, "兰坪县"),
     530502: (98.960, 25.145, "隆阳区 · 保山"),
 }
 
@@ -194,8 +194,11 @@ def erhai_ring():
 def name_of(ad):
     for f in COUNTIES:
         if f["properties"]["adcode"] == ad:
-            return (f["properties"]["name"].replace("彝族回族自治县", "")
-                    .replace("彝族自治县", "").replace("白族自治县", ""))
+            nm = (f["properties"]["name"].replace("彝族回族自治县", "")
+                  .replace("彝族自治县", "").replace("白族自治县", ""))
+            if not nm.endswith("县") and not nm.endswith("市"):
+                nm += "县"
+            return nm
     return ""
 
 
@@ -471,7 +474,7 @@ def build_svg():
 {lg}
 {lst}
 {src}
-  <image href="brand/logo-lockup-clear.png" x="1058" y="1868" width="386" height="123"/>
+  <image href="brand/logo-lockup-clear.png" x="960" y="1814" width="484" height="156"/>
 </svg>"""
 
 
