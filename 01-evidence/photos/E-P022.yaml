@@ -1,0 +1,40 @@
+id: E-P022
+type: photo
+branch: dali-yunnan
+title: 白族女装（云南民族博物馆，麻布＋贝壳饰）
+source: S017
+grade: B
+photo_type: museum
+license: Public domain (Daderot)
+license_class: redistributable
+observed_at: 待考（藏品年代未著录）
+angle: 正面
+parts:
+- head
+- sash
+- apron
+- textile
+- carried
+- under-layer
+variants: []
+occasion: null
+age_group: null
+distance: full
+wear_state: flat
+near: false
+staged: false
+occlusion: 0.1
+width_px: 2250
+phash: f88d8c9c8c0c0c8c
+use_for:
+- 黑麻布衣身＋白麻布袖拼接
+- 贝壳串腰带（三股＋大珠）
+- 满绣围腰分五段配色
+- 黑百褶裙下摆白织带
+- 胸口白贝壳坠串
+- 绣花挎包
+storage: local
+local: 01-evidence/photos/dali-yunnan/w02-ghost-full-front.jpg
+url: https://commons.wikimedia.org/wiki/File:ynnm-hemp-shell
+note: 贝壳饰工艺罕见，可能是鹤庆/剑川/兰坪一带；支系无著录，暂归 dali-yunnan，待文献或田野确认后可迁。 原图 3240x4320，入库为长边 ≤3000
+  访问副本（sha256 a618b4753fe0290b）。

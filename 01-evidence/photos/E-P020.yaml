@@ -24,5 +24,7 @@ use_for:
 storage: local
 local: 01-evidence/photos/heqing-dianbei/p06-head-detail.jpg
 url: 见 S014 / S015 原文页（照片转存于 local）
-note: 仅作形制参照，不入库分发；引用前须核原站授权
+note: '仅作形制参照，不入库分发；引用前须核原站授权 媒体转引图，仅可作形制核对，不可分发（license_class: internal-only）。'
 note_extra: 由 p06 裁切，不得单独计为独立角度
+photo_type: web
+license_class: internal-only

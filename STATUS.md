@@ -82,6 +82,17 @@
 
 | 支系 | 部件 | 正面 | 侧面 | 背面 | 近景 | 张数 |
 |---|---|---|---|---|---|---|
+| dali-yunnan | apron | ✓ | · | · | · | 5 |
+| dali-yunnan | carried | ✓ | · | · | · | 1 |
+| dali-yunnan | head | ✓ | ✓ | · | ✓ | 9 |
+| dali-yunnan | outer-robe | ✓ | · | · | · | 2 |
+| dali-yunnan | sash | ✓ | · | · | · | 2 |
+| dali-yunnan | shoes | ✓ | · | · | · | 1 |
+| dali-yunnan | silver | ✓ | ✓ | · | ✓ | 5 |
+| dali-yunnan | textile | ✓ | · | · | ✓ | 6 |
+| dali-yunnan | trousers | ✓ | · | · | · | 4 |
+| dali-yunnan | under-layer | ✓ | · | · | · | 4 |
+| dali-yunnan | vest | ✓ | · | · | · | 3 |
 | dali-zhoucheng | head | ✓ | · | · | ✓ | 2 |
 | dali-zhoucheng | silver | ✓ | · | · | ✓ | 1 |
 | heqing-dianbei | apron | ✓ | · | · | · | 4 |
@@ -99,6 +110,17 @@
 | yunlong-heibupa | head | ✓ | · | · | · | 2 |
 | yunlong-heibupa | outer-robe | ✓ | · | · | · | 1 |
 | yunlong-heibupa | textile | ✓ | · | · | · | 1 |
+
+## 五 · 来源通道与许可（网上优先之后，把「能进书」和「只能核形制」分开）
+
+| 支系 | 登记 | 田野 | 博物馆 | 档案 | 网络 | 派生 | 可分发 | 仅内部 | 判读 |
+|---|---|---|---|---|---|---|---|---|---|
+| dali-yunnan | 11 | 0 | 5 | 1 | 5 | 0 | 10 | 1 | 无田野实拍 |
+| dali-zhoucheng | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 无田野实拍、可分发不足 8 |
+| heqing-dianbei | 12 | 0 | 0 | 0 | 12 | 0 | 0 | 12 | 无田野实拍、可分发不足 8 |
+| heqing-diannan | 3 | 0 | 0 | 0 | 3 | 0 | 0 | 3 | 无田野实拍、可分发不足 8 |
+| jianchuan-sanhe | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 无田野实拍、可分发不足 8 |
+| yunlong-heibupa | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 无田野实拍、可分发不足 8 |
 
 ## 判定依据
 

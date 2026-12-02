@@ -111,6 +111,8 @@ for f in sorted((ROOT / "01-evidence/photos").glob("E-P*.yaml")):
         "distance": d.get("distance", ""), "wear_state": d.get("wear_state", ""),
         "occlusion": d.get("occlusion", ""), "width_px": d.get("width_px", ""),
         "grade": d.get("grade", ""), "license": d.get("license", ""),
+        "photo_type": d.get("photo_type", ""), "license_class": d.get("license_class", ""),
+        "source": d.get("source", ""),
         "near": "1" if d.get("near") else "0", "staged": "1" if d.get("staged") else "0",
         "local": d.get("local", ""),
     })
@@ -150,7 +152,8 @@ with open(DATA / "coverage.csv", "w", newline="", encoding="utf-8") as f:
 with open(DATA / "evidence.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=["id", "branch", "parts", "variants", "angle", "occasion",
                                       "age_group", "distance", "wear_state", "occlusion", "width_px",
-                                      "grade", "license", "near", "staged", "local"])
+                                      "grade", "license", "photo_type", "license_class", "source",
+                                      "near", "staged", "local"])
     w.writeheader()
     for p in photos:
         w.writerow(p)

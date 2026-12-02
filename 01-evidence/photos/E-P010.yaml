@@ -26,5 +26,7 @@ use_for:
 storage: local
 local: 01-evidence/photos/heqing-dianbei/p02-object-side.jpg
 url: 见 S014 / S015 原文页（照片转存于 local）
-note: 仅作形制参照，不入库分发；引用前须核原站授权
+note: '仅作形制参照，不入库分发；引用前须核原站授权 媒体转引图，仅可作形制核对，不可分发（license_class: internal-only）。'
 angle_note: 器物平放侧视，扇面呈窄边，用于判断厚度
+photo_type: web
+license_class: internal-only

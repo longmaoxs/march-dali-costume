@@ -1,0 +1,36 @@
+id: E-P026
+type: photo
+branch: dali-yunnan
+title: 白族群像：多名青年女子与一名男子（演出／接待场合）
+source: S017
+grade: C
+photo_type: web
+license: GFDL 1.2
+license_class: internal-only
+observed_at: 2024–2026
+angle: 正面
+parts:
+- head
+- vest
+- apron
+- textile
+- silver
+variants: []
+occasion: stage
+age_group: young
+distance: full
+wear_state: worn
+near: false
+staged: false
+occlusion: 0.1
+width_px: 2288
+phash: f2b2ba3a6befb7b6
+use_for:
+- 立式折扇冠的另一种红花装饰形态
+- 多支系头饰并置对照
+- 红缎领褂的配色
+storage: local
+local: 01-evidence/photos/dali-yunnan/w06-group-full-front.jpg
+url: https://commons.wikimedia.org/wiki/File:bai-female-costumes
+note: GFDL 不进书稿（与 CC 不兼容），仅内部核对；闪光灯直打、画质一般，仅作配色与场合参考。 原图 2288x1712，入库为长边 ≤3000 访问副本（sha256
+  05505224ac47a1c6）。

@@ -211,6 +211,12 @@ if TIER_B:
         ratio = (len(comps & parts) / len(comps)) if comps else 1.0
         if comps and ratio < p["min_part_coverage"]:
             FAILS.append(f"部件实拍覆盖 {len(comps & parts)}/{len(comps)}（{ratio:.0%}），要求 ≥{p['min_part_coverage']:.0%}")
+        redist = sum(1 for d in own if d.get("license_class") == "redistributable")
+        if redist < p.get("min_redistributable", 0):
+            FAILS.append(f"可分发（版权干净、能进书）仅 {redist} 张，要求 ≥{p['min_redistributable']}")
+        field = sum(1 for d in own if d.get("photo_type") == "field")
+        if field < p.get("min_field", 0):
+            FAILS.append(f"田野实拍仅 {field} 张，要求 ≥{p['min_field']}（网上转引不能替代三面同人实拍）")
     for f_ in FAILS:
         print(f"FAIL  {f_}")
     if finish("G1.5b") == "BLOCKED":

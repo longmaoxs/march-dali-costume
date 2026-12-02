@@ -1,0 +1,37 @@
+id: E-P024
+type: photo
+branch: dali-yunnan
+title: 白族男装（普洱市博物馆·序厅，舞台化陈列）
+source: S017
+grade: B
+photo_type: museum
+license: CC BY-SA 4.0
+license_class: redistributable
+observed_at: 待考（藏品年代未著录）
+angle: 正面
+parts:
+- head
+- outer-robe
+- sash
+- trousers
+- textile
+variants: []
+occasion: stage
+age_group: null
+distance: full
+wear_state: flat
+near: false
+staged: false
+occlusion: 0.1
+width_px: 1443
+phash: 32b3f0d4e869e99c
+use_for:
+- 男装头巾缠法（红白条＋绣片）
+- 对襟短褂的镶滚与绒球装饰
+- 腰封＋半圆绣兜
+- 阔腿裤脚绣带
+storage: local
+local: 01-evidence/photos/dali-yunnan/w04-mannequin-full-front.jpg
+url: https://commons.wikimedia.org/wiki/File:puer-male
+note: 明显为演出版／舞台化男装（大红缎、绒球、龙纹绣），不可作日常形制依据，只作 stage 场合与男装部位分布参考。 原图 1647x3424，入库为长边
+  ≤3000 访问副本（sha256 7a14d205d22464e5）。

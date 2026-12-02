@@ -21,5 +21,7 @@ use_for:
 - 撞色搭配、黑裙满绣
 storage: external
 url: https://aka.doubaocdn.com/l/bL5A7pccuM
-note: 仅作形制参照，不入库分发；引用前须核原站授权
+note: '仅作形制参照，不入库分发；引用前须核原站授权 媒体转引图，仅可作形制核对，不可分发（license_class: internal-only）。'
 angle: 正面
+photo_type: web
+license_class: internal-only

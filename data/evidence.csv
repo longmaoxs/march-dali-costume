@@ -1,21 +1,32 @@
-id,branch,parts,variants,angle,occasion,age_group,distance,wear_state,occlusion,width_px,grade,license,near,staged,local
-E-P001,heqing-diannan,head,bride,侧面,wedding,young,half,worn,0.1,,B,reference-only,0,0,
-E-P002,heqing-diannan,head,bride,正面,wedding,young,half,worn,0.05,,B,reference-only,0,0,
-E-P003,heqing-diannan,head,bride,侧面,wedding,young,close,worn,0.05,,B,reference-only,0,0,
-E-P004,dali-zhoucheng,head/silver,bride,正面,wedding,young,close,worn,0.05,,B,reference-only,0,0,
-E-P005,dali-zhoucheng,head,bride,正面,wedding,young,close,worn,0.1,,B,reference-only,0,0,
-E-P006,yunlong-heibupa,head,,正面,daily,young,half,worn,0.1,,B,reference-only,0,0,
-E-P007,yunlong-heibupa,head/outer-robe/textile,,正面,daily,young,full,worn,0.1,,B,reference-only,0,0,
-E-P008,jianchuan-sanhe,head,girl,正面,daily,child,half,worn,0.05,,B,reference-only,0,0,
-E-P009,heqing-dianbei,head/silver,,背面,daily,young,half,worn,0.05,1080,B,reference-only,0,0,01-evidence/photos/heqing-dianbei/p01-back-worn.jpg
-E-P010,heqing-dianbei,head/silver,,侧面,,,close,flat,0.0,1080,B,reference-only,1,0,01-evidence/photos/heqing-dianbei/p02-object-side.jpg
-E-P011,heqing-dianbei,head/hair,,背面,daily,young,half,worn,0.05,1080,B,reference-only,0,0,01-evidence/photos/heqing-dianbei/p03-back-worn2.jpg
-E-P012,heqing-dianbei,head/under-layer/vest/apron/silver,girl,正面,daily,young,full,worn,0.05,900,C,reference-only,0,0,01-evidence/photos/heqing-dianbei/p06-front-full.jpg
-E-P013,heqing-dianbei,head/vest/apron,girl,正面,daily,young,half,worn,0.1,900,C,reference-only,0,0,01-evidence/photos/heqing-dianbei/p05-front-street.jpg
-E-P014,heqing-dianbei,head/vest/textile,girl,斜侧,daily,young,half,worn,0.1,1067,C,reference-only,0,0,01-evidence/photos/heqing-dianbei/p08-front-night.jpg
-E-P015,heqing-dianbei,head,,正面,daily,young,full,worn,0.2,600,C,reference-only,0,0,01-evidence/photos/heqing-dianbei/p07-group5.jpg
-E-P016,heqing-dianbei,head/silver/vest,bride,正面,wedding,young,half,worn,0.1,1504,C,reference-only,0,0,01-evidence/photos/heqing-dianbei/p10-bride-couple.jpg
-E-P017,heqing-dianbei,head/vest/apron/trousers,girl,正面,daily,young,full,worn,0.1,1280,C,reference-only,1,0,01-evidence/photos/heqing-dianbei/p04-front-seated.jpg
-E-P018,heqing-dianbei,head/apron/legwear/shoes,girl,正面,daily,young,full,worn,0.15,900,C,reference-only,1,0,01-evidence/photos/heqing-dianbei/p09-front-squat.jpg
-E-P019,heqing-dianbei,head,,正面,daily,young,close,worn,0.0,990,C,reference-only,1,0,01-evidence/photos/heqing-dianbei/p05-head-detail.jpg
-E-P020,heqing-dianbei,head,,斜侧,daily,young,close,worn,0.0,900,C,reference-only,1,0,01-evidence/photos/heqing-dianbei/p06-head-detail.jpg
+id,branch,parts,variants,angle,occasion,age_group,distance,wear_state,occlusion,width_px,grade,license,photo_type,license_class,source,near,staged,local
+E-P001,heqing-diannan,head,bride,侧面,wedding,young,half,worn,0.1,,B,reference-only,web,internal-only,S002,0,0,
+E-P002,heqing-diannan,head,bride,正面,wedding,young,half,worn,0.05,,B,reference-only,web,internal-only,S002,0,0,
+E-P003,heqing-diannan,head,bride,侧面,wedding,young,close,worn,0.05,,B,reference-only,web,internal-only,S002,0,0,
+E-P004,dali-zhoucheng,head/silver,bride,正面,wedding,young,close,worn,0.05,,B,reference-only,web,internal-only,S012,0,0,
+E-P005,dali-zhoucheng,head,bride,正面,wedding,young,close,worn,0.1,,B,reference-only,web,internal-only,S012,0,0,
+E-P006,yunlong-heibupa,head,,正面,daily,young,half,worn,0.1,,B,reference-only,web,internal-only,S010,0,0,
+E-P007,yunlong-heibupa,head/outer-robe/textile,,正面,daily,young,full,worn,0.1,,B,reference-only,web,internal-only,S010,0,0,
+E-P008,jianchuan-sanhe,head,girl,正面,daily,child,half,worn,0.05,,B,reference-only,web,internal-only,S013,0,0,
+E-P009,heqing-dianbei,head/silver,,背面,daily,young,half,worn,0.05,1080,B,reference-only,web,internal-only,S014,0,0,01-evidence/photos/heqing-dianbei/p01-back-worn.jpg
+E-P010,heqing-dianbei,head/silver,,侧面,,,close,flat,0.0,1080,B,reference-only,web,internal-only,S014,1,0,01-evidence/photos/heqing-dianbei/p02-object-side.jpg
+E-P011,heqing-dianbei,head/hair,,背面,daily,young,half,worn,0.05,1080,B,reference-only,web,internal-only,S014,0,0,01-evidence/photos/heqing-dianbei/p03-back-worn2.jpg
+E-P012,heqing-dianbei,head/under-layer/vest/apron/silver,girl,正面,daily,young,full,worn,0.05,900,C,reference-only,web,internal-only,S015,0,0,01-evidence/photos/heqing-dianbei/p06-front-full.jpg
+E-P013,heqing-dianbei,head/vest/apron,girl,正面,daily,young,half,worn,0.1,900,C,reference-only,web,internal-only,S015,0,0,01-evidence/photos/heqing-dianbei/p05-front-street.jpg
+E-P014,heqing-dianbei,head/vest/textile,girl,斜侧,daily,young,half,worn,0.1,1067,C,reference-only,web,internal-only,S015,0,0,01-evidence/photos/heqing-dianbei/p08-front-night.jpg
+E-P015,heqing-dianbei,head,,正面,daily,young,full,worn,0.2,600,C,reference-only,web,internal-only,S014,0,0,01-evidence/photos/heqing-dianbei/p07-group5.jpg
+E-P016,heqing-dianbei,head/silver/vest,bride,正面,wedding,young,half,worn,0.1,1504,C,reference-only,web,internal-only,S016,0,0,01-evidence/photos/heqing-dianbei/p10-bride-couple.jpg
+E-P017,heqing-dianbei,head/vest/apron/trousers,girl,正面,daily,young,full,worn,0.1,1280,C,reference-only,web,internal-only,S014,1,0,01-evidence/photos/heqing-dianbei/p04-front-seated.jpg
+E-P018,heqing-dianbei,head/apron/legwear/shoes,girl,正面,daily,young,full,worn,0.15,900,C,reference-only,web,internal-only,S014,1,0,01-evidence/photos/heqing-dianbei/p09-front-squat.jpg
+E-P019,heqing-dianbei,head,,正面,daily,young,close,worn,0.0,990,C,reference-only,web,internal-only,S014,1,0,01-evidence/photos/heqing-dianbei/p05-head-detail.jpg
+E-P020,heqing-dianbei,head,,斜侧,daily,young,close,worn,0.0,900,C,reference-only,web,internal-only,S014,1,0,01-evidence/photos/heqing-dianbei/p06-head-detail.jpg
+E-P021,dali-yunnan,head/under-layer/vest/apron/trousers/textile,,正面,,,full,flat,0.1,2250,B,Public domain (Daderot),museum,redistributable,S017,0,0,01-evidence/photos/dali-yunnan/w01-ghost-full-front.jpg
+E-P022,dali-yunnan,head/sash/apron/textile/carried/under-layer,,正面,,,full,flat,0.1,2250,B,Public domain (Daderot),museum,redistributable,S017,0,0,01-evidence/photos/dali-yunnan/w02-ghost-full-front.jpg
+E-P023,dali-yunnan,outer-robe/trousers/shoes/head/under-layer/vest/apron,,正面,,elder,full,flat,0.1,2250,B,CC BY-SA 3.0,museum,redistributable,S017,0,0,01-evidence/photos/dali-yunnan/w03-mannequin-full-front.jpg
+E-P024,dali-yunnan,head/outer-robe/sash/trousers/textile,,正面,stage,,full,flat,0.1,1443,B,CC BY-SA 4.0,museum,redistributable,S017,0,0,01-evidence/photos/dali-yunnan/w04-mannequin-full-front.jpg
+E-P025,dali-yunnan,head/silver,,侧面,,young,half,worn,0.1,1413,B,Public domain,archive,redistributable,S017,0,0,01-evidence/photos/dali-yunnan/w05-1963-side.jpg
+E-P026,dali-yunnan,head/vest/apron/textile/silver,,正面,stage,young,full,worn,0.1,2288,C,GFDL 1.2,web,internal-only,S017,0,0,01-evidence/photos/dali-yunnan/w06-group-full-front.jpg
+E-P027,dali-yunnan,textile,,正面,,,close,flat,0.1,2256,B,CC BY-SA 4.0,web,redistributable,S017,1,0,01-evidence/photos/dali-yunnan/w07-textile-flat.jpg
+E-P028,dali-yunnan,textile,,正面,,,close,flat,0.1,3000,B,Public domain (Daderot),museum,redistributable,S017,1,0,01-evidence/photos/dali-yunnan/w08-textile-flat.jpg
+E-P029,dali-yunnan,head/silver,,斜侧,daily,elder,close,worn,0.0,2002,B,CC BY-SA 2.0（Rod Waddington）,web,redistributable,S017,1,0,01-evidence/photos/dali-yunnan/w09-elder-close-a.jpg
+E-P030,dali-yunnan,head/under-layer/apron/silver/trousers,,正面,daily,elder,half,worn,0.0,2155,B,CC BY-SA 2.0（Rod Waddington）,web,redistributable,S017,0,0,01-evidence/photos/dali-yunnan/w10-elder-half-b.jpg
+E-P031,dali-yunnan,head/silver,,正面,daily,elder,close,worn,0.0,2676,B,CC BY-SA 2.0（Rod Waddington）,web,redistributable,S017,1,0,01-evidence/photos/dali-yunnan/w11-elder-head-close-b.jpg

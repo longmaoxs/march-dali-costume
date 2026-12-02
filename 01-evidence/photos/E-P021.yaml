@@ -1,0 +1,39 @@
+id: E-P021
+type: photo
+branch: dali-yunnan
+title: 白族女装全套（云南民族博物馆，无头人台·绣衣）
+source: S017
+grade: B
+photo_type: museum
+license: Public domain (Daderot)
+license_class: redistributable
+observed_at: 待考（藏品年代未著录）
+angle: 正面
+parts:
+- head
+- under-layer
+- vest
+- apron
+- trousers
+- textile
+variants: []
+occasion: null
+age_group: null
+distance: full
+wear_state: flat
+near: false
+staged: false
+occlusion: 0.1
+width_px: 2250
+phash: a84dcccccccc8484
+use_for:
+- 上装白色右衽衫 + 蓝绣袖口
+- 黑绒领褂的红里衬与镶滚
+- 黑围裙下摆绣带三段式
+- 蓝裤脚绣花滚边
+- 头帕包法（正面）
+storage: local
+local: 01-evidence/photos/dali-yunnan/w01-ghost-full-front.jpg
+url: https://commons.wikimedia.org/wiki/File:ynnm-embroidered
+note: 博物馆无头人台（ghost 展示），恰合 G1.8 的 ghost 画法；藏品编号与支系未著录，支系定 dali-yunnan（州域通用层）。 原图 3240x4320，入库为长边
+  ≤3000 访问副本（sha256 1ccfc1172e31cdc8）。

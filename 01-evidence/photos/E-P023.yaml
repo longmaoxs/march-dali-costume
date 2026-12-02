@@ -1,0 +1,40 @@
+id: E-P023
+type: photo
+branch: dali-yunnan
+title: 白族老年男装＋已婚青年女装（大阪国立民族学博物馆，2001 年大理采集）
+source: S017
+grade: B
+photo_type: museum
+license: CC BY-SA 3.0
+license_class: redistributable
+observed_at: 待考（藏品年代未著录）
+angle: 正面
+parts:
+- outer-robe
+- trousers
+- shoes
+- head
+- under-layer
+- vest
+- apron
+variants: []
+occasion: null
+age_group: elder
+distance: full
+wear_state: flat
+near: false
+staged: false
+occlusion: 0.1
+width_px: 2250
+phash: c8c939393b135378
+use_for:
+- 老年男：靛蓝对襟布衫＋盘扣＋大裆裤＋黑布鞋
+- 已婚女：玫红领褂压白衫
+- 绣花头帕（红绒球＋垂穗）
+- 黑围裙下摆彩绣宽边
+- 蓝裤＋绣花鞋
+storage: local
+local: 01-evidence/photos/dali-yunnan/w03-mannequin-full-front.jpg
+url: https://commons.wikimedia.org/wiki/File:minpaku-old-married
+note: 展厅人台，两人同框；女装为已婚青年（帽饰带绒球、后垂穗），男装为老年。人群维度关键证据（elder 唯一来源之一）。含部分画面遮挡（右侧展柜）。 原图
+  3096x4128，入库为长边 ≤3000 访问副本（sha256 66d552bc64a17414）。

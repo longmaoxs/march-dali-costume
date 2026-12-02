@@ -190,6 +190,26 @@ done_cells = sum(1 for r in rows if r[3][O] == "done")
 summary = (f"支系 {len(branches)} · 部件槽位 {len(parts)} · 有部件的支系 {len(comp_branches)} · "
            f"进度格 {total_cells} · 已出图格 {done_cells} · 风格系列 {len(styles)}")
 
+# 表五：来源通道 × 许可（网上优先之后必须能分开看：印得出来的 / 只能核形制的）
+CH = [("field", "田野"), ("museum", "博物馆"), ("archive", "档案"), ("web", "网络转引"), ("derived", "派生/裁切")]
+t5 = ["| 支系 | 登记 | 田野 | 博物馆 | 档案 | 网络 | 派生 | 可分发 | 仅内部 | 判读 |",
+      "|---|---|---|---|---|---|---|---|---|---|"]
+for b in sorted({d["branch"] for d in ph_recs} | {"dali-yunnan"}):
+    docs = [d for d in ph_recs if d["branch"] == b]
+    if not docs:
+        continue
+    cnt = {k: sum(1 for d in docs if d.get("photo_type") == k) for k, _ in CH}
+    red = sum(1 for d in docs if d.get("license_class") == "redistributable")
+    itn = sum(1 for d in docs if d.get("license_class") != "redistributable")
+    judge = []
+    if cnt["field"] == 0:
+        judge.append("无田野实拍")
+    if red < 8:
+        judge.append("可分发不足 8")
+    t5.append("| {} | {} | {} | {} | {} | {} | {} | {} | {} | {} |".format(
+        b, len(docs), *[cnt[k] for k, _ in CH], red, itn,
+        "、".join(judge) if judge else "出书线版权侧已够"))
+
 body = f"""# STATUS · 现在做到哪了
 
 > 由 `system/tools/status.py` 从文件事实生成，**不许手改**。最后生成：见 git 提交时间。
@@ -213,6 +233,10 @@ body = f"""# STATUS · 现在做到哪了
 ## 四 · 证据覆盖（支系 × 部件 × 视角）
 
 {chr(10).join(t4)}
+
+## 五 · 来源通道与许可（网上优先之后，把「能进书」和「只能核形制」分开）
+
+{chr(10).join(t5)}
 
 ## 判定依据
 

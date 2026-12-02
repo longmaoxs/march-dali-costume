@@ -13,7 +13,7 @@
 | [`dali-wase`](02-form/branches/dali-wase.yaml) | 大理·挖色 | 大理市·挖色镇 | L3 | 0 | 0 | 0 | 0 | draft |
 | [`dali-xizhou`](02-form/branches/dali-xizhou.yaml) | 大理·喜洲（待考） | 大理市·喜洲镇 | L3 | 0 | 0 | 0 | 0 | draft |
 | [`dali-yinqiao`](02-form/branches/dali-yinqiao.yaml) | 大理·银桥/湾桥/凤仪（待考） | 大理市·银桥镇、湾桥镇、凤仪镇 | L3 | 0 | 0 | 0 | 0 | index |
-| [`dali-yunnan`](02-form/branches/dali-yunnan.yaml) | 大理州 |  | L1 | 0 | 0 | 0 | 0 | index |
+| [`dali-yunnan`](02-form/branches/dali-yunnan.yaml) | 大理州 |  | L1 | 0 | 0 | 11 | 0 | index |
 | [`dali-zhoucheng`](02-form/branches/dali-zhoucheng.yaml) | 大理·周城 | 大理市·喜洲镇周城村 | L3 | 1 | 1 | 2 | 0 | verified |
 | [`dalishi`](02-form/branches/dalishi.yaml) | 大理市 | 大理市 | L2 | 0 | 0 | 0 | 0 | index |
 | [`eryuan-dengchuan`](02-form/branches/eryuan-dengchuan.yaml) | 洱源·邓川/右所 | 洱源县·邓川镇、右所镇 | L3 | 0 | 0 | 0 | 0 | draft |

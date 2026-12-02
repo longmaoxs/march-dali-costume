@@ -1,0 +1,32 @@
+id: E-P025
+type: photo
+branch: dali-yunnan
+title: 1963 年白族姑娘（历史档案照，侧面）
+source: S017
+grade: B
+photo_type: archive
+license: Public domain
+license_class: redistributable
+observed_at: '1963'
+angle: 侧面
+parts:
+- head
+- silver
+variants: []
+occasion: null
+age_group: young
+distance: half
+wear_state: worn
+near: false
+staged: false
+occlusion: 0.1
+width_px: 1413
+phash: 000006412939b864
+use_for:
+- 1960 年代包头形态与包法（低平缠绕，非立式折扇冠）
+- 手腕银镯
+storage: local
+local: 01-evidence/photos/dali-yunnan/w05-1963-side.jpg
+url: https://commons.wikimedia.org/wiki/File:1963-girl
+note: 年代维度证据（1963）；强逆光黑白、形制细节弱，只能证「包头形态随年代变化」，不可作当代形制断言。 原图 1413x1698，入库为长边 ≤3000
+  访问副本（sha256 9466645aebbde386）。

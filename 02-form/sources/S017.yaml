@@ -1,0 +1,24 @@
+id: S017
+kind: media
+title: Wikimedia Commons 白族服饰分类（含云南民族博物馆、云南省博物馆、大阪国立民族学博物馆、普洱市博物馆藏品照）
+publisher: Wikimedia Commons
+url: https://commons.wikimedia.org/wiki/Category:Bai_clothing
+published_at: 2018/2024（各文件不一，见 files.json）
+retrieved_at: '2026-12-02'
+grade: B
+evidence:
+- E-P021
+- E-P022
+- E-P023
+- E-P024
+- E-P025
+- E-P026
+- E-P027
+- E-P028
+- E-P029
+- E-P030
+- E-P031
+note: >
+  平台级来源：每张图的作者与许可写在 E-Pxxx.yaml 的 license / url，machine-readable 落在 license_class。
+  博物馆藏品照因「藏品编号未著录」只给 B；加到编号可升 A。人像类带 personality rights，进书前另行取得肖像授权或改用 ghost 画法。
+snapshot: 01-evidence/raw/S017/meta.yaml

@@ -1,0 +1,30 @@
+id: E-P028
+type: photo
+branch: dali-yunnan
+title: 扎染布（云南省博物馆藏品）
+source: S017
+grade: B
+photo_type: museum
+license: Public domain (Daderot)
+license_class: redistributable
+observed_at: 待考（藏品年代未著录）
+angle: 正面
+parts:
+- textile
+variants: []
+occasion: null
+age_group: null
+distance: close
+wear_state: flat
+near: true
+staged: false
+occlusion: 0.1
+width_px: 3000
+phash: 0da45555968a4080
+use_for:
+- 馆藏扎染的纹样密度与配色基准
+- 与金梭岛民间扎染对照
+storage: local
+local: 01-evidence/photos/dali-yunnan/w08-textile-flat.jpg
+url: https://commons.wikimedia.org/wiki/File:ynpm-tiedye
+note: 省博展柜拍摄（有玻璃反光）；纹样证据，非穿戴件。 原图 3840x2880，入库为长边 ≤3000 访问副本（sha256 49977587834b3f0d）。

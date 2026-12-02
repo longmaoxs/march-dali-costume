@@ -4,7 +4,7 @@ message: "如使用本仓库数据，请按下列格式引用并标注版本。"
 type: dataset
 authors:
   - name: "march project"
-version: 0.9.1
+version: 0.9.3
 date-released: "2026-12-02"
 license: CC-BY-4.0
 repository-code: "https://github.com/longmaoxs/march-dali-costume"

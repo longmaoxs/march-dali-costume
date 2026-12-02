@@ -1,3 +1,27 @@
+## 0.9.3 — 2026-12-02
+
+### 网上优先：证据分两条腿走路
+- 新增 [`docs/ONLINE-SOURCING.md`](docs/ONLINE-SOURCING.md)：四条来源通道（T1 公有领域 / T2 CC 授权 / T3 机构与地方志 / T4 社交平台与电商）、许可两级判定、Commons 检索 playbook（可直接重跑）、入库五问、首批台账、六个真实踩坑。
+- 结论写死：**T3/T4 的图能让笔动，不能让图进书**。
+
+### 证据模型加两个字段
+- `photo_type`：`field / museum / archive / web / derived`，区分「我们自己拍的」与「借来的」。
+- `license_class`：`redistributable / internal-only`，把许可从自由文本变成机器可判——出书线终于能数「可分发证据」。
+- 20 条旧登记回填两字段（全部 `web` + `internal-only`：那 20 张都是公众号/网媒转引），`validate.py` 加校验，非田野来源必须写 `url`。
+
+### 首批 11 张网上证据入库（`01-evidence/photos/dali-yunnan/`）
+- 云南民族博物馆女装绣衣、麻布贝壳饰女装（PD，ghost 人台全身）；大阪民博老年男装＋已婚女装（CC BY-SA 3.0）；普洱市博物馆舞台男装（CC BY-SA 4.0）；1963 年白族姑娘（PD，年代维度）；演出版群像（GFDL → 仅内部）；金梭岛扎染、云南省博物馆扎染（textile 槽位）；老年妇女头饰三型（CC BY-SA 2.0，其中两张同人同套只算 1 例）。
+- 新增 `01-evidence/raw/S017/`（`files.json` 28 条候选池 + 判读）+ `02-form/sources/S017.yaml`。
+- 命名分前缀：`p##` 田野实拍 / `w##` 网上来源，一眼看出哪支系还欠自己的照片。
+
+### 闸门与状态
+- `G1.5b` 增 `min_redistributable: 8`（出书要印得出来的图）与 `min_field: 0`（田野下限，现故意不阻塞，过书稿前提到 8）。
+- `STATUS.md` 增第五表「来源通道与许可」——立刻暴露三件事：**全库田野实拍为 0**、甸北 12 张可分发 0 张、州域通用层 10 张可分发。
+- `data/evidence.csv` 增 `photo_type` / `license_class` / `source` 三列。
+
+### 支系诚实原则
+- 网上图定不了村寨，一律落 `dali-yunnan`（州域通用层）并在 `note` 写明「支系待考」，**不许为填格把通用图挂到甸北头上**。迁支系只许移动不许复制。
+
 ## 0.9.2 — 2026-12-02
 
 ### 实拍登记补齐十项字段

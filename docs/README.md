@@ -11,6 +11,7 @@
 6. 常见错误二十例（都是本项目真实踩过的）
 
 已成篇：
+- [ONLINE-SOURCING.md](ONLINE-SOURCING.md) —— **网上优先**：四条来源通道、许可两档、Commons 检索 playbook、首批 11 张台账（2026-12-02）
 - [benchmark.md](benchmark.md) —— GitHub 同类项目对标（2026-12-02）
 - [licensing.md](licensing.md) —— 许可矩阵（文字/数据/图像/字体/出书注意）
 - [fieldwork/](fieldwork/) —— 田野任务书（按缺格清单推导的拍摄作业单）

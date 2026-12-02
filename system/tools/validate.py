@@ -81,6 +81,13 @@ for f in glob.glob(os.path.join(ROOT, "01-evidence/photos/E-P*.yaml")):
                 warns.append(f"{os.path.relpath(f, ROOT)}: 穿着照缺 {k}")
     if d.get("storage") == "local" and not d.get("width_px"):
         warns.append(f"{os.path.relpath(f, ROOT)}: 缺 width_px（本地原图必须可判分辨率）")
+    # 许可：出书线要机器可判，不能只写自由文本
+    if d.get("license_class") not in ("redistributable", "internal-only"):
+        warns.append(f"{os.path.relpath(f, ROOT)}: license_class 必须是 redistributable / internal-only")
+    if d.get("photo_type") not in ("field", "museum", "archive", "web", "derived"):
+        warns.append(f"{os.path.relpath(f, ROOT)}: photo_type 必须是 field/museum/archive/web/derived")
+    if d.get("photo_type") in ("museum", "archive", "web") and not d.get("url"):
+        errs.append(f"{os.path.relpath(f, ROOT)}: 非田野来源必须写 url（可回溯到原文件页）")
 
 # 交叉引用
 for cid, paths in comps.items():

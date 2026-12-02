@@ -5,13 +5,19 @@ severity: block
 object: branch-photos
 tier: b
 params:
-  min_total: 30                # 每支系实拍总数下限（T1 核心档）
+  min_total: 30                # 每支系证据总数下限（T1 核心档），不分来源通道
   required_angles: ["正面", "侧面", "背面", "斜侧"]
   min_close: 10                # 局部/微距（结构+纹样+工艺）
-  min_unworn: 4                # 未穿戴平铺 / 翻里
+  min_unworn: 4                # 未穿戴平铺 / 翻里 / 人台
   min_occasions: 3             # 日常/劳作/婚礼/丧仪/节庆 至少 3 类
   min_age_groups: 2            # 青年/中年/老年/儿童 至少 2 类
   min_part_coverage: 0.5       # 该支系已有构件中，至少一半有实拍
   exclude_cropped: true        # 标注「裁切」的不计独立角度
+  min_redistributable: 8       # license_class=redistributable 的下限：出书要印得出来的图
+  min_field: 0                 # 田野实拍下限；现阶段 0（网上优先），过书稿前提到 8
 rejects:
   - "heqing-dianbei（当前 12 张、人群仅 1 类，应 BLOCKED）"
+note: >
+  min_redistributable / min_field 是「网上优先」路线（docs/ONLINE-SOURCING.md）新加的两条：
+  前者保证进书的图版权干净，后者把田野缺口量化出来。min_field 现在故意设 0——不阻塞建库，
+  但 STATUS 会把它当待补项报出来，避免「网上找够了就当齐了」。

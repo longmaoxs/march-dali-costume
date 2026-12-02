@@ -1,0 +1,38 @@
+id: E-P030
+type: photo
+branch: dali-yunnan
+title: 老年白族妇女·半身（彩条卷边包头＋玫红上衣＋黑背带＋银镯）
+source: S017
+grade: B
+photo_type: web
+license: CC BY-SA 2.0（Rod Waddington）
+license_class: redistributable
+observed_at: '2018'
+angle: 正面
+parts:
+- head
+- under-layer
+- apron
+- silver
+- trousers
+variants: []
+occasion: daily
+age_group: elder
+distance: half
+wear_state: worn
+near: false
+staged: false
+occlusion: 0.0
+width_px: 2155
+phash: 9272e1919db9a986
+use_for:
+- 彩条包头卷边（蓝/红/白三色层叠）
+- 玫红对襟上衣＋蓝色袖
+- 黑背带式围腰（前片）
+- 右手银镯两只
+- 耳部银饰
+storage: local
+local: 01-evidence/photos/dali-yunnan/w10-elder-half-b.jpg
+url: https://commons.wikimedia.org/wiki/File:Bai_Woman_(44667303672).jpg
+note: 原作 4200×5846（CC BY-SA 2.0）。与 E-P031 为同一人同套衣装（同日 15 分钟内拍摄），两者合计只算 1 例人群样本。 原图
+  3840x5345，入库为长边 ≤3000 访问副本（sha256 018a6d406bf16bdb）。

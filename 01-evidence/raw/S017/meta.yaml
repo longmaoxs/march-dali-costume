@@ -1,0 +1,13 @@
+id: S017
+url: https://commons.wikimedia.org/wiki/Category:Bai_clothing
+title: Wikimedia Commons · 白族服饰相关分类与文件（含云南民族博物馆/云南省博物馆/大阪民博/普洱市博物馆藏品照）
+publisher: Wikimedia Commons（维基共享资源）
+fetched_at: 2026-12-02
+method: api
+completeness: full
+artifacts:
+  - files.json       # 28 条候选池：文件页、许可、作者、像素尺寸（API 原样落盘，可离线核许可）
+  - text.md          # 检索式、分类清单、逐条判读与去留理由
+note: >
+  Commons 的「原文」就是文件页 + extmetadata（许可与作者），所以本目录存的是 API 返回的元数据，
+  不是压平的文章。任何一张要进书，必须回到 descriptionurl 复核许可与授权要求（尤其 personality rights）。
