@@ -4,6 +4,7 @@ README 用的示意图。01 为栅格（真实卡面 + 标注）；02、03 为�
 
 | 文件 | 用途 | 源 |
 |---|---|---|
+| `branches-map.html` / `png/branches-map.png` | **支系分布图**：27 条支系落点 + 县级白族占比 + 三档标识；PNG 3000×4000 印刷版，`png/branches-map-web.png` 为 1500×2000 网页版 | `system/tools/branches_map.py`（数据 `geo/`、`branches-map-points.yaml`） |
 | `png/legend-card.png` | 怎么读一张卡：真实甸南卡 + ①② 引线标注 + 六条释义 | HTML 渲染（源在同目录 `legend-card.html`） |
 | `legend-pipeline.svg` / `png/` | 证据→数据→母版→输出的流水线与 G0–G6 闸门 | SVG |
 | `legend-status.svg` / `png/` | 支系状态、证据等级、断言置信 | SVG |

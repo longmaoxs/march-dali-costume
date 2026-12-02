@@ -1,0 +1,458 @@
+"""生成《大理白族服饰支系图》：水彩风 SVG + 手写标注 + Chrome 截图。
+
+数据：
+    docs/figures/geo/dali-counties.json   大理州 12 县市行政边界（阿里 DataV）
+    docs/figures/geo/erhai-osm.json       洱海水面（OpenStreetMap，ODbL，外环由 49 段拼接）
+    docs/figures/branches-map-points.yaml 支系点位与标签偏移（人工标定）
+
+用法：
+    python system/tools/branches_map.py            # 生成 HTML
+    python system/tools/branches_map.py --check    # 只校验点位是否落在所属县内
+然后（macOS）：
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu \
+      --force-device-scale-factor=2 --screenshot=docs/figures/png/branches-map.png \
+      --window-size=1500,2000 --hide-scrollbars "file://$PWD/docs/figures/branches-map.html"
+
+注意：点位不是测绘坐标，是「支系所在乡镇的大致位置」，精度 2–5 km，只用于示意分布。
+"""
+import json
+import math
+import pathlib
+import sys
+
+import yaml
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+GEO = ROOT / "docs/figures/geo"
+PTS = ROOT / "docs/figures/branches-map-points.yaml"
+OUT = ROOT / "docs/figures/branches-map.html"
+
+W, H = 1500, 2000
+FRAME = (56, 236, 1444, 1600)
+LAT0 = 25.85
+
+# 白族占比分档（县级，来源见 docs/branches-report.md）
+BAI = {
+    532901: 67.5, 532922: None, 532923: 10.2, 532924: 14.4, 532925: None,
+    532926: None, 532927: 2.48, 532928: None, 532929: 70.0, 532930: 63.06,
+    532931: 89.25, 532932: 59.7,
+}
+FILL = ["#d3cec4", "#ded0b4", "#cbb07a", "#c08a54", "#b4623f"]  # 0 无数据 → 4 ≥80
+INK = "#4a3a28"
+TIER_COLOR = {"A": "#8b2e1f", "B": "#b4763a", "C": "#5c6b72"}
+
+# 县名标注位置（lon, lat）与字号，人工避让
+COUNTY_LABEL = {
+    532901: (100.352, 25.575, 25), 532922: (99.985, 25.455, 19),
+    532923: (100.615, 25.372, 20), 532924: (100.700, 25.830, 20),
+    532925: (100.662, 25.172, 19), 532926: (100.530, 24.955, 18),
+    532927: (100.205, 25.075, 20), 532928: (99.455, 25.534, 18),
+    532929: (99.215, 26.010, 20), 532930: (100.105, 26.235, 20),
+    532931: (99.700, 26.470, 20), 532932: (100.398, 26.520, 20),
+}
+
+
+def bai_class(adcode):
+    v = BAI.get(adcode)
+    if v is None:
+        return 0
+    return 4 if v >= 80 else 3 if v >= 60 else 2 if v >= 20 else 1
+
+
+def rings(feature):
+    g = feature["geometry"]
+    if g["type"] == "Polygon":
+        return [[(p[0], p[1]) for p in g["coordinates"][0]]]
+    return [[(p[0], p[1]) for p in poly[0]] for poly in g["coordinates"]]
+
+
+def project(lon, lat, box):
+    """等距圆柱投影（按纬度压缩），等比放进 box。"""
+    xs, ys = [], []
+    for f in COUNTIES:
+        for ring in rings(f):
+            for lo, la in ring:
+                xs.append(lo * math.cos(math.radians(LAT0)))
+                ys.append(-la)
+    minx, maxx, miny, maxy = min(xs), max(xs), min(ys), max(ys)
+    x0, y0, x1, y1 = box
+    s = min((x1 - x0) / (maxx - minx), (y1 - y0) / (maxy - miny))
+    ox = x0 + ((x1 - x0) - (maxx - minx) * s) / 2
+    oy = y0 + ((y1 - y0) - (maxy - miny) * s) / 2
+    return (ox + (lon * math.cos(math.radians(LAT0)) - minx) * s, oy + (-lat - miny) * s)
+
+
+def rdp(pts, eps):
+    if len(pts) < 3:
+        return pts
+    x1, y1 = pts[0]
+    x2, y2 = pts[-1]
+    dmax, idx = 0.0, 0
+    for i in range(1, len(pts) - 1):
+        x0, y0 = pts[i]
+        num = abs((y2 - y1) * x0 - (x2 - x1) * y0 + x2 * y1 - y2 * x1)
+        den = math.hypot(y2 - y1, x2 - x1) or 1e-12
+        d = num / den
+        if d > dmax:
+            dmax, idx = d, i
+    if dmax > eps:
+        return rdp(pts[: idx + 1], eps)[:-1] + rdp(pts[idx:], eps)
+    return [pts[0], pts[-1]]
+
+
+def simplify_ring(pts, eps):
+    """闭合环的 RDP：起点与终点重合会让 RDP 把整圈压成一个点，先在最远点处切两段。"""
+    p = pts[:-1] if pts[0] == pts[-1] else pts[:]
+    if len(p) < 4:
+        return p + [p[0]]
+    i = max(range(len(p)), key=lambda k: math.hypot(p[k][0] - p[0][0], p[k][1] - p[0][1]))
+    a = rdp(p[: i + 1], eps)
+    b = rdp(p[i:] + [p[0]], eps)
+    out = a[:-1] + b
+    return out if len(out) >= 6 else p + [p[0]]
+
+
+def path_d(points, box, eps=0.0035, close=True):
+    pts = simplify_ring(points, eps) if close else rdp(points, eps)
+    if close and pts[0] != pts[-1]:
+        pts = pts + [pts[0]]
+    d = []
+    for i, (lo, la) in enumerate(pts):
+        x, y = project(lo, la, box)
+        d.append(("M" if i == 0 else "L") + f"{x:.1f} {y:.1f}")
+    return "".join(d) + " Z"
+
+
+def point_in_ring(x, y, ring):
+    ins = False
+    n = len(ring)
+    for i in range(n):
+        x1, y1 = ring[i]
+        x2, y2 = ring[(i + 1) % n]
+        if ((y1 > y) != (y2 > y)) and (x < (x2 - x1) * (y - y1) / (y2 - y1 + 1e-15) + x1):
+            ins = not ins
+    return ins
+
+
+def inside(lon, lat, feature):
+    return any(point_in_ring(lon, lat, r) for r in rings(feature))
+
+
+COUNTIES = json.loads((GEO / "dali-counties.json").read_text())["features"]
+ERHAI = json.loads((GEO / "erhai-osm.json").read_text())
+DATA = yaml.safe_load(PTS.read_text(encoding="utf-8"))
+
+
+def assemble(segments, tol=1e-6):
+    """把 OSM 里被切成多段的外环拼回闭合环。"""
+    segs = [list(s) for s in segments if len(s) > 1]
+    ring = segs.pop(0)
+    while segs:
+        hit = None
+        for k, s in enumerate(segs):
+            if math.dist(ring[-1], s[0]) < tol:
+                hit = (k, s)
+                break
+            if math.dist(ring[-1], s[-1]) < tol:
+                hit = (k, s[::-1])
+                break
+        if hit is None:
+            break
+        ring += hit[1][1:]
+        segs.pop(hit[0])
+    return ring
+
+
+def erhai_ring():
+    segs = []
+    for el in ERHAI["elements"]:
+        for m in el.get("members", []):
+            if m.get("geometry") and m.get("role") in ("outer", ""):
+                segs.append([(p["lon"], p["lat"]) for p in m["geometry"]])
+        if el["type"] == "way" and el.get("geometry"):
+            segs.append([(p["lon"], p["lat"]) for p in el["geometry"]])
+    segs.sort(key=len, reverse=True)
+    return assemble(segs)
+
+
+def name_of(ad):
+    for f in COUNTIES:
+        if f["properties"]["adcode"] == ad:
+            return (f["properties"]["name"].replace("彝族回族自治县", "")
+                    .replace("彝族自治县", "").replace("白族自治县", ""))
+    return ""
+
+
+def check():
+    bad = 0
+    for b in DATA["branches"]:
+        if b.get("outside"):
+            continue
+        f = next(x for x in COUNTIES if x["properties"]["adcode"] == b["county"])
+        ok = inside(b["lon"], b["lat"], f)
+        print(f"{'OK ' if ok else 'OUT'}  {b['n']:>2} {b['full']:<22} {f['properties']['name']}")
+        bad += 0 if ok else 1
+    print(f"\n{len(DATA['branches'])} 个点位，越界 {bad} 个")
+    return bad
+
+
+def build_svg():
+    box = FRAME
+    paper = """
+<defs>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="4" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.28  0 0 0 0 0.18  0 0 0 -0.10 0.06"/>
+    <feComposite operator="over" in2="SourceGraphic"/>
+  </filter>
+  <filter id="wash" x="-15%" y="-15%" width="130%" height="130%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.008 0.011" numOctaves="4" seed="11" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="17" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feGaussianBlur in="d" stdDeviation="1"/>
+  </filter>
+  <filter id="wash2" x="-15%" y="-15%" width="130%" height="130%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.015 0.019" numOctaves="3" seed="29" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="11" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feGaussianBlur in="d" stdDeviation="0.6"/>
+  </filter>
+  <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="5" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="2.6" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="lakewash" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.010 0.016" numOctaves="4" seed="41" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="5" xChannelSelector="R" yChannelSelector="G" result="d"/>
+    <feGaussianBlur in="d" stdDeviation="0.6"/>
+  </filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="bigsoft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="dot" x="-60%" y="-60%" width="220%" height="220%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="2" seed="3" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="1.3" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="noh" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#b9ae99" stroke-width="0.9" opacity="0.45"/>
+  </pattern>
+  <filter id="gran" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="5" seed="17" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.42  0 0 0 0 0.33  0 0 0 0 0.20  0 0 0 -0.55 0.14"/>
+  </filter>
+</defs>
+"""
+    # 水彩颗粒：用县界并集做剪切，整片叠一层低频色斑 + 高频颗粒
+    union = " ".join(path_d(r, FRAME) for f in COUNTIES for r in rings(f))
+    gran = (f'<clipPath id="pref"><path d="{union}"/></clipPath>'
+            f'<g clip-path="url(#pref)" style="mix-blend-mode:multiply">'
+            f'<rect x="0" y="0" width="{W}" height="{H}" fill="#f7f1e2" filter="url(#gran)" opacity="0.75"/>'
+            f'</g>')
+
+    paper_rects = f"""
+<rect width="{W}" height="{H}" fill="#f3e9d4"/>
+<rect width="{W}" height="{H}" fill="#f3e9d4" filter="url(#grain)"/>
+<rect x="24" y="22" width="{W - 48}" height="{H - 44}" fill="none" stroke="#d8c9ab" stroke-width="1"/>
+<rect x="31" y="29" width="{W - 62}" height="{H - 58}" fill="none" stroke="#d8c9ab" stroke-width="0.55"/>
+"""
+
+    shadow = "".join(
+        f'<path d="{path_d(r, box)}" fill="#7d6a4c" opacity="0.12" filter="url(#soft)" transform="translate(5,8)"/>'
+        for f in COUNTIES for r in rings(f)
+    )
+
+    county_svg = ""
+    for f in COUNTIES:
+        ad = f["properties"]["adcode"]
+        cls = bai_class(ad)
+        fill = FILL[cls]
+        for r in rings(f):
+            d = path_d(r, box)
+            county_svg += f'<clipPath id="c{ad}"><path d="{d}"/></clipPath>'
+            county_svg += f'<g filter="url(#wash)"><path d="{d}" fill="{fill}" opacity="0.60"/></g>'
+            county_svg += (f'<g filter="url(#wash2)" transform="translate(4,-3)">'
+                           f'<path d="{d}" fill="#8a9a7b" opacity="0.15"/></g>')
+            if cls == 0:
+                county_svg += f'<path d="{d}" fill="url(#noh)" opacity="0.8"/>'
+            county_svg += (f'<path d="{d}" fill="none" stroke="{fill}" stroke-width="9" '
+                           f'opacity="0.30" filter="url(#soft)"/>')
+            # 水彩积色：县界内撒三团更深的水渍，模拟颜料在纸上的沉聚
+            pts = [project(lo, la, box) for lo, la in r]
+            xs2 = [p[0] for p in pts]
+            ys2 = [p[1] for p in pts]
+            bw, bh = max(xs2) - min(xs2), max(ys2) - min(ys2)
+            seed = ad % 7
+            blobs = ""
+            for fx, fy, fr in ((0.30, 0.34, 0.26), (0.64, 0.56, 0.22), (0.46, 0.74, 0.19)):
+                cx2 = min(xs2) + bw * (fx + 0.03 * ((seed % 3) - 1))
+                cy2 = min(ys2) + bh * fy
+                blobs += (f'<ellipse cx="{cx2:.0f}" cy="{cy2:.0f}" rx="{bw * fr:.0f}" '
+                          f'ry="{bh * fr * 0.8:.0f}" fill="{INK}" opacity="0.055" filter="url(#bigsoft)"/>')
+            county_svg += f'<g clip-path="url(#c{ad})">{blobs}</g>'
+            county_svg += (f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="1.4" '
+                           f'opacity="0.5" filter="url(#ink)"/>')
+
+    lake = ""
+    ring = erhai_ring()
+    if ring:
+        d = path_d(ring, box, eps=0.0018)
+        lake = (
+            f'<g filter="url(#lakewash)"><path d="{d}" fill="#9dbac1" opacity="0.70"/></g>'
+            f'<g filter="url(#wash2)"><path d="{d}" fill="#5f8b9b" opacity="0.32" transform="translate(0,2)"/></g>'
+            f'<path d="{d}" fill="none" stroke="#48697a" stroke-width="1.1" opacity="0.55" filter="url(#ink)"/>'
+        )
+
+    county_text = ""
+    for ad, (lo, la, fs) in COUNTY_LABEL.items():
+        x, y = project(lo, la, box)
+        county_text += (f'<text x="{x:.0f}" y="{y:.0f}" text-anchor="middle" font-size="{fs}" '
+                        f'font-family="Kaiti SC,STKaiti,serif" fill="#5b4a33" opacity="0.66" '
+                        f'letter-spacing="3">{name_of(ad)}</text>')
+
+    lx, ly = project(100.198, 25.700, FRAME)
+    water_lab = (f'<text x="{lx:.0f}" y="{ly:.0f}" text-anchor="middle" font-size="12" '
+                 f'font-family="Kaiti SC,STKaiti,serif" fill="#2f5568" opacity="0.9" '
+                 f'letter-spacing="1">洱海</text>')
+    cx, cy = project(100.108, 25.855, box)
+    cang = (f'<g transform="translate({cx:.0f},{cy:.0f}) rotate(-74)" opacity="0.5">'
+            f'<text x="0" y="0" text-anchor="middle" font-size="14" '
+            f'font-family="Kaiti SC,STKaiti,serif" fill="#6b5334" letter-spacing="5">苍 山</text></g>')
+
+    dots = ""
+    for b in DATA["branches"]:
+        if b.get("outside"):
+            continue
+        x, y = project(b["lon"], b["lat"], box)
+        col = TIER_COLOR[b["tier"]]
+        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="10" fill="{col}" opacity="0.14"/>'
+        dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.4" fill="{col}" filter="url(#dot)"/>'
+        lx2, ly2 = x + b["dx"], y + b["dy"]
+        if b.get("leader"):
+            dots += (f'<path d="M{x:.1f} {y:.1f} L{lx2:.1f} {ly2:.1f}" stroke="{col}" '
+                     f'stroke-width="0.65" opacity="0.5" fill="none"/>')
+        anchor = "end" if b["dx"] < 0 else "start" if b["dx"] > 0 else "middle"
+        dots += (f'<text x="{lx2:.1f}" y="{ly2 + 5:.1f}" text-anchor="{anchor}" font-size="17" '
+                 f'font-family="Kaiti SC,STKaiti,serif" fill="#3b2c1c">'
+                 f'<tspan font-size="13.5" fill="{col}">{b["n"]}</tspan> {b["name"]}</text>')
+
+    # ── 右上角图例 ───────────────────────────────
+    lg = ""
+    ax, ay = 1010, 100
+    lg += (f'<text x="{ax}" y="{ay}" font-size="14" font-family="PingFang SC,sans-serif" '
+           f'fill="#8b7a5f" letter-spacing="3">档案三档</text>')
+    for i, (k, txt) in enumerate([("A", "A 可写"), ("B", "B 缺证据"), ("C", "C 只有坐标")]):
+        cx2 = ax + i * 132
+        lg += (f'<circle cx="{cx2 + 4}" cy="{ay + 26}" r="4.4" fill="{TIER_COLOR[k]}"/>'
+               f'<text x="{cx2 + 16}" y="{ay + 31}" font-size="13.5" fill="#4a3a28" '
+               f'font-family="Kaiti SC,STKaiti,serif">{txt}</text>')
+    ay2 = ay + 62
+    lg += (f'<text x="{ax}" y="{ay2}" font-size="14" font-family="PingFang SC,sans-serif" '
+           f'fill="#8b7a5f" letter-spacing="3">县级白族人口占比</text>')
+    for i in range(5):
+        lg += (f'<rect x="{ax + i * 62}" y="{ay2 + 12}" width="56" height="15" fill="{FILL[i]}"'
+               f'{" stroke=\"#b9ae99\"" if i == 0 else ""}/>')
+        lg += (f'<text x="{ax + i * 62 + 28}" y="{ay2 + 44}" text-anchor="middle" font-size="11.5" '
+               f'fill="#5b4a33" font-family="PingFang SC,sans-serif">'
+               f'{["无数据", "<20%", "20–60%", "60–80%", "≥80%"][i]}</text>')
+
+    # ── 州外三支说明框（图外，不落点）─────────────
+    outs = [b for b in DATA["branches"] if b.get("outside")]
+    px, py = 58, 1148
+    outside = (f'<g font-family="Kaiti SC,STKaiti,serif">'
+               f'<rect x="{px}" y="{py}" width="330" height="{72 + len(outs) * 25}" fill="#f7f0de" '
+               f'opacity="0.68" stroke="#c4b191" stroke-width="0.9" stroke-dasharray="5 4"/>'
+               f'<text x="{px + 14}" y="{py + 24}" font-size="13" font-family="PingFang SC,sans-serif" '
+               f'fill="#8b7a5f" letter-spacing="3">州外三支（不在本州境内）</text>')
+    for i, b in enumerate(outs):
+        yy = py + 48 + i * 25
+        outside += (f'<circle cx="{px + 18}" cy="{yy - 5}" r="3.4" fill="{TIER_COLOR[b["tier"]]}"/>'
+                    f'<text x="{px + 30}" y="{yy}" font-size="14.5" fill="#3b2c1c">'
+                    f'<tspan font-size="11.5" fill="{TIER_COLOR[b["tier"]]}">{b["n"]}</tspan> {b["name"]}</text>'
+                    f'<text x="{px + 318}" y="{yy}" text-anchor="end" font-size="11" '
+                    f'font-family="PingFang SC,sans-serif" fill="#8b7a5f">{b.get("where", "")}</text>')
+    outside += (f'<text x="{px + 14}" y="{py + 62 + len(outs) * 25}" font-size="10.5" '
+                f'font-family="PingFang SC,sans-serif" fill="#a2947c">点位在州界以外，未落于州图</text></g>')
+
+    title = f"""
+<g font-family="Songti SC,STSong,serif">
+  <text x="56" y="118" font-size="50" fill="#3b2c1c" letter-spacing="9">大理白族服饰支系图</text>
+  <text x="60" y="160" font-size="17" fill="#7b6a52" letter-spacing="3" font-family="Kaiti SC,STKaiti,serif">
+    {DATA['meta']['subtitle']}　·　全库 35 条 = 27 条 L3 支系 + 6 条县域 + 2 条州域
+  </text>
+  <text x="60" y="190" font-size="15" fill="#8b7a5f" letter-spacing="1.5" font-family="Kaiti SC,STKaiti,serif">
+    编号与下方名录对应；圆点颜色＝档案三档；底色＝县级白族人口占比。坝区尚白、山区尚黑，生计决定细节
+  </text>
+</g>
+<path d="M56 210 L1444 210" stroke="#b9a683" stroke-width="0.9"/>
+"""
+
+    # ── 下方支系名录（四列）─────────────────────
+    cols = [
+        [1, 2, 3, 4, 5, 6, 7, 8, 9],
+        [10, 11, 12, 13, 14, 15, 16],
+        [17, 18, 19, 20, 21],
+        [22, 23, 24, 25, 26, 27],
+    ]
+    groups = {1: "大理市", 7: "鹤庆县", 10: "洱源县", 14: "剑川县",
+              17: "云龙县", 20: "宾川 / 祥云", 22: "弥渡 / 巍山 / 漾濞", 25: "州外（图外）"}
+    by_no = {b["n"]: b for b in DATA["branches"]}
+    lst = ""
+    xs = [56, 416, 776, 1136]
+    for ci, col in enumerate(cols):
+        y = 1656
+        lst += (f'<text x="{xs[ci]}" y="{y - 26}" font-size="13" font-family="PingFang SC,sans-serif" '
+                f'fill="#a2947c" letter-spacing="4">支系名录</text>' if ci == 0 else "")
+        for n in col:
+            b = by_no[n]
+            if n in groups:
+                lst += (f'<text x="{xs[ci]}" y="{y}" font-size="12.5" '
+                        f'font-family="PingFang SC,sans-serif" fill="#9c8a6d" letter-spacing="3">'
+                        f'{groups[n]}</text>')
+                y += 20
+            colr = TIER_COLOR[b["tier"]]
+            lst += f'<circle cx="{xs[ci] + 4}" cy="{y - 5}" r="3.2" fill="{colr}"/>'
+            lst += (f'<text x="{xs[ci] + 16}" y="{y}" font-size="15" '
+                    f'font-family="Kaiti SC,STKaiti,serif" fill="#3b2c1c">'
+                    f'<tspan font-size="12" fill="{colr}">{b["n"]:>2}</tspan>  {b["full"]}</text>')
+            y += 23
+
+    src = f"""
+<g font-family="PingFang SC,sans-serif" fill="#8b7a5f">
+  <path d="M56 1926 L1444 1926" stroke="#d8c9ab" stroke-width="0.7"/>
+  <text x="56" y="1952" font-size="11.5">底图　大理州 12 县市行政边界（阿里 DataV）· 洱海水面（OpenStreetMap，ODbL）</text>
+  <text x="56" y="1972" font-size="11.5">点位　支系所在乡镇的大致位置（精度 2–5 km），仅示意分布，不作地理量测依据</text>
+  <text x="56" y="1992" font-size="11.5">数据　人口占比见 docs/branches-report.md 总表；三档定义见该报告第六节　·　图版 v1 · 2026-12-02 · march-dali-costume</text>
+</g>
+"""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+{paper}
+{paper_rects}
+{shadow}
+{county_svg}
+{gran}
+{outside}
+{lake}
+{water_lab}
+{county_text}
+{dots}
+{title}
+{lg}
+{lst}
+{src}
+</svg>"""
+
+
+def main():
+    if "--check" in sys.argv:
+        sys.exit(1 if check() else 0)
+    print(f"洱海外环 {len(erhai_ring())} 个点")
+    html = f"""<!doctype html>
+<html lang="zh-CN" data-canvas-width="{W}" data-canvas-height="{H}">
+<head><meta charset="utf-8"><title>大理白族服饰支系图</title>
+<style>html,body{{margin:0;padding:0;background:#f3e9d4}}svg{{display:block}}</style></head>
+<body>
+{build_svg()}
+</body></html>"""
+    OUT.write_text(html, encoding="utf-8")
+    print(f"OK  {OUT.relative_to(ROOT)}  ({len(html) / 1024:.0f} KB)")
+
+
+if __name__ == "__main__":
+    main()
