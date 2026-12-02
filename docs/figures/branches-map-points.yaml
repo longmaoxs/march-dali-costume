@@ -11,34 +11,34 @@ meta:
 
 branches:
   # ── 大理市 ────────────────────────────────
-  - {n: 1, id: dali-zhoucheng, name: 周城, full: 大理·周城, county: 532901, lon: 100.1048, lat: 25.8988, tier: A, dx: -70, dy: -4, leader: 1}
-  - {n: 2, id: dali-haidong, name: 海东, full: 大理·海东, county: 532901, lon: 100.2545, lat: 25.7171, tier: B, dx: 44, dy: 22, leader: 1}
-  - {n: 3, id: dali-wase, name: 挖色, full: 大理·挖色, county: 532901, lon: 100.223, lat: 25.8309, tier: C, dx: 14, dy: 40, leader: 1}
+  - {n: 1, id: dali-zhoucheng, name: 周城, full: 大理·周城, county: 532901, lon: 100.1048, lat: 25.8988, tier: A, dx: 3, dy: 1, leader: 1}
+  - {n: 2, id: dali-haidong, name: 海东, full: 大理·海东, county: 532901, lon: 100.2545, lat: 25.7171, tier: B, dx: -2, dy: 21, leader: 1}
+  - {n: 3, id: dali-wase, name: 挖色, full: 大理·挖色, county: 532901, lon: 100.223, lat: 25.8309, tier: C, dx: -2, dy: 39, leader: 1}
   - {n: 4, id: dali-shangguan, name: 上关·双廊, full: 大理·上关/双廊, county: 532901, lon: 100.1267, lat: 25.9601, tier: C, dx: 10, dy: -72, leader: 1}
-  - {n: 5, id: dali-xizhou, name: 喜洲, full: 大理·喜洲, county: 532901, lon: 100.1304, lat: 25.8536, tier: C, dx: -86, dy: 12, leader: 1}
+  - {n: 5, id: dali-xizhou, name: 喜洲, full: 大理·喜洲, county: 532901, lon: 100.1304, lat: 25.8536, tier: C, dx: 3, dy: 1, leader: 1}
   - {n: 6, id: dali-yinqiao, name: 银桥·湾桥·凤仪, full: 大理·银桥/湾桥/凤仪, county: 532901, lon: 100.1221, lat: 25.7992, tier: C, dx: -84, dy: 26, leader: 1}
   # ── 鹤庆县 ────────────────────────────────
-  - {n: 7, id: heqing-dianbei, name: 甸北, full: 鹤庆·甸北（草海）, county: 532932, lon: 100.1888, lat: 26.5919, tier: A, dx: 40, dy: -30, leader: 1}
+  - {n: 7, id: heqing-dianbei, name: 甸北, full: 鹤庆·甸北（草海）, county: 532932, lon: 100.1888, lat: 26.5919, tier: A, dx: 24, dy: 2, leader: 1}
   - {n: 8, id: heqing-diannan, name: 甸南, full: 鹤庆·甸南（金墩）, county: 532932, lon: 100.1972, lat: 26.5029, tier: A, dx: 46, dy: 16, leader: 1}
   - {n: 9, id: heqing-liuhe, name: 六合·中江, full: 鹤庆·六合/中江, county: 532932, lon: 100.3334, lat: 26.4166, tier: C, dx: 46, dy: 4, leader: 1}
   # ── 洱源县 ────────────────────────────────
   - {n: 10, id: eryuan-fengyu, name: 凤羽, full: 洱源·凤羽, county: 532930, lon: 99.928, lat: 25.9926, tier: A, dx: -30, dy: 34, leader: 1}
-  - {n: 11, id: eryuan-laping, name: 腊坪, full: 洱源·腊坪（西山）, county: 532930, lon: 99.6721, lat: 25.9622, tier: B, dx: -42, dy: 4, leader: 1}
+  - {n: 11, id: eryuan-laping, name: 腊坪, full: 洱源·腊坪（西山）, county: 532930, lon: 99.6721, lat: 25.9622, tier: B, dx: 2, dy: -18, leader: 1}
   - {n: 12, id: eryuan-xishan-qiaohou, name: 西山·乔后, full: 洱源·西山/乔后, county: 532930, lon: 99.7683, lat: 26.0991, tier: B, dx: 6, dy: -26, leader: 1}
   - {n: 13, id: eryuan-dengchuan, name: 邓川·右所, full: 洱源·邓川/右所, county: 532930, lon: 100.0874, lat: 25.9918, tier: C, dx: -74, dy: -34, leader: 1}
   # ── 剑川县 ────────────────────────────────
-  - {n: 14, id: jianchuan-jinhua, name: 金华, full: 剑川·金华, county: 532931, lon: 99.9055, lat: 26.5347, tier: B, dx: 46, dy: 14, leader: 1}
+  - {n: 14, id: jianchuan-jinhua, name: 金华, full: 剑川·金华, county: 532931, lon: 99.9055, lat: 26.5347, tier: B, dx: 0, dy: 13, leader: 1}
   - {n: 15, id: jianchuan-sanhe, name: 三河, full: 剑川·三河, county: 532931, lon: 99.9356, lat: 26.6161, tier: A, dx: -58, dy: 20, leader: 1}
   - {n: 16, id: jianchuan-shaxi, name: 沙溪, full: 剑川·沙溪, county: 532931, lon: 99.852, lat: 26.3195, tier: C, dx: -46, dy: 10, leader: 1}
   # ── 云龙县 ────────────────────────────────
-  - {n: 17, id: yunlong-guanping, name: 关坪, full: 云龙·关坪, county: 532929, lon: 99.5073, lat: 25.8571, tier: B, dx: 26, dy: -22, leader: 1}
-  - {n: 18, id: yunlong-heibupa, name: 黑布帕, full: 云龙·黑布帕（旧州/宝丰）, county: 532929, lon: 99.368, lat: 25.8122, tier: A, dx: -44, dy: 16, leader: 1}
-  - {n: 19, id: yunlong-baishi, name: 白石·长新, full: 云龙·白石/长新, county: 532929, lon: 99.4332, lat: 26.1952, tier: C, dx: 30, dy: 26, leader: 1}
+  - {n: 17, id: yunlong-guanping, name: 关坪, full: 云龙·关坪, county: 532929, lon: 99.5073, lat: 25.8571, tier: B, dx: -2, dy: -23, leader: 1}
+  - {n: 18, id: yunlong-heibupa, name: 黑布帕, full: 云龙·黑布帕（旧州/宝丰）, county: 532929, lon: 99.368, lat: 25.8122, tier: A, dx: -45, dy: 30, leader: 1}
+  - {n: 19, id: yunlong-baishi, name: 白石·长新, full: 云龙·白石/长新, county: 532929, lon: 99.4332, lat: 26.1952, tier: C, dx: -1, dy: 55, leader: 1}
   # ── 宾川 / 祥云 ───────────────────────────
   - {n: 20, id: binchuan, name: 鸡足山·乔甸, full: 宾川·鸡足山/乔甸, county: 532924, lon: 100.4016, lat: 25.9414, tier: B, dx: 16, dy: 44, leader: 1}
-  - {n: 21, id: xiangyun, name: 禾甸·米甸, full: 祥云·禾甸/米甸, county: 532923, lon: 100.7392, lat: 25.5731, tier: C, dx: 40, dy: 0, leader: 1}
+  - {n: 21, id: xiangyun, name: 禾甸·米甸, full: 祥云·禾甸/米甸, county: 532923, lon: 100.7392, lat: 25.5731, tier: C, dx: 0, dy: 25, leader: 1}
   # ── 弥渡 / 巍山 / 漾濞 ────────────────────
-  - {n: 22, id: midu, name: 弥渡, full: 弥渡（待考）, county: 532925, lon: 100.4927, lat: 25.3384, tier: C, level: county, dx: -126, dy: 22, leader: 1}
+  - {n: 22, id: midu, name: 弥渡, full: 弥渡（待考）, county: 532925, lon: 100.4927, lat: 25.3384, tier: C, level: county, dx: 0, dy: 0, leader: 1}
   - {n: 23, id: weishan, name: 巍山, full: 巍山（待考）, county: 532927, lon: 100.3065, lat: 25.2326, tier: C, level: county, dx: -44, dy: 20, leader: 1}
   - {n: 24, id: yangbi, name: 漾濞, full: 漾濞（待考）, county: 532922, lon: 99.958, lat: 25.669, tier: C, level: county, dx: -52, dy: 28, leader: 1}
   # ── 州外（落在图上，虚线圆）───────────────

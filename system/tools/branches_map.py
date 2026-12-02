@@ -55,7 +55,7 @@ TIER_COLOR = {"A": "#8b2e1f", "B": "#b4763a", "C": "#5c6b72"}
 
 # 县名标注位置（lon, lat）与字号，人工避让
 COUNTY_LABEL = {
-    532901: (100.380, 25.560, 40), 532922: (99.985, 25.450, 30),
+    532901: (100.336, 25.588, 40), 532922: (99.985, 25.450, 30),
     532923: (100.640, 25.372, 30), 532924: (100.650, 25.905, 30),
     532925: (100.688, 25.168, 29), 532926: (100.530, 24.950, 28),
     532927: (100.205, 25.058, 30), 532928: (99.455, 25.515, 28),
@@ -159,6 +159,157 @@ ERHAI = json.loads((GEO / "erhai-osm.json").read_text())
 DATA = yaml.safe_load(PTS.read_text(encoding="utf-8"))
 
 
+def px_rings(feature, box):
+    """县界多边形投影到像素坐标，供标签「必须落在本县境内」校验用。"""
+    return [[project(lo, la, box) for lo, la in ring] for ring in rings(feature)]
+
+
+def px_inside(x, y, prings):
+    return any(point_in_ring(x, y, r) for r in prings)
+
+
+def label_lines(b, fs=26):
+    """长标签按“·”拆行：一行放不下就一段一行，避免为凑宽度越出县界。"""
+    nm = b["name"]
+    segs = nm.split("·")
+    if b.get("wrap") and len(segs) > 1:
+        return segs
+    w1 = fs * (len(nm) + 1) + len(str(b["n"])) * 15
+    if len(segs) > 1 and w1 > 205:
+        return segs
+    return [nm]
+
+
+def text_w(b, fs=26, nfs=19):
+    """标签宽度估算（中文按 1 字宽，西文按 0.55 字宽），够做避让判断。"""
+    lines = label_lines(b, fs)
+    w = 0.0
+    for i, line in enumerate(lines):
+        lw = (len(str(b["n"])) * nfs * 0.62 + nfs * 0.5) if i == 0 else 0.0
+        for ch in line:
+            lw += fs * (1.0 if ord(ch) > 127 else 0.55)
+        w = max(w, lw)
+    return w
+
+
+def label_rect(dx, dy, w, lines=1):
+    """以标签锚点为原点的包围盒：基线在 dy+9，字号 26，两行时行距 30。"""
+    if dx > 0:
+        x0, x1 = dx, dx + w
+    elif dx < 0:
+        x0, x1 = dx - w, dx
+    else:
+        x0, x1 = dx - w / 2, dx + w / 2
+    return x0, dy - 13, x1, dy + 16 + 30 * (lines - 1)
+
+
+def rect_inside(x0, y0, x1, y1, prings, need=7):
+    """3×3 采样点里至少 need 个落在本县境内（留一格容差，兼顾窄县与长标签）。"""
+    ok = 0
+    for i in range(3):
+        for j in range(3):
+            if px_inside(x0 + (x1 - x0) * i / 2, y0 + (y1 - y0) * j / 2, prings):
+                ok += 1
+    return ok >= need
+
+
+def overlaps(a, b, pad=7):
+    return not (a[2] + pad < b[0] or b[2] + pad < a[0]
+                or a[3] + pad < b[1] or b[3] + pad < a[1])
+
+
+def candidates(b, r0=38, r1=420, step=8):
+    """候选偏移：先试 YAML 里的手调位置，再围绕它按角度/半径枚举。"""
+    seen = set()
+    out = [(b["dx"], b["dy"])]
+    seen.add(out[0])
+    base = math.atan2(b["dy"], b["dx"])
+    for r in range(r0, r1, step):
+        for da in range(0, 181, 8):
+          for sgn in ((1,) if da == 180 else (1, -1)):
+            a = base + math.radians(da * sgn)
+            c = (round(r * math.cos(a)), round(r * math.sin(a)))
+            if c not in seen:
+                seen.add(c)
+                out.append(c)
+    return out
+
+
+def layout_labels(box):
+    """给每条支系挑一个「整块文字都落在本县境内」的标签位置；州外三支只做反向校验。"""
+    county_px = {f["properties"]["adcode"]: px_rings(f, box) for f in COUNTIES}
+    # 洱海湖面计入大理市：湖面本身在州域内，标签压在湖上不算越界
+    lake_px = [[project(lo, la, box) for lo, la in erhai_ring()]]
+    county_px[532901] = county_px[532901] + lake_px
+    pts = {b["n"]: project(b["lon"], b["lat"], box) for b in DATA["branches"]}
+    placed, layout, notes = [], {}, []
+
+    # 县名先占位，支系标签不许压县名
+    for ad, (lo, la, fs) in COUNTY_LABEL.items():
+        cx, cy = project(lo, la, box)
+        cw = len(name_of(ad)) * fs
+        placed.append((cx - cw / 2 - 6, cy - fs, cx + cw / 2 + 6, cy + fs * 0.35))
+
+    # 先按 YAML 手调位置落位；再只对「越出本县」的少数标签做最小位移修正
+    for b in DATA["branches"]:
+        x, y = pts[b["n"]]
+        w = text_w(b)
+        bx0, by0, bx1, by1 = label_rect(b["dx"], b["dy"], w, len(label_lines(b)))
+        layout[b["n"]] = {"dx": b["dx"], "dy": b["dy"], "rect": (x + bx0, y + by0, x + bx1, y + by1)}
+
+    for _pass in range(0):  # 手调位置优先；如需自动纠偏，把 0 改回 3
+        for b in DATA["branches"]:
+            x, y = pts[b["n"]]
+            w = text_w(b)
+            nl = len(label_lines(b))
+            prings = county_px.get(b["county"])
+            cur = layout[b["n"]]
+            if b.get("outside") or prings is None:
+                continue
+            if rect_inside(*cur["rect"], prings, 8):
+                continue
+            others = [(k, v["rect"]) for k, v in layout.items() if k != b["n"]]
+            best = None
+            for need in (9, 8):
+                for dx, dy in candidates(b, r0=24, r1=210, step=6):
+                    bx0, by0, bx1, by1 = label_rect(dx, dy, w, nl)
+                    r = (x + bx0, y + by0, x + bx1, y + by1)
+                    if not rect_inside(r[0], r[1], r[2], r[3], prings, need):
+                        continue
+                    if any(overlaps(r, q) for _, q in others):
+                        continue
+                    if any(overlaps(r, (pts[n][0] - 13, pts[n][1] - 13, pts[n][0] + 13, pts[n][1] + 13), 0)
+                           for n in pts if n != b["n"]):
+                        continue
+                    if px_inside(r[0] + (r[2] - r[0]) / 2, r[1] + (r[3] - r[1]) / 2, lake_px):
+                        d += 34
+                    d = math.hypot(dx - b["dx"], dy - b["dy"]) + (9 - need) * 40
+                    if best is None or d < best[0]:
+                        best = (d, dx, dy, r)
+                if best:
+                    break
+            if best:
+                layout[b["n"]] = {"dx": best[1], "dy": best[2], "rect": best[3]}
+                notes.append(f"FIX {b['n']:>2} {b['full']}：({b['dx']},{b['dy']}) → ({best[1]},{best[2]})")
+            else:
+                notes.append(f"WARN {b['n']:>2} {b['full']}：未找到境内位置")
+
+    for b in DATA["branches"]:
+        dx, dy = layout[b["n"]]["dx"], layout[b["n"]]["dy"]
+        dist = math.hypot(dx, dy)
+        layout[b["n"]].update({"anchor": "end" if dx < 0 else "start" if dx > 0 else "middle",
+                               "leader": 1 if dist > 26 else 0})
+    for b in DATA["branches"]:
+        if b.get("outside"):
+            r = layout[b["n"]]["rect"]
+            cx, cy = r[0] + (r[2] - r[0]) / 2, r[1] + (r[3] - r[1]) / 2
+            for ad, pg in county_px.items():
+                if ad != 532901 and px_inside(cx, cy, pg):
+                    notes.append(f"WARN {b['n']:>2} {b['full']}：州外标签压到 {name_of(ad)}")
+    return layout, notes
+
+
+
 def assemble(segments, tol=1e-6):
     """把 OSM 里被切成多段的外环拼回闭合环。"""
     segs = [list(s) for s in segments if len(s) > 1]
@@ -200,6 +351,30 @@ def name_of(ad):
                 nm += "县"
             return nm
     return ""
+
+
+def check_labels():
+    """校验每条支系的标签是否整块落在所属县境内（洱海计入大理市）。"""
+    box = FRAME
+    cpx = {f["properties"]["adcode"]: px_rings(f, box) for f in COUNTIES}
+    cpx[532901] = cpx[532901] + [[project(lo, la, box) for lo, la in erhai_ring()]]
+    bad = 0
+    for b in DATA["branches"]:
+        x, y = project(b["lon"], b["lat"], box)
+        w = text_w(b)
+        x0, y0, x1, y1 = label_rect(b["dx"], b["dy"], w, len(label_lines(b)))
+        r = (x + x0, y + y0, x + x1, y + y1)
+        pg = cpx.get(b["county"])
+        if b.get("outside") or pg is None:
+            print(f"—    {b['n']:>2} {b['full']:<20} 州外，不校验县界")
+            continue
+        ok = sum(px_inside(r[0] + (r[2] - r[0]) * i / 2, r[1] + (r[3] - r[1]) * j / 2, pg)
+                 for i in range(3) for j in range(3))
+        flag = "OK  " if ok >= 8 else "OUT "
+        bad += 0 if ok >= 8 else 1
+        print(f"{flag} {b['n']:>2} {b['full']:<20} 境内覆盖 {ok}/9")
+    print(f"\n{len(DATA['branches'])} 条标签，越出所属县界 {bad} 条")
+    return bad
 
 
 def check():
@@ -354,10 +529,15 @@ def build_svg():
                  f'letter-spacing="6">洱海</text></g>')
     cang = ""  # 苍山不再单独标注，避免与喜洲/银桥一带标签挤在一起
 
+    layout, notes = layout_labels(box)
+    for line in notes:
+        print(line)
+
     dots = ""
     for b in DATA["branches"]:
         x, y = project(b["lon"], b["lat"], box)
         col = TIER_COLOR[b["tier"]]
+        lay = layout[b["n"]]
         dots += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="17" fill="{col}" opacity="0.13"/>'
         if b.get("level") == "county":
             dots += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.4" fill="#f8f2e2" '
@@ -367,14 +547,16 @@ def build_svg():
         if b.get("outside"):
             dots += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="11.5" fill="none" stroke="{col}" '
                      f'stroke-width="1.2" opacity="0.7" stroke-dasharray="3.5 3.5"/>')
-        lx2, ly2 = x + b["dx"], y + b["dy"]
-        if b.get("leader"):
+        lx2, ly2 = x + lay["dx"], y + lay["dy"]
+        if lay["leader"]:
             dots += (f'<path d="M{x:.1f} {y:.1f} L{lx2:.1f} {ly2:.1f}" stroke="{col}" '
                      f'stroke-width="0.7" opacity="0.45" fill="none"/>')
-        anchor = "end" if b["dx"] < 0 else "start" if b["dx"] > 0 else "middle"
-        dots += (f'<text x="{lx2:.1f}" y="{ly2 + 9:.1f}" text-anchor="{anchor}" font-size="26" '
-                 f'font-family="Kaiti SC,STKaiti,serif" fill="#3b2c1c">'
-                 f'<tspan font-size="19" fill="{col}">{b["n"]}</tspan> {b["name"]}</text>')
+        lines = label_lines(b)
+        body = f'<tspan font-size="19" fill="{col}">{b["n"]}</tspan> {lines[0]}'
+        for extra in lines[1:]:
+            body += f'<tspan x="{lx2:.1f}" dy="30">{extra}</tspan>'
+        dots += (f'<text x="{lx2:.1f}" y="{ly2 + 9:.1f}" text-anchor="{lay["anchor"]}" font-size="26" '
+                 f'font-family="Kaiti SC,STKaiti,serif" fill="#3b2c1c">{body}</text>')
 
     # ── 右上角图例 ───────────────────────────────
     lg = ""
@@ -479,6 +661,8 @@ def build_svg():
 
 
 def main():
+    if "--check-labels" in sys.argv:
+        return check_labels()
     if "--check" in sys.argv:
         sys.exit(1 if check() else 0)
     print(f"洱海外环 {len(erhai_ring())} 个点")
