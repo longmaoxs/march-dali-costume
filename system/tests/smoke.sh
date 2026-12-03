@@ -156,9 +156,25 @@ if not {"duplicate_phash", "unknown_photo_ref"} <= codes:
 print("SMOKE OK：矩阵识别重复 phash 与未知照片引用")
 PY
 
-# 正向控制：合格包必须完整通过，不能把业务拦截和程序崩溃混为一谈。
+# 正向控制：用显式 drawable=true 的临时副本验证完整通过路径。
+# 真实证据包的 drawable 必须反映当前证据状态，不能为了冒烟测试被强行置真。
+PASS_PACK_DIR="$TMP_DIR/positive/P-2026-1201-heqing-dianbei"
+mkdir -p "$PASS_PACK_DIR"
+cp 01-evidence/packs/P-2026-1201-heqing-dianbei/claim-sheet.md "$PASS_PACK_DIR/claim-sheet.md"
+"$PYTHON" - "$PASS_PACK_DIR" <<'PY'
+import pathlib
+import sys
+
+import yaml
+
+source = pathlib.Path("01-evidence/packs/P-2026-1201-heqing-dianbei/pack.yaml")
+target = pathlib.Path(sys.argv[1]) / "pack.yaml"
+pack = yaml.safe_load(source.read_text(encoding="utf-8"))
+pack.setdefault("verdict", {})["drawable"] = True
+target.write_text(yaml.safe_dump(pack, allow_unicode=True, sort_keys=False), encoding="utf-8")
+PY
 set +e
-"$PYTHON" system/tools/gate.py 01-evidence/packs/P-2026-1201-heqing-dianbei >"$TMP_DIR/gate-pass.log" 2>&1
+"$PYTHON" system/tools/gate.py "$PASS_PACK_DIR" >"$TMP_DIR/gate-pass.log" 2>&1
 code=$?
 set -e
 if [[ $code -ne 0 ]]; then
