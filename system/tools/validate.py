@@ -89,6 +89,34 @@ for f in glob.glob(os.path.join(ROOT, "01-evidence/photos/E-P*.yaml")):
     if d.get("photo_type") in ("museum", "archive", "web") and not d.get("url"):
         errs.append(f"{os.path.relpath(f, ROOT)}: 非田野来源必须写 url（可回溯到原文件页）")
 
+# 证据包实拍引用：只允许字符串 ID 或含 id 的 mapping，且必须能落到登记文件。
+for pack_file in glob.glob(os.path.join(ROOT, "01-evidence/packs/*/pack.yaml")):
+    d = yaml.safe_load(open(pack_file, encoding="utf-8")) or {}
+    for field in ("photos", "photo_refs"):
+        if field not in d:
+            continue
+        refs = d.get(field)
+        rel_pack = os.path.relpath(pack_file, ROOT)
+        if not isinstance(refs, list):
+            errs.append(f"{rel_pack}: {field} 必须是列表")
+            continue
+        seen = set()
+        for index, ref in enumerate(refs):
+            if isinstance(ref, str):
+                photo_id = ref
+            elif isinstance(ref, dict):
+                photo_id = ref.get("id")
+            else:
+                photo_id = None
+            if not isinstance(photo_id, str) or not re.fullmatch(r"E-P\d{3,}", photo_id):
+                errs.append(f"{rel_pack}: {field}[{index}] id 非法（应形如 E-P001）")
+                continue
+            if photo_id in seen:
+                errs.append(f"{rel_pack}: {field} 重复引用 {photo_id}")
+            seen.add(photo_id)
+            if not os.path.exists(os.path.join(ROOT, "01-evidence/photos", f"{photo_id}.yaml")):
+                errs.append(f"{rel_pack}: {field}[{index}] 引用的 {photo_id} 未登记")
+
 # 交叉引用
 for cid, paths in comps.items():
     d = yaml.safe_load(open(paths[0], encoding="utf-8"))

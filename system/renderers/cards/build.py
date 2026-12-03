@@ -11,13 +11,32 @@
   - spec 里的每张图必须真实存在，缺图直接报错，不静默降级；
   - spec 必须给出 sources（依据），渲染时落到卡脚，杜绝无出处出图。
 """
-import sys, subprocess, pathlib, textwrap
+import os
+import pathlib
+import subprocess
+import sys
+import tempfile
+
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "system/tools"))
 import rules   # noqa: E402  闸门阈值读 qc/rules/*.yaml
-CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+from gate_checks import (  # noqa: E402
+    EXIT_BLOCKED,
+    EXIT_INPUT,
+    EXIT_PASS,
+    GateBlocked,
+    GateInputError,
+    check_g1_5,
+    read_yaml,
+    resolve_photo_refs,
+)
+
+CHROME = os.environ.get(
+    "CHROME",
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+)
 
 CSS = """
 @page { size: 1080px 1440px; margin: 0; }
@@ -64,27 +83,9 @@ def esc(s):
 
 def check_photos(spec):
     """G1.5 实拍闸（00-standards/12-photo-first.md）：无多角度实拍不出图。阈值见 qc/rules/G1.5.yaml。"""
-    p = rules.params("G1.5")
-    refs = spec.get("photo_refs") or []
-    if len(refs) < p["min_photos"]:
-        raise SystemExit(f"G1.5 BLOCKED：photo_refs 仅 {len(refs)} 条，要求 ≥{p['min_photos']} 张实拍（不得同张裁切）")
-    angles = set()
-    for r in refs:
-        pid = r if isinstance(r, str) else r.get("id")
-        path = ROOT / "01-evidence/photos" / f"{pid}.yaml"
-        if not path.exists():
-            raise SystemExit(f"G1.5 BLOCKED：实拍 {pid} 未登记（01-evidence/photos/{pid}.yaml）")
-        d = yaml.safe_load(path.read_text(encoding="utf-8"))
-        a = (r.get("angle") if isinstance(r, dict) else None) or d.get("angle")
-        if not a:
-            raise SystemExit(f"G1.5 BLOCKED：实拍 {pid} 缺 angle，无法证明角度覆盖")
-        angles.add(a)
-    def _norm(a):
-        return "背面" if "背" in (a or "") else ("正面" if "正" in (a or "") else ("侧面" if "侧" in (a or "") else a))
-    angles = {_norm(a) for a in angles}
-    missing = [x for x in p["required_angles"] if x not in angles]
-    if missing:
-        raise SystemExit(f"G1.5 BLOCKED：实拍缺 {'/'.join(missing)}，要求{'/'.join(p['required_angles'])}三面齐全")
+    fails = check_g1_5(resolve_photo_refs(spec))
+    if fails:
+        raise GateBlocked("G1.5", fails)
 
 
 def check_figure(spec):
@@ -92,64 +93,99 @@ def check_figure(spec):
     p = rules.params("G1.7")
     cid = spec.get("figure_check")
     if p.get("require_figure_check") and not cid:
-        raise SystemExit("G1.7 BLOCKED：spec 未挂 figure_check（先画人、再自检、后排版）")
+        raise GateBlocked("G1.7", ["spec 未挂 figure_check（先画人、再自检、后排版）"])
+    if not cid:
+        return
+    if not isinstance(cid, str) or pathlib.Path(cid).name != cid:
+        raise GateInputError(f"figure_check 非法：{cid!r}")
     path = ROOT / "qc/checks" / f"{cid}.yaml"
     if not path.exists():
-        raise SystemExit(f"G1.7 BLOCKED：自检记录 qc/checks/{cid}.yaml 不存在")
-    d = yaml.safe_load(path.read_text(encoding="utf-8"))
+        raise GateBlocked("G1.7", [f"自检记录 qc/checks/{cid}.yaml 不存在"])
+    d = read_yaml(path, f"自检记录 {cid}")
     rounds = d.get("rounds") or []
+    if not isinstance(rounds, list):
+        raise GateInputError(f"qc/checks/{cid}.yaml 的 rounds 必须是列表")
     if p.get("min_rounds") and len(rounds) < p["min_rounds"]:
-        raise SystemExit("G1.7 BLOCKED：自检记录没有任何一轮，等于没检")
+        raise GateBlocked("G1.7", ["自检记录没有任何一轮，等于没检"])
     if p.get("require_pass") and not (d.get("verdict") or {}).get("pass"):
-        raise SystemExit(f"G1.7 BLOCKED：成图自检未通过（最后一轮 {rounds[-1].get('issue_type') if rounds else '无记录'}），先返工再排版")
-    hero = spec.get("hero", {}).get("img")
+        last_issue = rounds[-1].get("issue_type") if rounds and isinstance(rounds[-1], dict) else "无记录"
+        raise GateBlocked("G1.7", [f"成图自检未通过（最后一轮 {last_issue}），先返工再排版"])
+    hero = (spec.get("hero") or {}).get("img") if isinstance(spec.get("hero"), dict) else None
     if p.get("require_same_hero") and hero and d.get("figure") and hero != d["figure"]:
-        raise SystemExit(f"G1.7 BLOCKED：自检针对 {d['figure']}，当前主图是 {hero}（换图须重检）")
+        raise GateBlocked("G1.7", [f"自检针对 {d['figure']}，当前主图是 {hero}（换图须重检）"])
 
 
 def check_head_views(spec):
     """G1.8 四视图闸（00-standards/16）：正面/侧面/背面/斜侧四张缺一不可。阈值见 qc/rules/G1.8.yaml。"""
     p = rules.params("G1.8")
     hv = spec.get("head_views") or {}
+    if not isinstance(hv, dict):
+        raise GateInputError("head_views 必须是 mapping")
     missing_keys = [k for k in p["required_views"] if not hv.get(k)]
     if missing_keys:
-        raise SystemExit(f"G1.8 BLOCKED：head_views 缺 {'/'.join(missing_keys)}（正/侧/背/斜侧四视图是强制中间产物）")
+        raise GateBlocked("G1.8", [f"head_views 缺 {'/'.join(missing_keys)}（正/侧/背/斜侧四视图是强制中间产物）"])
     mode = (spec.get("view_mode") or "person")
     if p.get("allowed_view_modes") and mode not in p["allowed_view_modes"]:
-        raise SystemExit(f"G1.8 BLOCKED：view_mode={mode} 不在允许值 {'/'.join(p['allowed_view_modes'])}")
+        raise GateBlocked("G1.8", [f"view_mode={mode} 不在允许值 {'/'.join(p['allowed_view_modes'])}"])
     if p.get("require_file_exists"):
         for k in p["required_views"]:
             if not (ROOT / hv[k]).exists():
-                raise SystemExit(f"G1.8 BLOCKED：{k} 视图文件不存在 {hv[k]}")
+                raise GateBlocked("G1.8", [f"{k} 视图文件不存在 {hv[k]}"])
 
-def build(spec_path):
-    spec = yaml.safe_load(open(spec_path, encoding="utf-8"))
-    gates = [("G1.5", check_photos), ("G1.7", check_figure), ("G1.8", check_head_views)]
-    results = []
-    try:
-        for rid, fn in gates:
-            fn(spec)
-            results.append({"rule": rid, "status": "PASS", "fails": []})
-    except SystemExit as e:
-        msg = str(e)
-        rid = msg.split()[0].replace("：", "") if msg else "G1"
-        results.append({"rule": rid, "status": "BLOCKED", "fails": [msg]})
-        rules.record("cards", spec.get("name", "unknown"), results, inputs=[spec_path])
-        raise
-    rules.record("cards", spec.get("name", "unknown"), results, inputs=[spec_path])
-    missing = []
-    for im in [spec["hero"]["img"]] + [t["img"] for t in spec["thumbs"]]:
-        if not (ROOT / im).exists():
-            missing.append(im)
-    if not spec.get("sources"):
-        raise SystemExit("spec.sources 缺失：卡脚必须有依据")
-    for im in missing:
-        raise SystemExit(f"缺图：{im}")
 
+def require_string(spec, key, label=None):
+    value = spec.get(key)
+    if not isinstance(value, str) or not value.strip():
+        raise GateInputError(f"spec.{key} 必须是非空字符串")
+    return value
+
+
+def preflight(spec):
+    name = require_string(spec, "name")
+    require_string(spec, "kicker")
+    require_string(spec, "num")
+    require_string(spec, "branch")
+    require_string(spec, "style")
+
+    title = spec.get("title")
+    if not isinstance(title, list) or len(title) != 2 or not all(isinstance(v, str) for v in title):
+        raise GateInputError("spec.title 必须是两条字符串")
+    hero = spec.get("hero")
+    if not isinstance(hero, dict):
+        raise GateInputError("spec.hero 必须是 mapping")
+    for key in ("img", "nm", "tag"):
+        if not isinstance(hero.get(key), str) or not hero[key]:
+            raise GateInputError(f"spec.hero.{key} 必须是非空字符串")
+
+    thumbs = spec.get("thumbs")
+    if not isinstance(thumbs, list):
+        raise GateInputError("spec.thumbs 必须是列表")
+    for index, thumb in enumerate(thumbs):
+        if not isinstance(thumb, dict) or not all(isinstance(thumb.get(k), str) and thumb[k] for k in ("img", "lab", "who")):
+            raise GateInputError(f"spec.thumbs[{index}] 必须含非空 img/lab/who")
+
+    blocks = spec.get("blocks")
+    if not isinstance(blocks, list):
+        raise GateInputError("spec.blocks 必须是列表")
+    for index, block in enumerate(blocks):
+        if not isinstance(block, dict) or not all(isinstance(block.get(k), str) and block[k] for k in ("lb", "tx")):
+            raise GateInputError(f"spec.blocks[{index}] 必须含非空 lb/tx")
+
+    sources = spec.get("sources")
+    if not isinstance(sources, list) or not sources or not all(isinstance(s, str) and s for s in sources):
+        raise GateInputError("spec.sources 必须是非空字符串列表")
+
+    images = [hero["img"]] + [thumb["img"] for thumb in thumbs] + ["docs/figures/brand/seal_L.png"]
+    missing = [image for image in images if not (ROOT / image).exists()]
+    if missing:
+        raise GateInputError(f"缺图：{'；'.join(missing)}")
+    return name
+
+
+def render(spec, out_html, out_png):
     uri = lambda rel: (ROOT / rel).as_uri()
-    name = spec["name"]
     thumbs = "\n".join(
-        f'<div class="it"><div class="ph"><img src="{uri(t['img'])}" alt=""></div>'
+        f'<div class="it"><div class="ph"><img src="{uri(t["img"])}" alt=""></div>'
         f'<div class="lab">{esc(t["lab"])}<span class="who">{esc(t["who"])}</span></div></div>'
         for t in spec["thumbs"])
     blocks = "\n".join(
@@ -178,25 +214,84 @@ def build(spec_path):
   <div class="logo"><div class="sig">Louis Culture</div><div class="seal"><img src="{uri('docs/figures/brand/seal_L.png')}" alt=""></div></div>
 </div></body></html>"""
 
-    out_html = ROOT / "system/renderers/cards/out" / f"{name}.html"
     out_html.parent.mkdir(parents=True, exist_ok=True)
     out_html.write_text(html, encoding="utf-8")
-
-    branch = spec.get("branch")
-    if not branch:
-        raise SystemExit("spec 缺 branch 字段：交付物必须落到 04-package/card/<style>/ 下")
-    style = spec.get("style")
-    if not style:
-        raise SystemExit("spec 缺 style 字段：出图必须属于某个风格系列（03-plate/<style>/）")
-    out_png = ROOT / "04-package" / "card" / style / f"{name}.png"
     out_png.parent.mkdir(parents=True, exist_ok=True)
-    cmd = [CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars",
-           "--force-device-scale-factor=2", "--window-size=1080,1440",
-           f"--screenshot={out_png}", out_html.as_uri()]
-    r = subprocess.run(cmd, capture_output=True, text=True)
-    if not out_png.exists():
-        raise SystemExit(f"截图失败：{r.stderr[-600:]}")
+    if not pathlib.Path(CHROME).exists():
+        raise GateInputError(f"Chrome 不存在：{CHROME}（可用 CHROME=... 指定）")
+
+    fd, temp_name = tempfile.mkstemp(prefix=f".{out_png.stem}.", suffix=".png", dir=out_png.parent)
+    os.close(fd)
+    temp_png = pathlib.Path(temp_name)
+    temp_png.unlink()
+    try:
+        cmd = [CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars",
+               "--force-device-scale-factor=2", "--window-size=1080,1440",
+               f"--screenshot={temp_png}", out_html.as_uri()]
+        completed = subprocess.run(cmd, capture_output=True, text=True)
+        if completed.returncode != 0:
+            detail = (completed.stderr or completed.stdout or "").strip()[-600:]
+            raise RuntimeError(f"Chrome 退出码 {completed.returncode}：{detail}")
+        if not temp_png.exists() or temp_png.stat().st_size == 0:
+            raise RuntimeError("Chrome 未生成有效截图")
+        os.replace(temp_png, out_png)
+    finally:
+        temp_png.unlink(missing_ok=True)
+
+
+def print_record(out):
+    if out is None:
+        print("记录未落盘（测试模式：NO_RECORD=1）")
+    else:
+        print(f"记录已落盘：{pathlib.Path(out).relative_to(ROOT)}")
+
+
+def run_gates(spec):
+    gates = [("G1.5", check_photos), ("G1.7", check_figure), ("G1.8", check_head_views)]
+    results = []
+    for rid, fn in gates:
+        try:
+            fn(spec)
+        except GateBlocked as exc:
+            print(str(exc))
+            results.append(exc.as_result())
+        else:
+            print(f"[{rid}] PASS")
+            results.append({"rule": rid, "status": "PASS", "fails": []})
+    return results
+
+
+def build(spec_path):
+    path = pathlib.Path(spec_path)
+    if not path.is_absolute():
+        path = ROOT / path
+    spec = read_yaml(path, "卡片 spec")
+    name = spec.get("name") if isinstance(spec.get("name"), str) else path.stem
+    results = run_gates(spec)
+    if any(item["status"] == "BLOCKED" for item in results):
+        out = rules.record("cards", name, results, inputs=[path])
+        print_record(out)
+        return EXIT_BLOCKED
+
+    name = preflight(spec)
+    out_html = ROOT / "system/renderers/cards/out" / f"{name}.html"
+    out_png = ROOT / "04-package" / "card" / spec["style"] / f"{name}.png"
+    render(spec, out_html, out_png)
+
+    out = rules.record("cards", name, results, inputs=[path])
+    print_record(out)
     print(f"OK  {out_png.relative_to(ROOT)}")
+    return EXIT_PASS
 
 if __name__ == "__main__":
-    build(sys.argv[1] if len(sys.argv) > 1 else "04-package/specs/watercolor/07-heqing-dianbei.yaml")
+    spec_arg = sys.argv[1] if len(sys.argv) > 1 else "04-package/specs/watercolor/07-heqing-dianbei.yaml"
+    try:
+        raise SystemExit(build(spec_arg))
+    except GateInputError as exc:
+        print(f"ERROR 输入错误：{exc}", file=sys.stderr)
+        raise SystemExit(EXIT_INPUT)
+    except Exception as exc:
+        if os.environ.get("BUILD_DEBUG"):
+            raise
+        print(f"ERROR 运行错误：{exc}", file=sys.stderr)
+        raise SystemExit(EXIT_INPUT)

@@ -16,7 +16,9 @@
 ```bash
 python system/tools/gate.py 01-evidence/packs/<pack>            # G1 / G1.5 / G1.6
 python system/tools/gate.py 01-evidence/packs/<pack> --tier-b   # 追加出书线 G1.5b
-python system/renderers/cards/build.py <spec>          # 读 G1.7 / G1.8
+python system/renderers/cards/build.py <spec>                   # G1.5 / G1.7 / G1.8
 ```
 
 每次执行都会往 `qc/runs/<对象>/<时间戳>.json` 写一份结果，这就是「质检留痕」的原始记录。
+
+退出码统一为：`0` = PASS，`10` = 业务 BLOCKED，`2` = 输入或运行错误。测试只把 `10` 且有明确规则结果的情况视为“闸门正常拦截”；traceback、非法 YAML 结构或脚本崩溃不能冒充 BLOCKED。

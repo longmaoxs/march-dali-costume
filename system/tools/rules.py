@@ -13,7 +13,7 @@ RULES = os.path.join(ROOT, "qc/rules")
 def load(rule_id):
     p = os.path.join(RULES, f"{rule_id}.yaml")
     if not os.path.exists(p):
-        raise SystemExit(f"规则文件缺失：qc/rules/{rule_id}.yaml")
+        raise FileNotFoundError(f"规则文件缺失：qc/rules/{rule_id}.yaml")
     with open(p, encoding="utf-8") as f:
         return yaml.safe_load(f) or {}
 
@@ -37,15 +37,19 @@ def record(kind, name, results, inputs=None):
     """
     ts = datetime.datetime.now()
     if os.environ.get("NO_RECORD"):
-        return "(未落盘：NO_RECORD)"
+        return None
     d = os.path.join(ROOT, "qc/runs", kind, name)
     os.makedirs(d, exist_ok=True)
+    statuses = [r["status"] for r in results]
+    verdict = "PASS" if statuses and all(s == "PASS" for s in statuses) else (
+        "ERROR" if "ERROR" in statuses else "BLOCKED"
+    )
     payload = {
         "object": f"{kind}/{name}",
         "ran_at": ts.isoformat(timespec="seconds"),
         "rules": results,
         "inputs": {os.path.relpath(p, ROOT): _sha(p) for p in (inputs or []) if os.path.exists(p)},
-        "verdict": "PASS" if all(r["status"] == "PASS" for r in results) else "BLOCKED",
+        "verdict": verdict,
     }
     out = os.path.join(d, ts.strftime("%Y%m%d-%H%M%S") + ".json")
     with open(out, "w", encoding="utf-8") as f:

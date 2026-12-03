@@ -6,3 +6,5 @@ assets/raw/
 *.tif
 .DS_Store
 .venv-atlas/
+__pycache__/
+*.py[cod]
