@@ -23,8 +23,8 @@ evidence_scope:
   source_independence:
     - E-L001 与 E-L013 为同一篇谱系，不重复当独立形制来源
     - E-L013 已归到 S001，并保留 raw/S018 快照批次路径
-    - S018 是快照批次而非单篇来源；E-L015、E-L016 的逐篇来源仍 unresolved
-    - E-L027.source=S031、E-P059.source=S028 尚未登记来源 YAML，不能据此抬高独立性
+    - S018 是快照批次而非单篇来源；同批页面已分归 S001、S003、S007、S028、S034、S035
+    - E-L015.source=S035、E-L016.source=S028、E-L024/E-L027.source=S013、E-P059.source=S028
   license_status: 全部 internal-only，可分发授权为 0
 view_contract:
   正面:

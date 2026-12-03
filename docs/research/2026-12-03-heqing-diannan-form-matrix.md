@@ -24,8 +24,10 @@
 - `E-P001=young/wedding/侧面/半身/head`；`E-P002=young/wedding/正面/半身/head`；`E-P003=young/wedding/侧面/近景/head`。三张只能作为头部正/侧局部，不能证明同一人物、同一套服饰或同一拍摄场次。
 - `E-P059=middle/festival/正面/群体全身/640×426`。`middle` 是照片登记年龄，不是 `parts-schema` 的受控身份；该图有四人互遮和低分辨率，不能拆单人。
 - `E-L001` 与 `E-L013` 为同一篇谱系，现均归到已登记的 `S001`；`E-L013` 另保留 `01-evidence/raw/S018` 快照批次路径，不能重复当两份独立证据。`E-L015` 是省博展签转载，`E-L016` 是媒体转载地方文旅稿，`E-L027` 是检索段照录且原文未取得。
-- `S018` 是 5 份原文快照的批次目录，不是单篇来源；`E-L015/E-L016` 的逐篇来源身份仍待拆分登记。`E-L027.source=S031`、`E-P059.source=S028` 也尚无来源 YAML，当前不能据此抬高来源独立性。
+- `S018` 是 5 份原文快照的批次目录，不是单篇来源；2026-12-04 已完成逐篇拆分：`E-L015.source=S035`、`E-L016.source=S028`、`E-L024/E-L027.source=S013`、`E-P059.source=S028`。`S035`、`S028`、`S013` 均已登记来源卡；原句中的 `E-L027.source=S031`、`E-P059.source=S028` 未登记说法已过时。
 - `E-P001` 至 `E-P003` 均为 `internal-only` 外链，原始像素不在库；`E-P059` 为 `internal-only` 本地图。可分发授权为 0。
+
+> **2026-12-04 来源修复后记**：本轮保留 2026-12-03 的形制判断，只更新来源编号。新增 `S026`、`S034`、`S035`；`S018` 改为 `archive-batch`、`composite: true`、C 级、`url: unresolved`、`evidence: []`；`S032` 改为综合来源，仅承载 `E-L025`。相关证据重归档为 `E-L014 -> S034`、`E-L015 -> S035`、`E-L016 -> S028`、`E-L017 -> S003`、`E-L024/E-L027 -> S013`、`E-P067 -> S029`、`E-P072 -> S026`、`E-P073/E-P080 -> S023`。当前来源卡总数为 33。
 
 ## 1. 逐槽位形制矩阵
 
@@ -115,13 +117,13 @@
 - 四件衬衫、两件比甲、十件套装的真实层数和层序未闭合。
 - 方巾、云肩缺 dedicated 受控槽位；云肩只有 2016 年复原线索。
 - 全部照片 `internal-only`，可分发授权为 0，不能进入出书或对外发布。
-- `S018` 仍是快照批次而非单篇来源；`S028`、`S031` 未登记来源 YAML，来源独立性计数只能保守使用现有已登记记录。
+- `S018` 仍是快照批次而非单篇来源；同批页面已分归 `S001`、`S003`、`S007`、`S028`、`S034`、`S035`，来源独立性按已登记单篇计数。
 
 ## 7. 本轮验收记录
 
 | 命令 | 退出码 | 结果 |
 |---|---:|---|
 | `bash system/tests/smoke.sh` | `0` | `SMOKE OK`；三支系矩阵、完整性校验和共享闸门均通过 |
-| `.venv-atlas/bin/python system/tools/validate.py` | `0` | `sources=17 evidence=107 branches=35 components=27 outfits=17` |
+| `.venv-atlas/bin/python system/tools/validate.py` | `0` | `sources=33 evidence=107 branches=35 components=27 outfits=17 subjects=7 bases=1`；`S009` 有一条旁证 WARN |
 | `.venv-atlas/bin/python system/tools/gate.py 01-evidence/packs/P-2026-1201-heqing-diannan --tier-b` | `2` | 输入错误：该指定路径不存在 `pack.yaml`；未创建别名绕过 |
 | `.venv-atlas/bin/python system/tools/gate.py 01-evidence/packs/heqing-diannan-bride --tier-b` | `10` | 业务 `BLOCKED`：G1、G1.5、G1.6、G1.5b 均不通过，不是程序崩溃 |

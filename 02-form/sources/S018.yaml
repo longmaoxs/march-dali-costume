@@ -1,10 +1,11 @@
 id: S018
-kind: gov
-title: 甸南白族新娘装及其特点（S018 多源批次）
-publisher: 鹤庆县人民政府等
-url: https://www.heqing.gov.cn/hqxrmzf/c102552/pc/content/1982704327012225024/content_1982704327012225024.html
-published_at: '2020-08-28'
+kind: archive-batch
+title: 第一轮 P1-1 原文快照批次（5 个独立页面）
+publisher: 多来源批次
+url: unresolved
+published_at: '2020-08-28 至 2025-10-14'
 retrieved_at: '2026-12-02'
-grade: A
-evidence: [E-L013, E-L014, E-L015, E-L016, E-L017, E-P058, E-P060, E-P066]
-note: 甸南新娘装主文；批次另含昆明信息港省博展品、洱源凤凰帽、云南网凤羽与网易甸南页面。完整 HTML 快照见 01-evidence/raw/S018/
+grade: C
+composite: true
+evidence: []
+note: 仅作 raw/S018/ 的快照批次索引，不是单篇来源；同批页面已分别归到 S001、S003、S007、S028、S034、S035，统计来源独立性时不得使用本卡

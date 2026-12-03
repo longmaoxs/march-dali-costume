@@ -56,8 +56,8 @@ verdict:
   - 16-three-views（四视图中的背面和斜侧无证据）
 source_independence_notes:
 - E-L001 与 E-L013 同属 S001，E-L013 另保留 01-evidence/raw/S018 快照批次路径；计数时不重复计
-- S018 是 5 份原文快照的批次目录，不是单篇来源；E-L015、E-L016 各自来源身份仍待拆分登记
-- E-L027.source=S031、E-P059.source=S028 尚无独立来源 YAML，当前只保留证据内记录，不能据此抬高独立性
+- S018 是 5 份原文快照的批次目录，不是单篇来源；同批页面现分归 S001、S003、S007、S028、S034、S035，不得把批次卡另计一篇
+- 本轮已拆分 E-L015.source=S035、E-L016.source=S028；E-L024/E-L027.source=S013，E-P059.source=S028
 - E-P001、E-P002、E-P003 为新娘头部，不可与 E-P059 群体人物拼成同一套四视图
 photos:
 - {id: E-P001, angle: 侧面, distance: half, covers: [head]}

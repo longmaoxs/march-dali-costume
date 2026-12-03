@@ -20,7 +20,7 @@ use_for:
 - 高冠体量参照
 storage: external
 url: https://aka.doubaocdn.com/l/Qey02Fs4fF
-note: '仅作形制参照，不入库分发；引用前须核原站授权；支系归属待核（同源 S012） 媒体转引图，仅可作形制核对，不可分发（license_class: internal-only）。'
+note: '仅作形制参照，不入库分发；引用前须核原站授权；支系归属待核（同源 S012）。媒体转引图，仅可作形制核对，不可分发（license_class: internal-only）。original_file_status: unresolved；CDN 直链缺作者、原始文件页和可核授权。'
 angle: 正面
 photo_type: web
 license_class: internal-only

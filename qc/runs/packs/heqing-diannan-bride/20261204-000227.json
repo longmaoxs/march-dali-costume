@@ -1,0 +1,44 @@
+{
+  "object": "packs/heqing-diannan-bride",
+  "ran_at": "2026-12-04T00:02:27",
+  "rules": [
+    {
+      "rule": "G1",
+      "status": "BLOCKED",
+      "fails": [
+        "verdict.drawable = false"
+      ]
+    },
+    {
+      "rule": "G1.5",
+      "status": "BLOCKED",
+      "fails": [
+        "缺角度 背面（要求正面/侧面/背面三面齐全，见 00-standards/12、16）"
+      ]
+    },
+    {
+      "rule": "G1.6",
+      "status": "BLOCKED",
+      "fails": [
+        "pack 未挂 proportions（无比例测绘不得动笔）"
+      ]
+    },
+    {
+      "rule": "G1.5b",
+      "status": "BLOCKED",
+      "fails": [
+        "实拍 4 张，出书线要求 ≥30",
+        "局部/微距 1 张，出书线要求 ≥10",
+        "未穿戴平铺/翻里/人台 0 张，出书线要求 ≥4",
+        "缺角度 背面/斜侧（裁切件不计）",
+        "场合仅 2 类（festival/wedding），要求 ≥3",
+        "部件实拍覆盖 2/7（29%），要求 ≥4/7",
+        "可分发（版权干净、能进书）仅 0 张，要求 ≥8"
+      ]
+    }
+  ],
+  "inputs": {
+    "01-evidence/packs/heqing-diannan-bride/pack.yaml": "0d9965d4e9defed5"
+  },
+  "verdict": "BLOCKED"
+}

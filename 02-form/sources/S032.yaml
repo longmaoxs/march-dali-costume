@@ -1,10 +1,11 @@
 id: S032
-kind: gov
+kind: composite
 title: 白族丧葬习俗／白孝·红孝／马登习俗拾趣
 publisher: 大理州人民政府等
 url: unresolved
 published_at: 待补
 retrieved_at: '2026-12-03'
-grade: A
-evidence: [E-L025, E-P067, E-P073, E-P080]
-note: 主文为大理州政府《白族丧葬习俗》；仓库未保留该文具体链接，raw/S032/README.md 仅记站点可访问，故 URL 标 unresolved。另两条只有检索段落照录。E-P067/E-P073/E-P080 的既有 url 字段为服饰图文链接，不能冒充丧葬原文
+grade: C
+composite: true
+evidence: [E-L025]
+note: 三条来源拼合，且仓库未保留主文具体链接，raw/S032/README.md 仅记站点可访问；只能作 C 级综合摘录。E-P067/E-P073/E-P080 已分别归回 S029/S023，不能冒充丧葬原文

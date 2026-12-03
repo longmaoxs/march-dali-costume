@@ -56,6 +56,15 @@ for n, i in [("source", sources), ("evidence", evidence), ("branch", branches),
              ("base", bases), ("style", styles)]:
     uniq(n, i)
 
+
+def load_record(index, item_id):
+    with open(index[item_id][0], encoding="utf-8") as f:
+        return yaml.safe_load(f) or {}
+
+
+source_records = {item_id: load_record(sources, item_id) for item_id in sources}
+evidence_records = {item_id: load_record(evidence, item_id) for item_id in evidence}
+
 REQ = {
     "source": ["kind", "title", "grade"],
     "branch": ["level", "names", "place", "status"],
@@ -78,6 +87,51 @@ for kind, keys in REQ.items():
         for k in keys:
             if k not in d:
                 errs.append(f"{os.path.relpath(p, ROOT)}: 缺必填字段 {k}")
+
+# 来源登记必须与证据卡双向可解析。`source.evidence` 允许列同一论断的
+# 旁证来源（例如媒体复核政府页），但证据卡的主 `source` 必须回挂其自身。
+for item_id, data in sorted(source_records.items()):
+    rel = os.path.relpath(sources[item_id][0], ROOT)
+    refs = data.get("evidence", [])
+    if not isinstance(refs, list):
+        errs.append(f"{rel}: evidence 必须是列表")
+        continue
+    for ref in refs:
+        if not isinstance(ref, str) or not ref.strip():
+            errs.append(f"{rel}: evidence 只能包含非空证据 ID")
+        elif ref not in evidence_records:
+            errs.append(f"{rel}: evidence 引用的 {ref} 未登记")
+        elif evidence_records[ref].get("source") != item_id:
+            warns.append(f"{rel}: {ref} 是旁证，主来源为 {evidence_records[ref].get('source')}")
+    if data.get("composite") and data.get("grade") == "A":
+        errs.append(f"{rel}: composite=true 的来源不得标 A 级")
+    if data.get("url") == "unresolved" and data.get("grade") == "A":
+        errs.append(f"{rel}: url=unresolved 的来源不得标 A 级")
+
+for item_id, data in sorted(evidence_records.items()):
+    rel = os.path.relpath(evidence[item_id][0], ROOT)
+    if data.get("type") == "literature":
+        if not isinstance(data.get("locator"), str) or not data.get("locator").strip():
+            errs.append(f"{rel}: 文献缺有效 locator")
+        excerpt = data.get("excerpt")
+        if not isinstance(excerpt, str) or not excerpt.strip():
+            errs.append(f"{rel}: 文献缺有效 excerpt")
+        elif not os.path.exists(os.path.join(ROOT, "01-evidence/literature", excerpt)):
+            errs.append(f"{rel}: excerpt 文件不存在 -> {excerpt}")
+
+    source_id = data.get("source")
+    if not isinstance(source_id, str) or not source_id.strip():
+        errs.append(f"{rel}: 缺有效 source")
+        continue
+    source = source_records.get(source_id)
+    if source is None:
+        errs.append(f"{rel}: source={source_id} 未登记")
+        continue
+    source_refs = source.get("evidence")
+    if not isinstance(source_refs, list):
+        errs.append(f"{os.path.relpath(sources[source_id][0], ROOT)}: evidence 必须是列表")
+    elif item_id not in source_refs:
+        errs.append(f"{rel}: 未回挂到来源卡 {source_id}.evidence")
 
 # 实拍登记：schema、条件必填与 phash 重复都是输入错误，不能降级成 WARN。
 photo_records, photo_errors = evidence_matrix.scan_photos(ROOT)
@@ -133,6 +187,13 @@ for oid, paths in outfits.items():
         errs.append(f"{paths[0]}: layers 层序 n 未按序")
     if len(set(ns)) != len(ns):
         errs.append(f"{paths[0]}: layers 层序 n 重复")
+    source_refs = d.get("sources", [])
+    if not isinstance(source_refs, list):
+        errs.append(f"{paths[0]}: sources 必须是列表")
+    else:
+        for source_id in source_refs:
+            if source_id not in sources:
+                errs.append(f"{paths[0]}: sources 引用的 {source_id} 未登记")
 
 for sid, paths in subjects.items():
     d = yaml.safe_load(open(paths[0], encoding="utf-8"))

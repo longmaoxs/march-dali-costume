@@ -1,0 +1,36 @@
+{
+  "object": "packs/P-2026-1201-heqing-dianbei",
+  "ran_at": "2026-12-03T23:45:50",
+  "rules": [
+    {
+      "rule": "G1",
+      "status": "BLOCKED",
+      "fails": [
+        "verdict.drawable = false"
+      ]
+    },
+    {
+      "rule": "G1.5",
+      "status": "PASS",
+      "fails": []
+    },
+    {
+      "rule": "G1.6",
+      "status": "PASS",
+      "fails": []
+    },
+    {
+      "rule": "G1.5b",
+      "status": "BLOCKED",
+      "fails": [
+        "实拍 21 张，出书线要求 ≥30",
+        "局部/微距 5 张，出书线要求 ≥10",
+        "可分发（版权干净、能进书）仅 0 张，要求 ≥8"
+      ]
+    }
+  ],
+  "inputs": {
+    "01-evidence/packs/P-2026-1201-heqing-dianbei/pack.yaml": "d9a9bf51310b8460"
+  },
+  "verdict": "BLOCKED"
+}

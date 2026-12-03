@@ -61,6 +61,85 @@ if ! grep -Fq 'ERROR' "$TMP_DIR/validate-missing.log" || ! grep -Fq 'distance' "
   exit 1
 fi
 
+# 来源链：缺失来源、未回挂、A 级综合/无 URL、套装假来源都必须是 ERROR。
+LINK_ROOT="$TMP_DIR/strict-sources"
+"$PYTHON" - "$LINK_ROOT" <<'PY'
+import pathlib
+import sys
+
+import yaml
+
+root = pathlib.Path(sys.argv[1])
+for path in (
+    root / "02-form/sources",
+    root / "01-evidence/literature",
+    root / "02-form/outfits/test",
+):
+    path.mkdir(parents=True, exist_ok=True)
+
+source = {
+    "id": "S900",
+    "kind": "composite",
+    "title": "invalid source",
+    "grade": "A",
+    "url": "unresolved",
+    "composite": True,
+    "evidence": ["E-L900"],
+}
+(root / "02-form/sources/S900.yaml").write_text(
+    yaml.safe_dump(source, allow_unicode=True, sort_keys=False), encoding="utf-8"
+)
+literature = {
+    "id": "E-L900",
+    "type": "literature",
+    "source": "S999",
+    "grade": "B",
+    "locator": "",
+    "excerpt": "excerpts/E-L900.md",
+}
+(root / "01-evidence/literature/E-L900.yaml").write_text(
+    yaml.safe_dump(literature, allow_unicode=True, sort_keys=False), encoding="utf-8"
+)
+outfit = {
+    "id": "outfit-test",
+    "branch": "missing-branch",
+    "gender": "women",
+    "occasion": "daily",
+    "lifecycle": "married",
+    "layers": [],
+    "sources": ["S998"],
+}
+(root / "02-form/outfits/test/outfit.yaml").write_text(
+    yaml.safe_dump(outfit, allow_unicode=True, sort_keys=False), encoding="utf-8"
+)
+PY
+set +e
+ATLAS_ROOT="$LINK_ROOT" "$PYTHON" system/tools/validate.py >"$TMP_DIR/validate-sources.log" 2>&1
+code=$?
+set -e
+if [[ $code -ne 2 ]]; then
+  echo "SMOKE FAIL：来源链错误应退出 2，实际 $code" >&2
+  cat "$TMP_DIR/validate-sources.log" >&2
+  exit 1
+fi
+for needle in \
+  'source=S999 未登记' \
+  'composite=true 的来源不得标 A 级' \
+  'url=unresolved 的来源不得标 A 级' \
+  'sources 引用的 S998 未登记' \
+  '文献缺有效 locator'; do
+  if ! grep -Fq "$needle" "$TMP_DIR/validate-sources.log"; then
+    echo "SMOKE FAIL：来源校验漏掉「${needle}」" >&2
+    cat "$TMP_DIR/validate-sources.log" >&2
+    exit 1
+  fi
+done
+if grep -Fq 'Traceback' "$TMP_DIR/validate-sources.log"; then
+  echo "SMOKE FAIL：来源校验出现 traceback" >&2
+  cat "$TMP_DIR/validate-sources.log" >&2
+  exit 1
+fi
+
 # 覆盖矩阵：三支系输出必须稳定，实际缺口不能被包装成 PASS。
 set +e
 "$PYTHON" system/tools/evidence_matrix.py --json >"$TMP_DIR/evidence-matrix-1.json"
