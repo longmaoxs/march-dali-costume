@@ -1,0 +1,361 @@
+version: '1.0'
+id: proportion-tasks-heqing-diannan
+branch: heqing-diannan
+outfit: outfit-heqing-diannan-bride
+matrix: docs/research/2026-12-03-heqing-diannan-form-matrix.md
+status: blocked
+drawable: false
+measurement_values: []
+drawing_params: {}
+unit:
+  symbol: H
+  definition: 同一张照片内两耳外缘的水平距离，不含头饰；必须与目标主件同框
+  measured: false
+  same_frame_with_target_required: true
+prerequisites:
+  same_subject_same_outfit_same_session: true
+  required_views: [正面, 严格侧面, 背面, 斜侧]
+  required_photo_properties:
+    - 原始像素可复核，不裁目标主件
+    - 两耳外缘与目标主件在同一张照片内
+    - 摄影者、日期、地点、年龄档、场合与授权已登记
+  minimum_independent_angles: 2
+  measurement_tool: system/tools/measure_grid.py
+  primary_grid_px: 40
+  detail_grid_px: 20
+  single_photo_result_must_be_marked: true
+common_blockers:
+  - 无同人同套同次正面、严格侧面、背面、斜侧组照
+  - 无严格背面照与真正斜侧照
+  - E-P001、E-P002、E-P003 只覆盖新娘头部且为外链，原始像素不可在本库复核
+  - E-P059 为四位妇女低清正面群体照，不能拆成单人测量对象
+  - 全部照片 license_class=internal-only，可分发授权为 0
+tasks:
+- id: PT-DN-01
+  slot: head
+  variant: 新娘盘盘帽
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-P001, E-P002, E-P003, E-P059, E-L001, E-L013]
+  required_same_photo:
+    - H
+    - 帽檐最外缘横向跨度
+    - 帽体正面总高与侧面厚度
+    - 帽口宽度
+    - 檐缘与帽口相对高差
+    - 可见褶带范围
+    - 帽花相对帽体位置
+  status: blocked
+  missing:
+    - 同一新娘头部正面、严格侧面、背面、斜侧与 H 同框
+    - 帽口后部结构、固定针和背面近景
+    - E-P001 至 E-P003 的原始像素与可核拍摄元数据
+  forbidden:
+    - 不得把文献 30 cm、15 cm 或 60 褶换算成 H
+    - 不得从侧面照推正面全宽，或从正面照推背面结构
+    - 不得把 E-P059 群体中的帽子当同人同套测量对象
+- id: PT-DN-02
+  slot: hair
+  variant: 新娘后脑束髻
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-P001, E-P003, E-L001, E-L013]
+  required_same_photo:
+    - H
+    - 髻体可见外缘宽与高
+    - 髻体相对耳后和帽口的位置
+    - 长衣针可见长度与插入点
+  status: blocked
+  missing:
+    - 后脑束髻完整背面近景
+    - 发际、分缝、髻体轮廓与固定方式的可量证据
+  forbidden:
+    - 不得用帽檐或帽口代 H
+    - 不得由文字推定髻形、发量、分缝或针数
+    - 不得把鬓边绢花自动归为帽花或银饰
+- id: PT-DN-03
+  slot: under-layer
+  variant: 方领衬衣
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L002, E-L013, E-L015]
+  required_same_photo:
+    - H
+    - 方领可见外缘宽与高
+    - 门襟可见长度
+    - 袖口与本层袖长的可见边界
+    - 衬衫可见层数和层序
+  status: blocked
+  missing:
+    - 衬衣正面、侧面、背面与层序可分辨照片
+    - 四件衬衫说法与同套实物的一致性
+    - 袖口花边、袖套和长衣袖口的交接近景
+  forbidden:
+    - 不得把 E-L015 的“四件衬衫”直接落成四层画稿
+    - 不得用其他年龄或群体图补领型、门襟或袖长
+    - 不得把文献厘米值换算成 H
+- id: PT-DN-04
+  slot: outer-robe
+  variant: 长衣
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L013, E-L015]
+  required_same_photo:
+    - H
+    - 领口外缘宽
+    - 肩线可见宽度
+    - 前襟长度与大腿中点关系
+    - 袖口宽和袖长
+    - 开衩或下摆可见外缘
+  status: blocked
+  missing:
+    - 长衣正面、严格侧面、背面、斜侧穿戴照片
+    - 领型、门襟、袖型、开衩、扣合和下摆近景
+  forbidden:
+    - 不得由衬衣或坎肩照片推定长衣版型
+    - 不得把“如男长衫”扩写为具体裁片
+    - 不得把袖套尺寸当长衣袖长或袖口比例
+- id: PT-DN-05
+  slot: vest
+  variant: 坎肩/比甲
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-P059, E-L002, E-L013, E-L015]
+  required_same_photo:
+    - H
+    - 领口外缘宽
+    - 肩窝宽
+    - 前片可见长度
+    - 右肩与右腰扣位
+    - 镶边可见宽度
+    - 两件比甲的可见叠层
+  status: blocked
+  missing:
+    - 可分辨单件坎肩或比甲的正面、侧面、背面、斜侧照片
+    - 三扣藏青坎肩、大镶滚坎肩与两件比甲是否属于同一变体
+    - 袖窿、后片和扣合近景
+  forbidden:
+    - 不得从 E-P059 深色上装大类拆出坎肩版型
+    - 不得把两件比甲写成固定两层并推定层序
+    - 不得由文献 33 cm 肩窝直接换算 H
+- id: PT-DN-06
+  slot: apron
+  variant: 大围腰
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-P059, E-L002, E-L013, E-L015]
+  required_same_photo:
+    - H
+    - 围腰上口可见宽
+    - 下摆可见宽
+    - 前中垂长
+    - 左右镶边可见宽
+    - 把手与飘带的可见长度
+    - 系结位置与穿出方向
+  status: blocked
+  missing:
+    - 单人围腰正面、侧面、背面和腰后系结照片
+    - 平铺围腰、把手、飘带同框比例尺
+    - 穿戴态与平铺态的透视对应
+  forbidden:
+    - 不得把文献 72×96 cm 当 H 比值或画稿终值
+    - 不得从 E-P059 群体腰前区域推完整轮廓、纹样或系结
+    - 不得把飘带直接认定为独立 sash
+- id: PT-DN-07
+  slot: sash
+  variant: 独立腰带/飘带
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L002, E-L013]
+  required_same_photo:
+    - H
+    - 若存在独立 sash，其可见宽与长
+    - 前腰、侧腰、后腰的绕行路径
+    - 结型与垂落点
+  status: blocked
+  missing:
+    - 能证明存在独立于围腰把手/飘带的 sash 的直接照片
+    - 正、侧、背、斜侧腰腹近景
+  forbidden:
+    - 不得把围腰把手或围腰飘带自动标为 sash
+    - 不得推定腰带层数、宽度、长度或结型
+    - 不得以甸北或其他支系腰饰补证
+- id: PT-DN-08
+  slot: trousers
+  variant: 黑宽腰大裆裤
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L002, E-L013, E-L015, E-P059]
+  required_same_photo:
+    - H
+    - 腰头可见高度
+    - 裆部与裤腿可见长度
+    - 裤脚可见宽
+    - 扎脚带绑扎点相对下口位置
+  status: blocked
+  missing:
+    - 单人裤正面、严格侧面、背面全身与裤脚近景
+    - 腰头、裆部、裤脚和扎脚带的直接可见边界
+  forbidden:
+    - 不得从 E-P059 低清群体照估裤型、裤长或裤脚宽
+    - 不得把“宽腰大裆”扩写为具体裁片和褶量
+    - 不得把老年裤型移给新娘
+- id: PT-DN-09
+  slot: legwear
+  variant: 扎脚带/绞腿
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L013, E-L015, E-L027]
+  required_same_photo:
+    - H
+    - 绑扎高度范围
+    - 可见缠绕宽度
+    - 与裤脚和鞋口的相对位置
+    - 缠绕层数与固定点
+  status: blocked
+  missing:
+    - 直接可见腿套或绑带的正面、侧面、背面照片
+    - “扎脚带”与“绞腿”是否为同一构件或不同层级的证据
+    - 绑扎方法近景
+  forbidden:
+    - 不得因名称存在就推定缠绕圈数、颜色、宽度或范围
+    - 不得把新娘绞腿与老年绞腿合并为一个已证变体
+    - 不得使用其他支系绑腿补形
+- id: PT-DN-10
+  slot: shoes
+  variant: 新娘绣花尖绑鞋
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L002, E-L015, E-L027]
+  required_same_photo:
+    - H
+    - 鞋口可见宽
+    - 鞋身可见长与高
+    - 鞋头轮廓
+    - 绑带固定点
+    - 鞋底可见厚度
+    - 后跟“鞋颜”位置
+  status: blocked
+  missing:
+    - 新娘鞋正面、严格侧面、背面、斜侧近景
+    - 新娘尖绑鞋、老年后垂耳尖鞋与“鞋颜”鞋的变体关系
+    - 鞋底和鞋口穿戴结构
+  forbidden:
+    - 不得推定鞋头长度、翘度、刺绣布局或鞋底厚度
+    - 不得把老年后垂耳直接移给新娘尖绑鞋
+    - 不得用 H 跨人物或跨鞋子变体拼接比值
+- id: PT-DN-11
+  slot: silver
+  variant: 耳饰、手镯与圆形银扣
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L002, E-L013, E-P001, E-P002, E-P003]
+  required_same_photo:
+    - H
+    - 耳饰可见外缘尺寸
+    - 手镯可见外径与数量
+    - 空心圆银扣可见外径
+    - 帽花材质与固定位置
+  status: blocked
+  missing:
+    - 耳饰、手镯、坎肩银扣和帽花的分件近景
+    - 能证明帽花为银饰的直接材质证据
+    - 银饰在正、侧、背、斜侧的完整布局
+  forbidden:
+    - 不得把玉质耳环自动计入银饰
+    - 不得把帽花自动认定为银饰或固定饰件
+    - 不得从低清头部照数扣、数珠或推背面焊点
+- id: PT-DN-12
+  slot: carried
+  variant: 随手物
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L015]
+  required_same_photo:
+    - H
+    - 若确认携持物，其可见外形宽与高
+    - 挂点、持握方式与垂落位置
+  status: blocked
+  missing:
+    - 可确认属于 carried 的直接照片或口述
+    - “胸系绣花手帕”究竟属于服饰附件、礼仪物还是随手物的分类证据
+  forbidden:
+    - 不得把手帕、荷包、挎包等按通例补齐
+    - 不得从胸系位置推定持握方式
+    - 不得把其他支系携持物移作甸南证据
+- id: PT-DN-13
+  slot: textile
+  variant: 织物与绣面
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L013, E-L016]
+  required_same_photo:
+    - H 与目标衣片同框
+    - 可见纹样重复单元尺寸
+    - 绣线或面料表面可见范围
+    - 同件正面与背面的对应边界
+  status: blocked
+  missing:
+    - 面料、绣片或衣片的独立近景和比例尺
+    - 纤维、织法、幅宽及逐件纹样分布
+  forbidden:
+    - 不得把绣法名称当纹样布局图
+    - 不得据无比例局部估整件幅宽或纹样重复数
+    - 不得把 2016 年复原云肩的绣面当当前原生衣片
+- id: PT-DN-14
+  slot: scarf
+  variant: 方巾
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L013, E-L015]
+  controlled_slot_status: uncontrolled
+  required_same_photo:
+    - H
+    - 方巾折叠后的可见三角宽与高
+    - 展开边长
+    - 绦须可见长度
+    - 别针固定点与围腰左上相对位置
+    - 折叠正反关系
+  status: blocked
+  missing:
+    - 方巾在围腰上的直接可见照片
+    - 方巾展开正反、折叠方式和固定点
+    - parts-schema 无 dedicated scarf 槽位
+  forbidden:
+    - 不得把方巾硬塞进 apron 或 textile component
+    - 不得把文献 43 cm 和 10 cm 换算为 H
+    - 不得推定方巾纹样、层数或固定方式
+- id: PT-DN-15
+  slot: cape
+  variant: 云肩
+  age_group: young
+  occasion: wedding
+  existing_evidence: [E-L016]
+  controlled_slot_status: uncontrolled
+  required_same_photo:
+    - H
+    - 云肩可见外缘宽与垂长
+    - 荷花瓣层数与可见交叠
+    - 圆形波浪领的可见外缘
+    - 固定点与拆卸关系
+  status: blocked
+  missing:
+    - 与当前甸南新娘装同一套的云肩实物照
+    - 2016 年复原物与历史老绣品的逐图对应
+    - parts-schema 无 dedicated cape/cloud-collar 槽位
+  forbidden:
+    - 不得把 2016 年复原物当当前原生实物
+    - 不得从文献“两层花瓣”推定每层瓣数、直径或固定方式
+    - 不得用 E-P059 低清群体图补云肩
+prohibited_evidence_transfers:
+- E-P001 -> head.back
+- E-P002 -> head.side
+- E-P003 -> body.side
+- E-P059 -> single.subject
+- E-P059 -> scarf
+- E-P059 -> cape
+- E-P059 -> trousers
+- E-P059 -> shoes
+- E-L001/E-L013 -> photograph-verified
+- E-L016.reconstruction-2016 -> current-native.cape
+- 文献 cm -> H ratio

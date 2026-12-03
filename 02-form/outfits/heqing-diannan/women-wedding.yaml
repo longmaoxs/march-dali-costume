@@ -4,18 +4,88 @@ gender: women
 occasion: wedding
 lifecycle: married
 authenticity: native
-layers:
-  - {n: 1, type: under-layer, item: under-layer-heqing-diannan-shirt-1, src: E-L001}
-  - {n: 2, type: under-layer, item: under-layer-heqing-diannan-shirt-2, src: E-L001}
-  - {n: 3, type: outer-robe, item: outer-robe-heqing-diannan-changyi, src: E-L001}
-  - {n: 4, type: vest, item: vest-heqing-diannan-black-satin, src: E-L001}
-  - {n: 5, type: vest, item: vest-heqing-diannan-red-corduroy, src: E-L001}
-  - {n: 6, type: apron, item: apron-heqing-diannan, src: E-L001}
-  - {n: 7, type: textile, item: textile-heqing-diannan-triangle-scarf, src: E-L001}
-  - {n: 8, type: sash, item: sash-heqing-diannan, src: E-L001}
-  - {n: 9, type: trousers, item: trousers-heqing-diannan, src: E-L001}
-  - {n: 10, type: legwear, item: legwear-heqing-diannan-jiaotui, src: E-L001}
-head: {component: head-heqing-diannan}
-silver: [silver-heqing-diannan-capflower]
-sources: [S001]
-notes: 传统新娘装从里到外多达十层，俗称「民间的格格装」；帽子一生只戴一次。
+status: unresolved
+drawable: false
+layer_count: unresolved
+layer_order: unresolved
+layers: []
+head:
+  component: head-heqing-diannan
+  evidence_ids: [E-P001, E-P002, E-P003, E-L001, E-L013]
+  status: partial
+silver: [silver-heqing-diannan]
+items:
+  - slot: under-layer
+    component: under-layer-heqing-diannan
+    item: 衬衣
+    evidence_ids: [E-L002, E-L013, E-L015]
+    status: unresolved
+    note: E-L015 展签称四件衬衫；件数、层序、袖长和袖套关系未由照片闭合。
+  - slot: outer-robe
+    item: 长衣
+    evidence_ids: [E-L013, E-L015]
+    status: unresolved
+    note: 仅有长衣/长衫及尺寸文字，无 canonical component；照片不能分件核形。
+  - slot: vest
+    component: vest-heqing-diannan
+    item: 比甲/坎肩
+    evidence_ids: [E-L002, E-L013, E-L015]
+    status: unresolved
+    note: 文献分别记三扣藏青坎肩、大镶滚坎肩和两件比甲；层序与同一套关系未闭合。
+  - slot: apron
+    component: apron-heqing-diannan
+    item: 大围腰
+    evidence_ids: [E-P059, E-L002, E-L013, E-L015]
+    status: partial
+    note: 群体照仅能确认正面腰前围腰区域，不能分件核尺寸、系结或纹样。
+  - slot: scarf
+    schema_status: uncontrolled
+    item: 方巾
+    evidence_ids: [E-L013, E-L015]
+    status: unresolved
+    note: parts-schema 无 dedicated scarf 槽位；不得把方巾硬写成 textile 或 apron 组件。
+  - slot: cape
+    schema_status: uncontrolled
+    item: 云肩
+    evidence_ids: [E-L016]
+    status: unresolved
+    note: 只记 2016 年据老绣品复原，不能当现有原生实物或当前新娘定装。
+  - slot: trousers
+    component: trousers-heqing-diannan
+    item: 长裤
+    evidence_ids: [E-L002, E-L013, E-L015]
+    status: unresolved
+    note: 文献支持黑宽腰大裆裤；无裤腰、裆、裤脚和穿戴近景。
+  - slot: legwear
+    item: 扎脚带/绞腿
+    evidence_ids: [E-L013, E-L015, E-L027]
+    status: unresolved
+    note: 两条术语线索是否同义、是否同一变体均未闭合；无 canonical component。
+  - slot: shoes
+    component: shoes-heqing-diannan
+    item: 绣花尖鞋
+    evidence_ids: [E-L002, E-L015, E-L027]
+    status: unresolved
+    note: 新娘尖绑鞋、老年后垂耳尖鞋与“鞋颜”鞋的关系未核；无鞋面/鞋底照片。
+  - slot: sash
+    item: 独立腰带/飘带
+    evidence_ids: [E-L002, E-L013]
+    status: unresolved
+    note: 现有文字把飘带写成围腰把手/飘带，尚不能证明存在独立 sash。
+  - slot: carried
+    item: 随手物
+    evidence_ids: [E-L015]
+    status: unresolved
+    note: 展签有“胸系绣花手帕”；其是否属于携持物、穿戴方式及形制均未核。
+  - slot: textile
+    item: 织物/面料
+    evidence_ids: [E-L013, E-L016]
+    status: unresolved
+    note: 仅有黑绸、缎料、金绒等命名及绣法线索，无独立织物近景或幅宽。
+sources: [S001, S004, S018, S028, S031]
+evidence_ids: [E-L001, E-L002, E-L013, E-L015, E-L016, E-L027, E-P001, E-P002, E-P003, E-P059]
+open_questions:
+  - 全套实际件数、层数和层序
+  - 方巾与云肩的 canonical 槽位
+  - 扎脚带、绞腿、袖套和“鞋颜”之间的关系
+notes: 文献提及“全套十件”和“四件衬衫”，但照片不足以确认套装的件数或层序；本文件不把文献清单当已证实的穿着层级。

@@ -6,6 +6,7 @@ import pathlib, re, sys
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+OUTFIT_AUX_FILENAMES = {"proportion-tasks.yaml", "drawing-contract.yaml"}
 
 S, P, K, O, Q, C = "形制", "比例", "骨架", "出图", "质检", "版式"
 MARK = {"done": "✓", "todo": "·", "blocked": "✘", "na": "—", "wip": "…"}
@@ -28,6 +29,8 @@ variants = {}
 for d in (ROOT / "02-form/outfits").iterdir():
     if d.is_dir():
         for f in d.glob("*.yaml"):
+            if f.name in OUTFIT_AUX_FILENAMES:
+                continue
             doc = load(f)
             variants.setdefault(d.name, {})[f.stem] = {
                 "occasion": doc.get("occasion", ""), "identity": doc.get("lifecycle", "")}

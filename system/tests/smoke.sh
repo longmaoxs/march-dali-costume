@@ -7,7 +7,7 @@ if [[ -n "${PY:-}" ]]; then
 else
   PYTHON=python3
   if ! "$PYTHON" -c 'import yaml' >/dev/null 2>&1; then
-    for candidate in "$PWD/.venv/bin/python" "$PWD/../.venv-atlas/bin/python"; do
+    for candidate in "$PWD/.venv/bin/python" "$PWD/.venv-atlas/bin/python" "$PWD/../.venv-atlas/bin/python"; do
       if [[ -x "$candidate" ]] && "$candidate" -c 'import yaml' >/dev/null 2>&1; then
         PYTHON="$candidate"
         break

@@ -4,5 +4,6 @@ expect:
   brim_diameter_cm: 30
   pleats: 60
   opening_cm: 15
-  layers_max: 10
+  layer_count: unresolved
+  layer_order: unresolved
   evidence_count: 2

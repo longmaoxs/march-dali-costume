@@ -8,6 +8,7 @@ import pathlib
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+OUTFIT_AUX_FILENAMES = {"proportion-tasks.yaml", "drawing-contract.yaml"}
 
 
 def load(p):
@@ -74,6 +75,8 @@ variants = {}
 for d in sorted((ROOT / "02-form/outfits").iterdir()):
     if d.is_dir():
         for f in sorted(d.glob("*.yaml")):
+            if f.name in OUTFIT_AUX_FILENAMES:
+                continue
             doc = load(f)
             variants.setdefault(d.name, {})[f.stem] = {
                 "occasion": doc.get("occasion", ""), "lifecycle": doc.get("lifecycle", "")}
