@@ -1,0 +1,251 @@
+version: '1.0'
+id: proportion-tasks-dali-zhoucheng
+branch: dali-zhoucheng
+outfit: outfit-dali-zhoucheng-bride
+status: blocked
+drawable: false
+measurement_values: []
+drawing_params: {}
+unit:
+  symbol: H
+  definition: 同一张照片中两耳外缘的水平距离，不含头饰
+  measured: false
+  same_frame_with_target_required: true
+prerequisites:
+  same_subject_same_outfit_same_session: true
+  required_views:
+    - 正面
+    - 严格侧面
+    - 背面
+    - 斜侧
+  required_photo_properties:
+    - 头宽 H 与目标主件同框
+    - 全身图不裁目标主件
+    - 原始像素可复核
+    - 摄影者、日期、地点、年龄档、场合与授权已登记
+  measurement_tool: system/tools/measure_grid.py
+  primary_grid_px: 40
+  detail_grid_px: 20
+  minimum_independent_angles: 2
+  single_photo_result_must_be_marked: true
+tasks:
+- id: PT-ZC-01
+  age_group: girl
+  subject_state: 少女装与束发
+  target_slots:
+    - head
+    - hair
+  measurements_to_take:
+    - 头帕正面总宽
+    - 头帕正面总高
+    - 头帕侧面厚度
+    - 头帕背面结构外缘
+    - 白绒球与缨须相对位置
+  existing_evidence:
+    - E-P047
+  required_views:
+    - 正面
+    - 严格侧面
+    - 背面
+    - 斜侧
+  status: blocked
+  missing:
+    - 同人同套正面、严格侧面和斜侧
+    - 正面、侧面、顶部和固定方式近景
+    - 周城少女束发直接证据
+  forbidden:
+    - 不得从 E-P047 背面推正面或侧面
+    - 不得采用 E-L012 的剑川材料补周城少女
+- id: PT-ZC-02
+  age_group: married
+  subject_state: 婚后日常扎染头帕套装
+  target_slots:
+    - head
+    - hair
+    - outer-robe
+    - trousers
+    - shoes
+  measurements_to_take:
+    - 头帕正面总宽与总高
+    - 头帕侧面厚度
+    - 额前收口与脑后收口位置
+    - 外衣可见长度类别
+    - 裤与鞋在同一人体比例中的位置
+  existing_evidence: []
+  required_views:
+    - 正面
+    - 严格侧面
+    - 背面
+    - 斜侧
+  status: blocked
+  missing:
+    - 同人同套四视图
+    - 扎染帕包法近景
+    - 头帕展开正反与比例尺
+  forbidden:
+    - 不得用老年扎染帕替代婚后日常装
+    - 不得跨图拼头宽 H
+- id: PT-ZC-03
+  age_group: elder
+  subject_state: 老年日常装与节庆装分别建档
+  target_slots:
+    - head
+    - hair
+    - outer-robe
+    - trousers
+    - shoes
+  measurements_to_take:
+    - 头帕或头巾正面总宽与总高
+    - 侧面厚度
+    - 后结与外衣领背关系
+    - 裤脚最外缘
+    - 鞋长与鞋头轮廓
+  existing_evidence:
+    - E-P045
+    - E-P046
+  required_views:
+    - 正面
+    - 严格侧面
+    - 背面
+    - 斜侧
+  status: blocked
+  missing:
+    - 单人同套四视图
+    - 头巾后结、裤脚与鞋的近景
+    - 同图 H 与目标主件
+  forbidden:
+    - 不得从群体远景取点
+    - 不得把 E-P046 的列队关系当单人四视图
+    - 不得把日常装与节庆装合成一套
+- id: PT-ZC-04
+  age_group: young
+  subject_state: 新娘头部、银饰与上半身
+  target_slots:
+    - head
+    - silver
+    - collar
+    - shirt
+    - vest
+    - outer-robe
+  measurements_to_take:
+    - 花冠正面外缘宽与高
+    - 花冠侧面厚度
+    - 花冠背面结构与顶部外缘
+    - 额圈与可见垂珠的相对位置
+    - 领口、门襟与袖口可见边界
+  existing_evidence:
+    - E-P004
+    - E-P005
+    - E-P060
+  required_views:
+    - 正面
+    - 严格侧面
+    - 背面
+    - 斜侧
+  status: blocked
+  missing:
+    - 花冠严格侧面、背面、顶部
+    - 同人同套衣身四视图
+    - 领口、门襟、袖口、下摆近景
+  forbidden:
+    - E-P005 在周城归属确认前不得单独定形
+    - E-P060 新郎三滴水不得进入新娘测量
+    - 不得从正面冠体推背面结构或冠体厚度
+- id: PT-ZC-05
+  age_group: young
+  subject_state: 新娘腰腹与下装
+  target_slots:
+    - apron
+    - sash
+    - trousers
+    - shoes
+  measurements_to_take:
+    - 围腰穿戴正面外缘
+    - 围腰侧面厚度
+    - 腰带前腰、后腰和侧腰位置
+    - 飘带落点与可见长度
+    - 裤脚与鞋在全身中的位置
+  existing_evidence:
+    - E-P060
+  required_views:
+    - 正面全身
+    - 严格侧面全身
+    - 背面全身
+    - 斜侧全身
+  status: blocked
+  missing:
+    - 新娘围腰、腰带和飘带的直接可见证据
+    - 腰后结近景
+    - 裤脚与鞋独立近景
+  forbidden:
+    - E-P060 新郎围腰、腰带与鞋不得移给新娘
+    - 不得把腰后带状物同时认定为围腰带和腰带
+    - 不得将 E-P073 群像当新娘比例
+- id: PT-ZC-06
+  age_group: null
+  subject_state: 扎染织物与头帕、围腰展开对照
+  target_slots:
+    - textile
+    - head
+    - apron
+  measurements_to_take:
+    - 平铺布幅外缘
+    - 佩戴布与展开布的对应边界
+    - 纹样中心与边框位置
+    - 头帕正反和围腰正反的可见边界
+  existing_evidence:
+    - E-P062
+    - E-P063
+    - E-P064
+  required_views:
+    - 平铺正面
+    - 平铺背面
+    - 穿戴对应视角
+  status: blocked
+  missing:
+    - E-P063 与 E-P064 的逐图原页、作者、日期、许可与周城归属
+    - 穿戴布与展开布同框
+    - 同框比例尺
+  forbidden:
+    - 不得把纹样平铺图指定给头帕或围腰
+    - 不得从无比例平铺图推服饰幅宽
+    - 不得把纹样库当穿戴结构
+- id: PT-ZC-07
+  age_group: null
+  subject_state: 节庆群舞服装
+  target_slots:
+    - head
+    - shirt
+    - vest
+    - apron
+    - sash
+    - trousers
+    - shoes
+  measurements_to_take:
+    - 待取得单人同套四视图后分层测量
+  existing_evidence:
+    - E-P073
+  required_views:
+    - 正面
+    - 严格侧面
+    - 背面
+    - 斜侧
+  status: blocked
+  missing:
+    - 单人、合法年龄档与同套四视图
+    - 领褂后片、腰后带、裤脚与鞋近景
+  forbidden:
+    - 不得把斜侧偏背计为严格背面
+    - 不得从群像取单人测量值
+    - 不得按服装颜色自动分件
+prohibited_evidence_transfers:
+- E-P060.groom -> bride.vest
+- E-P060.groom -> bride.apron
+- E-P060.groom -> bride.sash
+- E-P062 -> worn.head
+- E-P063 -> worn.head
+- E-P064 -> worn.apron
+- E-P073 -> strict.back
+- E-P073 -> single.subject
+- E-P045 -> single.subject
+- E-P046 -> single.subject
