@@ -1,0 +1,36 @@
+id: E-P070
+type: photo
+branch: eryuan-fengyu
+title: 凤羽·凤凰帽群舞（全身，白蓝配色）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 正面（群体）
+parts:
+- head
+- shirt
+- vest
+- apron
+- trousers
+- shoes
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 整身的比例
+- 围腰与裤的关系
+- 多个角度同框
+storage: local
+local_path: 01-evidence/photos/eryuan-fengyu/f09-phoenix-hat-dance.jpg
+url: https://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/content_1988831137840074752.html
+width_px: 648
+height_px: 432
+note: 全身＋群体，可与 E-P032–037 的头部特写互补。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: young

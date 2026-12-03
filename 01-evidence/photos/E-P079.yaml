@@ -1,0 +1,30 @@
+id: E-P079
+type: photo
+branch: dali-yunnan
+title: 大理·绣花鞋博物馆陈列（绿底彩绣）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: none
+angle: 斜侧
+parts:
+- shoes
+variants: []
+distance: close
+wear_state: flat
+staged: false
+occlusion: 0.0
+use_for:
+- 侧帮纹样
+- 鞋口滚边
+- 左右对称
+storage: local
+local_path: 01-evidence/photos/dali-yunnan/m03-shoes-museum.jpg
+url: https://govt.chinadaily.com.cn/s/202106/24/WS60d45255498e532e36f5c4fb/embroidery-of-the-bai-ethnic-group.html
+width_px: 1000
+height_px: 666
+note: 中国日报政府服务页，英文图注可作为对外表述的对照。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: festival

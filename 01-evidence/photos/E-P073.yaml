@@ -1,0 +1,37 @@
+id: E-P073
+type: photo
+branch: dali-zhoucheng
+title: 周城·霸王鞭群舞（粉坎肩／白头帕，全身背面居多）
+source: S032
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 斜侧—背面
+parts:
+- head
+- shirt
+- vest
+- apron
+- trousers
+- shoes
+- sash
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 背面看头帕的系结
+- 坎肩背片
+- 腰后飘带走向
+storage: local
+local_path: 01-evidence/photos/dali-zhoucheng/p09-festival-dance.jpg
+url: https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886790038327296/content_1968886790038327296.html
+width_px: 1000
+height_px: 667
+note: 补「背面」视角；杨士斌摄，州政府页原图。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: middle

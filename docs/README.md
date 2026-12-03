@@ -19,3 +19,4 @@
 - [licensing.md](licensing.md) —— 许可矩阵（文字/数据/图像/字体/出书注意）
 - [fieldwork/](fieldwork/) —— 田野任务书（按缺格清单推导的拍摄作业单）
 - [ROADMAP-2026-11-30-v0.2.md](ROADMAP-2026-11-30-v0.2.md) —— 旧路线图（已归档，未闭合条目并入 ROADMAP.md）
+- [P1 六支·全量证据清单（2026-12-03）](p1-full-inventory-2026-12-03.md) — 一次交清：六支逐项清点、跨支系缺口、许可三条出路

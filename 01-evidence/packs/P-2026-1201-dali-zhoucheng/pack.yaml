@@ -27,6 +27,15 @@ evidence:
 - id: E-P060
   grade: B
   use: 新娘高顶绒球花冠与新郎三滴水的同框对照
+- id: E-P073
+  grade: B
+  use: 节庆群舞，背面看头帕系结
+- id: E-P062
+  grade: B
+  use: 扎染平铺
+- id: E-P063
+  grade: B
+  use: 扎染九纹样
 questions_to_resolve: []
 verdict:
   drawable: true
@@ -38,4 +47,12 @@ verdict:
     language: 待定
 photos:
 - E-P004
+- E-P005
+- E-P045
+- E-P046
+- E-P047
 - E-P060
+- E-P062
+- E-P063
+- E-P064
+- E-P073

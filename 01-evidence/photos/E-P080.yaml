@@ -1,0 +1,30 @@
+id: E-P080
+type: photo
+branch: dali-yunnan
+title: 大理·绣花鞋多双并列（平铺）
+source: S032
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: none
+angle: 正面（俯）
+parts:
+- shoes
+variants: []
+distance: close
+wear_state: flat
+staged: false
+occlusion: 0.0
+use_for:
+- 多种鞋型的谱系
+- 配色梯度
+- 新旧磨损差
+storage: local
+local_path: 01-evidence/photos/dali-yunnan/m04-shoes-row-flat.jpg
+url: https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886790038327296/content_1968886790038327296.html
+width_px: 1000
+height_px: 562
+note: 一排看下来，船型／圆口／凉鞋三类能对上号。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: festival

@@ -1,0 +1,27 @@
+id: E-L027
+type: literature
+grade: B
+title: 《大理地区白族女性服饰的类型》·洱源型与鹤庆型（少女／中老年）
+source: S031
+license: reference-only
+excerpt: excerpts/E-L027.md
+locator: 1.2 洱源型、1.3 鹤庆型、2 中老年服饰
+observed_at: '2026-12-03'
+era_note: 洱源型：凤羽以淡蓝、灰、浅黑为主，衣襟袖口前摆后摆与鞋均有红绿相间绣花，稳重质朴；洱源少女喜戴凤凰帽，邓川未婚姑娘梳长辫、白洋布绣花头巾、红毛线缠辫。鹤庆型：红白蓝三色基调，头饰被戏称「海军陆战队军帽」。中老年：一般包黑色包头帕，长六七尺宽六七寸，绕头如螺形；甸南戴黑色圆帽（土锅帽），穿绣花帮尖鞋后有垂耳，前短后长宽襟衫，上罩黑或红蓝坎肩，系围腰至膝，脚裹绞腿，背披一张羊皮
+links:
+- branch: eryuan-fengyu
+  outfit: young
+  parts:
+  - head
+- branch: heqing-dianbei
+  outfit: elder
+  parts:
+  - head
+  - shirt
+  - vest
+  - apron
+- branch: heqing-diannan
+  outfit: elder
+  parts:
+  - head
+  - shoes

@@ -1,0 +1,32 @@
+id: E-P071
+type: photo
+branch: eryuan-fengyu
+title: 凤羽·红绒「白兔帽」少女群像（节庆）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 正面（群体）
+parts:
+- head
+- shirt
+- vest
+variants: []
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 红绒帽的球状体量
+- 少女与成年同框的差别
+storage: local
+local_path: 01-evidence/photos/eryuan-fengyu/f10-girl-phoenix-group.jpg
+url: http://www.etc.edu.cn/kuayue/keli/zhongxueyuwen/0202yunnandegehuih/zy/new_page_7.htm
+width_px: 450
+height_px: 296
+note: 云南网原文：凤凰帽「传统上最早是给十三四岁的小女孩戴的」，另有「白兔帽」一称；此图红绒帽群像可作少女档的候选，名称待与地方志核对。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: girl

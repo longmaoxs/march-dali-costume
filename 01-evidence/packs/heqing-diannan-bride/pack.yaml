@@ -21,6 +21,9 @@ evidence:
 - id: E-P059
   grade: B
   use: 四位妇女全身：盘盘帽／云肩／比甲／围腰／方巾同框，甸南唯一的全身部件照
+- id: E-L027
+  grade: B
+  use: 甸南老年戴黑圆帽（土锅帽）、绣花帮尖鞋
 questions_to_resolve:
 - 帽花究竟在「帽墙左侧」还是「鬓边」，两说并存
 verdict:
@@ -34,4 +37,6 @@ verdict:
   blocked_by: 12-photo-first（照片 1 张、1 角度，未达 ≥3 张 / ≥2 角度）
 photos:
 - E-P001
+- E-P002
+- E-P003
 - E-P059

@@ -1,0 +1,32 @@
+id: E-P077
+type: photo
+branch: yunlong-shandi
+title: 云龙山地·三条围腰并置（在身）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 正面
+parts:
+- apron
+- trousers
+variants: []
+distance: medium
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 三种围腰的下摆弧度
+- 边绣宽度
+- 与黑裤的衔接
+storage: local
+local_path: 01-evidence/photos/yunlong-shandi/s09-apron-three.jpg
+url: https://m.yunnan.cn/system/2026/01/30/033850749.shtml
+width_px: 1080
+height_px: 607
+note: 可与 E-P076 的平铺对照，判断「在身」与「离身」的形变。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: daily
+age_group: middle

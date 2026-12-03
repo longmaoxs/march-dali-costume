@@ -21,6 +21,9 @@ evidence:
 - id: E-L020
   grade: B
   use: 三河少女装与中老年装：喜鹊尾、肩缨穗、前短后长、背披、挂巾
+- id: E-P072
+  grade: B
+  use: 兔耳帽少女全身群舞
 questions_to_resolve: []
 verdict:
   drawable: true
@@ -32,13 +35,6 @@ verdict:
     image: 待定
     language: 待定
 photos:
-- id: E-P008
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P008.yaml
-- id: E-P048
-  angle: 正面
-  license_class: internal-only
-  wear_state: object
-  covers: 见 photos/E-P048.yaml
+- E-P008
+- E-P048
+- E-P072

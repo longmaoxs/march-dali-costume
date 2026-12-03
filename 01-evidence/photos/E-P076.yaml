@@ -1,0 +1,30 @@
+id: E-P076
+type: photo
+branch: yunlong-shandi
+title: 云龙山地·绣花围腰特写（手持，中绣／底绣／边绣）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: none
+angle: 俯视
+parts:
+- apron
+variants: []
+distance: close
+wear_state: object
+staged: false
+occlusion: 0.0
+use_for:
+- 三段式分区
+- 牡丹与飞鸟的针法
+- 黑底艳色的用色
+storage: local
+local_path: 01-evidence/photos/yunlong-shandi/s08-apron-detail.jpg
+url: https://m.yunnan.cn/system/2026/01/30/033850749.shtml
+width_px: 1080
+height_px: 607
+note: 原文给了「中绣、底绣、边绣」三分法，此图正好逐段对上。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: daily

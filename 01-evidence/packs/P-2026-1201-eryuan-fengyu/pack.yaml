@@ -18,6 +18,12 @@ evidence:
 - id: E-L023
   grade: A
   use: 州政府口径：洱源属坝区代表县，服饰以冷色调为主
+- id: E-P068
+  grade: B
+  use: 凤凰帽侧后，帽尾上翘
+- id: E-P071
+  grade: C
+  use: 红绒帽少女群像，名称待核
 questions_to_resolve: []
 verdict:
   drawable: true
@@ -28,33 +34,13 @@ verdict:
     image: 待定
     language: 待定
 photos:
-- id: E-P032
-  angle: 斜前 45°
-  license_class: internal-only
-  wear_state: object
-  covers: 见 photos/E-P032.yaml
-- id: E-P033
-  angle: 正面
-  license_class: internal-only
-  wear_state: object
-  covers: 见 photos/E-P033.yaml
-- id: E-P034
-  angle: 斜侧
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P034.yaml
-- id: E-P035
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P035.yaml
-- id: E-P036
-  angle: 正面（群体）
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P036.yaml
-- id: E-P037
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P037.yaml
+- E-P032
+- E-P033
+- E-P034
+- E-P035
+- E-P036
+- E-P037
+- E-P068
+- E-P069
+- E-P070
+- E-P071

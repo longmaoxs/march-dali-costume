@@ -1,0 +1,36 @@
+id: E-P072
+type: photo
+branch: jianchuan-sanhe
+title: 三河·兔耳帽少女装群舞（红坎肩／蓝白围腰）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 正面（群体）
+parts:
+- head
+- shirt
+- vest
+- apron
+- trousers
+- shoes
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 兔耳造型的层数与扎法
+- 红坎肩与蓝白围腰的撞色
+- 前短后长的下摆
+storage: local
+local_path: 01-evidence/photos/jianchuan-sanhe/p03-rabbit-ear-dance.jpg
+url: http://m.minwang.com.cn/eportal/ui?pageId=663068&articleKey=810194&columnId=682292
+width_px: 361
+height_px: 241
+note: 三河少女装第一次有全身、多人、多角度；此前只有人台排面。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: girl

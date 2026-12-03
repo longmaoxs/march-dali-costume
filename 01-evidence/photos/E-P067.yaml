@@ -1,0 +1,35 @@
+id: E-P067
+type: photo
+branch: heqing-dianbei
+title: 甸北·黑巾已婚妇女群体（黑长帕螺形盘绕）
+source: S032
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 正面（群体）
+parts:
+- head
+- shirt
+- vest
+- apron
+- trousers
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 黑帕螺形盘绕的圈数与收尾
+- 白衬衣+黑领褂的对比
+- 花围腰与黑帕的配色
+storage: local
+local_path: 01-evidence/photos/heqing-dianbei/p17-black-toupa-group.jpg
+url: https://view.inews.qq.com/k/20260417A06WTK00?no-redirect=1
+width_px: 960
+height_px: 640
+note: 已婚黑巾的群体参照；文中称圆帽之前「出嫁后换黑长头帕，一层层盘绕」。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: daily
+age_group: elder

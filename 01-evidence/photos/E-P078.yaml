@@ -1,0 +1,30 @@
+id: E-P078
+type: photo
+branch: dali-yunnan
+title: 大理·船型绣花鞋（平铺，鞋头高翘／尾扣）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: none
+angle: 斜侧（俯）
+parts:
+- shoes
+variants: []
+distance: close
+wear_state: flat
+staged: false
+occlusion: 0.0
+use_for:
+- 鞋头翘度
+- 鞋帮满绣的构图
+- 尾扣与绒球
+storage: local
+local_path: 01-evidence/photos/dali-yunnan/m02-ship-shoes-flat.jpg
+url: https://m.baike.com/wiki/%E7%99%BD%E6%97%8F%E6%9C%8D%E9%A5%B0/249475
+width_px: 544
+height_px: 376
+note: 第一批「鞋」的平铺照；此前鞋只有脚上那一点点。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: wedding

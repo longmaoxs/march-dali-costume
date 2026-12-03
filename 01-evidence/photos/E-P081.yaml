@@ -1,0 +1,30 @@
+id: E-P081
+type: photo
+branch: dali-yunnan
+title: 大理·凤头绣花鞋（紫面，赶月街用）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: none
+angle: 斜侧（俯）
+parts:
+- shoes
+variants: []
+distance: close
+wear_state: flat
+staged: false
+occlusion: 0.0
+use_for:
+- 凤头尖翘的曲线
+- 鞋帮花卉铺排
+- 清代《月街词》「乌绫帕子凤头鞋」的实物对照
+storage: local
+local_path: 01-evidence/photos/dali-yunnan/m05-phoenix-head-shoes.jpg
+url: http://xwhmuseum.com/mobile/details/3075
+width_px: 772
+height_px: 583
+note: 红蜻蜓鞋文化博物馆藏品，给出「凤头鞋」这一独立鞋型。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: festival

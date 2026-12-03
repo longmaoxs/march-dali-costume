@@ -18,6 +18,9 @@ evidence:
 - id: E-L022
   grade: B
   use: 云龙山区少女服逐件＋太邑「一丈二尺」体量对照
+- id: E-P075
+  grade: C
+  use: 云龙山地背面，非黑布帕，仅作背面参照
 questions_to_resolve: []
 verdict:
   drawable: true
@@ -28,13 +31,5 @@ verdict:
     image: 待定
     language: 待定
 photos:
-- id: E-P006
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P006.yaml
-- id: E-P007
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P007.yaml
+- E-P006
+- E-P007

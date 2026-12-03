@@ -79,6 +79,7 @@ data/           CSV 出口    branches / coverage / evidence（由 system/tools/
 
 **支系认定到哪一步了，先看 [`docs/branches-report.md`](docs/branches-report.md)**（35 条支系：位置、人口、白族占比、生计、形制分档，2026-12-02）。**分组与推进顺序看 [`docs/branches-groups.md`](docs/branches-groups.md)**（官方的坝区/山区二分 → G1–G7 七个地理单元 → P1–P5 五个证据批次）。分布图见 **[`docs/figures/branches-map.html`](docs/figures/branches-map.html)**。
 
+- [P1 六支·全量证据清单](docs/p1-full-inventory-2026-12-03.md)
 **证据全不全，看 [`docs/coverage-matrix.md`](docs/coverage-matrix.md)**（十二个轴：支系×部件×场合×年龄×性别×变体×视角×景别×穿着状态×年代×地域层级×反证；`python system/tools/matrix.py --csv` 出体检单）。
 
 下一步做什么见 **[`docs/ROADMAP.md`](docs/ROADMAP.md)**。

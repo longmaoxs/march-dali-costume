@@ -15,6 +15,12 @@ evidence:
 - id: E-P061
   grade: B
   use: 白头巾劳作装群体：劳作场合与已消失形制的唯一影像
+- id: E-P067
+  grade: B
+  use: 黑巾已婚群体，螺形盘绕可见
+- id: E-L027
+  grade: B
+  use: 黑帕六七尺、绕头如螺形
 questions_to_resolve:
 - 黑帕与白头巾、圆帽的并行年代
 - 狗牙边宽度（cm）
@@ -28,5 +34,25 @@ verdict:
     image: 照片 3 张 / 3 角度 / 含近景
     language: 观测句已入 claim
 photos:
+- E-P009
+- E-P010
+- E-P011
+- E-P012
+- E-P013
+- E-P014
+- E-P015
+- E-P016
+- E-P017
+- E-P018
+- E-P019
+- E-P020
+- E-P038
+- E-P039
+- E-P040
+- E-P041
+- E-P042
+- E-P043
+- E-P044
 - E-P061
+- E-P067
 proportions: P-heqing-dianbei-girl

@@ -1,0 +1,36 @@
+id: E-P075
+type: photo
+branch: yunlong-shandi
+title: 云龙山地·四人背面（黑帕垂至腰）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 背面
+parts:
+- head
+- shirt
+- vest
+- apron
+- ribbon
+- trousers
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 黑帕背后的垂长
+- 飘带在背后的打结
+- 围腰背面的系法
+storage: local
+local_path: 01-evidence/photos/yunlong-shandi/s07-back-four-women.jpg
+url: https://m.toutiao.com/group/6644512843032953351/
+width_px: 600
+height_px: 400
+note: 全库背面照从 4 张增到 5 张，且是「黑帕长垂」这种只在背面看得见的形制。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: middle

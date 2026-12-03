@@ -1,0 +1,35 @@
+id: E-P074
+type: photo
+branch: yunlong-shandi
+title: 云龙山地·四位老年妇女全身（各式头帕并列）
+source: S033
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 正面（群体）
+parts:
+- head
+- shirt
+- vest
+- apron
+- trousers
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 老年档的头帕差异
+- 围腰长度（老年偏长）
+- 配色
+storage: local
+local_path: 01-evidence/photos/yunlong-shandi/s06-four-elder-full.jpg
+url: https://m.toutiao.com/group/6644512843032953351/
+width_px: 600
+height_px: 400
+note: 同框四人、四种头帕，是「地域内差异」的最好一页。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: elder

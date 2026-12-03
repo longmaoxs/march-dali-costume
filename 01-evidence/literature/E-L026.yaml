@@ -1,0 +1,14 @@
+id: E-L026
+type: literature
+grade: A
+title: 大理白族绣鞋三类（船型／圆口／凉鞋）与凤头鞋
+source: S023
+license: reference-only
+excerpt: excerpts/E-L026.md
+locator: 白族绣鞋；另参红蜻蜓鞋文化博物馆
+observed_at: '2026-12-03'
+era_note: 鞋：船型绣花鞋盛行海东、下关山区、洱源，鞋头高翘、鞋尾留尾扣、鞋帮全部刺绣，图案佛手石榴梅菊桃蝶蛙鸡蟹；圆口绣花鞋各地盛行，仅鞋头绣一组对称花卉；绣花凉鞋男女青年穿用，鞋头钉绣球。凤头鞋另见清代《月街词》「乌绫帕子凤头鞋，结队相携赶月街」
+links:
+- branch: dali-yunnan
+  parts:
+  - shoes
