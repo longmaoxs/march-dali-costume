@@ -64,63 +64,118 @@
 
 | 支系 | 正面 | 侧面 | 背面 | 近景 | 备注 |
 |---|---|---|---|---|---|
-| binchuan | · | · | · | · | 无实拍 |
+| binchuan | ✓ | · | · | · |  |
 | dali-haidong | · | · | · | · | 无实拍 |
-| dali-zhoucheng | ✓ | · | · | · |  |
-| eryuan-fengyu | · | · | · | · | 无实拍 |
+| dali-zhoucheng | ✓ | ✓ | ✓ | · |  |
+| eryuan-fengyu | ✓ | ✓ | · | · |  |
 | eryuan-laping | · | · | · | · | 无实拍 |
 | eryuan-xishan-qiaohou | · | · | · | · | 无实拍 |
 | heqing-dianbei | ✓ | ✓ | ✓ | · |  |
 | heqing-diannan | ✓ | ✓ | · | · |  |
-| jianchuan-jinhua | · | · | · | · | 无实拍 |
+| jianchuan-jinhua | ✓ | · | · | · |  |
 | jianchuan-sanhe | ✓ | · | · | · |  |
 | lijiang-jiuhe | · | · | · | · | 无实拍 |
-| yunlong-guanping | · | · | · | · | 无实拍 |
+| yunlong-guanping | ✓ | ✓ | · | · |  |
 | yunlong-heibupa | ✓ | · | · | · |  |
 
 ## 四 · 证据覆盖（支系 × 部件 × 视角）
 
 | 支系 | 部件 | 正面 | 侧面 | 背面 | 近景 | 张数 |
 |---|---|---|---|---|---|---|
+| binchuan | coat | ✓ | · | · | · | 1 |
+| binchuan | head | ✓ | · | · | · | 1 |
+| binchuan | shoes | ✓ | · | · | · | 1 |
+| binchuan | trousers | ✓ | · | · | · | 1 |
 | dali-yunnan | apron | ✓ | · | · | · | 5 |
+| dali-yunnan | bag | ✓ | · | · | · | 1 |
 | dali-yunnan | carried | ✓ | · | · | · | 1 |
-| dali-yunnan | head | ✓ | ✓ | · | ✓ | 9 |
+| dali-yunnan | head | ✓ | ✓ | · | ✓ | 10 |
 | dali-yunnan | outer-robe | ✓ | · | · | · | 2 |
 | dali-yunnan | sash | ✓ | · | · | · | 2 |
-| dali-yunnan | shoes | ✓ | · | · | · | 1 |
+| dali-yunnan | shirt | ✓ | · | · | · | 1 |
+| dali-yunnan | shoes | ✓ | ✓ | · | ✓ | 6 |
 | dali-yunnan | silver | ✓ | ✓ | · | ✓ | 5 |
 | dali-yunnan | textile | ✓ | · | · | ✓ | 6 |
-| dali-yunnan | trousers | ✓ | · | · | · | 4 |
+| dali-yunnan | trousers | ✓ | · | · | · | 5 |
 | dali-yunnan | under-layer | ✓ | · | · | · | 4 |
-| dali-yunnan | vest | ✓ | · | · | · | 3 |
-| dali-zhoucheng | head | ✓ | · | · | ✓ | 2 |
+| dali-yunnan | vest | ✓ | · | · | · | 4 |
+| dali-zhoucheng | apron | ✓ | ✓ | ✓ | · | 2 |
+| dali-zhoucheng | coat | ✓ | ✓ | · | · | 3 |
+| dali-zhoucheng | head | ✓ | ✓ | ✓ | ✓ | 7 |
+| dali-zhoucheng | sash | ✓ | ✓ | ✓ | · | 2 |
+| dali-zhoucheng | shirt | · | ✓ | ✓ | · | 1 |
+| dali-zhoucheng | shoes | ✓ | ✓ | ✓ | · | 3 |
 | dali-zhoucheng | silver | ✓ | · | · | ✓ | 1 |
-| heqing-dianbei | apron | ✓ | · | · | · | 4 |
+| dali-zhoucheng | textile | ✓ | · | · | ✓ | 3 |
+| dali-zhoucheng | trousers | ✓ | ✓ | ✓ | · | 3 |
+| dali-zhoucheng | vest | ✓ | ✓ | ✓ | · | 2 |
+| eryuan-fengyu | apron | ✓ | · | · | · | 2 |
+| eryuan-fengyu | blouse | ✓ | · | · | · | 1 |
+| eryuan-fengyu | head | ✓ | ✓ | · | ✓ | 10 |
+| eryuan-fengyu | shirt | ✓ | ✓ | · | · | 4 |
+| eryuan-fengyu | shoes | ✓ | · | · | · | 2 |
+| eryuan-fengyu | silver | ✓ | ✓ | · | ✓ | 2 |
+| eryuan-fengyu | trousers | ✓ | · | · | · | 2 |
+| eryuan-fengyu | vest | ✓ | ✓ | · | · | 5 |
+| heqing-dianbei | apron | ✓ | ✓ | · | ✓ | 12 |
 | heqing-dianbei | hair | · | · | ✓ | · | 1 |
-| heqing-dianbei | head | ✓ | ✓ | ✓ | ✓ | 12 |
+| heqing-dianbei | head | ✓ | ✓ | ✓ | ✓ | 16 |
 | heqing-dianbei | legwear | ✓ | · | · | · | 1 |
+| heqing-dianbei | ribbon | ✓ | · | · | ✓ | 2 |
+| heqing-dianbei | shirt | ✓ | ✓ | · | · | 5 |
 | heqing-dianbei | shoes | ✓ | · | · | · | 1 |
 | heqing-dianbei | silver | ✓ | ✓ | ✓ | ✓ | 4 |
 | heqing-dianbei | textile | · | ✓ | · | · | 1 |
-| heqing-dianbei | trousers | ✓ | · | · | · | 1 |
+| heqing-dianbei | trousers | ✓ | · | · | · | 3 |
 | heqing-dianbei | under-layer | ✓ | · | · | · | 1 |
-| heqing-dianbei | vest | ✓ | ✓ | · | · | 5 |
-| heqing-diannan | head | ✓ | ✓ | · | ✓ | 3 |
-| jianchuan-sanhe | head | ✓ | · | · | · | 1 |
+| heqing-dianbei | vest | ✓ | ✓ | · | · | 10 |
+| heqing-diannan | apron | ✓ | · | · | · | 1 |
+| heqing-diannan | head | ✓ | ✓ | · | ✓ | 4 |
+| jianchuan-jinhua | apron | ✓ | · | · | · | 1 |
+| jianchuan-jinhua | head | ✓ | · | · | · | 1 |
+| jianchuan-jinhua | shawl | ✓ | · | · | · | 1 |
+| jianchuan-jinhua | shirt | ✓ | · | · | · | 1 |
+| jianchuan-jinhua | vest | ✓ | · | · | · | 1 |
+| jianchuan-sanhe | apron | ✓ | · | · | · | 2 |
+| jianchuan-sanhe | blouse | ✓ | · | · | · | 1 |
+| jianchuan-sanhe | head | ✓ | · | · | · | 3 |
+| jianchuan-sanhe | shirt | ✓ | · | · | · | 1 |
+| jianchuan-sanhe | shoes | ✓ | · | · | · | 1 |
+| jianchuan-sanhe | trousers | ✓ | · | · | · | 2 |
+| jianchuan-sanhe | vest | ✓ | · | · | · | 2 |
+| yunlong-guanping | apron | ✓ | ✓ | · | · | 4 |
+| yunlong-guanping | head | ✓ | ✓ | · | · | 4 |
+| yunlong-guanping | shirt | ✓ | ✓ | · | · | 4 |
+| yunlong-guanping | shoes | ✓ | · | · | · | 1 |
+| yunlong-guanping | trousers | ✓ | · | · | · | 1 |
+| yunlong-guanping | vest | ✓ | ✓ | · | · | 4 |
 | yunlong-heibupa | head | ✓ | · | · | · | 2 |
 | yunlong-heibupa | outer-robe | ✓ | · | · | · | 1 |
 | yunlong-heibupa | textile | ✓ | · | · | · | 1 |
+| yunlong-shandi | apron | ✓ | ✓ | ✓ | ✓ | 7 |
+| yunlong-shandi | bag | · | · | · | ✓ | 1 |
+| yunlong-shandi | head | ✓ | ✓ | ✓ | · | 3 |
+| yunlong-shandi | ribbon | · | · | ✓ | · | 2 |
+| yunlong-shandi | shirt | ✓ | ✓ | ✓ | · | 3 |
+| yunlong-shandi | shoes | · | · | · | ✓ | 1 |
+| yunlong-shandi | trousers | ✓ | · | ✓ | · | 3 |
+| yunlong-shandi | vest | ✓ | ✓ | ✓ | · | 3 |
 
 ## 五 · 来源通道与许可（网上优先之后，把「能进书」和「只能核形制」分开）
 
 | 支系 | 登记 | 田野 | 博物馆 | 档案 | 网络 | 派生 | 可分发 | 仅内部 | 判读 |
 |---|---|---|---|---|---|---|---|---|---|
-| dali-yunnan | 11 | 0 | 5 | 1 | 5 | 0 | 10 | 1 | 无田野实拍 |
-| dali-zhoucheng | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 无田野实拍、可分发不足 8 |
-| heqing-dianbei | 12 | 0 | 0 | 0 | 12 | 0 | 0 | 12 | 无田野实拍、可分发不足 8 |
-| heqing-diannan | 3 | 0 | 0 | 0 | 3 | 0 | 0 | 3 | 无田野实拍、可分发不足 8 |
-| jianchuan-sanhe | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 无田野实拍、可分发不足 8 |
+| binchuan | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 无田野实拍、可分发不足 8 |
+| dali-yunnan | 16 | 0 | 5 | 1 | 10 | 0 | 10 | 6 | 无田野实拍 |
+| dali-zhoucheng | 10 | 0 | 0 | 0 | 10 | 0 | 0 | 10 | 无田野实拍、可分发不足 8 |
+| eryuan-fengyu | 10 | 0 | 0 | 0 | 10 | 0 | 0 | 10 | 无田野实拍、可分发不足 8 |
+| heqing-dianbei | 21 | 0 | 0 | 0 | 21 | 0 | 0 | 21 | 无田野实拍、可分发不足 8 |
+| heqing-diannan | 4 | 0 | 0 | 0 | 4 | 0 | 0 | 4 | 无田野实拍、可分发不足 8 |
+| jianchuan-jinhua | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 无田野实拍、可分发不足 8 |
+| jianchuan-sanhe | 3 | 0 | 0 | 0 | 3 | 0 | 0 | 3 | 无田野实拍、可分发不足 8 |
+| yunlong-guanping | 4 | 0 | 0 | 0 | 4 | 0 | 0 | 4 | 无田野实拍、可分发不足 8 |
 | yunlong-heibupa | 2 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 无田野实拍、可分发不足 8 |
+| yunlong-shandi | 9 | 0 | 0 | 0 | 9 | 0 | 0 | 9 | 无田野实拍、可分发不足 8 |
 
 ## 判定依据
 

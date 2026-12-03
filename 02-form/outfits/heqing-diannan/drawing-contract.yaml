@@ -1,0 +1,263 @@
+version: '1.0'
+id: drawing-contract-heqing-diannan
+branch: heqing-diannan
+outfit: outfit-heqing-diannan-bride
+matrix: docs/research/2026-12-03-heqing-diannan-form-matrix.md
+proportion_tasks: 02-form/outfits/heqing-diannan/proportion-tasks.yaml
+status: blocked
+drawable: false
+generation_allowed: false
+pack_verdict_must_remain:
+  drawable: false
+blocked_by:
+  - 12-photo-first（照片 4 张，但无背面/斜侧，且无同人同套完整身体证据）
+  - 13-proportion-sheet（无同图 H 与目标主件可复核测量）
+  - 16-three-views（头饰只有正/侧局部，主件背面与斜侧缺证）
+evidence_scope:
+  photos:
+    - {id: E-P001, binding: young/wedding/侧面半身/head only}
+    - {id: E-P002, binding: young/wedding/正面半身/head only}
+    - {id: E-P003, binding: young/wedding/侧面近景/head only}
+    - {id: E-P059, binding: middle/festival/正面低清群体全身/head and apron region only}
+  literature_leads: [E-L001, E-L002, E-L013, E-L015, E-L016, E-L027]
+  source_independence:
+    - E-L001 与 E-L013 为同一篇谱系，不重复当独立形制来源
+    - E-L013 已归到 S001，并保留 raw/S018 快照批次路径
+    - S018 是快照批次而非单篇来源；E-L015、E-L016 的逐篇来源仍 unresolved
+    - E-L027.source=S031、E-P059.source=S028 尚未登记来源 YAML，不能据此抬高独立性
+  license_status: 全部 internal-only，可分发授权为 0
+view_contract:
+  正面:
+    evidence: [E-P002, E-P059]
+    status: partial
+    supported_scope:
+      - E-P002：新娘头部正面半身
+      - E-P059：中年龄节庆妇女低清群体中的宽帽和腰前围腰区域
+    unresolved:
+      - 衣身正面分层、领口、门襟、袖口、围腰完整外缘、裤脚、绑腿、鞋
+      - E-P059 单人归属与任何可测主件
+    rule: E-P059 不得拆单人；E-P002 不得外推衣身。
+  严格侧面:
+    evidence: [E-P001, E-P003]
+    status: partial/head-only
+    supported_scope:
+      - 新娘头部侧面半身与近景
+      - 帽檐薄厚、佩戴靠后、帽体与帽口两层关系
+    unresolved:
+      - 身体侧面、领褂侧片、围腰厚度、裤侧缝、绑腿和鞋侧面
+    rule: 头部侧面不能当衣身侧面，也不能补背面或斜侧。
+  背面:
+    evidence: []
+    status: unresolved
+    supported_scope: []
+    unresolved:
+      - 头饰后部、发髻、领褂后片、长衣后摆、围腰后结、裤脚和鞋后跟
+    rule: 无严格背面照，禁止生成任何背面视图。
+  斜侧:
+    evidence: []
+    status: unresolved
+    supported_scope: []
+    unresolved:
+      - 单人斜侧、头饰厚度综合、衣身叠层、围腰系结和鞋头轮廓
+    rule: 现有照片均无真正斜侧，禁止由正面或侧面补斜侧。
+slot_contract:
+  head:
+    support: L2
+    schema_status: canonical-component
+    component: head-heqing-diannan
+    views:
+      front: partial_E-P002
+      side: partial_E-P001_E-P003
+      back: unresolved
+      three_quarter: unresolved
+    allowed_scope: 只能分别核对新娘头部正面外缘、侧面薄厚和正/侧佩戴大类
+    forbidden:
+      - 不得补背面褶带、后部固定、帽花背面或顶部结构
+      - 不得把 E-P059 低清群体帽当同人同套证据
+      - 不得数不可辨褶线、贴片或帽花细节
+  hair:
+    support: L1
+    schema_status: schema-slot-without-component
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录后脑盘髻和长衣针固定的文字线索
+    forbidden:
+      - 不得画具体髻形、发量、分缝、针数或固定路径
+      - 不得由“额前露发”补完整发式
+  under-layer:
+    support: L1
+    schema_status: canonical-component
+    component: under-layer-heqing-diannan
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录白色方领、袖口花边、四件衬衫和袖套的文字线索
+    forbidden:
+      - 不得确认四件衬衫层数或穿着层序
+      - 不得由坎肩或长衣补衬衣领型、门襟和袖型
+      - 不得把袖套尺寸当衬衫袖长
+  outer-robe:
+    support: L1
+    schema_status: schema-slot-without-component
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录“如男长衫、前襟齐大腿中部”的文字线索
+    forbidden:
+      - 不得画领型、袖型、开衩、扣合、下摆或裁片
+      - 不得由描述中的“男长衫”补具体版型
+      - 不得把文献尺寸换算为 H
+  vest:
+    support: L1
+    schema_status: canonical-component
+    component: vest-heqing-diannan
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录藏青三扣坎肩、大镶滚坎肩和两件比甲的文字名称
+    forbidden:
+      - 不得把三扣坎肩与两件比甲合成一个已定层序套装
+      - 不得从 E-P059 深色上装拆出领褂结构
+      - 不得补袖窿、后片、盘扣或镶滚宽度
+  apron:
+    support: L2
+    schema_status: canonical-component
+    component: apron-heqing-diannan
+    views:
+      front: partial_E-P059_region
+      side: unresolved
+      back: unresolved
+      three_quarter: unresolved
+    allowed_scope: E-P059 只支持正面腰前围腰的存在区域；文字可保留尺寸待核
+    forbidden:
+      - 不得从群体照画完整围腰或拆单人
+      - 不得补纹样、镶边、把手、飘带与腰后系结
+      - 不得把文献 72×96 cm 当画稿终值
+  sash:
+    support: L0
+    schema_status: schema-slot-without-component
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 只保留“围腰有把手/飘带”的待核问题；独立 sash 不成立
+    forbidden:
+      - 不得把围腰飘带自动当独立腰带
+      - 不得推定根数、结型、宽长、落点或绕行路径
+      - 不得由其他支系腰饰补证
+  trousers:
+    support: L1
+    schema_status: canonical-component
+    component: trousers-heqing-diannan
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录黑宽腰大裆裤、裤腿下口扎脚带的文字线索
+    forbidden:
+      - 不得从 E-P059 估裤长、裤脚宽或裆部
+      - 不得补腰头、褶量、裤脚轮廓或扎脚带位置
+      - 不得把新娘裤与老年裤视作同版型
+  legwear:
+    support: L1
+    schema_status: schema-slot-without-component
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录“扎脚带”和“绞腿”两个术语线索
+    forbidden:
+      - 不得断言两者同义或同一变体
+      - 不得补颜色、绕法、圈数、宽度和高度
+      - 不得使用其他支系绑腿补形
+  shoes:
+    support: L1
+    schema_status: canonical-component
+    component: shoes-heqing-diannan
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录新娘红色缎面绣花尖绑鞋、老年后垂耳尖鞋和“鞋颜”的文字线索
+    forbidden:
+      - 不得推定鞋头翘度、鞋底厚度、刺绣布局或绑带路径
+      - 不得把老年后垂耳与新娘尖绑鞋合成一型
+      - 不得从群体照画不可辨鞋面
+  silver:
+    support: L1
+    schema_status: canonical-component
+    component: silver-heqing-diannan
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录玉耳环、少数银手镯和空心圆银扣的文字线索
+    forbidden:
+      - 不得把玉耳环计作银质
+      - 不得把帽花自动认定为银饰
+      - 不得数扣、数珠、定焊点或推背面布局
+  carried:
+    support: L0
+    schema_status: schema-slot-without-component
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 不可画；仅把“胸系绣花手帕”的分类列为待核
+    forbidden:
+      - 不得补手帕、荷包、挎包或持握方式
+      - 不得把胸系附件自动归类为 carried
+      - 不得使用其他支系携持物
+  textile:
+    support: L1
+    schema_status: schema-slot-without-component
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录黑绸、缎料、丝绒、金绒和绣法的文字线索
+    forbidden:
+      - 不得把绣法名称当纹样布局
+      - 不得据无比例局部估幅宽、纹样重复数或整件分布
+      - 不得把复原云肩当原生材质样本
+  scarf:
+    support: L1
+    schema_status: uncontrolled-schema-gap
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录方巾边长、绦须、三角折叠和围腰左上固定位置的文字线索
+    forbidden:
+      - 不得把方巾硬塞进 apron 或 textile component
+      - 不得推定折叠层次、纹样、固定点或展开正反
+      - 不得把文献尺寸换算成 H
+  cape:
+    support: L1_reconstruction-only
+    schema_status: uncontrolled-schema-gap
+    views: {front: unresolved, side: unresolved, back: unresolved, three_quarter: unresolved}
+    allowed_scope: 仅记录 2016 年据老绣品复原的两层荷花瓣云肩及圆波浪领线索
+    forbidden:
+      - 不得把 2016 年复原物当当前原生实物
+      - 不得推定花瓣数、层内结构、尺寸、固定方法或配色终值
+      - 不得用 E-P059 低清群体图补云肩
+unsupported_claims:
+  rejected:
+    - 新娘装固定十层或十件已证实
+    - E-P059 支持云肩、双层比甲、方巾斜配、盘髻、裤脚或鞋
+    - E-L001/E-L013 的文字尺寸已等于照片可核比例
+    - 帽花必然是银饰
+    - 扎脚带与绞腿已证明同义
+  required_policy: 上述说法不得进入画稿、比例表、图注、正式卡面或生产提示词。
+allowed_outputs:
+  - 形制研究矩阵
+  - 新娘头部正面、侧面和佩戴位置的文字核对
+  - E-P059 宽帽、深色上装大类与腰前围腰区域的低置信文字核对
+  - 测量任务补充与来源核验
+blocked_outputs:
+  - 整套人像图
+  - 完整正面/侧面/背面/斜侧四视图
+  - 任何衣身、围腰、裤、绑腿、鞋、方巾或云肩成品图
+  - 正式卡面
+  - 生产用图像生成提示词
+forbidden_inference:
+  - 由头部正面推头饰背面或斜侧
+  - 由头部侧面推衣身侧面
+  - 由 E-P059 群体照拆出单人、完整套装或比例
+  - 由文献补出领型、袖型、裁片、层序、颜色终值或纹样布局
+  - 把 2016 年复原云肩当当前新娘原生实物
+  - 把其他年龄、其他人物或其他支系的可见结构移给目标人物
+  - 把文献 cm 直接换算为 H 或画稿参数
+proportion_contract:
+  tasks_file: 02-form/outfits/heqing-diannan/proportion-tasks.yaml
+  measurement_values_present: false
+  drawing_params_present: false
+  unit: H=同图两耳外缘水平距离，不含头饰
+  required_input:
+    - 同人同套同次四视图
+    - H 与目标主件同图
+    - 至少两个独立角度
+    - 40px 格网复核
+  status: blocked
+release_requirements:
+  photo_gate:
+    - 新娘与老年等目标年龄档分别具备正面、严格侧面、背面照片
+    - 头饰、上衣、领褂、围腰、裤/绑腿、鞋和银饰具备可辨近景
+    - 来源、作者、日期、地点、场合、年龄档与授权齐全
+    - 至少一张 A 或 B 级照片且授权允许目标用途
+  proportion_gate:
+    - 完成 proportion-tasks.yaml 中对应任务
+    - 建立正式比例表，测量值与同图 H 可复核
+    - 比例表不再使用 blocked/unknown 作为最终状态
+  view_gate:
+    - 正面、严格侧面、背面、斜侧四视图均来自同一套已核证据
+    - 缺任一角度则对应视图不出图

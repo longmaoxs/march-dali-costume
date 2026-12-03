@@ -15,10 +15,16 @@ ROOT = os.path.abspath(os.environ.get(
 ))
 errs, warns = [], []
 
+# 套装目录内的辅助审计文件不是 outfit。它们没有 branch/occasion/layers 等
+# 套装字段，不能被统一 schema 误判。
+OUTFIT_AUX_FILENAMES = {"proportion-tasks.yaml", "drawing-contract.yaml"}
 
-def load_all(pattern):
+
+def load_all(pattern, exclude_names=()):
     out = {}
     for p in glob.glob(os.path.join(ROOT, pattern), recursive=True):
+        if os.path.basename(p) in exclude_names:
+            continue
         with open(p, encoding="utf-8") as f:
             try:
                 d = yaml.safe_load(f)
@@ -40,7 +46,7 @@ sources = load_all("02-form/sources/*.yaml")
 evidence = load_all("01-evidence/literature/*.yaml") | load_all("01-evidence/photos/*.yaml")
 branches = load_all("02-form/branches/*.yaml")
 comps = load_all("02-form/components/**/*.yaml")
-outfits = load_all("02-form/outfits/**/*.yaml")
+outfits = load_all("02-form/outfits/**/*.yaml", exclude_names=OUTFIT_AUX_FILENAMES)
 subjects = load_all("02-form/subjects/*.yaml")
 bases = load_all("02-form/bases/*.yaml")
 styles = load_all("02-form/styles/*.yaml")
@@ -62,8 +68,11 @@ REQ = {
 for kind, keys in REQ.items():
     idx = {"source": sources, "branch": branches, "component": comps, "outfit": outfits,
            "subject": subjects, "base": bases, "style": styles}[kind]
-    for p in glob.glob(os.path.join(ROOT, f"02-form/{kind}s/**/*.yaml"), recursive=True) + \
-             (glob.glob(os.path.join(ROOT, f"02-form/{kind}s/*.yaml")) if kind != "component" else []):
+    paths = glob.glob(os.path.join(ROOT, f"02-form/{kind}s/**/*.yaml"), recursive=True) + \
+             (glob.glob(os.path.join(ROOT, f"02-form/{kind}s/*.yaml")) if kind != "component" else [])
+    for p in paths:
+        if kind == "outfit" and os.path.basename(p) in OUTFIT_AUX_FILENAMES:
+            continue
         with open(p, encoding="utf-8") as f:
             d = yaml.safe_load(f) or {}
         for k in keys:
