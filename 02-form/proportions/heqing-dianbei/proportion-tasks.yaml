@@ -1,0 +1,129 @@
+id: proportion-tasks-heqing-dianbei
+branch: heqing-dianbei
+status: incomplete
+note: 只登记待测任务；本文件不填任何未知测量值，所有 measurements 均保持 unknown。
+unit:
+  symbol: H
+  definition: 同一张照片内两耳外缘之间的头宽；不能用头饰、肩宽或脸宽代 H
+  value: unknown
+measurements: unknown
+tasks:
+- id: PT-01
+  slot: head
+  variant: 蓝扇包头
+  evidence_ids: [E-P009, E-P010, E-P011, E-P012, E-P013, E-P014, E-P019, E-P020]
+  required_same_photo:
+  - H
+  - fan_extent
+  - serration_band
+  - red_band_height
+  - silver_pin_layout
+  - tassel_drop
+  status: pending_measure
+  unresolved:
+  - 佩戴侧面无直接照片
+  - 褶数与红箍圈数不可计数
+- id: PT-02
+  slot: head
+  variant: 白头巾
+  evidence_ids: [E-P061]
+  required_same_photo: [H, front_volume, lower_edge_relation]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [侧面, 背面, 斜侧]
+- id: PT-03
+  slot: head
+  variant: 黑长帕
+  evidence_ids: [E-P067]
+  required_same_photo: [H, front_outline, visible_wrap_segments]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [圈数, 侧背结构]
+- id: PT-04
+  slot: hair
+  evidence_ids: [E-P011]
+  required_same_photo: [H, rear_bun_outline]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [正面, 侧面, 斜侧, 完整发式]
+- id: PT-05
+  slot: [collar, shirt]
+  evidence_ids: [E-P012, E-P038, E-P039, E-P044]
+  required_same_photo: [H, collar_visible_extent, shoulder_line_visible_extent]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [侧面, 背面, 独立领片结构]
+- id: PT-06
+  slot: vest
+  evidence_ids: [E-P012, E-P038, E-P039, E-P044]
+  required_same_photo: [H, neckline, shoulder_extent, front_length_visible_extent]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [侧面, 背面, 袖窿, 扣合]
+- id: PT-07
+  slot: outer-robe
+  evidence_ids: []
+  checked_photo_ids: [E-P012, E-P013, E-P014, E-P016, E-P017, E-P018, E-P038, E-P039, E-P044, E-P061, E-P067]
+  required_same_photo: unknown
+  measurements: unknown
+  status: blocked
+  block_reason: 指定照片中没有 outer-robe 直接证据
+- id: PT-08
+  slot: apron
+  evidence_ids: [E-P012, E-P013, E-P017, E-P018, E-P038, E-P039, E-P040, E-P041, E-P042, E-P044]
+  required_same_photo: [H, panel_visible_width, panel_visible_length, edge_band, motif_peak_to_valley, bead_layout]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [侧面, 背面, 系结, 平铺到穿戴换算]
+- id: PT-09
+  slot: sash
+  evidence_ids: [E-P040, E-P043]
+  required_same_photo: [flat_surface_width, flat_surface_length, perspective_correction]
+  measurements: unknown
+  status: blocked
+  block_reason: 只有平铺面，缺穿戴状态
+- id: PT-10
+  slot: trousers
+  evidence_ids: [E-P017, E-P061, E-P067]
+  required_same_photo: [H, visible_leg_length, visible_leg_opening]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [侧面, 背面, 腰头, 裆部, 裤脚]
+- id: PT-11
+  slot: legwear
+  evidence_ids: [E-P018]
+  required_same_photo: [H, visible_wrap_height, lower_leg_relation]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [侧面, 背面, 斜侧, 固定点]
+- id: PT-12
+  slot: shoes
+  evidence_ids: [E-P018]
+  required_same_photo: [H, visible_upper_width, visible_upper_height]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [侧面, 背面, 斜侧, 鞋底, 后跟]
+- id: PT-13
+  slot: silver
+  evidence_ids: [E-P009, E-P010, E-P012, E-P016]
+  required_same_photo: [H, pin_spacing, pin_count, chest_ornament_visible_extent]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [耳环, 手镯, 银链侧背结构, 白蝴蝶对应关系]
+- id: PT-14
+  slot: carried
+  evidence_ids: []
+  required_same_photo: unknown
+  measurements: unknown
+  status: unresolved
+  block_reason: 指定照片无 carried 直接证据
+- id: PT-15
+  slot: textile
+  evidence_ids: [E-P014, E-P042, E-P043]
+  required_same_photo: [visible_repeat_unit, visible_surface_extent]
+  measurements: unknown
+  status: pending_measure
+  unresolved: [纤维成分, 织法, 背面, 整件分布]
+drawing_params:
+  status: blocked
+  values: unknown

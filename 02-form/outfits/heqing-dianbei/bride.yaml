@@ -15,8 +15,10 @@ layers:
   src: E-L002
 - n: 3
   type: outer-robe
-  item: 蓝长衣（前短后长）
+  item: 文献候选：蓝长衣（前短后长；照片未见）
   src: E-L002
+  status: unresolved
+  evidence_basis: literature-only
 - n: 4
   type: vest
   item: 领褂一对：藏青在内、红在外
@@ -41,5 +43,5 @@ silver:
 sources:
 - S004
 - S005
-notes: 新娘当日戴双蓝巾；当晚由婆婆换已婚头饰（黑长帕）。婚礼后为 married 档。
-status: reviewed
+notes: 新娘当日戴双蓝巾；当晚由婆婆换已婚头饰（黑长帕）。婚礼后为 married 档。outer-robe 层仅有文献转述，未获照片证实，不得按已确认层级绘制。
+status: provisional
