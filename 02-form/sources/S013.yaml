@@ -8,3 +8,5 @@ retrieved_at: "2026-11-29"
 grade: B
 evidence: [E-L012]
 note: 剑川型按年龄分四档；层数与长幼对应
+availability: dead_link
+availability_note: 2026-12-03 DNS 解析失败，未在仓库内找到同文替代链接；登记见 qc/errata.yaml

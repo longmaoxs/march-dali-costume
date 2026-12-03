@@ -1,11 +1,11 @@
 id,branch,parts,variants,angle,occasion,age_group,distance,wear_state,occlusion,width_px,grade,license,photo_type,license_class,source,near,staged,local
 E-P001,heqing-diannan,head,bride,侧面,wedding,young,half,worn,0.1,,B,reference-only,web,internal-only,S002,0,0,
 E-P002,heqing-diannan,head,bride,正面,wedding,young,half,worn,0.05,,B,reference-only,web,internal-only,S002,0,0,
-E-P003,heqing-diannan,head,bride,侧面,wedding,young,close,worn,0.05,,B,reference-only,web,internal-only,S002,0,0,
+E-P003,heqing-diannan,head,bride,侧面,wedding,young,close,worn,0.05,,B,reference-only,web,internal-only,S002,1,0,
 E-P004,dali-zhoucheng,head/silver,bride,正面,wedding,young,close,worn,0.05,,B,reference-only,web,internal-only,S012,0,0,
 E-P005,dali-zhoucheng,head,bride,正面,wedding,young,close,worn,0.1,,B,reference-only,web,internal-only,S012,0,0,
 E-P006,yunlong-heibupa,head,,正面,daily,young,half,worn,0.1,,B,reference-only,web,internal-only,S010,0,0,
-E-P007,yunlong-heibupa,head/outer-robe/textile,,正面,daily,young,full,worn,0.1,,B,reference-only,web,internal-only,S010,0,0,
+E-P007,yunlong-guanping,head/outer-robe/textile,,正面,daily,young,full,worn,0.1,,B,reference-only,web,internal-only,S010,0,0,
 E-P008,jianchuan-sanhe,head,girl,正面,daily,child,half,worn,0.05,,B,reference-only,web,internal-only,S013,0,0,
 E-P009,heqing-dianbei,head/silver,,背面,daily,young,half,worn,0.05,1080,B,reference-only,web,internal-only,S014,0,0,01-evidence/photos/heqing-dianbei/p01-back-worn.jpg
 E-P010,heqing-dianbei,head/silver,,侧面,,,close,flat,0.0,1080,B,reference-only,web,internal-only,S014,1,0,01-evidence/photos/heqing-dianbei/p02-object-side.jpg
@@ -46,7 +46,7 @@ E-P044,heqing-dianbei,head/shirt/vest/apron,,斜侧,daily,elder,half,worn,0.0,,B
 E-P045,dali-zhoucheng,head/coat,,斜侧（群体）,daily,elder,half,worn,0.0,600,B,reference-only,web,internal-only,S020,0,0,
 E-P046,dali-zhoucheng,head/coat/trousers/shoes,,斜侧（群体）,festival,elder,full,worn,0.0,1000,B,reference-only,web,internal-only,S023,0,0,
 E-P047,dali-zhoucheng,head,,背面,festival,young,close,worn,0.0,1000,B,reference-only,web,internal-only,S023,0,0,
-E-P048,jianchuan-sanhe,head/blouse/vest/apron/trousers,,正面,,,full,object,0.0,600,B,reference-only,web,internal-only,S021,0,0,
+E-P048,jianchuan-sanhe-excluded-N003,head/blouse/vest/apron/trousers,,正面,,,full,object,0.0,600,B,reference-only,web,internal-only,S021,0,0,
 E-P049,yunlong-guanping,head/shirt/vest/apron/trousers/shoes,,正面,daily,young,full,worn,0.0,512,B,reference-only,web,internal-only,S022,0,0,
 E-P050,yunlong-guanping,head/shirt/vest/apron,,斜侧（群体）,daily,middle,half,worn,0.0,600,B,reference-only,web,internal-only,S022,0,0,
 E-P051,yunlong-guanping,head/shirt/vest/apron,,正面（群体）,festival,elder,half,worn,0.0,600,B,reference-only,web,internal-only,S022,0,0,

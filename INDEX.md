@@ -26,7 +26,7 @@
 | [`heqing-liuhe`](02-form/branches/heqing-liuhe.yaml) | 鹤庆·六合/中江（待考） | 鹤庆县·六合乡、中江乡 | L3 | 0 | 0 | 0 | 0 | index |
 | [`heqing`](02-form/branches/heqing.yaml) | 鹤庆县 | 鹤庆县 | L2 | 0 | 0 | 0 | 4 | index |
 | [`jianchuan-jinhua`](02-form/branches/jianchuan-jinhua.yaml) | 剑川·金华 | 剑川县·金华镇（县城） | L3 | 1 | 1 | 1 | 0 | reviewed |
-| [`jianchuan-sanhe`](02-form/branches/jianchuan-sanhe.yaml) | 剑川·三河 | 剑川县·三河村（坝子北端，接丽江九河） | L3 | 1 | 1 | 3 | 0 | reviewed |
+| [`jianchuan-sanhe`](02-form/branches/jianchuan-sanhe.yaml) | 剑川·三河 | 剑川县·三河村（坝子北端，接丽江九河） | L3 | 1 | 1 | 2 | 0 | reviewed |
 | [`jianchuan-shaxi`](02-form/branches/jianchuan-shaxi.yaml) | 剑川·沙溪（待考） | 剑川县·沙溪镇 | L3 | 0 | 0 | 0 | 0 | index |
 | [`jianchuan`](02-form/branches/jianchuan.yaml) | 剑川县 | 剑川县 | L2 | 0 | 0 | 0 | 0 | index |
 | [`lanping`](02-form/branches/lanping.yaml) | 兰坪 | 兰坪县（州外） | L3 | 0 | 0 | 0 | 0 | draft |
@@ -37,8 +37,8 @@
 | [`xiangyun`](02-form/branches/xiangyun.yaml) | 祥云（禾甸/米甸） | 祥云县·禾甸镇、米甸镇 | L3 | 0 | 0 | 0 | 0 | index |
 | [`yangbi`](02-form/branches/yangbi.yaml) | 漾濞 | 漾濞县 | L3 | 0 | 0 | 0 | 0 | index |
 | [`yunlong-baishi`](02-form/branches/yunlong-baishi.yaml) | 云龙·白石/长新（待考） | 云龙县·白石镇、长新乡 | L3 | 0 | 0 | 0 | 0 | index |
-| [`yunlong-guanping`](02-form/branches/yunlong-guanping.yaml) | 云龙·关坪 | 云龙县·关坪乡 | L3 | 1 | 1 | 4 | 0 | reviewed |
-| [`yunlong-heibupa`](02-form/branches/yunlong-heibupa.yaml) | 云龙·黑布帕（山地） | 云龙县·澜沧江流域山村（旧州/宝丰一带） | L3 | 1 | 1 | 2 | 0 | reviewed |
+| [`yunlong-guanping`](02-form/branches/yunlong-guanping.yaml) | 云龙·关坪 | 云龙县·关坪乡 | L3 | 1 | 1 | 5 | 0 | reviewed |
+| [`yunlong-heibupa`](02-form/branches/yunlong-heibupa.yaml) | 云龙·黑布帕（山地） | 云龙县·澜沧江流域山村（旧州/宝丰一带） | L3 | 1 | 1 | 1 | 0 | reviewed |
 | [`yunlong`](02-form/branches/yunlong.yaml) | 云龙县 | 云龙县 | L2 | 0 | 0 | 0 | 0 | index |
 
 ## 二 · 部件槽位（14）

@@ -1,6 +1,6 @@
 id: E-P048
 type: photo
-branch: jianchuan-sanhe
+branch: jianchuan-sanhe-excluded-N003
 title: 三河·服饰排面（人台，多色并置）
 source: S021
 grade: B
@@ -29,6 +29,10 @@ local_path: 01-evidence/photos/jianchuan-sanhe/p02-rows-mannequins.jpg
 url: https://m.sohu.com/a/832764372_121911048/
 width_px: 600
 height_px: 400
-note: 原图注为「图源网络」，非三河现场，配色与袖箍可参照，细节须再核。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+note: N-003 判原图注为「图源网络」，无拍摄地、拍摄者与年份，不能作为三河现场形制证据；仅保留配色与袖箍粗看价值。原归 jianchuan-sanhe，现标为排除记录，不删除文件。 媒体转载图，仅作形制核对与画稿参照，不可分发。
 gender: women
 gender_source: inferred_from_title
+original_branch: jianchuan-sanhe
+excluded: true
+excluded_by: N-003
+exclusion_reason: 原页面未给拍摄地、拍摄者与年份，不能证明为三河现场

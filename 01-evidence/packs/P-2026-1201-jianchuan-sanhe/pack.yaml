@@ -27,7 +27,7 @@ evidence:
 questions_to_resolve: []
 verdict:
   drawable: true
-  limits: 新娘一档口径混用，v0 卡片按「叠帕盛装」画，须拆清或并列标注后再发；仅补排面照 1 张且非三河现场，层数仍不可数；衣/裙/裤已由 E-L020
+  limits: 新娘一档口径混用，v0 卡片按「叠帕盛装」画，须拆清或并列标注后再发；E-P048 经 N-003 判非三河现场，已从本 pack 照片计数移出，仅留配色与袖箍粗看；层数仍不可数；衣/裙/裤已由 E-L020
     补到文献可写
   reviewers:
     form: 待定
@@ -36,5 +36,4 @@ verdict:
     language: 待定
 photos:
 - E-P008
-- E-P048
 - E-P072

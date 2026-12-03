@@ -8,28 +8,32 @@ layers:
 - n: 1
   type: head
   item: 彩缨帕（盛装款）
-  src: S009
+  src: unresolved
+  unresolved_reason: 仓库内无黑布帕彩缨帕专条来源；S009 为丽江九河来源，不能跨支引用
 - n: 2
   type: under-layer
   item: 衬衫
-  src: S009
+  src: unresolved
+  unresolved_reason: 仓库内无黑布帕新娘衬衫专条来源
 - n: 3
   type: outer-robe
   item: 长衣
-  src: S009
+  src: unresolved
+  unresolved_reason: 仓库内无黑布帕新娘长衣专条来源
 - n: 4
   type: apron
   item: 围腰
-  src: S009
+  src: unresolved
+  unresolved_reason: 仓库内无黑布帕新娘围腰专条来源
 - n: 5
   type: legwear
   item: 绞腿
-  src: S009
+  src: unresolved
+  unresolved_reason: 仓库内无黑布帕新娘绞腿专条来源
 head:
   component: head-yunlong-heibupa
 silver: []
-sources:
-- S009
-- S010
+sources: []
+source_gap: 五层均缺本支专用依据；S009 为丽江九河 12 条彩布头包，已移除；S010 仅支撑关坪包头，不能支撑黑布帕婚服
 notes: 新娘盛装款为彩缨帕，日常为黑布帕；两者不得混画
-status: reviewed
+status: draft

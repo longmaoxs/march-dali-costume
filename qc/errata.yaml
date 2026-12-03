@@ -115,3 +115,12 @@ errata:
   date: '2026-11-30'
   impact: 套装结构；部件库 sash 目录暂空
   status: fixed
+- object: source-S013 / E-P008
+  was: S013 以 http://www.shturl.cc/cbde68449401298f323ac24ebeda68c2 作为可核转载页，并支撑剑川型四档与 E-P008
+  become: 2026-12-03 复测 DNS 解析失败（curl 退出 6）；仓库内未找到同文替代链接。条目暂标转载、原刊待查，不得把该 URL 当作现存原文
+  evidence:
+  - E-P008
+  - S013
+  date: '2026-12-03'
+  impact: 来源可访问性降级；剑川型四档仍可保留为待核线索，发布前须补稳定原文或馆藏著录
+  status: open
