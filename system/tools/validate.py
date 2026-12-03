@@ -64,7 +64,7 @@ for kind, keys in REQ.items():
             d = yaml.safe_load(f) or {}
         for k in keys:
             if k not in d:
-                warns.append(f"{os.path.relpath(p, ROOT)}: 缺字段 {k}")
+                errs.append(f"{os.path.relpath(p, ROOT)}: 缺字段 {k}")
 
 # 实拍登记：新九字段（缺则警告，缺 branch/parts 记 error）
 for f in glob.glob(os.path.join(ROOT, "01-evidence/photos/E-P*.yaml")):
