@@ -1,0 +1,107 @@
+id: drawing-contract-heqing-dianbei
+branch: heqing-dianbei
+status: blocked
+photo_first: true
+reason: 14 槽均无完整四角度直接证据；outer-robe 与 carried 全角度 unresolved。
+four_views:
+  required: [front, side, back, three-quarter]
+  gate: unresolved
+  rule: 缺一角即不得出该件四视图，不得用邻角、裁切或其他变体补位。
+  status_by_slot:
+    head:
+      front: supported
+      side: unresolved
+      side_note: E-P010 仅为卸下平放器物侧视，不能替代佩戴侧面
+      back: supported
+      three-quarter: supported
+    hair:
+      front: unresolved
+      side: unresolved
+      back: partial_E-P011
+      three-quarter: unresolved
+    collar:
+      front: partial_E-P012_E-P038_E-P039
+      side: unresolved
+      back: unresolved
+      three-quarter: unresolved
+    shirt:
+      front: supported_E-P012_E-P038_E-P039_E-P061_E-P067
+      side: unresolved
+      back: unresolved
+      three-quarter: partial_E-P044
+    vest:
+      front: supported_E-P012_E-P013_E-P016_E-P038_E-P039_E-P061_E-P067
+      side: unresolved
+      back: unresolved
+      three-quarter: partial_E-P044
+    outer-robe:
+      front: unresolved
+      side: unresolved
+      back: unresolved
+      three-quarter: unresolved
+      evidence_ids: []
+    apron:
+      front: supported_E-P012_E-P013_E-P017_E-P018_E-P038_E-P039_E-P040_E-P041_E-P042_E-P061_E-P067
+      side: unresolved
+      back: unresolved
+      three-quarter: partial_E-P044
+    sash:
+      front: partial_flat_E-P040_E-P043
+      side: unresolved
+      back: unresolved
+      three-quarter: unresolved
+    trousers:
+      front: partial_E-P017_E-P061_E-P067
+      side: unresolved
+      back: unresolved
+      three-quarter: unresolved
+    legwear:
+      front: partial_E-P018
+      side: unresolved
+      back: unresolved
+      three-quarter: unresolved
+    shoes:
+      front: partial_E-P018
+      side: unresolved
+      back: unresolved
+      three-quarter: unresolved
+    silver:
+      front: partial_chest_E-P012_E-P016
+      side: partial_head_pins_E-P010
+      back: partial_head_pins_E-P009
+      three-quarter: unresolved
+      rule: 不同饰件之间的角度证据不可互相转移
+    carried:
+      front: unresolved
+      side: unresolved
+      back: unresolved
+      three-quarter: unresolved
+      evidence_ids: []
+    textile:
+      front: partial_flat_E-P042_E-P043
+      side: unresolved
+      back: unresolved
+      three-quarter: partial_E-P014
+allowed_outputs:
+- 形制研究矩阵
+- 头饰蓝扇包头正面/背面/斜侧局部核对
+- 头饰器物侧视厚度核对
+- 正面服装层叠与围裙表面局部核对
+- 平铺围裙、飘带图谱核对
+blocked_outputs:
+- 整套人像图
+- 任何主件完整四视图
+- outer-robe 图或套装层级图
+- carried 图
+- 未测比例后的正式卡面
+forbidden_inference:
+- 由正面服装补侧面或背面
+- 由器物侧视补佩戴侧面
+- 由文献补 outer-robe 存在、层级、长度、颜色和轮廓
+- 由平铺飘带补佩戴位置、长度与系结
+- 由局部珠子、褶线或纹样推算全件数量
+- 将一个变体的角度证据转移给其他人群或变体
+proportion:
+  file: 02-form/proportions/heqing-dianbei/proportion-tasks.yaml
+  values: unknown
+  status: incomplete

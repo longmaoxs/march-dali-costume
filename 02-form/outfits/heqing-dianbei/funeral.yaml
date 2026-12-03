@@ -11,12 +11,14 @@ layers:
   src: S004
 - n: 2
   type: outer-robe
-  item: 素色长衣
+  item: 文献候选：素色长衣（照片未见）
   src: S004
+  status: unresolved
+  evidence_basis: literature-only
 head:
   component: head-heqing-dianbei
 silver: []
 sources:
 - S004
-notes: 丧葬改绿头绳；其余尚待田野确认
-status: reviewed
+notes: 丧葬改绿头绳；outer-robe 及其他形制仍待田野与照片确认。
+status: unresolved

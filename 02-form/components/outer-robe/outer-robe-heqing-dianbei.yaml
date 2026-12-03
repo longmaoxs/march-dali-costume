@@ -2,17 +2,29 @@ id: outer-robe-heqing-dianbei
 type: outer-robe
 branch: heqing-dianbei
 name:
-  zh: 长衣（前短后长）
-  en: Long robe, short front / long back
+  zh: 外层长衣（文献候选，形制未证实）
+  en: Outer robe (literature candidate, unresolved)
 gender: women
 form:
-  length: 前短后长
-  color: 多为蓝色
+  status: unresolved
+  length: unknown
+  color: unknown
 claims:
-- field: robe.length
-  value: 前短后长
+- field: outer-robe.literature_candidate
+  value: 现有 YAML 转述称长衣前短后长、颜色多为蓝色；本次审计照片未直接看到该层，不能作为形制结论
   src: E-L002
   conf: recorded
+  evidence_basis: literature-only
   quote: 而长衣则前短后长，颜色多为蓝色
+open_questions:
+- 长衣是否实际穿在领褂内，现有照片无法判定
+- 长衣在少女、新娘、婚后与劳作装中的有无和形制
+- 长衣正面、侧面、背面与斜侧轮廓
+views:
+  front: unresolved
+  side: unresolved
+  back: unresolved
+  three-quarter: unresolved
 era:
   observed_at: 2026-11
+note: 按 photo-first，文献转述只能形成待核候选，不能证明层级、长度、颜色或轮廓；全套套装因此不得以该层开画。

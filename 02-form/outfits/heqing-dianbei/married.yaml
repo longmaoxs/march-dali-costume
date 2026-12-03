@@ -15,8 +15,10 @@ layers:
   src: S005
 - n: 3
   type: outer-robe
-  item: 长衣
+  item: 文献候选：长衣（照片未见）
   src: S005
+  status: unresolved
+  evidence_basis: literature-only
 - n: 4
   type: apron
   item: 围腰
@@ -26,5 +28,5 @@ head:
 silver: []
 sources:
 - S005
-notes: 婚后日常；红头绳不再外露
-status: reviewed
+notes: 婚后日常；红头绳不再外露。outer-robe 层仅有文献转述，未获照片证实，不得按已确认层级绘制。
+status: provisional
