@@ -27,6 +27,135 @@ export NO_RECORD=1
 
 "$PYTHON" system/tools/validate.py
 
+# 严格 schema：必填字段缺失必须退出 2 并报 ERROR，不能只给 WARN 后放行。
+STRICT_ROOT="$TMP_DIR/strict-schema"
+"$PYTHON" - "$STRICT_ROOT" <<'PY'
+import pathlib
+import sys
+
+import yaml
+
+root = pathlib.Path(sys.argv[1])
+photos = root / "01-evidence/photos"
+photos.mkdir(parents=True)
+source = pathlib.Path("01-evidence/photos/E-P009.yaml")
+photo = yaml.safe_load(source.read_text(encoding="utf-8"))
+photo.pop("distance")
+(photos / source.name).write_text(
+    yaml.safe_dump(photo, allow_unicode=True, sort_keys=False),
+    encoding="utf-8",
+)
+PY
+set +e
+ATLAS_ROOT="$STRICT_ROOT" "$PYTHON" system/tools/validate.py >"$TMP_DIR/validate-missing.log" 2>&1
+code=$?
+set -e
+if [[ $code -ne 2 ]]; then
+  echo "SMOKE FAIL：实拍缺必填字段应退出 2，实际 $code" >&2
+  cat "$TMP_DIR/validate-missing.log" >&2
+  exit 1
+fi
+if ! grep -Fq 'ERROR' "$TMP_DIR/validate-missing.log" || ! grep -Fq 'distance' "$TMP_DIR/validate-missing.log"; then
+  echo "SMOKE FAIL：实拍缺必填字段没有成为 ERROR" >&2
+  cat "$TMP_DIR/validate-missing.log" >&2
+  exit 1
+fi
+
+# 覆盖矩阵：三支系输出必须稳定，实际缺口不能被包装成 PASS。
+set +e
+"$PYTHON" system/tools/evidence_matrix.py --json >"$TMP_DIR/evidence-matrix-1.json"
+code1=$?
+"$PYTHON" system/tools/evidence_matrix.py --json >"$TMP_DIR/evidence-matrix-2.json"
+code2=$?
+set -e
+if [[ $code1 -ne 10 || $code2 -ne 10 ]]; then
+  echo "SMOKE FAIL：三支系当前有覆盖缺口，矩阵应退出 10，实际 $code1/$code2" >&2
+  exit 1
+fi
+cmp -s "$TMP_DIR/evidence-matrix-1.json" "$TMP_DIR/evidence-matrix-2.json"
+"$PYTHON" - "$TMP_DIR/evidence-matrix-1.json" <<'PY'
+import json
+import pathlib
+import sys
+
+matrix = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
+expected = {"heqing-dianbei", "heqing-diannan", "dali-zhoucheng"}
+if set(matrix["branches"]) != expected:
+    raise SystemExit(f"SMOKE FAIL：矩阵支系不稳定：{sorted(matrix['branches'])}")
+if matrix["diagnostics"]["errors"]:
+    raise SystemExit(f"SMOKE FAIL：当前证据出现结构错误：{matrix['diagnostics']['errors']}")
+for branch, data in matrix["branches"].items():
+    gaps = data["g1_5b"]["gaps"]
+    if gaps["total"] <= 0 or gaps["redistributable"] <= 0:
+        raise SystemExit(f"SMOKE FAIL：{branch} 的现实缺口没有被如实输出：{gaps}")
+if not matrix["branches"]["heqing-diannan"]["angle"]["missing"]:
+    raise SystemExit("SMOKE FAIL：甸南未被识别出缺角度")
+if not matrix["branches"]["dali-zhoucheng"]["angle"]["missing"]:
+    raise SystemExit("SMOKE FAIL：周城未被识别出缺角度")
+print("SMOKE OK：三支系覆盖矩阵稳定输出现实缺口")
+PY
+
+# 重复 phash 与未知照片引用必须成为数据完整性 ERROR，而不是被静默计数。
+MATRIX_ROOT="$TMP_DIR/matrix-integrity"
+"$PYTHON" - "$MATRIX_ROOT" <<'PY'
+import pathlib
+import sys
+
+import yaml
+
+root = pathlib.Path(sys.argv[1])
+(root / "qc/rules").mkdir(parents=True)
+(root / "01-evidence/photos").mkdir(parents=True)
+(root / "01-evidence/packs/unknown-pack").mkdir(parents=True)
+source_rule = pathlib.Path("qc/rules/G1.5b.yaml")
+(root / "qc/rules/G1.5b.yaml").write_text(source_rule.read_text(encoding="utf-8"), encoding="utf-8")
+
+photos = []
+for name in ("E-P009.yaml", "E-P010.yaml"):
+    source = pathlib.Path("01-evidence/photos") / name
+    data = yaml.safe_load(source.read_text(encoding="utf-8"))
+    (root / "01-evidence/photos" / name).write_text(
+        yaml.safe_dump(data, allow_unicode=True, sort_keys=False),
+        encoding="utf-8",
+    )
+    photos.append(data)
+photos[1]["phash"] = photos[0]["phash"]
+(root / "01-evidence/photos/E-P010.yaml").write_text(
+    yaml.safe_dump(photos[1], allow_unicode=True, sort_keys=False),
+    encoding="utf-8",
+)
+
+pack = {
+    "pack": "unknown-pack",
+    "branch": "heqing-dianbei",
+    "photos": ["E-P999"],
+}
+(root / "01-evidence/packs/unknown-pack/pack.yaml").write_text(
+    yaml.safe_dump(pack, allow_unicode=True, sort_keys=False),
+    encoding="utf-8",
+)
+PY
+set +e
+"$PYTHON" system/tools/evidence_matrix.py --root "$MATRIX_ROOT" --branch heqing-dianbei --json >"$TMP_DIR/matrix-integrity.json" 2>"$TMP_DIR/matrix-integrity.err"
+code=$?
+set -e
+if [[ $code -ne 2 ]]; then
+  echo "SMOKE FAIL：矩阵完整性错误应退出 2，实际 $code" >&2
+  cat "$TMP_DIR/matrix-integrity.err" >&2
+  exit 1
+fi
+"$PYTHON" - "$TMP_DIR/matrix-integrity.json" <<'PY'
+import json
+import pathlib
+import sys
+
+matrix = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
+codes = {item["code"] for item in matrix["diagnostics"]["errors"]}
+if not {"duplicate_phash", "unknown_photo_ref"} <= codes:
+    raise SystemExit(f"SMOKE FAIL：矩阵没有识别重复 phash/未知照片：{sorted(codes)}")
+print("SMOKE OK：矩阵识别重复 phash 与未知照片引用")
+PY
+
 # 正向控制：合格包必须完整通过，不能把业务拦截和程序崩溃混为一谈。
 set +e
 "$PYTHON" system/tools/gate.py 01-evidence/packs/P-2026-1201-heqing-dianbei >"$TMP_DIR/gate-pass.log" 2>&1

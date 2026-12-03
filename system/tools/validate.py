@@ -3,12 +3,16 @@
 
 
 用法： .venv-atlas/bin/python system/tools/validate.py
-退出码 0 = 全通过；1 = 有 error。
+退出码 0 = 全通过；2 = 输入或运行错误。
 """
 import sys, glob, os, json, re
 import yaml
+import evidence_matrix
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.abspath(os.environ.get(
+    "ATLAS_ROOT",
+    os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+))
 errs, warns = [], []
 
 
@@ -64,30 +68,13 @@ for kind, keys in REQ.items():
             d = yaml.safe_load(f) or {}
         for k in keys:
             if k not in d:
-                errs.append(f"{os.path.relpath(p, ROOT)}: 缺字段 {k}")
+                errs.append(f"{os.path.relpath(p, ROOT)}: 缺必填字段 {k}")
 
-# 实拍登记：新九字段（缺则警告，缺 branch/parts 记 error）
-for f in glob.glob(os.path.join(ROOT, "01-evidence/photos/E-P*.yaml")):
-    d = yaml.safe_load(open(f, encoding="utf-8")) or {}
-    for k in ("branch", "parts"):
-        if not d.get(k):
-            errs.append(f"{os.path.relpath(f, ROOT)}: 缺 {k}（实拍必须标明支系与可见部件）")
-    for k in ("variants", "distance", "wear_state"):
-        if k not in d:
-            warns.append(f"{os.path.relpath(f, ROOT)}: 缺字段 {k}")
-    if d.get("wear_state") == "worn":
-        for k in ("occasion", "age_group"):
-            if not d.get(k):
-                warns.append(f"{os.path.relpath(f, ROOT)}: 穿着照缺 {k}")
-    if d.get("storage") == "local" and not d.get("width_px"):
-        warns.append(f"{os.path.relpath(f, ROOT)}: 缺 width_px（本地原图必须可判分辨率）")
-    # 许可：出书线要机器可判，不能只写自由文本
-    if d.get("license_class") not in ("redistributable", "internal-only"):
-        warns.append(f"{os.path.relpath(f, ROOT)}: license_class 必须是 redistributable / internal-only")
-    if d.get("photo_type") not in ("field", "museum", "archive", "web", "derived"):
-        warns.append(f"{os.path.relpath(f, ROOT)}: photo_type 必须是 field/museum/archive/web/derived")
-    if d.get("photo_type") in ("museum", "archive", "web") and not d.get("url"):
-        errs.append(f"{os.path.relpath(f, ROOT)}: 非田野来源必须写 url（可回溯到原文件页）")
+# 实拍登记：schema、条件必填与 phash 重复都是输入错误，不能降级成 WARN。
+photo_records, photo_errors = evidence_matrix.scan_photos(ROOT)
+photo_errors.extend(evidence_matrix.duplicate_phash_diagnostics(photo_records))
+for item in evidence_matrix.sort_diagnostics(photo_errors):
+    errs.append(item["message"])
 
 # 证据包实拍引用：只允许字符串 ID 或含 id 的 mapping，且必须能落到登记文件。
 for pack_file in glob.glob(os.path.join(ROOT, "01-evidence/packs/*/pack.yaml")):
@@ -199,4 +186,4 @@ for w in warns:
     print("WARN ", w)
 for e in errs:
     print("ERROR", e)
-sys.exit(1 if errs else 0)
+sys.exit(2 if errs else 0)

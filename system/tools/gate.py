@@ -13,6 +13,7 @@ import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rules  # noqa: E402
+from evidence_matrix import EvidenceMatrixError, build_matrix  # noqa: E402
 from gate_checks import (  # noqa: E402
     EXIT_BLOCKED,
     EXIT_INPUT,
@@ -119,8 +120,6 @@ def check_g1_6(pack):
 
 
 def check_g1_5b(pack):
-    p = rules.params("G1.5b")
-    fails = []
     branches = [
         path.stem
         for path in (ROOT / "02-form/branches").glob("*.yaml")
@@ -130,90 +129,69 @@ def check_g1_5b(pack):
     branch = pack.get("branch") or next((b for b in branches if pack_name.endswith(b)), None)
     if not branch:
         return ["无法从 pack 判定支系：请在 pack.yaml 写 branch: <支系 id>"]
+    try:
+        matrix = build_matrix(ROOT, [branch])
+    except EvidenceMatrixError as exc:
+        raise GateInputError(str(exc)) from exc
 
-    def norm(angle):
-        angle = angle or ""
-        if "斜" in angle or "3/4" in angle or "四分之三" in angle:
-            return "斜侧"
-        if "背" in angle:
-            return "背面"
-        if "正" in angle:
-            return "正面"
-        if "侧" in angle:
-            return "侧面"
-        return angle or "未知"
+    data = matrix["branches"][branch]
+    owned_ids = set(data["photo_ids"])
+    relevant_errors = []
+    for item in matrix["diagnostics"]["errors"]:
+        if (
+            item.get("photo") in owned_ids
+            or item.get("branch") == branch
+            or branch in (item.get("branches") or [])
+        ):
+            relevant_errors.append(item.get("message") or item.get("code"))
+    if relevant_errors:
+        raise GateInputError("证据登记错误：" + "；".join(relevant_errors))
 
-    owned = []
-    for path in (ROOT / "01-evidence/photos").glob("E-P*.yaml"):
-        data = yaml.safe_load(path.read_text(encoding="utf-8"))
-        if not isinstance(data, dict):
-            raise GateInputError(f"{path.relative_to(ROOT)} 顶层必须是 mapping")
-        if data.get("branch") == branch:
-            data["_angle"] = norm(data.get("angle"))
-            owned.append(data)
-
-    cropped = [
-        data
-        for data in owned
-        if p.get("exclude_cropped") and "裁切" in str(data.get("note") or "")
-    ]
-    clean = [data for data in owned if data not in cropped]
-    checks = (
-        ("min_total", len(owned), "张", "实拍"),
-        ("min_close", sum(data.get("distance") in ("close", "macro") for data in owned), "张", "局部/微距"),
-        ("min_unworn", sum(data.get("wear_state") in ("flat", "inside_out") for data in owned), "张", "未穿戴平铺/翻里"),
-    )
-    for key, actual, unit, label in checks:
-        required = p.get(key)
-        if not isinstance(required, int):
-            raise GateInputError(f"qc/rules/G1.5b.yaml 缺少有效的 {key}")
-        if actual < required:
-            fails.append(f"{label} {actual} {unit}，出书线要求 ≥{required}")
-
-    angles = {data["_angle"] for data in clean}
-    missing = [angle for angle in (p.get("required_angles") or []) if angle not in angles]
-    if missing:
-        fails.append(f"缺角度 {'/'.join(missing)}（裁切件不计）")
-
-    occasions = {data.get("occasion") for data in owned if data.get("occasion")}
-    ages = {data.get("age_group") for data in owned if data.get("age_group")}
-    for key, values, label in (
-        ("min_occasions", occasions, "场合"),
-        ("min_age_groups", ages, "人群"),
+    fails = []
+    coverage = data["g1_5b"]
+    counts = coverage["counts"]
+    gaps = coverage["gaps"]
+    required = coverage["required"]
+    for key, label, unit in (
+        ("total", "实拍", "张"),
+        ("close", "局部/微距", "张"),
+        ("unworn", "未穿戴平铺/翻里/人台", "张"),
     ):
-        required = p.get(key)
-        if not isinstance(required, int):
-            raise GateInputError(f"qc/rules/G1.5b.yaml 缺少有效的 {key}")
-        if len(values) < required:
-            fails.append(f"{label}仅 {len(values)} 类（{'/'.join(sorted(values)) or '无'}），要求 ≥{required}")
+        if gaps[key]:
+            fails.append(f"{label} {counts[key]} {unit}，出书线要求 ≥{required[key]}")
 
-    components = {
-        child.name
-        for child in (ROOT / "02-form/components").iterdir()
-        if child.is_dir() and any(path.stem.endswith("-" + branch) for path in child.glob("*.yaml"))
-    }
-    parts = {part for data in owned for part in (data.get("parts") or [])}
-    coverage = len(components & parts) / len(components) if components else 1.0
-    min_coverage = p.get("min_part_coverage")
-    if not isinstance(min_coverage, (int, float)):
-        raise GateInputError("qc/rules/G1.5b.yaml 缺少有效的 min_part_coverage")
-    if components and coverage < min_coverage:
+    if data["angle"]["missing"]:
+        fails.append(f"缺角度 {'/'.join(data['angle']['missing'])}（裁切件不计）")
+
+    for key, axis, label in (
+        ("occasions", "occasion", "场合"),
+        ("age_groups", "age_group", "人群"),
+    ):
+        if gaps[key]:
+            values = [
+                value
+                for value, count in data["axes"][axis].items()
+                if value != "未知" and count
+            ]
+            fails.append(
+                f"{label}仅 {counts[key]} 类（{'/'.join(sorted(values)) or '无'}），"
+                f"要求 ≥{required[key]}"
+            )
+
+    parts = data["part_coverage"]
+    if gaps["parts"]:
         fails.append(
-            f"部件实拍覆盖 {len(components & parts)}/{len(components)}"
-            f"（{coverage:.0%}），要求 ≥{min_coverage:.0%}"
+            f"部件实拍覆盖 {parts['covered_count']}/{parts['declared_count']}"
+            f"（{parts['coverage_ratio']:.0%}），"
+            f"要求 ≥{required['parts']}/{parts['declared_count']}"
         )
 
-    redistributable = sum(data.get("license_class") == "redistributable" for data in owned)
-    field = sum(data.get("photo_type") == "field" for data in owned)
-    for key, actual, label, note in (
-        ("min_redistributable", redistributable, "可分发（版权干净、能进书）", ""),
-        ("min_field", field, "田野实拍", "（网上转引不能替代三面同人实拍）"),
+    for key, label, note in (
+        ("redistributable", "可分发（版权干净、能进书）", ""),
+        ("field", "田野实拍", "（网上转引不能替代三面同人实拍）"),
     ):
-        required = p.get(key, 0)
-        if not isinstance(required, int):
-            raise GateInputError(f"qc/rules/G1.5b.yaml 缺少有效的 {key}")
-        if actual < required:
-            fails.append(f"{label}仅 {actual} 张，要求 ≥{required}{note}")
+        if gaps[key]:
+            fails.append(f"{label}仅 {counts[key]} 张，要求 ≥{required[key]}{note}")
     return fails
 
 

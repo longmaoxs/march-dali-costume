@@ -7,8 +7,10 @@ tier: b
 params:
   min_total: 30                # 每支系证据总数下限（T1 核心档），不分来源通道
   required_angles: ["正面", "侧面", "背面", "斜侧"]
+  close_states: ["close", "macro"]  # 局部/微距
   min_close: 10                # 局部/微距（结构+纹样+工艺）
   min_unworn: 4                # 未穿戴平铺 / 翻里 / 人台
+  unworn_states: ["flat", "inside_out", "object"]
   min_occasions: 3             # 日常/劳作/婚礼/丧仪/节庆 至少 3 类
   min_age_groups: 2            # 青年/中年/老年/儿童 至少 2 类
   min_part_coverage: 0.5       # 该支系已有构件中，至少一半有实拍
