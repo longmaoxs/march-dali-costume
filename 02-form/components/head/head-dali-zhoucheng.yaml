@@ -8,7 +8,7 @@ name:
 gender: women
 form:
   shape: 绣花头帕束成满月状，帕端竖一排白色绒毛，左侧垂一束白绦穗
-  young: 少女独辫盘在帕外，缠大红绒线
+  young: unresolved（周城少女束发结构无直接证据，不得据其他支系外推）
   married: 婚后挽髻，外包扎染蓝布帕
   elder: 老年靛蓝扎染，素净无花
   bride: 凤冠：红绒球堆成小山，间缀金饰，额压一圈银珠，两侧垂金珠串至胸前
@@ -18,10 +18,8 @@ motifs: []
 variants: []
 era:
   observed_at: 2026-11
-  period:
-  - 1980
-  - 2026
-  change_note: 2000s-2026 定型；扎染帕自 1980s 复兴后成为婚后通用款
+  period: []
+  change_note: 定型年代与扎染帕成为婚后通用款的时间均无周城直接证据，待核
 claims:
 - field: head.form.bride_crown
   value: 红绒球堆成小山+金饰+银珠额圈+金珠串垂胸
@@ -43,12 +41,8 @@ claims:
   src: E-L008
   conf: recorded
   note: 原句待补（见 excerpts/）
-- field: head.form.young
-  value: 少女独辫盘帕外缠大红绒线
-  src: E-L012
-  conf: recorded
-  note: 原句待补（见 excerpts/）
 open_questions:
 - 旧籍「黄绿小绒球一路」的具体排布无图，暂不画
 - 满月帕的白绒毛是绒线还是羊毛毡，未见记载
+- 周城少女是否有独辫外盘结构；现有周城照片与足额原句均未证实，E-L012 为剑川材料，不得外推
 note: 洱海西岸洱滨区代表；周城为全国最大白族村、扎染之乡

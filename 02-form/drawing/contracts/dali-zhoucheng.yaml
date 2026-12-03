@@ -1,0 +1,220 @@
+version: '1.0'
+id: drawing-contract-dali-zhoucheng
+branch: dali-zhoucheng
+outfit: outfit-dali-zhoucheng-bride
+matrix: docs/research/2026-12-03-dali-zhoucheng-form-matrix.md
+status: blocked
+drawable: false
+generation_allowed: false
+pack_verdict_must_remain:
+  drawable: false
+blocked_by:
+  - 12-photo-first
+  - 13-proportion-sheet
+  - 16-three-views
+evidence_scope:
+  photos:
+    - E-P004
+    - E-P005
+    - E-P045
+    - E-P046
+    - E-P047
+    - E-P060
+    - E-P062
+    - E-P063
+    - E-P064
+    - E-P073
+  literature_leads:
+    - E-L008
+    - E-L009
+    - E-L015
+    - E-L017
+    - E-L018
+  license_status: 全部 internal-only，可分发授权为 0
+view_contract:
+  正面:
+    evidence:
+      - id: E-P004
+        binding: head.silver bride front close
+      - id: E-P005
+        binding: bride front close; branch pending
+      - id: E-P060
+        binding: bride head front; groom excluded
+    supported_slots:
+      - head
+      - silver
+    status: partial
+    unresolved:
+      - collar
+      - shirt
+      - vest
+      - apron
+      - sash
+      - trousers
+      - legwear
+      - shoes
+      - carried
+  严格侧面:
+    evidence: []
+    supported_slots: []
+    status: unresolved
+    exclusion: E-P045、E-P046、E-P073 均为斜侧或群体，不得替代严格侧面
+  背面:
+    evidence:
+      - id: E-P047
+        binding: young head.hair back close only
+      - id: E-P073
+        binding: oblique group only; not strict back
+    supported_slots:
+      - head
+      - hair
+    status: partial
+    unresolved:
+      - 全身背面
+      - 新娘背面
+      - 已婚日常背面
+      - 老年单人背面
+  斜侧:
+    evidence:
+      - id: E-P045
+        binding: elder daily group head.outer-robe
+      - id: E-P046
+        binding: elder festival group head.outer-robe.trousers.shoes
+      - id: E-P073
+        binding: festival group low-confidence head.shirt.vest.apron.sash.trousers.shoes
+    supported_slots:
+      - head
+      - outer-robe
+    status: partial
+    unresolved:
+      - 单人斜侧
+      - 新娘斜侧
+      - 婚后日常斜侧
+      - 领褂、围腰和腰带分件结构
+slot_contract:
+  head:
+    support: L2
+    allowed_scope: 分别核对新娘正面冠部、少女背面包头局部、老年斜侧包头轮廓
+    forbidden:
+      - 跨年龄或跨人物拼成一顶头饰
+      - 补严格侧面厚度、背面结构、顶部结构或系结
+      - 使用 E-P073 作为严格背面
+  hair:
+    support: L1
+    allowed_scope: E-P047 可见背面盘发与帕脚；其余只留年龄差异线索
+    forbidden:
+      - 数辫、定髻形、定分缝或定发饰位置
+      - 把 E-L012 的剑川材料移作周城
+      - 把少女发型移给其他年龄档
+  collar:
+    support: L0
+    allowed_scope: 不可画，仅列待核
+    forbidden:
+      - 推定立领、交领、盘扣、滚边或小领
+      - 用其他人物或其他支系补齐
+  shirt:
+    support: L1
+    allowed_scope: 仅列上装叠层问题
+    forbidden:
+      - 确认两件短衬衣
+      - 由 S006 通例确定件数、颜色、门襟或袖长
+  vest:
+    support: L1
+    allowed_scope: E-P073 群像后片低置信轮廓
+    forbidden:
+      - 使用 E-P060 新郎三滴水
+      - 由群像补单件版型、盘扣或绣花
+  outer-robe:
+    support: L2
+    allowed_scope: 新娘红绿层色与老年深色外层的大类轮廓
+    forbidden:
+      - 落裁片或推定领型、袖型、开衩、扣合与下摆长度
+      - 据礼俗动作画可拆结构
+  apron:
+    support: L1
+    allowed_scope: 仅记录腰后带状关系待核
+    forbidden:
+      - 使用 E-P060 新郎围腰
+      - 画宽长、绣花、口袋、流苏、系结或裁片
+      - 把平铺扎染图直接裁成围腰
+  sash:
+    support: L1
+    allowed_scope: 仅记录腰后可能有带状物
+    forbidden:
+      - 分件确认围腰带与腰带
+      - 数飘带或定结型、宽长、落点
+  trousers:
+    support: L1
+    allowed_scope: E-L015 支持新娘裤绿色、直筒大类和膝下/裤脚有绣
+    forbidden:
+      - 推裤裆、裤腰、褶量、裤脚宽或绣带宽度
+      - 数喜鹊或从群体远景量比例
+  legwear:
+    support: L0
+    allowed_scope: 不可画，仅列访谈核验
+    forbidden:
+      - 由其他支系推定存在
+      - 断言周城一定没有
+      - 补名称、颜色、缠法与范围
+  shoes:
+    support: L1
+    allowed_scope: 新娘绣花鞋与老年分头鞋的名称线索及低清轮廓
+    forbidden:
+      - 画夸张翘头
+      - 补鞋底、刺绣布局、鞋口、绑带或材质
+      - 把不可辨群像鞋面写成已见
+  silver:
+    support: L2
+    allowed_scope: 新娘正面可见额圈、珠串垂落和整体密度
+    forbidden:
+      - 数珠、数银片、定焊点、定工艺或推背面
+      - 把金珠写成银珠
+      - 把 E-L018 耳环或玉镯移作新娘银饰
+  carried:
+    support: L0
+    allowed_scope: 不可画，仅列访谈核验
+    forbidden:
+      - 补手帕、荷包、口弦包或其他持握物
+      - 把大理州通篇饰件自动归到周城
+  textile:
+    support: L2
+    allowed_scope: 扎染靛蓝层次、蝴蝶/团花/方格母题库
+    forbidden:
+      - 把 E-P062 至 E-P064 当穿戴结构
+      - 把纹样指定给头帕或围腰
+      - 据无比例照片定幅宽
+unsupported_claims:
+  rejected:
+    - 2000s-2026 定型
+    - 周城少女独辫外盘并缠大红绒线
+    - E-P060 新郎三滴水属于新娘
+    - E-P062 至 E-P064 证明头帕或围腰穿戴结构
+    - E-P073 是严格背面或单人全身证据
+  required_policy: 上述说法不得进入画稿、比例表、图注或生成提示词
+proportion_contract:
+  tasks_file: 02-form/proportions/dali-zhoucheng/proportion-tasks.yaml
+  measurement_values_present: false
+  drawing_params_present: false
+  required_input:
+    - 同人同套同次四视图
+    - H 与目标主件同图
+    - 至少两个独立角度
+    - 40px 格网复核
+  forbidden_input:
+    - 群体远景
+    - 不同人物拼图
+    - 不同年龄档拼图
+    - 裁切图估总长
+release_requirements:
+  photo_gate:
+    - 每个目标年龄档具备正面、严格侧面、背面照片
+    - 关键头饰与服饰结构有可辨近景
+    - 来源、作者、日期、地点、场合、年龄档与授权齐全
+    - 至少一张 A 或 B 级照片且授权允许目标用途
+  proportion_gate:
+    - 完成 proportion-tasks.yaml 中对应任务
+    - 建立正式 proportions 文件
+    - 测量值与同图 H 可复核
+  view_gate:
+    - 正面、严格侧面、背面、斜侧四视图均来自同一套已核证据
+    - 缺任一角度则对应视图不出图
