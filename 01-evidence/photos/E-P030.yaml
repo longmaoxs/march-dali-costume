@@ -36,3 +36,5 @@ local: 01-evidence/photos/dali-yunnan/w10-elder-half-b.jpg
 url: https://commons.wikimedia.org/wiki/File:Bai_Woman_(44667303672).jpg
 note: 原作 4200×5846（CC BY-SA 2.0）。与 E-P031 为同一人同套衣装（同日 15 分钟内拍摄），两者合计只算 1 例人群样本。 原图
   3840x5345，入库为长边 ≤3000 访问副本（sha256 018a6d406bf16bdb）。
+gender: women
+gender_source: inferred_from_title

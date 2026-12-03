@@ -28,3 +28,5 @@ storage: local
 local: 01-evidence/photos/dali-yunnan/w08-textile-flat.jpg
 url: https://commons.wikimedia.org/wiki/File:ynpm-tiedye
 note: 省博展柜拍摄（有玻璃反光）；纹样证据，非穿戴件。 原图 3840x2880，入库为长边 ≤3000 访问副本（sha256 49977587834b3f0d）。
+gender: women
+gender_source: inferred_from_title

@@ -1,0 +1,39 @@
+id: E-P060
+type: photo
+branch: dali-zhoucheng
+title: 周城·新娘高顶绒球花冠与新郎三滴水（省博展品）
+source: S018
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: mixed
+angle: 正面（双人）
+parts:
+- head
+- coat
+- vest
+- apron
+- trousers
+- shoes
+- sash
+variants:
+- bride
+- groom
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 新娘花冠体量与绒球密度
+- 新郎三层领褂层次
+- 腰带与围腰
+storage: local
+local_path: 01-evidence/photos/dali-zhoucheng/p07-bride-groom.jpg
+url: http://m.toutiao.com/group/6836231636133085710/
+width_px: 600
+height_px: 900
+note: 一张覆盖两个性别、两个变体；新娘花冠是周城最缺的「整顶」证据。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+occasion: wedding
+age_group: young

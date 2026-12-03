@@ -18,6 +18,9 @@ evidence:
 - id: E-L016
   grade: B
   use: 甸南五村范围、绣法五种、云肩 2016 复原
+- id: E-P059
+  grade: B
+  use: 四位妇女全身：盘盘帽／云肩／比甲／围腰／方巾同框，甸南唯一的全身部件照
 questions_to_resolve:
 - 帽花究竟在「帽墙左侧」还是「鬓边」，两说并存
 verdict:
@@ -30,9 +33,5 @@ verdict:
     language: D
   blocked_by: 12-photo-first（照片 1 张、1 角度，未达 ≥3 张 / ≥2 角度）
 photos:
-- id: E-P001
-  angle: 侧面
-  covers:
-  - 佩戴位置：头顶偏后、额前露发
-  - 檐薄而平
-  near: false
+- E-P001
+- E-P059

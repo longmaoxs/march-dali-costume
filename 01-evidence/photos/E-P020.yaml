@@ -28,3 +28,5 @@ note: '仅作形制参照，不入库分发；引用前须核原站授权 媒体
 note_extra: 由 p06 裁切，不得单独计为独立角度
 photo_type: web
 license_class: internal-only
+gender: women
+gender_source: inferred_from_title

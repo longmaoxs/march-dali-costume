@@ -30,3 +30,5 @@ local: 01-evidence/photos/dali-yunnan/w05-1963-side.jpg
 url: https://commons.wikimedia.org/wiki/File:1963-girl
 note: 年代维度证据（1963）；强逆光黑白、形制细节弱，只能证「包头形态随年代变化」，不可作当代形制断言。 原图 1413x1698，入库为长边 ≤3000
   访问副本（sha256 9466645aebbde386）。
+gender: women
+gender_source: inferred_from_title

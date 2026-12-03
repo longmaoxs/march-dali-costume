@@ -26,3 +26,5 @@ url: http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/con
 width_px: 648
 height_px: 461
 note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+gender: women
+gender_source: inferred_from_title

@@ -1,0 +1,37 @@
+id: E-P065
+type: photo
+branch: dali-yunnan
+title: 大理坝区·男子全身（白衣／黑领褂／剪刀口鞋／白包头）
+source: S023
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: men
+angle: 正面
+parts:
+- head
+- shirt
+- vest
+- trousers
+- shoes
+- bag
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 男装整体比例
+- 三层衣的开口关系
+- 包头缠法
+- 鞋型
+storage: local
+local_path: 01-evidence/photos/dali-yunnan/m01-man-full-front.jpg
+url: https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886790038327296/content_1968886790038327296.html
+width_px: 1000
+height_px: 1500
+note: 全库第一张「男装全身」，此前 17 套、58 张全是女装。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: young

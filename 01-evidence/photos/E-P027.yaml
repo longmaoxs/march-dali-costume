@@ -28,3 +28,5 @@ storage: local
 local: 01-evidence/photos/dali-yunnan/w07-textile-flat.jpg
 url: https://commons.wikimedia.org/wiki/File:jinsuo-tiedye
 note: 面料证据，补 textile 槽位；非穿戴件。 原图 3008x4000，入库为长边 ≤3000 访问副本（sha256 93408349b28b9691）。
+gender: women
+gender_source: inferred_from_title

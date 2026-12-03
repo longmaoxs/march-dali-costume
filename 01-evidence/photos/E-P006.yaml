@@ -23,3 +23,5 @@ note: '仅作形制参照，不入库分发；引用前须核原站授权 媒体
 angle: 正面
 photo_type: web
 license_class: internal-only
+gender: women
+gender_source: inferred_from_title

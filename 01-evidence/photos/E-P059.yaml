@@ -1,0 +1,39 @@
+id: E-P059
+type: photo
+branch: heqing-diannan
+title: 甸南·四位妇女全身（盘盘帽／云肩／比甲／围腰／方巾）
+source: S028
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 正面（群体）
+parts:
+- head
+- shirt
+- vest
+- apron
+- scarf
+- cape
+- trousers
+- shoes
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 围腰与方巾的斜配关系
+- 云肩层次
+- 比甲双层
+- 盘盘帽与发髻
+storage: local
+local_path: 01-evidence/photos/heqing-diannan/d01-four-women-full.jpg
+url: https://m.163.com/dy/article/H8G65HK10534EACN.html
+width_px: 640
+height_px: 426
+note: 这是甸南第一张「全身＋部件齐」的穿着照；此前 3 张只有头。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+occasion: festival
+age_group: middle

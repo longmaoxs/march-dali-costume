@@ -1,0 +1,22 @@
+id: E-L024
+type: literature
+grade: B
+title: 《大理地区白族女性服饰的类型》·少女装逐件
+source: S031
+license: reference-only
+excerpt: excerpts/E-L024.md
+locator: 1.1 少女服饰（检索返回段落）
+observed_at: '2026-12-03'
+era_note: 少女装：挑花头巾叠长条、红头绳绕独辫挽上、缨穗系左耳下；上衣白或浅色、袖管镶花边；领褂红/紫/黑丝绒或灯芯绒；围腰单层、白或绿、较短；飘带挑花带端绣蝴蝶；圆口绣花鞋仅在鞋头绣一组对称花卉；戴三须五须银饰
+links:
+- branch: dali-yunnan
+  outfit: girl
+  parts:
+  - head
+  - shirt
+  - vest
+  - apron
+  - ribbon
+  - trousers
+  - shoes
+  - silver

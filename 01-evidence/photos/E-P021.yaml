@@ -37,3 +37,5 @@ local: 01-evidence/photos/dali-yunnan/w01-ghost-full-front.jpg
 url: https://commons.wikimedia.org/wiki/File:ynnm-embroidered
 note: 博物馆无头人台（ghost 展示），恰合 G1.8 的 ghost 画法；藏品编号与支系未著录，支系定 dali-yunnan（州域通用层）。 原图 3240x4320，入库为长边
   ≤3000 访问副本（sha256 1ccfc1172e31cdc8）。
+gender: women
+gender_source: inferred_from_title

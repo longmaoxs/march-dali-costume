@@ -14,7 +14,7 @@ P1 = ["heqing-dianbei", "heqing-diannan", "dali-zhoucheng", "eryuan-fengyu",
       "jianchuan-sanhe", "yunlong-heibupa"]
 PARTS = ["head", "hair", "shirt", "under-layer", "vest", "outer-robe", "apron",
          "sash", "ribbon", "trousers", "legwear", "shoes", "silver", "carried",
-         "ritual", "textile", "bag", "shawl", "scarf"]
+         "ritual", "textile", "bag", "shawl", "scarf", "cape"]
 OCCASIONS = ["daily", "labor", "festival", "wedding", "funeral", "ritual", "stage"]
 AGES = ["child", "girl", "young", "middle", "elder"]
 VARIANTS = ["daily", "girl", "bride", "festival", "elder"]
@@ -84,7 +84,10 @@ def main():
     axes["视角 angle"] = cover("angle", ANGLES, norm_angle)
     axes["景别 distance"] = cover("distance", ["close", "medium", "half", "full"])
     axes["穿着状态 wear_state"] = cover("wear_state", ["worn", "object", "flat"])
-    axes["性别 gender"] = {g: sum(1 for ph in photos if ph.get("gender") == g) for g in ("women", "men")}
+    axes["性别 gender"] = {g: sum(1 for ph in photos
+                                 if (only is None or ph.get("branch") == only) and ph.get("gender") == g)
+                            for g in ("women", "men", "mixed")}
+    axes["穿着状态 wear_state"] = cover("wear_state", ["worn", "object", "flat"])
 
     print("\n## 各轴分布（张数，一张可落多格）\n")
     for name, cov in axes.items():

@@ -1,0 +1,36 @@
+id: E-P066
+type: photo
+branch: jianchuan-jinhua
+title: 剑川金华·新娘（黑包头＋白羊皮披毡）
+source: S018
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 正面
+parts:
+- head
+- shirt
+- vest
+- apron
+- shawl
+variants:
+- bride
+distance: half
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 羊皮披毡的搭法
+- 黑包头体量
+- 比甲拼接
+storage: local
+local_path: 01-evidence/photos/jianchuan-jinhua/j01-bride-sheepskin.jpg
+url: http://m.toutiao.com/group/6836231636133085710/
+width_px: 600
+height_px: 900
+note: 补「披毡／羊皮」这一类部件，此前全库为零。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+occasion: wedding
+age_group: young

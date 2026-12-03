@@ -25,3 +25,5 @@ url: https://m.sohu.com/a/1033616289_121106902/
 width_px: 1080
 height_px: 1440
 note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
+gender: women
+gender_source: inferred_from_title

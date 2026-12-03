@@ -35,3 +35,5 @@ local: 01-evidence/photos/dali-yunnan/w04-mannequin-full-front.jpg
 url: https://commons.wikimedia.org/wiki/File:puer-male
 note: 明显为演出版／舞台化男装（大红缎、绒球、龙纹绣），不可作日常形制依据，只作 stage 场合与男装部位分布参考。 原图 1647x3424，入库为长边
   ≤3000 访问副本（sha256 7a14d205d22464e5）。
+gender: women
+gender_source: inferred_from_title

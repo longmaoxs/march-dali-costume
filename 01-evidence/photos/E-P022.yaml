@@ -38,3 +38,5 @@ local: 01-evidence/photos/dali-yunnan/w02-ghost-full-front.jpg
 url: https://commons.wikimedia.org/wiki/File:ynnm-hemp-shell
 note: 贝壳饰工艺罕见，可能是鹤庆/剑川/兰坪一带；支系无著录，暂归 dali-yunnan，待文献或田野确认后可迁。 原图 3240x4320，入库为长边 ≤3000
   访问副本（sha256 a618b4753fe0290b）。
+gender: women
+gender_source: inferred_from_title

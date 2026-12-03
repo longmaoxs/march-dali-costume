@@ -1,0 +1,29 @@
+id: E-P063
+type: photo
+branch: dali-zhoucheng
+title: 周城·扎染九种纹样（蝴蝶／团花／方格）
+source: S030
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: none
+angle: 正面
+parts:
+- textile
+variants: []
+distance: medium
+wear_state: flat
+staged: false
+occlusion: 0.0
+use_for:
+- 纹样分类
+- 中心对称构图
+- 边框处理
+storage: local
+local_path: 01-evidence/photos/dali-zhoucheng/t02-zaran-nine.jpg
+url: http://m.toutiao.com/group/6749003883512594947/
+width_px: 800
+height_px: 534
+note: 与 E-P062 互为补证，可作纹样谱系的起点。 媒体转载图，仅作形制核对与画稿参照，不可分发。

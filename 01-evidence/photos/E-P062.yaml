@@ -1,0 +1,29 @@
+id: E-P062
+type: photo
+branch: dali-zhoucheng
+title: 周城·扎染布晾晒（九幅并列）
+source: S030
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: none
+angle: 正面
+parts:
+- textile
+variants: []
+distance: medium
+wear_state: flat
+staged: false
+occlusion: 0.0
+use_for:
+- 扎染纹样的母题库
+- 幅面尺寸关系
+- 靛蓝深浅
+storage: local
+local_path: 01-evidence/photos/dali-zhoucheng/t01-zaran-rack.jpg
+url: https://touch.travel.qunar.com/books/7398251
+width_px: 640
+height_px: 550
+note: 第一张扎染平铺，补「平铺」状态与纹样轴。 媒体转载图，仅作形制核对与画稿参照，不可分发。

@@ -1,0 +1,29 @@
+id: E-P064
+type: photo
+branch: dali-zhoucheng
+title: 周城·扎染单幅（蝴蝶与团花）
+source: S030
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: none
+angle: 正面
+parts:
+- textile
+variants: []
+distance: close
+wear_state: flat
+staged: false
+occlusion: 0.0
+use_for:
+- 单幅构图
+- 蝴蝶母题的针脚
+- 留白比例
+storage: local
+local_path: 01-evidence/photos/dali-zhoucheng/t03-zaran-butterfly.jpg
+url: http://m.toutiao.com/group/6511950505734832653/
+width_px: 637
+height_px: 465
+note: 单幅可量，便于复刻。 媒体转载图，仅作形制核对与画稿参照，不可分发。

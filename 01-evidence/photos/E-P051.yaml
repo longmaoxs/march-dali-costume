@@ -30,3 +30,5 @@ height_px: 400
 note: ' 媒体转载图，仅作形制核对与画稿参照，不可分发。'
 occasion: festival
 age_group: elder
+gender: women
+gender_source: inferred_from_title

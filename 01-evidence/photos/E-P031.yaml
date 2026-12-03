@@ -32,3 +32,5 @@ local: 01-evidence/photos/dali-yunnan/w11-elder-head-close-b.jpg
 url: https://commons.wikimedia.org/wiki/File:Bai_Woman_(45390759314).jpg
 note: 与 E-P030 同一人同套（同日拍摄），只补细节，不计独立人群样本。原作 3490×3912，CC BY-SA 2.0。 原图 3490x3912，入库为长边
   ≤3000 访问副本（sha256 5df8abb761202987）。
+gender: women
+gender_source: inferred_from_title

@@ -1,0 +1,35 @@
+id: E-P061
+type: photo
+branch: heqing-dianbei
+title: 甸北·白头巾群体（劳作装，今已少见）
+source: S029
+grade: B
+license: reference-only
+license_class: internal-only
+photo_type: web
+observed_at: '2026-12-03'
+gender: women
+angle: 正面（群体）
+parts:
+- head
+- shirt
+- vest
+- apron
+- trousers
+variants: []
+distance: full
+wear_state: worn
+staged: false
+occlusion: 0.0
+use_for:
+- 白头巾包法与体量
+- 劳作装配色
+- 与黑巾的正式度差
+storage: local
+local_path: 01-evidence/photos/heqing-dianbei/p16-labor-white-toupa.jpg
+url: https://news.qq.com/rain/a/20260417A06WTK00
+width_px: 960
+height_px: 640
+note: 填补「劳作」场合空白；文中明言白头巾「为田间劳作而生」、今圆帽已取代之。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+occasion: labor
+age_group: middle

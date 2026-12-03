@@ -12,6 +12,9 @@ evidence:
 - id: E-L019
   grade: B
   use: 甸北盛装与围腰工艺：深色布面、串珠、流苏飘带
+- id: E-P061
+  grade: B
+  use: 白头巾劳作装群体：劳作场合与已消失形制的唯一影像
 questions_to_resolve:
 - 黑帕与白头巾、圆帽的并行年代
 - 狗牙边宽度（cm）
@@ -25,99 +28,5 @@ verdict:
     image: 照片 3 张 / 3 角度 / 含近景
     language: 观测句已入 claim
 photos:
-- id: E-P009
-  angle: 背面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P009.yaml
-- id: E-P010
-  angle: 侧面
-  license_class: internal-only
-  wear_state: flat
-  covers: 见 photos/E-P010.yaml
-- id: E-P011
-  angle: 背面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P011.yaml
-- id: E-P012
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P012.yaml
-- id: E-P013
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P013.yaml
-- id: E-P014
-  angle: 斜侧
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P014.yaml
-- id: E-P015
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P015.yaml
-- id: E-P016
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P016.yaml
-- id: E-P017
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P017.yaml
-- id: E-P018
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P018.yaml
-- id: E-P019
-  angle: 正面
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P019.yaml
-- id: E-P020
-  angle: 斜侧
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P020.yaml
-- id: E-P038
-  angle: 正面
-  license_class: internal-only
-  wear_state: object
-  covers: 见 photos/E-P038.yaml
-- id: E-P039
-  angle: 正面
-  license_class: internal-only
-  wear_state: object
-  covers: 见 photos/E-P039.yaml
-- id: E-P040
-  angle: 正面
-  license_class: internal-only
-  wear_state: object
-  covers: 见 photos/E-P040.yaml
-- id: E-P041
-  angle: 正面
-  license_class: internal-only
-  wear_state: object
-  covers: 见 photos/E-P041.yaml
-- id: E-P042
-  angle: 正面
-  license_class: internal-only
-  wear_state: object
-  covers: 见 photos/E-P042.yaml
-- id: E-P043
-  angle: 正面
-  license_class: internal-only
-  wear_state: object
-  covers: 见 photos/E-P043.yaml
-- id: E-P044
-  angle: 斜侧
-  license_class: internal-only
-  wear_state: worn
-  covers: 见 photos/E-P044.yaml
+- E-P061
 proportions: P-heqing-dianbei-girl
