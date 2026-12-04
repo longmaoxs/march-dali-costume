@@ -1,0 +1,40 @@
+{
+  "object": "packs/P-2026-1201-dali-zhoucheng",
+  "ran_at": "2026-12-04T12:53:48",
+  "rules": [
+    {
+      "rule": "G1",
+      "status": "BLOCKED",
+      "fails": [
+        "verdict.drawable = false"
+      ]
+    },
+    {
+      "rule": "G1.5",
+      "status": "PASS",
+      "fails": []
+    },
+    {
+      "rule": "G1.6",
+      "status": "BLOCKED",
+      "fails": [
+        "pack 未挂 proportions（无比例测绘不得动笔）"
+      ]
+    },
+    {
+      "rule": "G1.5b",
+      "status": "BLOCKED",
+      "fails": [
+        "实拍 10 张，出书线要求 ≥30",
+        "局部/微距 4 张，出书线要求 ≥10",
+        "未穿戴平铺/翻里/人台 3 张，出书线要求 ≥4",
+        "缺角度 侧面（裁切件不计）",
+        "可分发（版权干净、能进书）仅 0 张，要求 ≥8"
+      ]
+    }
+  ],
+  "inputs": {
+    "01-evidence/packs/P-2026-1201-dali-zhoucheng/pack.yaml": "907b6c48c3390f7c"
+  },
+  "verdict": "BLOCKED"
+}

@@ -1,0 +1,44 @@
+{
+  "object": "packs/P-2026-1201-heqing-dianbei",
+  "ran_at": "2026-12-04T12:53:48",
+  "rules": [
+    {
+      "rule": "G1",
+      "status": "BLOCKED",
+      "fails": [
+        "verdict.drawable = false"
+      ]
+    },
+    {
+      "rule": "G1.5",
+      "status": "BLOCKED",
+      "fails": [
+        "E-P010 不是穿戴态（flat），不能进入 single_set 视角",
+        "E-P038 不是穿戴态（object），不能进入 single_set 视角",
+        "E-P039 不是穿戴态（object），不能进入 single_set 视角",
+        "E-P040 不是穿戴态（object），不能进入 single_set 视角",
+        "E-P041 不是穿戴态（object），不能进入 single_set 视角",
+        "E-P042 不是穿戴态（object），不能进入 single_set 视角",
+        "E-P043 不是穿戴态（object），不能进入 single_set 视角"
+      ]
+    },
+    {
+      "rule": "G1.6",
+      "status": "PASS",
+      "fails": []
+    },
+    {
+      "rule": "G1.5b",
+      "status": "BLOCKED",
+      "fails": [
+        "实拍 21 张，出书线要求 ≥30",
+        "局部/微距 5 张，出书线要求 ≥10",
+        "可分发（版权干净、能进书）仅 0 张，要求 ≥8"
+      ]
+    }
+  ],
+  "inputs": {
+    "01-evidence/packs/P-2026-1201-heqing-dianbei/pack.yaml": "9ed313502a2af4af"
+  },
+  "verdict": "BLOCKED"
+}
