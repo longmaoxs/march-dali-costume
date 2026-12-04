@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">march-dali-costume · 大理白族服饰图鉴</title>
+  <desc id="hero-desc">一个以证据为基础的大理白族服饰资料库：把哪个村、什么年纪、什么场合、从头到脚穿什么一条条查清，每条注明出处。右侧是 35 条支系的证据档位：4 条已核、9 条待核、6 条草稿、16 条仅索引。</desc>
+
+  <rect width="1200" height="440" fill="#F6F1E7"/>
+
+  <!-- 左：标题与价值 -->
+  <g id="title-block">
+    <text x="56" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" letter-spacing="1.2" fill="#5C6B72">云南 · 大理 · 省级非遗 · 2017</text>
+    <line x1="56" y1="86" x2="720" y2="86" stroke="#D8CDB8" stroke-width="1"/>
+    <text x="56" y="156" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="58" font-weight="700" letter-spacing="-1" fill="#2E2419">march-dali-costume</text>
+    <text x="56" y="214" font-family="'Songti SC','Noto Serif SC','Source Han Serif SC',Georgia,serif" font-size="38" fill="#8B2E1F">大理白族服饰图鉴</text>
+    <text x="56" y="270" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" fill="#3B2C1C">把「哪个村的白族女子，什么年纪、什么场合，</text>
+    <text x="56" y="304" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="25" fill="#3B2C1C">从头到脚穿什么」一条条查清，每条注明出处。</text>
+    <text x="56" y="358" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" fill="#7A6A55">35 条支系 · 27 条部件 · 17 套变体 · 81 张登记照片</text>
+    <text x="56" y="390" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" fill="#5C6B72">v0.9.3 · 2026-12-02</text>
+  </g>
+
+  <!-- 右：35 条支系 × 证据档位（真实数据） -->
+  <g id="branch-census">
+    <text x="816" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#5C6B72">35 条支系 × 证据档位（每格一条）</text>
+    <rect x="816" y="88" width="38" height="38" rx="4" fill="#8B2E1F"/>
+    <rect x="863" y="88" width="38" height="38" rx="4" fill="#8B2E1F"/>
+    <rect x="910" y="88" width="38" height="38" rx="4" fill="#8B2E1F"/>
+    <rect x="957" y="88" width="38" height="38" rx="4" fill="#8B2E1F"/>
+    <rect x="1004" y="88" width="38" height="38" rx="4" fill="#B4763A"/>
+    <rect x="1051" y="88" width="38" height="38" rx="4" fill="#B4763A"/>
+    <rect x="1098" y="88" width="38" height="38" rx="4" fill="#B4763A"/>
+    <rect x="816" y="135" width="38" height="38" rx="4" fill="#B4763A"/>
+    <rect x="863" y="135" width="38" height="38" rx="4" fill="#B4763A"/>
+    <rect x="910" y="135" width="38" height="38" rx="4" fill="#B4763A"/>
+    <rect x="957" y="135" width="38" height="38" rx="4" fill="#B4763A"/>
+    <rect x="1004" y="135" width="38" height="38" rx="4" fill="#B4763A"/>
+    <rect x="1051" y="135" width="38" height="38" rx="4" fill="#B4763A"/>
+    <rect x="1098" y="135" width="38" height="38" rx="4" fill="#8A9A7B"/>
+    <rect x="816" y="182" width="38" height="38" rx="4" fill="#8A9A7B"/>
+    <rect x="863" y="182" width="38" height="38" rx="4" fill="#8A9A7B"/>
+    <rect x="910" y="182" width="38" height="38" rx="4" fill="#8A9A7B"/>
+    <rect x="957" y="182" width="38" height="38" rx="4" fill="#8A9A7B"/>
+    <rect x="1004" y="182" width="38" height="38" rx="4" fill="#8A9A7B"/>
+    <rect x="1051" y="182" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="1098" y="182" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="816" y="229" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="863" y="229" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="910" y="229" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="957" y="229" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="1004" y="229" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="1051" y="229" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="1098" y="229" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="816" y="276" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="863" y="276" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="910" y="276" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="957" y="276" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="1004" y="276" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="1051" y="276" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <rect x="1098" y="276" width="38" height="38" rx="4" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+  <g>
+    <rect x="816" y="337" width="11" height="11" rx="2" fill="#8B2E1F"/>
+    <text x="834" y="348" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#7A6A55">4 已核</text>
+  </g>
+  <g>
+    <rect x="966" y="337" width="11" height="11" rx="2" fill="#B4763A"/>
+    <text x="984" y="348" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#7A6A55">9 待核</text>
+  </g>
+  <g>
+    <rect x="816" y="369" width="11" height="11" rx="2" fill="#8A9A7B"/>
+    <text x="834" y="380" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#7A6A55">6 草稿</text>
+  </g>
+  <g>
+    <rect x="966" y="369" width="11" height="11" rx="2" fill="none" stroke="#BCAF97" stroke-width="1.5"/>
+    <text x="984" y="380" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#7A6A55">16 仅索引</text>
+  </g>
+  </g>
+</svg>

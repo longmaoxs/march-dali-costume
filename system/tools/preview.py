@@ -63,6 +63,13 @@ def build(src_md: pathlib.Path, out_html: pathlib.Path) -> None:
         lambda m: f"![{m.group(1)}]({embed(m.group(2), base)})",
         text,
     )
+    # README 允许用 <img width="100%"> 排满宽图；HTML 图片同样要内嵌，否则预览页断图。
+    text = re.sub(
+        r'(<img\b[^>]*?\bsrc=["\'])([^"\']+)(["\'])',
+        lambda m: m.group(1) + embed(m.group(2), base) + m.group(3),
+        text,
+        flags=re.IGNORECASE,
+    )
     body = markdown.markdown(text, extensions=["tables", "fenced_code", "toc"])
     html = (
         "<!doctype html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\">"
