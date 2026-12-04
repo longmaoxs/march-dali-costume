@@ -2,6 +2,33 @@ pack: P-2026-1201-heqing-diannan-bride
 target_subject: subj-heqing-diannan-bride-head
 branch: heqing-diannan
 outfit: outfit-heqing-diannan-bride
+evidence_mode: composite_verified
+evidence_set:
+  ensemble_id: outfit-heqing-diannan-bride
+  branch: heqing-diannan
+  variant: bride
+  age_group: young
+  era: 当代
+  occasion: wedding
+  view_scope: worn
+  status: representative
+  representation_label: 代表性合成形制，不是同一件原物复刻
+  compatibility_note: 三张均为甸南年轻新娘婚礼头饰，支持跨照片核对帽体正面与侧面；不代表同一受试者或完整套装
+  supported_views: [front, side]
+  angles:
+    front: [E-P002]
+    side: [E-P001, E-P003]
+  anchors:
+    - photo: E-P002
+      parts: [head]
+      reason: 帽体正面外缘、帽檐和额前露发关系
+    - photo: E-P001
+      parts: [head]
+      reason: 佩戴侧面轮廓与后倾位置
+    - photo: E-P003
+      parts: [head]
+      reason: 帽身、帽口与檐口细褶的近景关系
+  inference_limits: 不补帽体背面、真正斜侧、固定方式或衣身结构
 evidence:
 - id: E-L001
   grade: A

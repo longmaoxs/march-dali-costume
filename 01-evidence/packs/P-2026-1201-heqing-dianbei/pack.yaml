@@ -2,6 +2,7 @@ pack: P-2026-1201-heqing-dianbei
 target_subject: subj-heqing-dianbei-bride-head
 branch: heqing-dianbei
 outfit: outfit-heqing-dianbei-bride
+evidence_mode: single_set
 evidence:
 - id: E-L002
   grade: A

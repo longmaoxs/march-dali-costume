@@ -2,6 +2,26 @@ pack: P-2026-1201-dali-zhoucheng
 target_subject: subj-dali-zhoucheng-bride-head
 branch: dali-zhoucheng
 outfit: outfit-dali-zhoucheng-bride
+evidence_mode: partial_visible
+evidence_set:
+  ensemble_id: outfit-dali-zhoucheng-bride
+  branch: dali-zhoucheng
+  variant: bride
+  age_group: young
+  era: 当代
+  occasion: wedding
+  view_scope: worn
+  status: provisional
+  representation_label: 新娘正面局部研究锚点，不是完整套装
+  compatibility_note: 仅以周城新娘正面凤冠近景核对正面可见结构；不与少女、老年或群体照片拼接
+  supported_views: [front]
+  angles:
+    front: [E-P004]
+  anchors:
+    - photo: E-P004
+      parts: [head, silver]
+      reason: 凤冠红绒球、银珠额饰与金珠垂胸的正面可见关系
+  inference_limits: 只支持正面局部；不补侧面、背面、斜侧、固定方式、冠体厚度或衣身结构
 evidence:
 - id: E-L008
   grade: A

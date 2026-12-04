@@ -4,7 +4,12 @@ by_variant:
   _shared:
     yunlong-heibupa:
     - E-P006
+    yunlong-guanping:
     - E-P007
+    - E-P049
+    - E-P050
+    - E-P051
+    - E-P052
     heqing-dianbei:
     - E-P009
     - E-P010
@@ -12,6 +17,15 @@ by_variant:
     - E-P015
     - E-P019
     - E-P020
+    - E-P038
+    - E-P039
+    - E-P040
+    - E-P041
+    - E-P042
+    - E-P043
+    - E-P044
+    - E-P061
+    - E-P067
     dali-yunnan:
     - E-P021
     - E-P022
@@ -24,6 +38,48 @@ by_variant:
     - E-P029
     - E-P030
     - E-P031
+    - E-P065
+    - E-P078
+    - E-P079
+    - E-P080
+    - E-P081
+    eryuan-fengyu:
+    - E-P032
+    - E-P033
+    - E-P034
+    - E-P035
+    - E-P036
+    - E-P037
+    - E-P068
+    - E-P069
+    - E-P070
+    - E-P071
+    dali-zhoucheng:
+    - E-P045
+    - E-P046
+    - E-P047
+    - E-P062
+    - E-P063
+    - E-P064
+    - E-P073
+    jianchuan-sanhe-excluded-N003:
+    - E-P048
+    yunlong-shandi:
+    - E-P053
+    - E-P054
+    - E-P055
+    - E-P056
+    - E-P057
+    - E-P074
+    - E-P075
+    - E-P076
+    - E-P077
+    binchuan:
+    - E-P058
+    heqing-diannan:
+    - E-P059
+    jianchuan-sanhe:
+    - E-P072
   bride:
     heqing-diannan:
     - E-P001
@@ -32,8 +88,11 @@ by_variant:
     dali-zhoucheng:
     - E-P004
     - E-P005
+    - E-P060
     heqing-dianbei:
     - E-P016
+    jianchuan-jinhua:
+    - E-P066
   girl:
     jianchuan-sanhe:
     - E-P008
@@ -43,3 +102,6 @@ by_variant:
     - E-P014
     - E-P017
     - E-P018
+  groom:
+    dali-zhoucheng:
+    - E-P060

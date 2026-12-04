@@ -7,15 +7,67 @@ by_part:
     - E-P013
     - E-P017
     - E-P018
+    - E-P038
+    - E-P039
+    - E-P040
+    - E-P041
+    - E-P042
+    - E-P044
+    - E-P061
+    - E-P067
     dali-yunnan:
     - E-P021
     - E-P022
     - E-P023
     - E-P026
     - E-P030
+    eryuan-fengyu:
+    - E-P036
+    - E-P070
+    jianchuan-sanhe-excluded-N003:
+    - E-P048
+    yunlong-guanping:
+    - E-P049
+    - E-P050
+    - E-P051
+    - E-P052
+    yunlong-shandi:
+    - E-P053
+    - E-P054
+    - E-P055
+    - E-P074
+    - E-P075
+    - E-P076
+    - E-P077
+    heqing-diannan:
+    - E-P059
+    dali-zhoucheng:
+    - E-P060
+    - E-P073
+    jianchuan-jinhua:
+    - E-P066
+    jianchuan-sanhe:
+    - E-P072
+  bag:
+    yunlong-shandi:
+    - E-P057
+    dali-yunnan:
+    - E-P065
+  blouse:
+    eryuan-fengyu:
+    - E-P036
+    jianchuan-sanhe-excluded-N003:
+    - E-P048
   carried:
     dali-yunnan:
     - E-P022
+  coat:
+    dali-zhoucheng:
+    - E-P045
+    - E-P046
+    - E-P060
+    binchuan:
+    - E-P058
   hair:
     heqing-dianbei:
     - E-P011
@@ -24,14 +76,26 @@ by_part:
     - E-P001
     - E-P002
     - E-P003
+    - E-P059
     dali-zhoucheng:
     - E-P004
     - E-P005
+    - E-P045
+    - E-P046
+    - E-P047
+    - E-P060
+    - E-P073
     yunlong-heibupa:
     - E-P006
+    yunlong-guanping:
     - E-P007
+    - E-P049
+    - E-P050
+    - E-P051
+    - E-P052
     jianchuan-sanhe:
     - E-P008
+    - E-P072
     heqing-dianbei:
     - E-P009
     - E-P010
@@ -45,6 +109,10 @@ by_part:
     - E-P018
     - E-P019
     - E-P020
+    - E-P038
+    - E-P044
+    - E-P061
+    - E-P067
     dali-yunnan:
     - E-P021
     - E-P022
@@ -55,24 +123,108 @@ by_part:
     - E-P029
     - E-P030
     - E-P031
+    - E-P065
+    eryuan-fengyu:
+    - E-P032
+    - E-P033
+    - E-P034
+    - E-P035
+    - E-P036
+    - E-P037
+    - E-P068
+    - E-P069
+    - E-P070
+    - E-P071
+    jianchuan-sanhe-excluded-N003:
+    - E-P048
+    yunlong-shandi:
+    - E-P055
+    - E-P074
+    - E-P075
+    binchuan:
+    - E-P058
+    jianchuan-jinhua:
+    - E-P066
   legwear:
     heqing-dianbei:
     - E-P018
   outer-robe:
-    yunlong-heibupa:
+    yunlong-guanping:
     - E-P007
     dali-yunnan:
     - E-P023
     - E-P024
+  ribbon:
+    heqing-dianbei:
+    - E-P040
+    - E-P043
+    yunlong-shandi:
+    - E-P053
+    - E-P075
   sash:
     dali-yunnan:
     - E-P022
     - E-P024
+    dali-zhoucheng:
+    - E-P060
+    - E-P073
+  shawl:
+    jianchuan-jinhua:
+    - E-P066
+  shirt:
+    eryuan-fengyu:
+    - E-P034
+    - E-P037
+    - E-P070
+    - E-P071
+    heqing-dianbei:
+    - E-P038
+    - E-P039
+    - E-P044
+    - E-P061
+    - E-P067
+    yunlong-guanping:
+    - E-P049
+    - E-P050
+    - E-P051
+    - E-P052
+    yunlong-shandi:
+    - E-P055
+    - E-P074
+    - E-P075
+    dali-yunnan:
+    - E-P065
+    jianchuan-jinhua:
+    - E-P066
+    jianchuan-sanhe:
+    - E-P072
+    dali-zhoucheng:
+    - E-P073
   shoes:
     heqing-dianbei:
     - E-P018
     dali-yunnan:
     - E-P023
+    - E-P065
+    - E-P078
+    - E-P079
+    - E-P080
+    - E-P081
+    eryuan-fengyu:
+    - E-P036
+    - E-P070
+    dali-zhoucheng:
+    - E-P046
+    - E-P060
+    - E-P073
+    yunlong-guanping:
+    - E-P049
+    yunlong-shandi:
+    - E-P056
+    binchuan:
+    - E-P058
+    jianchuan-sanhe:
+    - E-P072
   silver:
     dali-zhoucheng:
     - E-P004
@@ -87,8 +239,11 @@ by_part:
     - E-P029
     - E-P030
     - E-P031
+    eryuan-fengyu:
+    - E-P068
+    - E-P069
   textile:
-    yunlong-heibupa:
+    yunlong-guanping:
     - E-P007
     heqing-dianbei:
     - E-P014
@@ -99,14 +254,40 @@ by_part:
     - E-P026
     - E-P027
     - E-P028
+    dali-zhoucheng:
+    - E-P062
+    - E-P063
+    - E-P064
   trousers:
     heqing-dianbei:
     - E-P017
+    - E-P061
+    - E-P067
     dali-yunnan:
     - E-P021
     - E-P023
     - E-P024
     - E-P030
+    - E-P065
+    eryuan-fengyu:
+    - E-P036
+    - E-P070
+    dali-zhoucheng:
+    - E-P046
+    - E-P060
+    - E-P073
+    jianchuan-sanhe-excluded-N003:
+    - E-P048
+    yunlong-guanping:
+    - E-P049
+    binchuan:
+    - E-P058
+    jianchuan-sanhe:
+    - E-P072
+    yunlong-shandi:
+    - E-P074
+    - E-P075
+    - E-P077
   under-layer:
     heqing-dianbei:
     - E-P012
@@ -122,7 +303,37 @@ by_part:
     - E-P014
     - E-P016
     - E-P017
+    - E-P038
+    - E-P039
+    - E-P044
+    - E-P061
+    - E-P067
     dali-yunnan:
     - E-P021
     - E-P023
     - E-P026
+    - E-P065
+    eryuan-fengyu:
+    - E-P034
+    - E-P036
+    - E-P037
+    - E-P070
+    - E-P071
+    jianchuan-sanhe-excluded-N003:
+    - E-P048
+    yunlong-guanping:
+    - E-P049
+    - E-P050
+    - E-P051
+    - E-P052
+    yunlong-shandi:
+    - E-P055
+    - E-P074
+    - E-P075
+    dali-zhoucheng:
+    - E-P060
+    - E-P073
+    jianchuan-jinhua:
+    - E-P066
+    jianchuan-sanhe:
+    - E-P072
