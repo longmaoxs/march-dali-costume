@@ -1,15 +1,19 @@
 rule: G1.5
-title: 实拍闸（无多角度实拍不得开画）
+title: 实拍闸（同人 / 可靠合成 / 局部可见三层准入）
 standard: 00-standards/12-photo-first.md
 severity: block
 object: evidence-pack
 tier: a
 params:
   min_photos: 3
+  composite_min_photos: 2
+  partial_min_photos: 1
   required_angles: ["正面", "侧面", "背面"]
   require_near: true            # 至少 1 张近景
   allow_staged: false
   require_url: true
   allowed_grades: ["A", "B"]
 rejects:
-  - "01-evidence/packs/heqing-diannan-bride（仅侧照 1 张，应 BLOCKED）"
+  - "single_set 缺正面/侧面/背面任一面"
+  - "composite_verified 跨支系、年龄档、核心变体或场合"
+  - "partial_visible 声明照片未见的视角"

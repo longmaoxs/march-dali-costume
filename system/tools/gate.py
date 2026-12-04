@@ -21,7 +21,6 @@ from gate_checks import (  # noqa: E402
     GateInputError,
     check_g1_5,
     read_yaml,
-    resolve_photo_refs,
 )
 
 
@@ -208,7 +207,7 @@ def print_result(item):
         print(f"FAIL  {failure}")
     messages = {
         "G1": "证据不足或尚不可绘制",
-        "G1.5": "无多角度实拍不得开画（00-standards/12-photo-first.md）",
+        "G1.5": "实拍未达到同人、可靠合成或局部可见的对应准入线（00-standards/12-photo-first.md）",
         "G1.6": "比例未测绘不得开画（00-standards/13-proportion-sheet.md）",
         "G1.5b": "只够发小红书，不进书稿（docs/PLAN-evidence-expansion.md）",
     }
@@ -243,7 +242,7 @@ def main(argv=None):
 
     checks = [
         ("G1", check_g1, "证据数量与来源独立性"),
-        ("G1.5", lambda data: check_g1_5(resolve_photo_refs(data)), "实拍闸"),
+        ("G1.5", check_g1_5, "实拍闸"),
         ("G1.6", check_g1_6, "比例闸"),
     ]
     if args.tier_b:

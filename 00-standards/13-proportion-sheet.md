@@ -58,7 +58,7 @@ drawing_params:
 
 ## 六、闸门
 
-`system/tools/gate.py` 的 **G1.6 比例闸**：需要 `proportions` 文件、`unit` 定义、≥6 条 measure、≥2 张不同角度照片、`drawing_params` 至少含 `teeth_count`/`pin_count`。缺一项即 BLOCKED，与 G1.5 实拍闸并列。
+`system/tools/gate.py` 的 **G1.6 比例闸**：需要 `proportions` 文件、`unit` 定义、≥6 条 measure、≥2 张不同角度照片、`drawing_params` 至少含 `teeth_count`/`pin_count`。缺一项即 BLOCKED。G1.6 与 G1.5 并列且不能互相豁免：G1.5 先按 `single_set / composite_verified / partial_visible` 判定哪些结构与视角有照片锚点，G1.6 再判定这些锚点是否构成可复核的比例表；文献单件厘米值、跨图拼出的 H 和人的常识身高都不算。
 
 ## 一句话版本
 

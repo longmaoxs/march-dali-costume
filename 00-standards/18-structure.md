@@ -112,12 +112,18 @@ variants: {young: …, bride: …, married: …, elder: …, mourning: …}
   measure/<branch>/<part>/         S3 格网叠图
   drawing/<branch>/<part>/sketch.png   S5 骨架稿（按部件，与风格无关）
   drawing/<branch>/_body/sketch.png    S5 全身骨架（七头身打桩）
+  origins/<branch>.yaml             历史渊源：claims / actors / transmission_paths
+  stories/story-<branch>-<slug>.yaml 故事与变体，只作叙事材料
   styles/<style>.yaml              风格定义：纸、颜料、边缘、配色、渲染参数
   profiles/<part>-<形制>.yaml      画法参数：26 褶 / 11 齿，跨支系复用
   bases/  glossary/  subjects/  crafts/  motifs/  taxonomy/  stories/  schema/
 ```
 
 判据一句话：**换风格只该动 `styles/` 与 `03-plate/<style>/`，不该动 `components/` 与 `proportions/`。** 换画风要改形制，说明形制还没抽干净。
+
+### 历史渊源层与形制层的边界
+
+`origins/` 记录“谁在什么材料里说这件衣服从哪里来”，把 `documented / attributed / local_tradition / hypothesis` 分开；`stories/` 保存有讲述者、记录者、变体和限制的叙事。两者可以给书稿、卡片文案、图注和研究问题提供材料，但不得充当照片、同图测量、部件裁片或四视图证据。渊源与故事文件不进入 `drawing_contract`、`proportion_tasks`、component `claims[].src` 或 gate 的 `evidence_scope`。
 
 ## 五、03-plate
 

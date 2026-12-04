@@ -29,8 +29,8 @@ from gate_checks import (  # noqa: E402
     GateBlocked,
     GateInputError,
     check_g1_5,
+    evidence_mode,
     read_yaml,
-    resolve_photo_refs,
 )
 
 CHROME = os.environ.get(
@@ -82,8 +82,8 @@ def esc(s):
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
 
 def check_photos(spec):
-    """G1.5 实拍闸（00-standards/12-photo-first.md）：无多角度实拍不出图。阈值见 qc/rules/G1.5.yaml。"""
-    fails = check_g1_5(resolve_photo_refs(spec))
+    """G1.5 实拍闸：按同人、可靠合成、局部可见三层判定。"""
+    fails = check_g1_5(spec)
     if fails:
         raise GateBlocked("G1.5", fails)
 
@@ -118,6 +118,28 @@ def check_figure(spec):
 def check_head_views(spec):
     """G1.8 四视图闸（00-standards/16）：正面/侧面/背面/斜侧四张缺一不可。阈值见 qc/rules/G1.8.yaml。"""
     p = rules.params("G1.8")
+    mode = evidence_mode(spec)
+    if mode == "partial_visible":
+        raise GateBlocked(
+            "G1.8",
+            ["partial_visible 只能做局部研究图，不能进入完整四视图卡面"],
+        )
+    if mode == "composite_verified":
+        evidence_set = spec.get("evidence_set") or {}
+        supported = {str(value) for value in evidence_set.get("supported_views", [])}
+        aliases = {
+            "正面": "front",
+            "侧面": "side",
+            "背面": "back",
+            "斜侧": "three_quarter",
+        }
+        supported = {aliases.get(value, value) for value in supported}
+        missing_sources = [key for key in p["required_views"] if key not in supported]
+        if missing_sources:
+            raise GateBlocked(
+                "G1.8",
+                [f"composite_verified 的实拍锚点未覆盖 {'/'.join(missing_sources)}，不得生成完整四视图"],
+            )
     hv = spec.get("head_views") or {}
     if not isinstance(hv, dict):
         raise GateInputError("head_views 必须是 mapping")
