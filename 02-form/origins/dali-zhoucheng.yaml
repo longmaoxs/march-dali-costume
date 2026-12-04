@@ -1,0 +1,160 @@
+id: origins-dali-zhoucheng
+branch: dali-zhoucheng
+scope: whole_outfit
+status: partial
+claims:
+  - id: O-ZC-01
+    claim: 周城年轻女子“风花雪月”包头的弯形、绣花、白缨须和耳际缨穗，被解释为下关风、上关花、苍山雪和洱海月；这是地方与媒体记录的形象解释，不是已经断代的起源史。
+    claim_type: local_tradition
+    period: 来源所述当代解释；年代未注
+    actor_ids: [A-ZHOUCHENG-COMMUNITY]
+    transmission_mechanism: ritual_continuity
+    evidence_ids: [E-L018]
+    story_ids: [story-dali-zhoucheng-wind-flower-snow-moon]
+    confidence: medium
+    supports_form: false
+    limits: 不能证明四景寓意从某一朝代起固定，也不能把同一解释套给已婚、老年和所有场合。
+    open_questions:
+      - 这套“风花雪月”解释最早由谁记录和使用？
+      - 周城不同年龄档如何理解同一组意象？
+  - id: O-ZC-02
+    claim: 大理市政府词条把扎染头巾列为主要流行于大理周城地区的类型，支持扎染在周城头饰中的地域重要性；它不是扎染技术起源的证明。
+    claim_type: attributed
+    period: 来源所述类型分布；年代未注
+    actor_ids: [A-DALI-GOV]
+    transmission_mechanism: local_adaptation
+    evidence_ids: [E-L017]
+    story_ids: []
+    attributed_to: 大理市人民政府《大理白族服饰》词条
+    confidence: medium
+    supports_form: false
+    limits: 只能证明词条把周城与扎染头巾相连，不能证明具体扎染纹样、头帕尺寸或所有周城妇女都在使用。
+    open_questions:
+      - 周城扎染头巾在不同年龄档的形制和用法差异是什么？
+      - 词条所述分布是否有更早的方志或实物来源？
+  - id: O-ZC-03
+    claim: 云南网《周城村》转引“据考证”称，唐贞元十六年南诏舞队到长安献艺时所着舞衣为扎染制成；该文没有注出考证作者、版本和原始史料，不能据此直接证明周城服饰起源于唐代。
+    claim_type: attributed
+    period: 说法指向唐贞元十六年（800）；转引年代未详
+    actor_ids: [A-YUNNAN-NET]
+    transmission_mechanism: media_reproduction
+    evidence_ids: [E-L018]
+    story_ids: [story-dali-zhoucheng-nanzhao-tie-dye]
+    attributed_to: 云南网《周城村》作者所转引的“据考证”
+    confidence: low
+    supports_form: false
+    limits: 这是未完成引文核对的媒体归因；南诏舞衣、扎染技术与周城具体服装之间仍缺连续证据链。
+    open_questions:
+      - “据考证”的原始出处、作者和史料原文是什么？
+      - 南诏舞衣与周城现存扎染母题、针法和服装结构有何直接关系？
+  - id: O-ZC-04
+    claim: 周城新娘胸前小镜被解释为与新郎“心心相印”，同时被称为避邪的“照妖镜”；这是关于婚礼用物的地方解释。
+    claim_type: local_tradition
+    period: 来源所述当代婚俗；年代未注
+    actor_ids: [A-ZHOUCHENG-COMMUNITY]
+    transmission_mechanism: ritual_continuity
+    evidence_ids: [E-L018, E-L015]
+    story_ids: [story-dali-zhoucheng-mirror-protection]
+    confidence: medium
+    supports_form: false
+    limits: 只能记录镜子的象征解释，不能据此补出镜面尺寸、边框、挂绳路径或制作工艺。
+    open_questions:
+      - 镜子的形制、佩戴位置和制作人是否有地方记录？
+      - “照妖镜”说法与“心心相印”说法是同一时代还是不同来源合并？
+  - id: O-ZC-05
+    claim: 周城新娘进婆家前扯去大红长袍前衣襟下半块，被解释为“此后将为人妻为人母”的礼俗转折；这是一项被记录的动作和解释。
+    claim_type: local_tradition
+    period: 来源所述当代婚俗；年代未注
+    actor_ids: [A-ZHOUCHENG-COMMUNITY]
+    transmission_mechanism: ritual_continuity
+    evidence_ids: [E-L018]
+    story_ids: [story-dali-zhoucheng-lapel-ritual]
+    confidence: medium
+    supports_form: false
+    limits: 不能把“扯前襟”画成可拆卸结构，也不能证明长袍原本的裁片、缝线、滚边或扣合方式。
+    open_questions:
+      - 扯去的部分是否有预先缝制、暗扣或其他结构？
+      - 这一动作在哪些村落、哪些年代实际执行？
+  - id: O-ZC-06
+    claim: 周城新娘戴墨镜的习俗被来源解释为避邪；这属于地方礼俗解释，不是现代时尚起源的完整历史。
+    claim_type: local_tradition
+    period: 来源所述当代婚俗；年代未注
+    actor_ids: [A-ZHOUCHENG-COMMUNITY]
+    transmission_mechanism: ritual_continuity
+    evidence_ids: [E-L018]
+    story_ids: [story-dali-zhoucheng-mirror-protection]
+    confidence: medium
+    supports_form: false
+    limits: 只能记录避邪说法，不能推定墨镜进入婚服的具体年代、品牌或传播渠道。
+    open_questions:
+      - 墨镜何时进入周城婚礼，是否与照相馆、旅游或外来商品有关？
+  - id: O-ZC-07
+    claim: 周城整套服饰的王朝时期直接源头目前未闭合；现有材料可记录当代四档服饰、扎染地域类型和南诏舞衣的二手转引，但不能把其中任一项当作周城服饰起源定论。
+    claim_type: hypothesis
+    period: 待核
+    actor_ids: []
+    transmission_mechanism: unknown
+    evidence_ids: [E-L015, E-L017, E-L018]
+    story_ids: []
+    confidence: unresolved
+    supports_form: false
+    limits: 明确标注研究空白，不代表周城没有更早历史；需要地方志、扎染作坊账册、旧照片、馆藏旧件和家族口述补证。
+    open_questions:
+      - 周城少女、新娘、已婚、老年四档服饰各自的定型年代是什么？
+      - 扎染技术何时进入周城，与服饰用布形成稳定关系？
+      - “风花雪月”解释的最早文本和讲述人是谁？
+actors:
+  - id: A-ZHOUCHENG-COMMUNITY
+    name: 大理周城白族妇女社群
+    actor_type: community
+    status: attributed
+    period: 当代来源记录
+    role: 服饰穿戴、婚礼礼俗和地方解释的实践社群
+    evidence_ids: [E-L018]
+    limits: 来源没有逐条注明讲述人和采集记录，不能把地方说法归给某个具名个人。
+  - id: A-DALI-GOV
+    name: 大理市人民政府词条编写者
+    actor_type: institution
+    status: documented
+    period: 2017-01-06
+    role: 记录扎染头巾主要流行于周城
+    evidence_ids: [E-L017]
+    limits: 词条是类型概述，不是周城逐户或逐年龄档调查。
+  - id: A-YUNNAN-NET
+    name: 云南网《周城村》作者
+    actor_type: institution
+    status: documented
+    period: 来源发布时；具体日期以来源卡为准
+    role: 记录周城四档服饰并转引南诏舞衣与扎染关系
+    evidence_ids: [E-L018]
+    limits: 文章未给出“据考证”的原始出处。
+  - id: A-NANZHAO-DANCE-TROUPE
+    name: 唐代南诏舞队（文献转引中的群体）
+    actor_type: community
+    status: attributed
+    period: 唐贞元十六年（800，待核）
+    role: 被转引为穿扎染舞衣赴长安献艺的群体
+    evidence_ids: [E-L018]
+    limits: 这是二手转引中的匿名群体，不是已经核实的周城人物，也不能把舞衣结构移到周城服饰。
+transmission_paths:
+  - id: T-ZC-TIE-DYE-LOCAL-TYPE
+    from: 白族扎染头巾类型
+    to: 大理周城地区
+    mechanism: local_adaptation
+    certainty: attributed
+    evidence_ids: [E-L017]
+    limits: 词条支持地域类型关系，不支持具体传入年代和作坊谱系。
+  - id: T-ZC-NANZHAO-TIE-DYE-HYPOTHESIS
+    from: 唐代南诏舞队舞衣（待核）
+    to: 周城扎染与服饰传统（待核）
+    mechanism: craft_diffusion
+    certainty: hypothesis
+    evidence_ids: [E-L018]
+    limits: 原文只有“据考证”一句，尚无原始史料、年代链和周城落点，不能当作已证实传播路线。
+sources: [S003, S020, S023, S035]
+evidence_ids: [E-L015, E-L017, E-L018]
+open_questions:
+  - 周城四档服饰的定型年代与相互影响是什么？
+  - 扎染技术与周城头巾、围腰、衣料的结合始于何时？
+  - “风花雪月”解释的最早文本和讲述人是谁？
+  - 唐代南诏舞衣说能否找到原始文献和学术注释？

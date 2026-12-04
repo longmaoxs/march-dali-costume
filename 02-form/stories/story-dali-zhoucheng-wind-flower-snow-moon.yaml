@@ -1,0 +1,20 @@
+id: story-dali-zhoucheng-wind-flower-snow-moon
+branch: dali-zhoucheng
+title: 风花雪月的四种意象
+story_type: local_etymology
+status: partial
+variants:
+  - label: 云南网记录的年轻女子包头解释
+    narrative: 弯弯包头被解释为洱海新月，包头绣花代表上关花，顶端白缨须像苍山雪，耳际缨穗随风飘洒并象征下关风。
+    narrator: 来源未署具名讲述人
+    recorded_by: 云南网《周城村》
+    evidence_ids: [E-L018]
+    limits: 这是形象解释，不是对包头裁片、褶量、绣花数量或佩戴步骤的制作说明。
+origin_claim_ids: [O-ZC-01]
+evidence_ids: [E-L018]
+historical_use: narrative_context
+supports_form: false
+limits: 只能用于叙事和说明地方如何理解，不得由此补出四景图案的具体位置和数量。
+open_questions:
+  - 这套解释最早由谁讲述、何时进入公开文本？
+  - 年轻女子之外是否也使用风花雪月解释？

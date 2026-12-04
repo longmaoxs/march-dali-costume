@@ -1,0 +1,26 @@
+id: story-dali-zhoucheng-mirror-protection
+branch: dali-zhoucheng
+title: 胸前小镜与墨镜的避邪说法
+story_type: ritual_etiology
+status: partial
+variants:
+  - label: 云南网记录的周城婚俗解释
+    narrative: 新娘胸前用红毛线拴挂小镜，既表示与新郎“心心相印”，又被称作避邪驱鬼的“照妖镜”；新娘戴墨镜，相传同样为了避邪。
+    narrator: 来源未署具名讲述人
+    recorded_by: 云南网《周城村》
+    evidence_ids: [E-L018]
+    limits: 镜与墨镜的实际尺寸、材质、挂法和进入婚服的时间均未记录。
+  - label: 云南省博展签的“避邪”说明
+    narrative: 展签文字记周城新娘胸前挂镜，并注明有避邪之意；没有展开讲述“心心相印”或墨镜来源。
+    narrator: 展签未署具名讲述人
+    recorded_by: 云南省博物馆展品说明的媒体转载
+    evidence_ids: [E-L015]
+    limits: 展签只能旁证胸前挂镜与避邪解释，不能补出双说法的先后关系。
+origin_claim_ids: [O-ZC-04, O-ZC-06]
+evidence_ids: [E-L015, E-L018]
+historical_use: narrative_context
+supports_form: false
+limits: 不得据故事画镜面尺寸、边框、挂绳或把墨镜当作所有年龄档的固定配饰。
+open_questions:
+  - 两面说法是否有直接口述来源？
+  - 镜子和墨镜分别何时进入婚礼？

@@ -1,0 +1,26 @@
+id: story-heqing-diannan-court-label
+branch: heqing-diannan
+title: “民间的格格装”与宫廷刺绣之说
+story_type: media_retelling
+status: partial
+variants:
+  - label: 大理州政府页面的审美称法
+    narrative: 页面把甸南新娘装称为“民间的格格装”，并以“宫廷之韵”形容其华美，但没有说明是哪位格格、哪座宫廷、何时传入。
+    narrator: 页面未署具体讲述人
+    recorded_by: 大理州政府网页《穿在身上的“风花雪月”》
+    evidence_ids: [E-L023]
+    limits: 只能证明页面使用该称法，不能证明清代宫廷或公主与甸南服饰有直接关系。
+  - label: 文旅稿的宫廷刺绣归因
+    narrative: 地方文旅稿写甸南新娘装的刺绣技巧和风格“同样来源于宫廷刺绣”，并列举平绣、叠绣、锁绣、盘金绣、夹金绣和变体绣，但没有给出宫廷档案或具体传承人。
+    narrator: 文章未署具体讲述人
+    recorded_by: 网易转载大理文旅融媒稿件
+    evidence_ids: [E-L016]
+    limits: 该说法缺原始出处、年代和师承链，只能作为待核的工艺传播线索。
+origin_claim_ids: [O-DN-01, O-DN-02]
+evidence_ids: [E-L016, E-L023]
+historical_use: origin_lead
+supports_form: false
+limits: 不得把“格格装”写成清代格格真实穿过的服装，不得补出宫廷人物、赐服情节或公主下嫁故事。
+open_questions:
+  - “格格装”称法最早出现在哪里？
+  - 是否存在可核的宫廷刺绣工匠、商路或婚嫁传播记录？

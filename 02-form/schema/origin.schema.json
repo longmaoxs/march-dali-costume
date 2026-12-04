@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "OriginRecord",
+  "type": "object",
+  "required": ["id", "branch", "scope", "status", "claims", "actors", "transmission_paths", "sources", "evidence_ids", "open_questions"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^origins-[a-z0-9-]+$"},
+    "branch": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "scope": {"enum": ["whole_outfit", "component", "craft", "ritual"]},
+    "status": {"enum": ["verified", "partial", "unresolved"]},
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "claim", "claim_type", "period", "actor_ids", "transmission_mechanism", "evidence_ids", "confidence", "supports_form", "limits", "open_questions"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^O-[A-Z0-9-]+$"},
+          "claim": {"type": "string", "minLength": 1},
+          "claim_type": {"enum": ["documented", "attributed", "local_tradition", "hypothesis"]},
+          "period": {"type": "string", "minLength": 1},
+          "actor_ids": {"type": "array", "items": {"type": "string"}},
+          "transmission_mechanism": {"enum": ["direct_descent", "migration", "court_gift", "craft_diffusion", "local_adaptation", "media_reproduction", "modern_reconstruction", "ritual_continuity", "unknown", "other"]},
+          "evidence_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "story_ids": {"type": "array", "items": {"type": "string"}},
+          "documented_scope": {"type": "string"},
+          "attributed_to": {"type": "string"},
+          "confidence": {"enum": ["high", "medium", "low", "unresolved"]},
+          "supports_form": {"const": false},
+          "limits": {"type": "string", "minLength": 1},
+          "open_questions": {"type": "array", "items": {"type": "string"}}
+        },
+        "allOf": [
+          {
+            "if": {"properties": {"claim_type": {"const": "documented"}}, "required": ["claim_type"]},
+            "then": {"required": ["documented_scope"], "properties": {"documented_scope": {"type": "string", "minLength": 1}}}
+          },
+          {
+            "if": {"properties": {"claim_type": {"const": "attributed"}}, "required": ["claim_type"]},
+            "then": {"required": ["attributed_to"], "properties": {"attributed_to": {"type": "string", "minLength": 1}}}
+          },
+          {
+            "if": {"properties": {"claim_type": {"const": "local_tradition"}}, "required": ["claim_type"]},
+            "then": {"required": ["story_ids"], "properties": {"story_ids": {"type": "array", "minItems": 1}}}
+          }
+        ]
+      }
+    },
+    "actors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "actor_type", "status", "evidence_ids", "limits"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^A-[A-Z0-9-]+$"},
+          "name": {"type": "string", "minLength": 1},
+          "actor_type": {"enum": ["person", "community", "institution", "craft_group", "tradition_character"]},
+          "status": {"enum": ["documented", "attributed", "legendary", "unresolved"]},
+          "period": {"type": "string"},
+          "role": {"type": "string"},
+          "evidence_ids": {"type": "array", "items": {"type": "string"}},
+          "limits": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "transmission_paths": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "from", "to", "mechanism", "certainty", "evidence_ids", "limits"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^T-[A-Z0-9-]+$"},
+          "from": {"type": "string", "minLength": 1},
+          "to": {"type": "string", "minLength": 1},
+          "mechanism": {"type": "string", "minLength": 1},
+          "certainty": {"enum": ["documented", "attributed", "local_tradition", "hypothesis"]},
+          "evidence_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "limits": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "sources": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^S\\d{3}$"}},
+    "evidence_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "open_questions": {"type": "array", "items": {"type": "string"}}
+  }
+}

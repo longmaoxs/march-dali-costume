@@ -1,0 +1,20 @@
+id: story-dali-zhoucheng-lapel-ritual
+branch: dali-zhoucheng
+title: 进婆家前扯下前襟的礼俗
+story_type: ritual_etiology
+status: partial
+variants:
+  - label: 云南网记录的“为人妻为人母”解释
+    narrative: 新娘穿类似旗袍的大红长袍，进婆家前要扯去前衣襟下半块，以示此后将为人妻、为人母。
+    narrator: 来源未署具名讲述人
+    recorded_by: 云南网《周城村》
+    evidence_ids: [E-L018]
+    limits: 来源只记录动作和象征意义，没有说明是否预缝、暗扣、可拆结构或由谁执行。
+origin_claim_ids: [O-ZC-05]
+evidence_ids: [E-L018]
+historical_use: origin_lead
+supports_form: false
+limits: 不得把“扯前襟”画成可拆衣片，也不得据此推断长袍裁片和缝制方法。
+open_questions:
+  - 扯去的部分是否有预先制作的结构？
+  - 这一礼俗的流行年代和村落范围是什么？

@@ -1,0 +1,20 @@
+id: story-heqing-dianbei-headwear-change
+branch: heqing-dianbei
+title: 从黑巾、白头巾到圆帽
+story_type: historical_anecdote
+status: partial
+variants:
+  - label: 地方媒体记录的已婚头饰变化
+    narrative: 甸北女子出嫁后换上层层盘绕的黑色长头帕；下田劳作时，厚重黑巾逐渐换成轻便白头巾；后来更多妇女改戴圆帽，形成黑巾、白头巾和圆帽相继出现的叙述。
+    narrator: 来源未署具名讲述人
+    recorded_by: 腾讯新闻《白族传统已婚服饰再度惊艳重现》
+    evidence_ids: [E-L003]
+    limits: 叙述没有年份、村落样本和实物序列，不能写成所有甸北头饰的统一定型史。
+origin_claim_ids: [O-DB-03]
+evidence_ids: [E-L003]
+historical_use: origin_lead
+supports_form: false
+limits: “相继出现”只是来源叙述，必须保留并存、回潮和地区差异的可能；不能据此定画法。
+open_questions:
+  - 各头饰阶段的起止年代是什么？
+  - 现代圆帽是否仍保留旧头巾作内衬？

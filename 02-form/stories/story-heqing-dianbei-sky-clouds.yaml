@@ -1,0 +1,20 @@
+id: story-heqing-dianbei-sky-clouds
+branch: heqing-dianbei
+title: 蓝天、白云、节气与四季的寓意
+story_type: local_etymology
+status: partial
+variants:
+  - label: 期刊论文记录的甸北解释
+    narrative: 蓝头巾被解释为蓝天，白色狗牙边被解释为白云，红头绳象征吉祥；红毛线顺时针缠 365 圈，后侧打 24 个纵子并绣四只白蝴蝶，分别对应一年顺利、二十四节气和四季。
+    narrator: 来源未署具名讲述人
+    recorded_by: 期刊论文《鹤庆甸南与甸北白族服饰的差异》
+    evidence_ids: [E-L002]
+    limits: 这是文本中的解释，不是完整口述记录；不能证明每一件实物都按这些数量制作。
+origin_claim_ids: [O-DB-01, O-DB-02]
+evidence_ids: [E-L002]
+historical_use: narrative_context
+supports_form: false
+limits: 可用于说明地方如何解释头饰，不得据此补出褶数、圈数、饰件数量、裁片或年代。
+open_questions:
+  - 谁是这套解释最早的讲述人？
+  - 不同村落和年龄档是否使用同样的自然象征？

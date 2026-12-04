@@ -1,0 +1,189 @@
+id: origins-heqing-diannan
+branch: heqing-diannan
+scope: whole_outfit
+status: partial
+claims:
+  - id: O-DN-01
+    claim: 大理州政府页面把鹤庆甸南新娘装描述为“最为瑰丽华美、具有宫廷之韵”，并称其为“民间的格格装”；这证明该称谓和审美评价存在，不证明清代宫廷直传或某位格格下嫁。
+    claim_type: attributed
+    period: 2026-04-07 页面口径；所述服饰年代未注
+    actor_ids: [A-DALI-GOV]
+    transmission_mechanism: media_reproduction
+    evidence_ids: [E-L023]
+    story_ids: [story-heqing-diannan-court-label]
+    attributed_to: 大理州政府网页《穿在身上的“风花雪月”》
+    confidence: medium
+    supports_form: false
+    limits: 这是官方文旅页面的审美称法，不是宫廷档案、赐服记录或族谱证据；不能据此补出“格格”身份、某位公主、具体年代和直传路线。
+    open_questions:
+      - “民间的格格装”这一称法最早由谁、何时使用？
+      - 当地人口中的“格格”是历史身份、舞台想象还是对华美程度的比喻？
+  - id: O-DN-02
+    claim: 地方文旅稿把甸南新娘装的刺绣技巧和风格归因于“宫廷刺绣”；文中没有给出宫廷档案、具体工匠、传入年代或完整师承链。
+    claim_type: attributed
+    period: 2022-05-28 文章发布时；所述历史年代未注
+    actor_ids: [A-DALI-CULTURE-MEDIA]
+    transmission_mechanism: craft_diffusion
+    evidence_ids: [E-L016]
+    story_ids: [story-heqing-diannan-court-label]
+    attributed_to: 网易转载的大理文旅融媒稿件
+    confidence: low
+    supports_form: false
+    limits: 只能作为待核的工艺传播线索；不能证明针法由清宫直接教授，也不能把“宫廷”二字转换成服饰结构或纹样布局。
+    open_questions:
+      - “宫廷刺绣”的技术谱系具体指什么针法和作品？
+      - 甸南本地师承、商路、戏班或婚嫁网络是否有更直接记录？
+  - id: O-DN-03
+    claim: 2016 年，杨文焕依据收集到的老绣品复原了一件甸南云肩，文献记其由两层荷花瓣状绣片围成圆圈，固定在圆形波浪边绣花衣领上。
+    claim_type: documented
+    period: "2016"
+    actor_ids: [A-YANG-WENHUAN]
+    transmission_mechanism: modern_reconstruction
+    evidence_ids: [E-L016]
+    story_ids: []
+    documented_scope: E-L016 记录了复原年份、复原者、依据和可见结构描述。
+    confidence: medium
+    supports_form: false
+    limits: 这是 2016 年复原事件和复原物描述，不是原物仍完整存世的证明，也不能替代当前新娘装同人同套照片。
+    open_questions:
+      - 复原所依据的老绣品年代、藏地和完整图像是什么？
+      - 复原件与原件的尺寸、配色、花瓣数和固定方式差异多大？
+  - id: O-DN-04
+    claim: 甸南新娘在婚礼当天不戴盘盘帽，次日早晨由婆婆束发戴帽并固定；这条材料记录了礼俗时序，不能解释帽子本身的王朝来源。
+    claim_type: documented
+    period: 来源所述当代婚俗；年代未注
+    actor_ids: [A-DIANNAN-HOUSEHOLD]
+    transmission_mechanism: ritual_continuity
+    evidence_ids: [E-L002]
+    story_ids: []
+    documented_scope: E-L002 直接记录婚礼当天不戴帽、次日由婆婆束发戴帽的流程。
+    confidence: medium
+    supports_form: false
+    limits: 礼俗时序不等于帽式起源；不同村落是否仍实行、婆婆之外由谁协助，来源没有交代。
+    open_questions:
+      - 这一礼俗的覆盖村落和起始年代是什么？
+      - 戴帽仪式是否有口述、歌谣或家族记忆？
+  - id: O-DN-05
+    claim: “甸南新娘装由清宫、格格或某位公主直接传入”目前仍是未证实假设；现有材料只支持“宫廷之韵”的称法和“宫廷刺绣”的二手归因。
+    claim_type: hypothesis
+    period: 清代（待核）
+    actor_ids: []
+    transmission_mechanism: court_gift
+    evidence_ids: [E-L016, E-L023]
+    story_ids: []
+    confidence: unresolved
+    supports_form: false
+    limits: 这条记录的是待核传播路线，不是事实；没有人物名、年代、赐服清单、族谱、实物传承链或独立史料前，不能写成历史定论。
+    open_questions:
+      - 是否存在与甸南服饰相关的清代赐服、婚嫁或屯垦档案？
+      - “杨伦/杨抡从京城带回服饰”等口述是否有完整原文、讲述人和年代？
+      - 甸南与鹤庆其他村落、丽江、大理坝区之间的工艺传播路线如何？
+  - id: O-DN-06
+    claim: 地方文旅稿正文直接称甸南白族服装“来源于满清宫廷服装的风格演变”；作者没有给出宫廷档案、具体人物、传入年代、路线或实物序列。
+    claim_type: attributed
+    period: 2022-05-28 文章发布时；所述历史年代未注
+    actor_ids: [A-DALI-CULTURE-MEDIA]
+    transmission_mechanism: court_gift
+    evidence_ids: [E-L016]
+    story_ids: [story-heqing-diannan-yang-lun-return]
+    attributed_to: 网易转载的大理文旅融媒稿件
+    confidence: low
+    supports_form: false
+    limits: 这是媒体作者对整体服装来源的判断，不是已经闭合的宫廷传播史；“满清宫廷服装风格”也没有被拆成可核的款式、裁片、针法或年代。
+    open_questions:
+      - 文章所称“满清宫廷服装风格”具体对应哪些可核实物或图像？
+      - 这一判断来自地方口述、二手文献还是作者概括？
+      - 除杨伦传说外，是否有任职文书、族谱、路引、赐服清单或商路记录？
+  - id: O-DN-07
+    claim: 民间传说称，皇帝封金墩甸南人杨伦为大官；杨伦在京城多年后返乡，带回一套京城流行服饰，此后在本地流传并不断改进。现有文本没有记录讲述人、年代、任职文书或实物传承链。
+    claim_type: local_tradition
+    period: 传说所述年代未注
+    actor_ids: [A-YANG-LUN, A-QING-EMPEROR-TRADITION]
+    transmission_mechanism: other
+    evidence_ids: [E-L016]
+    story_ids: [story-heqing-diannan-yang-lun-return]
+    confidence: low
+    supports_form: false
+    limits: 只能作为地方起源叙事的文本线索，不能证明杨伦确有其任、确曾返乡、带回的是新娘全套服饰，也不能证明它与清宫、格格或公主存在直接关系。原始快照作“杨伦”，检索线索另见“杨抡”，姓名用字尚未核定。
+    open_questions:
+      - 杨伦或杨抡的生平、任职地和返乡年代能否由地方志、族谱或档案核实？
+      - 传说最早由谁讲述、何时被媒体记录？
+      - “一套京城流行服饰”具体包括哪些件，如何演变为甸南新娘装？
+actors:
+  - id: A-DALI-GOV
+    name: 大理州政府网页编写者
+    actor_type: institution
+    status: documented
+    period: 2026-04-07
+    role: 发布“宫廷之韵”“民间的格格装”审美评价
+    evidence_ids: [E-L023]
+    limits: 页面未署具体作者，不能把机构口径当作历史考证结论。
+  - id: A-DALI-CULTURE-MEDIA
+    name: 大理文旅融媒稿及转载编辑
+    actor_type: institution
+    status: documented
+    period: 2022-05-28
+    role: 记录甸南五村、绣法和“宫廷刺绣”归因
+    evidence_ids: [E-L016]
+    limits: 稿件未给出“宫廷刺绣”说的原始学术出处。
+  - id: A-YANG-WENHUAN
+    name: 杨文焕
+    actor_type: person
+    status: documented
+    period: 2016 年复原记录
+    role: 依据老绣品复原甸南云肩的地方服饰实践者
+    evidence_ids: [E-L016]
+    limits: 来源只记录复原事件；其完整师承、藏品来源和口述史仍需另访。
+  - id: A-DIANNAN-HOUSEHOLD
+    name: 甸南新娘家庭与婆家
+    actor_type: community
+    status: documented
+    period: 来源所述当代婚俗
+    role: 婚礼次日束发戴帽礼俗的执行者
+    evidence_ids: [E-L002]
+    limits: 来源没有记录具体家庭、村落差异和讲述人。
+  - id: A-YANG-LUN
+    name: 杨伦（又见“杨抡”异写，待核）
+    actor_type: person
+    status: attributed
+    period: 民间传说；年代未注
+    role: 传说中受封为官、在京城多年后携流行服饰返乡的甸南人
+    evidence_ids: [E-L016]
+    limits: 只出现在媒体转述的民间传说中；没有任职文书、族谱、生卒年或返乡记录，不能把传说人物写成已核实历史人物。
+  - id: A-QING-EMPEROR-TRADITION
+    name: 传说中的皇帝
+    actor_type: tradition_character
+    status: legendary
+    period: 传说所述年代未注
+    role: 传说中封杨伦为官者
+    evidence_ids: [E-L016]
+    limits: 原文没有庙号、年号或姓名，不能据此认指某位具体皇帝，也不能扩写为赐服或指婚。
+transmission_paths:
+  - id: T-DN-QING-COURT-HYPOTHESIS
+    from: 清宫廷或京师（待核）
+    to: 鹤庆甸南新娘装（待核）
+    mechanism: court_gift
+    certainty: hypothesis
+    evidence_ids: [E-L016, E-L023]
+    limits: 现有材料只有“宫廷之韵”和“宫廷刺绣”称谓，没有形成可逐年核对的赐服、人物和物件传承链。
+  - id: T-DN-CLOUD-COLLAR-RECONSTRUCTION
+    from: 老绣品
+    to: 2016 年甸南云肩复原件
+    mechanism: modern_reconstruction
+    certainty: documented
+    evidence_ids: [E-L016]
+    limits: 复原路径可以证明传承整理活动，不能反推原件年代和当前成套装束。
+  - id: T-DN-YANG-LUN-RETURN
+    from: 京师官场服饰（民间传说）
+    to: 鹤庆甸南地方服饰（民间传说）
+    mechanism: 官宦返乡携入
+    certainty: local_tradition
+    evidence_ids: [E-L016]
+    limits: 路线只有一段媒体转述的民间故事，没有人物生平、年代、携入件数、具体衣物或后续演变的独立证据；不能画成已证实的清宫直传路线。
+sources: [S001, S004, S023, S028]
+evidence_ids: [E-L002, E-L013, E-L016, E-L023]
+open_questions:
+  - 甸南新娘装最早可核的年代和实物是什么？
+  - “民间格格装”是何时、由谁开始使用的称法？
+  - 是否存在可核的清代宫廷、格格、公主或赐服人物？
+  - 2016 年复原云肩所依据的老绣品现藏何处？

@@ -1,6 +1,6 @@
 # 02-form/schema · 数据 schema
 
-**用途**：branch / component / source / figure / outfit / style 的 JSON Schema。
+**用途**：branch / component / source / figure / outfit / style / origin / story 的 JSON Schema。
 
 **谁写 / 规矩**：改 schema 要同步改 validate.py 与所有实例。
 

@@ -1,0 +1,21 @@
+id: story-heqing-diannan-yang-lun-return
+branch: heqing-diannan
+title: 杨伦从京城带回服饰的民间传说
+story_type: origin_legend
+status: partial
+variants:
+  - label: 大理文旅融媒稿的民间传说版本
+    narrative: 传说当时的皇帝封金墩甸南人杨伦为大官。杨伦在京城多年，有一年回家休假，带回一套京城流行的服饰；这套服饰从此在本地流传，并在不断改进中形成后来的甸南服饰特色。
+    narrator: 文章没有记录具名讲述人
+    recorded_by: 网易转载大理文旅融媒稿件《雍容大气的鹤庆甸南白族服饰》
+    evidence_ids: [E-L016]
+    limits: 原文只写“民间传说”，没有说明采录时间、讲述人、杨伦任职文书、返乡年份或所带衣物清单；检索线索另见“杨抡”异写，本文快照作“杨伦”。
+origin_claim_ids: [O-DN-06, O-DN-07]
+evidence_ids: [E-L016]
+historical_use: origin_lead
+supports_form: false
+limits: 只能作为起源叙事与后续查证线索，不得扩写成清宫赐服、格格下嫁、公主指婚或已经核实的传播史，也不得据故事补出任何服装结构。
+open_questions:
+  - 杨伦或杨抡是否能在地方志、族谱或任职档案中核实？
+  - 传说的最早讲述人、记录时间和流传村落是什么？
+  - 带回的“京城流行服饰”与甸南新娘装的哪些部件、工艺或穿法有可核关系？

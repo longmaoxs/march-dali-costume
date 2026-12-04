@@ -1,0 +1,20 @@
+id: story-dali-zhoucheng-nanzhao-tie-dye
+branch: dali-zhoucheng
+title: 唐贞元南诏舞队与扎染的转引说法
+story_type: media_retelling
+status: partial
+variants:
+  - label: 云南网“据考证”版本
+    narrative: 文章称扎染历史最早可追溯至西汉；又据“考证”说唐贞元十六年南诏舞队到长安献艺，所着舞衣“裙襦鸟兽草木，文以八彩杂革”即为扎染制成。
+    narrator: 来源以“据考证”转述，未署考证者
+    recorded_by: 云南网《周城村》
+    evidence_ids: [E-L018]
+    limits: 没有原始论文、古籍版本和页码；无法据此建立南诏舞衣到周城服装的连续传播链。
+origin_claim_ids: [O-ZC-03]
+evidence_ids: [E-L018]
+historical_use: prohibited_as_history
+supports_form: false
+limits: 只能作为待核的媒体叙事；不能写成周城服饰起源于唐代，也不能把舞衣形制移给任何周城套装。
+open_questions:
+  - “据考证”的原始出处是什么？
+  - 扎染技术何时、经何路线进入周城？

@@ -1,0 +1,65 @@
+id: object-ratios-heqing-diannan
+branch: heqing-diannan
+status: partial
+measurement_basis: object_dimensions_only
+human_scale_available: false
+drawing_parameters_available: false
+source_evidence: [E-L013]
+source_objects:
+  - evidence_id: E-L013
+    locator: 全文（帽／上衣／下装与围腰／方巾）
+    limits: 文献给出厘米尺寸，但没有同图人体 H、拍摄距离、焦距和穿戴态对照；不能把单件尺寸换算成穿戴比例。
+ratios:
+  - id: OR-DN-HAT-01
+    object: 盘盘帽
+    relation: 帽口直径 / 帽檐直径
+    values: {numerator_cm: 15, denominator_cm: 30, ratio: 0.5}
+    interpretation: 帽口直径是帽檐直径的一半；不等同于头宽 H，也不能据此画佩戴厚度。
+  - id: OR-DN-ROBE-01
+    object: 长衣袖套
+    relation: 袖套长 / 袖套宽
+    values: {numerator_cm: 22, denominator_cm: 25, ratio: 0.88}
+    interpretation: 文献中的袖套宽大于长；没有展开图和穿戴角度时不能确定裁片方向。
+  - id: OR-DN-ROBE-02
+    object: 长衣袖口与袖套
+    relation: 长衣袖口宽 / 袖套宽
+    values: {numerator_cm: 24, denominator_cm: 25, ratio: 0.96}
+    interpretation: 两个宽度接近，但“袖口宽”和“袖套宽”的测量轴可能不同，只能作尺寸对照。
+  - id: OR-DN-APRON-01
+    object: 大围腰
+    relation: 围腰长 / 上口宽
+    values: {numerator_cm: 72, denominator_cm: 72, ratio: 1.0}
+    interpretation: 文献给的长度与上口宽相同；不能由此判断穿戴后垂落长度。
+  - id: OR-DN-APRON-02
+    object: 大围腰
+    relation: 下口宽 / 上口宽
+    values: {numerator_cm: 96, denominator_cm: 72, ratio: 1.3333}
+    interpretation: 下口宽约为上口宽的 1.33 倍；只有正面外形，不能补褶量、曲率或侧厚。
+  - id: OR-DN-APRON-03
+    object: 大围腰侧边
+    relation: 单侧直镶宽 / 上口宽
+    values: {numerator_cm: 16, denominator_cm: 72, ratio: 0.2222}
+    interpretation: 侧边宽约为上口宽的 22.2%；实际落位需展开照片核实。
+  - id: OR-DN-HANDLE-01
+    object: 围腰把手
+    relation: 长 / 宽
+    values: {numerator_cm: 35, denominator_cm: 3.5, ratio: 10.0}
+    interpretation: 文献尺寸呈细长比；不能据此推定系结方向。
+  - id: OR-DN-RIBBON-01
+    object: 飘带
+    relation: 长 / 宽
+    values: {numerator_cm: 58, denominator_cm: 3, ratio: 19.3333}
+    interpretation: 文献尺寸呈细长比；根数、穿戴落点和重叠关系仍 unresolved。
+  - id: OR-DN-SCARF-01
+    object: 方巾
+    relation: 绦须长 / 方巾边长
+    values: {numerator_cm: 10, denominator_cm: 43, ratio: 0.2326}
+    interpretation: 绦须约为边长的 23.3%；不能据此推定三角折叠后的可见外形。
+unresolved:
+  - 帽身厚度、帽口周长与 60 道褶的实际间距
+  - 长衣与袖套的裁片方向、层序和重叠量
+  - 围腰在人体上的垂落长度、弧度、侧厚与系结位置
+  - 方巾的折叠方式、固定位置和正反图案
+open_questions:
+  - 取得同人同套、同图 H 与目标件同框的照片后，逐件重算人体比例。
+  - 取得穿戴态与展开态对照，并记录拍摄距离、焦距与尺度标记。

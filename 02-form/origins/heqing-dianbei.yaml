@@ -1,0 +1,97 @@
+id: origins-heqing-dianbei
+branch: heqing-dianbei
+scope: whole_outfit
+status: partial
+claims:
+  - id: O-DB-01
+    claim: 甸北头饰的蓝布、白色狗牙边和红头绳，被文献解释为蓝天、白云与吉祥；这是对设计含义的记录，不是可独立断代的历史证据。
+    claim_type: attributed
+    period: 文献所述当代解释；年代未注
+    actor_ids: [A-DIANBEI-COMMUNITY]
+    transmission_mechanism: ritual_continuity
+    evidence_ids: [E-L002]
+    story_ids: [story-heqing-dianbei-sky-clouds]
+    attributed_to: 期刊论文《鹤庆甸南与甸北白族服饰的差异》所记录的甸北服饰解释
+    confidence: medium
+    supports_form: false
+    limits: 只能证明文献记录了这一套地方解释，不能证明蓝白配色自某个朝代起就固定如此，也不能据此补出布片层数、褶数或包法。
+    open_questions:
+      - 这套解释最早由谁提出，何时成为地方共识？
+      - 不同年龄档和丧葬场合是否仍使用同一套蓝白红解释？
+  - id: O-DB-02
+    claim: 红头绳顺时针 365 圈、后侧 24 个纵子和 4 只白蝴蝶，被分别解释为一年顺利、二十四节气和四季；现有材料只记录寓意，没有给出起始年代和完整制作规则。
+    claim_type: attributed
+    period: 文献所述当代解释；年代未注
+    actor_ids: [A-DIANBEI-COMMUNITY]
+    transmission_mechanism: ritual_continuity
+    evidence_ids: [E-L002]
+    story_ids: [story-heqing-dianbei-sky-clouds]
+    attributed_to: 期刊论文《鹤庆甸南与甸北白族服饰的差异》
+    confidence: medium
+    supports_form: false
+    limits: 不能证明每一件实物都严格为 365 圈、24 个纵子或 4 只白蝴蝶；实拍曾见六枚银花簪，文献所称白蝴蝶与现见饰件的关系仍未闭合。
+    open_questions:
+      - 365 圈的起止点、计数方法和重做周期是什么？
+      - 24 个纵子是编结还是缝缀，是否为所有年龄档共用？
+      - 文献所称 4 只白蝴蝶与实拍六枚银花簪是否同一物？
+  - id: O-DB-03
+    claim: 甸北已婚头饰被记录为由黑色长头帕，转向劳作时更轻便的白头巾，再到现代圆帽的演替；这条材料记录的是当事人和作者的叙述，不是有连续年份的档案链。
+    claim_type: documented
+    period: 来源所述近现代演变；年份未注
+    actor_ids: [A-DIANBEI-COMMUNITY]
+    transmission_mechanism: local_adaptation
+    evidence_ids: [E-L003]
+    story_ids: [story-heqing-dianbei-headwear-change]
+    documented_scope: E-L003 直接记录了黑巾、白头巾、圆帽三种已婚头饰及其轻便化叙述。
+    confidence: medium
+    supports_form: false
+    limits: 来源没有给出各阶段起止年份、地区差异、并存关系和实物序列，不能画成一条已经完成的年代轴。
+    open_questions:
+      - 黑长帕、白头巾和圆帽各自何时出现、何时并行？
+      - 白头巾是劳作专用，还是某些村落的日常主装？
+  - id: O-DB-04
+    claim: 甸北整套服饰的史前或王朝时期直接源头目前没有可核材料；现有资料只能支持近现代形制差异和当代寓意解释，不能证明某一朝代赐服或某位历史人物直接创制。
+    claim_type: hypothesis
+    period: 待核
+    actor_ids: []
+    transmission_mechanism: unknown
+    evidence_ids: [E-L002, E-L003]
+    story_ids: []
+    confidence: unresolved
+    supports_form: false
+    limits: 这是对研究空白的明确标注，不是“无法证明所以没有历史”的结论；需要地方志、族谱、旧照片、馆藏旧件和传承人口述继续补证。
+    open_questions:
+      - 甸北蓝扇包头是否有清代以前的图像或实物？
+      - 蓝白红三色体系与二十四节气寓意何时合流？
+      - 丧葬改绿绳的习俗覆盖哪些村落和年龄档？
+actors:
+  - id: A-DIANBEI-COMMUNITY
+    name: 鹤庆甸北白族妇女社群
+    actor_type: community
+    status: attributed
+    period: 当代文献所述
+    role: 头饰制作、穿戴和寓意解释的实践社群
+    evidence_ids: [E-L002, E-L003]
+    limits: 文献没有逐条注明讲述人姓名，不能把整段解释归给某一个具名个人。
+  - id: A-DONG-TANGXIU
+    name: 董塘秀
+    actor_type: person
+    status: documented
+    period: 2024–2026 来源记录期
+    role: 草海镇太平村制作包头的手艺人；来源卡记为甸北头饰口述对象
+    evidence_ids: [E-P009]
+    limits: 来源卡只登记姓名与角色，口述原文未成功保存；不能替她扩写历史渊源或具体制作主张。
+transmission_paths:
+  - id: T-DB-HEADWEAR-CHANGE
+    from: 已婚黑长头帕
+    to: 劳作白头巾与现代圆帽
+    mechanism: local_adaptation
+    certainty: documented
+    evidence_ids: [E-L003]
+    limits: 只能表示来源这样描述变化，不能证明所有村落按同一顺序、同一时间完成替换。
+sources: [S004, S005, S014]
+evidence_ids: [E-L002, E-L003, E-P009]
+open_questions:
+  - 甸北服饰最早可追溯到什么年代，是否存在清代以前的连续实物或图像？
+  - 现存“蓝天白云一点红”解释的讲述者、记录史和传播范围是什么？
+  - 黑长帕、白头巾、现代圆帽在村落之间如何并行？
