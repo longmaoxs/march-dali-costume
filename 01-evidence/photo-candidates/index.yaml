@@ -1,0 +1,23 @@
+generated_at: '2026-12-04T05:28:48.351993+00:00'
+status: candidate_only
+warning: Web candidates are leads, not evidence. Verify branch, rights and viewpoint
+  before creating E-P cards.
+branches:
+  heqing-dianbei:
+    total: 120
+    new: 0
+    explicit_branch_metadata: 0
+    query_only: 99
+    manifest: 01-evidence/photo-candidates/heqing-dianbei/manifest.yaml
+  heqing-diannan:
+    total: 120
+    new: 0
+    explicit_branch_metadata: 57
+    query_only: 40
+    manifest: 01-evidence/photo-candidates/heqing-diannan/manifest.yaml
+  dali-zhoucheng:
+    total: 120
+    new: 70
+    explicit_branch_metadata: 99
+    query_only: 21
+    manifest: 01-evidence/photo-candidates/dali-zhoucheng/manifest.yaml
