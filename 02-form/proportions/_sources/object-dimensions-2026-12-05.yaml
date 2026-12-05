@@ -1,0 +1,146 @@
+# 物件尺寸参考（不是人体比例）
+# 这些数字来自文献/标准/馆藏/调研汇编，只有 cm，没有同图 H；
+# 可用于裁片块、结构图和田野基线，不能直接当穿戴比例。
+id: object-dimensions-2026-12-05
+status: reference-only
+human_scale_available: false
+drawing_parameters_available: false
+purpose: 把已找到的物件尺寸集中登记，供结构图/裁片图与田野测量对照；不替代同人同装四视图。
+branches:
+  heqing-diannan:
+    items:
+      - id: ODN-HAT-01
+        object: 盘盘帽
+        values_cm: {brim_diameter: 30, opening_diameter: 15}
+        construction: 平顶+帽口两层，下层60褶，篾环衬
+        source: S-OBJ-DN-01
+        grade: B
+        limits: 帽身厚度、褶间距、佩戴侧面未测
+      - id: ODN-ROBE-01
+        object: 长衫
+        values_cm: {sleeve_shorter_than_shirt: 15, cuff_width: 24}
+        construction: 前摆小腹下，后摆小腿肚；三件不同色长衫
+        source: S-OBJ-DN-01
+        grade: B
+        limits: 裁片方向、层序、重叠量未测
+      - id: ODN-APRON-01
+        object: 大围腰
+        values_cm: {length: 72, top_width: 72, bottom_width: 96, side_band_each: 16}
+        source: S-OBJ-DN-01
+        grade: B
+        limits: 穿戴垂落、弧度、侧厚、系结未测
+      - id: ODN-SASH-01
+        object: 围腰带
+        values_cm: {length: 58, width: 3.5}
+        source: S-OBJ-DN-02
+        grade: B
+        limits: 系结方向、松紧未测
+      - id: ODN-RIBBON-01
+        object: 红色飘带
+        values_cm: {length: 30, width: 4, tail_length_each: 80}
+        source: S-OBJ-DN-03
+        grade: C
+        limits: 根数、落点、重叠未测；需实物复核
+      - id: ODN-SCARF-01
+        object: 方巾
+        values_cm: {side: 43, fringe: 10}
+        source: S-OBJ-DN-01
+        grade: B
+        limits: 折叠方式、固定位置、正反图案未测
+      - id: ODN-SHOE-01
+        object: 绣花鞋
+        construction: 船形，三层牛皮底，左右脚不分
+        source: S-OBJ-DN-03
+        grade: C
+        limits: 鞋长、鞋头宽、后跟高未测
+  heqing-dianbei:
+    items:
+      - id: ODB-HEADSCARF-01
+        object: 少女头巾
+        values_cm: {side: 40}
+        construction: 四角绣蝴蝶；红头绳；麦桔/假辫撑
+        source: S-OBJ-DB-01
+        grade: C
+        limits: 原文1尺2寸，按1尺=33.3cm折算；需实物复核
+      - id: ODB-BACKTAIL-01
+        object: 衣尾
+        values_cm: {length: 80}
+        construction: 与头巾同色，身后飘逸
+        source: S-OBJ-DB-01
+        grade: C
+        limits: 原文二尺四；落点、宽度未测
+      - id: ODB-HAT-MARRIED-01
+        object: 已婚妇女帽
+        values_cm: {brim_diameter: [45, 46, 48]}
+        construction: 大/中/小号；帽内蓝色手巾
+        source: S-OBJ-DB-01
+        grade: C
+        limits: 数字偏大，需实物复核；手巾露出量未测
+      - id: ODB-SILVER-CHAIN-01
+        object: 针筒银链
+        values_cm: {length: 40, chains: 12}
+        construction: 十二生肖；挂胸左前侧
+        source: S-OBJ-DB-02
+        grade: B
+        limits: 上下文为白族妇女银饰，支系归属待核
+  dali-zhoucheng:
+    items:
+      - id: OZC-GIRL-SUIT-01
+        object: 白族女子套装（大理地区少女）
+        values_cm:
+          headdress: [44, 15]
+          top: {height: 88, width: 117, hem: 55}
+          vest: {height: 57, hem: 55}
+          trousers: {waist: 25, length: 98}
+          apron: [57, 46]
+        source: S-OBJ-ZC-01
+        grade: C
+        limits: 百度百科文物词条摘要，原页403；馆藏号/实测人待核；不能直接归周城
+      - id: OZC-RAOSANLING-01
+        object: 大理白族绕三灵女服
+        values_cm: [143, 127]
+        source: S-OBJ-ZC-02
+        grade: B
+        limits: 节庆/绕三灵，不是周城日常；只能作洱海区域参考
+      - id: OZC-APRON-01
+        object: 白族绣花围腰
+        values_cm: {length: 80, width: 55, head_width: 10}
+        source: S-OBJ-ZC-03
+        grade: C
+        limits: 支系未注明；需查原书页码
+sources:
+  S-OBJ-DN-01:
+    citation: 网易《【艺术大理】雍容大气的鹤庆甸南白族服饰》（2022-05-28）
+    url: https://www.163.com/dy/article/H8BQ6Q2R0552BQ2R.html
+    grade: B
+  S-OBJ-DN-02:
+    citation: 大理白族自治州人民政府《白族服饰》
+    url: https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html
+    grade: B
+  S-OBJ-DN-03:
+    citation: 《调研基础资料汇编》（人人文库，18页，2022上传）
+    url: https://www.renrendoc.com/paper/227637508.html
+    grade: C
+    limits: 学生调研汇编，数字需与实物/官方文献复核
+  S-OBJ-DB-01:
+    citation: 《调研基础资料汇编》（人人文库，18页，2022上传）
+    url: https://www.renrendoc.com/paper/227637508.html
+    grade: C
+    limits: 学生调研汇编，数字需与实物/官方文献复核
+  S-OBJ-DB-02:
+    citation: 大理白族自治州人民政府《白族服饰》
+    url: https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html
+    grade: B
+  S-OBJ-ZC-01:
+    citation: 百度百科“白族女子套装”（文物词条）
+    url: https://baike.baidu.com/item/白族女子套装/61439142
+    grade: C
+    limits: 原页403，仅据搜索摘要
+  S-OBJ-ZC-02:
+    citation: 云南民族博物馆藏品页“大理白族绕三灵女服”
+    url: https://www.ynnmuseum.cn/Uploads/hp/YMBBAfs0062danf.html
+    grade: B
+  S-OBJ-ZC-03:
+    citation: 《滇之锦绣：云南特有少数民族服饰考析》画册摘录
+    grade: C
+    limits: 支系未注明，需查原书页码
