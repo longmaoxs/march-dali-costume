@@ -120,6 +120,16 @@ visual_references:
     image: http://www.dlzbwg.cn/upload/img/20200811170215.png
     limits: 仅作围腰/袖口/帽的视觉对照；无 H、无背面，脚部裁切，不能当测量图
     observed: 绿色侧片约占围腰可见宽度的1/4，与16/72≈22%同量级；透视未校正
+  - id: V-YNNM-DALI-ELDER-01
+    branch: dali-zhoucheng
+    subject: 中老年妇女
+    angle: 正面平铺
+    shot: 全身平铺
+    caption: 白族女服（云南大理，中老年）
+    source: 云南民族博物馆藏品页
+    url: https://www.ynnmuseum.cn/collection-1/show-43.html
+    image: http://ynnmuseum.cn/uploads/picture/s5eb11c7e31ad5_1.png
+    limits: 大理地区参考，不能直接归周城；无尺寸、无背面；只能核对部件构成
 sources:
   S-OBJ-DN-01:
     citation: 网易《【艺术大理】雍容大气的鹤庆甸南白族服饰》（2022-05-28）
