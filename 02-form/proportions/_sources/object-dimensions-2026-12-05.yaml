@@ -130,6 +130,16 @@ visual_references:
     url: https://www.ynnmuseum.cn/collection-1/show-43.html
     image: http://ynnmuseum.cn/uploads/picture/s5eb11c7e31ad5_1.png
     limits: 大理地区参考，不能直接归周城；无尺寸、无背面；只能核对部件构成
+  - id: V-YN-EXHIBIT-ZC-BRIDE-01
+    branch: dali-zhoucheng
+    subject: 新娘
+    angle: 正面
+    shot: 全身
+    caption: 周城白族新娘服（云南省博物馆供图，2020“蝴蝶泉边好梳妆”展）
+    source: 云南网《白族服饰精品展将于6月13日在云南省博物馆启幕》
+    url: https://minzu.yunnan.cn/system/2020/06/09/030705352.shtml
+    image: https://society.yunnan.cn/pic/003/017/725/00301772502_1a986a88.png
+    limits: 正面全身；无侧面/背面/H；可核对绣球帽、墨镜、红衣、裤脚、鞋
 sources:
   S-OBJ-DN-01:
     citation: 网易《【艺术大理】雍容大气的鹤庆甸南白族服饰》（2022-05-28）
