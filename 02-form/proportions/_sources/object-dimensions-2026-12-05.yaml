@@ -94,8 +94,8 @@ branches:
           trousers: {waist: 25, length: 98}
           apron: [57, 46]
         source: S-OBJ-ZC-01
-        grade: C
-        limits: 百度百科文物词条摘要，原页403；馆藏号/实测人待核；不能直接归周城
+        grade: B
+        limits: 云南省博物馆藏品卡规格；原物未验，不能直接归周城；原文未给测量人/日期
       - id: OZC-RAOSANLING-01
         object: 大理白族绕三灵女服
         values_cm: [143, 127]
@@ -108,6 +108,18 @@ branches:
         source: S-OBJ-ZC-03
         grade: C
         limits: 支系未注明；需查原书页码
+visual_references:
+  - id: V-DLZ-DN-BRIDE-01
+    branch: heqing-diannan
+    subject: 新娘
+    angle: 斜侧
+    shot: 膝上（脚部裁切）
+    caption: 鹤庆甸南白族新娘服饰
+    source: 大理州博物馆《白族服饰文化专栏·开篇语》
+    url: http://www.dlzbwg.cn/getArticle.go?genre=%E5%B1%95%E8%A7%88&id=65
+    image: http://www.dlzbwg.cn/upload/img/20200811170215.png
+    limits: 仅作围腰/袖口/帽的视觉对照；无 H、无背面，脚部裁切，不能当测量图
+    observed: 绿色侧片约占围腰可见宽度的1/4，与16/72≈22%同量级；透视未校正
 sources:
   S-OBJ-DN-01:
     citation: 网易《【艺术大理】雍容大气的鹤庆甸南白族服饰》（2022-05-28）
@@ -132,10 +144,10 @@ sources:
     url: https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html
     grade: B
   S-OBJ-ZC-01:
-    citation: 百度百科“白族女子套装”（文物词条）
-    url: https://baike.baidu.com/item/白族女子套装/61439142
-    grade: C
-    limits: 原页403，仅据搜索摘要
+    citation: 云南省博物馆藏“白族女子套装”（鸿蒙艺术云库藏品卡）
+    url: https://www.hongmengyishu.com/portal/article/index/id/469751.html
+    grade: B
+    limits: 馆藏卡规格；原物未验；与百度百科词条数字一致
   S-OBJ-ZC-02:
     citation: 云南民族博物馆藏品页“大理白族绕三灵女服”
     url: https://www.ynnmuseum.cn/Uploads/hp/YMBBAfs0062danf.html
