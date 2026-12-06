@@ -140,6 +140,17 @@ visual_references:
     url: https://minzu.yunnan.cn/system/2020/06/09/030705352.shtml
     image: https://society.yunnan.cn/pic/003/017/725/00301772502_1a986a88.png
     limits: 正面全身；无侧面/背面/H；可核对绣球帽、墨镜、红衣、裤脚、鞋
+  - id: V-SOHU-EXHIBIT-DN-BRIDE-01
+    branch: heqing-diannan
+    subject: 新娘
+    angle: 正面
+    shot: 全身
+    caption: 鹤庆甸南白族新娘服（“蝴蝶泉边好梳妆”展）
+    source: 搜狐《『展览预告』蝴蝶泉边好梳妆——白族服饰精品展》
+    url: https://www.sohu.com/a/400501627_120381643
+    image: https://p1.itc.cn/q_70/images03/20200608/1c02b108f72f4c59bc7539fd5e823202.jpeg
+    limits: 仅正面；无侧面/背面/H；展签称四件衬衫、两件比甲，与文献“三件长衫”不同，可能是不同套/不同时期，待核
+    observed: 黑色盘盘帽帽花在左；黑缎比甲+红纹袖+蓝绣袖套；粉绿方巾在腰左；红腰带；黑围腰+绿侧片；黑裤；红绣鞋
 sources:
   S-OBJ-DN-01:
     citation: 网易《【艺术大理】雍容大气的鹤庆甸南白族服饰》（2022-05-28）
