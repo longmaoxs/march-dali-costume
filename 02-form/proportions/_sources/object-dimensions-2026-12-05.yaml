@@ -115,6 +115,13 @@ branches:
         source: S-OBJ-ZC-03
         grade: C
         limits: 支系未注明；需查原书页码
+      - id: OZC-MID-TOP-01
+        object: 周城型中年妇女盛装上衣
+        values_cm: {length: 87.0, width: 107.0}
+        construction: 圆领右衽大襟，蓝色斜纹棉布，前短后长，前片及膝，后片及臀，袖口反折，后摆六道花边
+        source: S-OBJ-ZC-04
+        grade: B
+        limits: 平铺实物尺寸；宽按通袖解待核；背面图见 V-CTCCC-ZC-MID-TOP-BACK-01
       - id: OZC-ELDER-VEST-01
         object: 周城型老妇盛装·立领右衽黑绒布背心
         values_cm: {length: 71.5, width: 61.0}
@@ -216,6 +223,16 @@ visual_references:
     url: https://zhuanlan.zhihu.com/p/157866268
     image: https://picx.zhimg.com/v2-156520ca93a2355aecc6d06b1e1b5fc6_1440w.jpg
     limits: 人台/坐姿；无 H、无背面；可核对上身层序、帽花、围腰正面
+  - id: V-CTCCC-ZC-MID-TOP-BACK-01
+    branch: dali-zhoucheng
+    subject: 中年
+    angle: 背面（实物平铺）
+    shot: 上衣背面
+    caption: 周城型中年妇女盛装上衣（背面）
+    source: 辅仁大学中华服饰文化中心 CTCCC 数位博物馆
+    url: https://ctccctemp.fju.edu.tw/cultural_clothes/%E4%B8%8A%E8%A1%A3-393/
+    image: https://ctccctemp.fju.edu.tw/wp-content/uploads/import-2026-06/CTCCC-0061250000002.jpg
+    limits: 实物平铺背面；非真人；无 H；可核对后背/后摆六道花边/袖口
   - id: V-CTCCC-ZC-ELDER-VEST-BACK-01
     branch: dali-zhoucheng
     subject: 老年
