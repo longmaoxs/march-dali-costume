@@ -151,6 +151,27 @@ visual_references:
     image: https://p1.itc.cn/q_70/images03/20200608/1c02b108f72f4c59bc7539fd5e823202.jpeg
     limits: 仅正面；无侧面/背面/H；展签称四件衬衫、两件比甲，与文献“三件长衫”不同，可能是不同套/不同时期，待核
     observed: 黑色盘盘帽帽花在左；黑缎比甲+红纹袖+蓝绣袖套；粉绿方巾在腰左；红腰带；黑围腰+绿侧片；黑裤；红绣鞋
+  - id: V-CCWB-DN-BRIDE-SIDE-01
+    branch: heqing-diannan
+    subject: 新娘
+    angle: 严格侧面（上半身）
+    shot: 上半身
+    caption: 甸南新娘侧面：盘盘帽侧厚、袖套层、围腰侧片
+    source: 春城晚报·开屏新闻《追风逐花 爱在大理｜鹤庆甸南，邂逅古老的白族新娘装》，赵杰伟 摄
+    url: https://www.ccwb.cn/content/202404/19/c682232.html
+    image: https://www.ccwb.cn/pic/202404/19/20240419172332NEC8DH.jpg
+    limits: 上半身，膝下未入画；无 H；不能当全身四视图；可核对帽侧厚、袖套层、围腰侧片
+    observed: 帽侧厚与倾斜可见；白底黑线绣袖套+黑/蓝/绿/粉多层滚边；黑比甲侧缝；绿侧片；银链/珠串；耳环/手镯
+  - id: V-CCWB-DN-BRIDE-DETAIL-01
+    branch: heqing-diannan
+    subject: 新娘
+    angle: 斜侧（上半身）
+    shot: 上半身
+    caption: 甸南新娘斜侧：方巾、流苏、银链、帽花
+    source: 春城晚报·开屏新闻，赵杰伟 摄
+    url: https://www.ccwb.cn/content/202404/19/c682232.html
+    image: https://www.ccwb.cn/pic/202404/19/202404191723091JM1M5.jpg
+    limits: 上半身；无 H；不能当全身四视图；可核对粉绿方巾/流苏/银链/帽花
 sources:
   S-OBJ-DN-01:
     citation: 网易《【艺术大理】雍容大气的鹤庆甸南白族服饰》（2022-05-28）
