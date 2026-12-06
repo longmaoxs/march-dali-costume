@@ -16,6 +16,13 @@ branches:
         source: S-OBJ-DN-01
         grade: B
         limits: 帽身厚度、褶间距、佩戴侧面未测
+      - id: ODN-HAT-02
+        object: 盘盘帽帽花
+        values_cm: {sunflower_diameter: 7}
+        construction: 黄/红/绿亮片+琉璃泡四层；帽花在左，用于辨认帽子方位
+        source: S-OBJ-DN-04
+        grade: B
+        limits: 仅帽花直径；花瓣数、层间距、固定方式未测
       - id: ODN-ROBE-01
         object: 长衫
         values_cm: {sleeve_shorter_than_shirt: 15, cuff_width: 24}
@@ -172,6 +179,16 @@ visual_references:
     url: https://www.ccwb.cn/content/202404/19/c682232.html
     image: https://www.ccwb.cn/pic/202404/19/202404191723091JM1M5.jpg
     limits: 上半身；无 H；不能当全身四视图；可核对粉绿方巾/流苏/银链/帽花
+  - id: V-ZHIHU-DN-BRIDE-SEATED-01
+    branch: heqing-diannan
+    subject: 新娘
+    angle: 斜侧（坐姿）
+    shot: 上半身/坐姿
+    caption: 甸南新娘坐姿模特（策展人访谈：坐姿为展示上身）
+    source: 知乎《『白族服饰精品展』对话策展人（下）精妙细节》
+    url: https://zhuanlan.zhihu.com/p/157866268
+    image: https://picx.zhimg.com/v2-156520ca93a2355aecc6d06b1e1b5fc6_1440w.jpg
+    limits: 人台/坐姿；无 H、无背面；可核对上身层序、帽花、围腰正面
 sources:
   S-OBJ-DN-01:
     citation: 网易《【艺术大理】雍容大气的鹤庆甸南白族服饰》（2022-05-28）
@@ -181,6 +198,11 @@ sources:
     citation: 大理白族自治州人民政府《白族服饰》
     url: https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html
     grade: B
+  S-OBJ-DN-04:
+    citation: 知乎《『白族服饰精品展』对话策展人（下）精妙细节》（云南省博物馆展览办段羽访谈）
+    url: https://zhuanlan.zhihu.com/p/157866268
+    grade: B
+    limits: 策展人口述/展签；帽花尺寸与四层结构可核对，未给测量人/日期
   S-OBJ-DN-03:
     citation: 《调研基础资料汇编》（人人文库，18页，2022上传）
     url: https://www.renrendoc.com/paper/227637508.html
