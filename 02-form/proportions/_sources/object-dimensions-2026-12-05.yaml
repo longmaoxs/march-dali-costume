@@ -32,10 +32,10 @@ branches:
         limits: 裁片方向、层序、重叠量未测
       - id: ODN-APRON-01
         object: 大围腰
-        values_cm: {length: 72, top_width: 72, bottom_width: 96, side_band_each: 16}
+        values_cm: {length: 72, top_width: 72, bottom_width: 96, side_band_each: [14, 16]}
         source: S-OBJ-DN-01
         grade: B
-        limits: 穿戴垂落、弧度、侧厚、系结未测
+        limits: 侧边14/16两说；穿戴垂落、弧度、侧厚、系结未测
       - id: ODN-SASH-01
         object: 围腰带
         values_cm: {length: 58, width: 3.5}
@@ -50,16 +50,44 @@ branches:
         limits: 根数、落点、重叠未测；需实物复核
       - id: ODN-SCARF-01
         object: 方巾
-        values_cm: {side: 43, fringe: 10}
+        values_cm: {side: 43, fringe: [8, 10]}
         source: S-OBJ-DN-01
         grade: B
         limits: 折叠方式、固定位置、正反图案未测
       - id: ODN-SHOE-01
         object: 绣花鞋
-        construction: 船形，三层牛皮底，左右脚不分
-        source: S-OBJ-DN-03
-        grade: C
+        construction: 船形，三层牛皮底，左右脚不分；桃红绸面，鞋叶绣如意
+        source: S-OBJ-DN-05
+        grade: B
         limits: 鞋长、鞋头宽、后跟高未测
+      - id: ODN-SLEEVE-01
+        object: 袖套
+        values_cm: {length: 22, width: 25, trim_widths: [4, 0.6, 0.6, 0.6, 0.6, 0.6, 1.5, 0.4, 0.4, 0.4, 0.4]}
+        construction: 套在长衣袖外；花边依次4 + 五道0.6 + 1.5 + 四道0.4；外绣牡丹/菊花/凤凰
+        source: S-OBJ-DN-05
+        grade: B
+        limits: 穿戴层序、露出2–3cm、固定方式未测
+      - id: ODN-VEST-01
+        object: 立领右衽坎肩
+        values_cm: {armhole: 35}
+        construction: 肩窝35；红/黑金绒；银制空心圆扣
+        source: S-OBJ-DN-05
+        grade: B
+        limits: 衣长、胸宽、摆宽未测
+      - id: ODN-APRON-HANDLE-01
+        object: 围腰把手
+        values_cm: {length: 35, width: 3}
+        construction: 双层，红色面料
+        source: S-OBJ-DN-05
+        grade: B
+        limits: 固定位置、绣样未测
+      - id: ODN-SILVER-CHAIN-01
+        object: 针筒银链
+        values_cm: {length: 40, chains: 12}
+        construction: 12条银链；中段石锁状饰物；下端十二生肖坠；挂左前胸
+        source: S-OBJ-DN-05
+        grade: B
+        limits: 单链直径、重量、针筒尺寸未测
   heqing-dianbei:
     items:
       - id: ODB-HEADSCARF-01
@@ -115,6 +143,20 @@ branches:
         source: S-OBJ-ZC-03
         grade: C
         limits: 支系未注明；需查原书页码
+      - id: OZC-BRIDE-HAT-01
+        object: 周城新娘塔形帽
+        values_cm: {height: 40, diameter: 15}
+        construction: 铁丝塔形帽胎，内衬布，满饰花/料珠；额前亮珠串帘；两侧白珠串
+        source: S-OBJ-ZC-05
+        grade: C
+        limits: 帽围、重量、珠串长度未测；来源为二次转载，需馆藏卡复核
+      - id: OZC-BRIDE-ROBE-01
+        object: 周城新娘上衣
+        values_cm: {length: 96, sleeve_span: 124}
+        construction: 桃红布地，直领右衽，布纽，开衩；二叠套袖；后襟/摆镶绣藤条纹
+        source: S-OBJ-ZC-05
+        grade: C
+        limits: 胸宽、摆宽、袖口宽未测；来源为二次转载
       - id: OZC-MID-TOP-01
         object: 周城型中年妇女盛装上衣
         values_cm: {length: 87.0, width: 107.0}
@@ -295,6 +337,16 @@ sources:
     url: https://ctccctemp.fju.edu.tw/collection/
     grade: B
     limits: 藏品卡尺寸与实物图；非真人穿戴；无 H
+  S-OBJ-DN-05:
+    citation: 陈萍《鹤庆甸南白族新娘服赏析》（大理州博物馆，2014）
+    url: https://blog.sina.com.cn/s/blog_130cf963d0102v8zd.html
+    grade: B
+    limits: 博物馆人员调查；尺寸为单套；部分为文字描述，未给测量人/日期
+  S-OBJ-ZC-05:
+    citation: 丽人服装网《白族女装有哪些？白族女装分类》（转载博物馆数据）
+    url: http://m.ef43.com.cn/data/2016-04-12/220254.html
+    grade: C
+    limits: 二次转载；周城新娘帽/衣尺寸需馆藏卡复核
   S-OBJ-ZC-03:
     citation: 《滇之锦绣：云南特有少数民族服饰考析》画册摘录
     grade: C
