@@ -1,0 +1,23 @@
+id: N-012
+type: negative
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 四张配图无独立图注，不能逐人硬归支系
+source: http://www.wenlvnews.com/p/2769.html
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+claim: E-P901至E-P904所在页面虽锚定右所镇团结村，但四图均无独立图注，不能逐人认定为邓川/右所白族服饰正、侧、背样本。
+against: eryuan-dengchuan
+basis:
+- 页面正文明确右所镇团结村、以白族为主，但HTML图片节点没有alt或独立caption。
+- 照片中人物与其他村人员、参观者或培训学员的可能关系未被正文排除。
+- 页面级地名只能支持候选，不足以证明每位穿者身份。
+confidence: open
+action: '四条照片均标 candidate_only: true；报告按候选照片统计，不写成已定支系四视图。'
+fills:
+- eryuan-dengchuan×2010后×支系归属
+status: provisional
+review: pending

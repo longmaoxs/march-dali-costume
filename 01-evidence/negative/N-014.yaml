@@ -1,0 +1,25 @@
+id: N-014
+type: negative
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 县政府凤凰帽页只有凤羽锚点，不能替代右所本地证据
+source: http://www.eryuan.gov.cn
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+claim: 本次抓到的2023年县政府凤凰帽页只写凤羽，不能单独证明当下右所或邓川的凤凰帽实践。
+against: eryuan-dengchuan
+basis:
+- 页面正文对象明确为“凤羽”白族妇女服饰。
+- 本次落盘正文为 output/raw/eryuan-gov-fenghuang.txt，页题《【图说洱源】凤凰帽 - 洱源县人民政府》；落盘 HTML 未保留文章深层
+  URL，故来源只记站根和本地落盘页。
+- 主库E-L014有邓川、右所流布旧述，但本次没有取得右所独立锚点的新页。
+- 同一帽名的跨村流布不能替代本地穿着记录。
+confidence: open
+action: 不把县政府页新增为本支直接证据；保留主库旧线索并标注待核。
+fills:
+- eryuan-dengchuan×2010后×头饰
+status: provisional
+review: pending

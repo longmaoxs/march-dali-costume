@@ -34,4 +34,5 @@ width_px: 1000
 height_px: 1500
 note: 全库第一张「男装全身」，此前 17 套、58 张全是女装。 媒体转载图，仅作形制核对与画稿参照，不可分发。
 occasion: festival
-age_group: young
+age_group: 青年
+age_group_raw: young

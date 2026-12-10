@@ -1,0 +1,20 @@
+id: E-L039
+type: literature
+branch: jianchuan-jinhua
+branches:
+- jianchuan-jinhua
+- jianchuan-sanhe
+- jianchuan-shaxi
+title: 白族服饰（下）·剑川类型（坝区／三河／东山／米子坪）与沙溪妇女服饰
+source: web-wechat-baizu-xia
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+locator: “剑川”一节
+excerpt: excerpts/E-L039.md
+era: 2010后
+topic: 上装
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 把剑川拆成坝区/三河/东山/米子坪四类，并给出沙溪镇妇女服饰图注；可作剑川内部支系划分依据，需找原图与县政府页面。

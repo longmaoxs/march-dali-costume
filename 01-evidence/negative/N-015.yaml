@@ -1,0 +1,23 @@
+id: N-015
+type: negative
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 搜狐凤凰帽传说发生在凤羽鸟吊山，不能直接当邓川地方传说
+source: https://www.sohu.com/a/66819398_375072
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+claim: 搜狐所载凤凰帽传说中的故事地点是洱源凤羽鸟吊山，不能未经转述说明就直接登记为邓川/右所本地传说。
+against: eryuan-dengchuan
+basis:
+- 正文开头明确写“在洱源凤羽鸟吊山脚下”。
+- 故事本身没有给出邓川或右所的讲述人、地点和日期。
+- 另一篇右所团结村报道把凤凰帽传说与“洱源、邓川一带”相连，但仍是转述。
+confidence: open
+action: 不把搜狐传说页新增为本支口述；只保留为凤羽传说对照材料。
+fills:
+- eryuan-dengchuan×2010后×传说
+status: provisional
+review: pending

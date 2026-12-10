@@ -1,0 +1,30 @@
+id: E-L055
+type: literature
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: “邓川镇”的意思、由来：民风民俗·服饰
+source: http://www.cnenc.net/b443475.html
+author: 中文百科全书（未署名汇编）
+year: 不详
+publisher: 中文百科全书
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+era: 不详
+topic: 头饰
+locator: 民风民俗 > 服饰 > 头饰/领褂/围裙
+excerpt: excerpts/E-L055.md
+fills:
+- eryuan-dengchuan×不详×头饰
+- eryuan-dengchuan×不详×上装
+- eryuan-dengchuan×不详×下装
+use_for:
+- 头饰
+- 上装
+- 下装
+branch_basis: 页面标题与正文均以邓川镇为对象，服饰段明确写“邓川地区”。
+note: 单源；cnenc、jj22、xumap 的服饰段高度同文，不能互相当作独立佐证。原文描述含历史与现状，未给出逐项年代。 主 Agent 已核原文。
+status: provisional
+review: pending

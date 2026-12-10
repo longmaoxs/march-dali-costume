@@ -1,0 +1,18 @@
+id: E-L025
+type: literature
+grade: A
+title: 白族丧葬习俗（州政府）／白孝·红孝／马登孝布
+source: S032
+license: reference-only
+excerpt: excerpts/E-L025.md
+locator: 丧葬：守灵、出殡、孝服
+observed_at: '2026-12-03'
+era_note: 丧服：孝男孝女头包约 1.8 m×0.3 m 白布（马登记三尺五），穿白衣白鞋；红孝两种——白孝两角缝红绒球，或直接用同等尺寸红布包头；孙辈及重孙白布上带红布
+links:
+- branch: dali-yunnan
+  outfit: funeral
+  parts:
+  - head
+  - shirt
+  - trousers
+  - shoes

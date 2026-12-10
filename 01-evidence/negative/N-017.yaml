@@ -1,0 +1,23 @@
+id: N-017
+type: negative
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 四张候选照片没有严格侧面或背面视图
+source: http://www.wenlvnews.com/p/2769.html
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+claim: E-P901至E-P904不能组成正面、严格侧面、背面的四视图覆盖，尤其缺少严格侧面和头饰背面。
+against: eryuan-dengchuan
+basis:
+- 三张人物图的视觉摘记支持正面或群体中景，未给出90度侧面条件。
+- E-P904为无人绣品特写，不能承担穿着状态背面视图。
+- 同一页面配图不证明同一人同一套服装。
+confidence: open
+action: 报告不宣称侧背覆盖完成；后续应找同人同套多视图或明确背面头饰图。
+fills:
+- eryuan-dengchuan×2010后×支系归属
+status: provisional
+review: pending

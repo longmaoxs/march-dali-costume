@@ -1,0 +1,24 @@
+id: E-M010
+type: object
+branch: dali-zhoucheng
+branches:
+- dali-zhoucheng
+title: CTCCC 数位博物馆·白族围腰带
+source: ctccc-0031680000
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+object_type: 围腰带
+holder: 辅仁大学 CTCCC 数位博物馆
+dimensions:
+  长: 94.6 cm
+  宽: 15.5 cm
+measured_by: 馆方著录
+condition: ''
+photo_set: ''
+era: ''
+topic: 下装
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 登录编号 0031680000；刺绣；白族围腰带，与周城腰带 94.6×15.5 数值一致，可互证。

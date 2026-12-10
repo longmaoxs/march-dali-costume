@@ -27,3 +27,14 @@ links:
   - apron
   - trousers
   - shoes
+
+# --- annotated ---
+era: "2010后"
+topic: "支系归属"
+era_basis: "州政府"
+review: "pending"
+recorded_by: "mausbot"
+
+# --- annotated ---
+branches: ["dali", "heqing-diannan"]
+branch_basis: "初判：据标题/正文所指支系，待核"

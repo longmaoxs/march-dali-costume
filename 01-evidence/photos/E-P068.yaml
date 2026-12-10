@@ -9,7 +9,7 @@ license_class: internal-only
 photo_type: web
 observed_at: '2026-12-03'
 gender: none
-angle: 斜侧（后）
+angle: 斜侧
 parts:
 - head
 - silver
@@ -29,3 +29,4 @@ width_px: 1080
 height_px: 592
 note: 全库第一次看到「后沿翘起」这一关键结构；此前只有正面照。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
 occasion: festival
+angle_raw: 斜侧（后）

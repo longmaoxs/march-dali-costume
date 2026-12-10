@@ -9,7 +9,7 @@ license_class: internal-only
 photo_type: web
 observed_at: '2026-12-03'
 gender: women
-angle: 正面（群体）
+angle: 正面
 parts:
 - head
 - shirt
@@ -33,4 +33,6 @@ width_px: 648
 height_px: 432
 note: 全身＋群体，可与 E-P032–037 的头部特写互补。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
 occasion: festival
-age_group: young
+age_group: 青年
+angle_raw: 正面（群体）
+age_group_raw: young

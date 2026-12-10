@@ -24,3 +24,14 @@ links:
   - coat
   - trousers
   - shoes
+
+# --- annotated ---
+era: "2010后"
+topic: "头饰"
+era_basis: "云南网"
+review: "pending"
+recorded_by: "mausbot"
+
+# --- annotated ---
+branches: ["dali-zhoucheng"]
+branch_basis: "初判：据标题/正文所指支系，待核"

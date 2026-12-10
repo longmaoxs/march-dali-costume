@@ -1,0 +1,23 @@
+id: N-016
+type: negative
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 未找到同时具备讲述人、身份、日期、地点与公开同意的合规口述
+source: 检索日志与已落盘来源页
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+claim: 本轮未找到同时具备讲述人、身份、访谈日期、地点、录音或转写以及公开同意的邓川/右所白族服饰口述。
+against: eryuan-dengchuan
+basis:
+- 新闻报道中的引语属于记者转述，没有单独访谈同意和可核录音。
+- 传说文献没有现实讲述人、访谈日期和地点。
+- 缺少 consent 不得生成 E-O 口述记录。
+confidence: open
+action: 不创建 oral YAML；以本反证满足口述槽位，并保留 E-L904 为传说文献而非口述。
+fills:
+- eryuan-dengchuan×2010后×传说
+status: provisional
+review: pending

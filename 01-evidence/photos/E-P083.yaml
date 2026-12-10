@@ -1,0 +1,44 @@
+id: E-P083
+type: photo
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 右所镇团结村白族刺绣报道配图1（页面级候选）
+source: http://www.wenlvnews.com/p/2769.html
+url: http://img.wenlvnews.com/a/10001/201905/b305bbc3891dceaa2699f3892ce4b76f.jpeg
+local: ''
+grade: C
+license: unknown
+portrait_rights: unknown
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+era: 2010后
+topic: 头饰
+angle: 正面
+age_group: 混合
+gender: women
+distance: 中景
+wear_state: worn
+person_count: 2
+width_px: 800
+height_px: 450
+sha256: 88ca4be6d3b3b891c45f9ff0959644f84fbc988596772f086b206f9e0d3933d7
+phash: 630b0e62a979b336
+parts:
+- 头饰
+- 上装
+- 工艺
+visual_check: done
+visual_review_file: output/visual/E-P901.md
+candidate_only: true
+fills:
+- eryuan-dengchuan×2010后×头饰
+use_for:
+- 头饰
+- 上装
+branch_basis: 正文明确写右所镇团结村、以白族为主的多民族聚居村；为页面级支系锚点，不是逐人身份证明。
+note: 正文页面级锚点，无独立图注，不能据此指定每位穿者所属支系。可见两位女性：左侧蓝白包头、白底蓝花上衣、深红马甲；右侧蓝白格纹包头、亮蓝内搭、黑外套。仅为候选照片。
+  主 Agent 已核图与来源页。
+status: provisional
+review: pending
+storage: external

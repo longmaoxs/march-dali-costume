@@ -1,0 +1,21 @@
+id: E-L034
+type: literature
+branch: dali-zhoucheng
+branches:
+- dali-zhoucheng
+- dali-shangguan
+- dali-haidong
+- dali-wase
+title: 非遗苍洱·白族服饰印象（周城／上关双廊／海东挖色／太邑者摩的分辨）
+source: web-wechat-feiyi-canger
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+locator: 开头段
+excerpt: excerpts/E-L034.md
+era: 2010后
+topic: 支系归属
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 直接点出“上关双廊”为可辨识的服饰单元，可作该支存在的文字锚点；无结构描述。

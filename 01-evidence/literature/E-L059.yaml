@@ -1,0 +1,21 @@
+id: E-L059
+type: literature
+branch: eryuan-fengyu
+branches:
+- eryuan-fengyu
+title: 大理洱源凤羽白族女性服饰研究（《中国民族博览》2020-06）
+source: https://www.cnki.com.cn/Article/CJFDTotal-MZBL202006078.htm
+author: 高子涵
+year: '2020'
+publisher: 中国民族博览
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+era: 2010后
+topic: 上装
+locator: 摘要
+excerpt: excerpts/E-L059.md
+status: provisional
+review: pending
+recorded_by: mausbot（已核原文）
+note: 目前只拿到摘要，全文需权限；摘要明确指出凤羽服饰“与洱海白族相比…较为素雅”。

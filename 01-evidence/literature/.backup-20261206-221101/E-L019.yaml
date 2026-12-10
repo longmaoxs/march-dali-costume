@@ -1,0 +1,18 @@
+id: E-L019
+type: literature
+grade: B
+title: 搜狐·大理文旅「鹤庆人的浪漫」（甸北盛装与围腰工艺）
+source: S025
+license: reference-only
+excerpt: excerpts/E-L019.md
+locator: 全文（网络页，已存快照）
+observed_at: '2026-12-02'
+era_note: 甸北盛装＝精致包头＋刺绣围腰；围腰是「最见功夫」处：深色布面、花草蝴蝶飞鸟虫鱼、缀串珠、下摆细流苏与飘带；绣样母题取自鹤庆日常（荷花/兰草/山茶/白鹤）
+links:
+- branch: heqing-dianbei
+  outfit: daily
+  parts:
+  - apron
+  - ribbon
+  - vest
+  - shirt

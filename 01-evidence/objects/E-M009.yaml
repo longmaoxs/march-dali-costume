@@ -1,0 +1,24 @@
+id: E-M009
+type: object
+branch: dali-yunnan
+branches:
+- dali-yunnan
+title: 云南民族博物馆·大理白族绕三灵女服
+source: ynnmuseum-raosanling
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+object_type: 女服
+holder: 云南民族博物馆
+dimensions:
+  通高: 143 cm
+  通宽: 127 cm
+measured_by: 馆方著录
+condition: ''
+photo_set: ''
+era: ''
+topic: 上装
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 绕三灵（绕山灵）仪式女服，馆方给 143×127 cm；仪式场合专用。

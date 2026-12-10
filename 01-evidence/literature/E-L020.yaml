@@ -19,3 +19,18 @@ links:
   - trousers
   - shawl
   - scarf
+
+# --- annotated ---
+era: "2010后"
+topic: "上装"
+era_basis: "搜狐"
+review: "pending"
+recorded_by: "mausbot"
+
+# --- annotated ---
+branches: ["jianchuan"]
+branch_basis: "初判：据标题/正文所指支系，待核"
+
+# --- annotated ---
+branches: ["jianchuan-sanhe"]
+branch_basis: "细化为 L3：据原文所列地名/支系，待核"

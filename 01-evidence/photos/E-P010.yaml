@@ -6,7 +6,7 @@ source: S014
 grade: B
 license: reference-only
 observed_at: 2024–2026
-angle: 侧面
+angle: 严格侧面
 parts:
 - head
 - silver
@@ -32,3 +32,4 @@ photo_type: web
 license_class: internal-only
 gender: women
 gender_source: inferred_from_title
+angle_raw: 侧面

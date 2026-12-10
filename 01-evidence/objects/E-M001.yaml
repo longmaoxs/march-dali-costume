@@ -1,0 +1,30 @@
+id: E-M001
+type: object
+branch: dali-yunnan
+title: 云南省博物馆藏·白族女子套装（头饰／上衣／褂／裤／围腰）
+source: hongmengyishu-469751
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+object_type: 套装
+holder: 云南省博物馆
+material: ''
+technique: ''
+condition: ''
+dimensions:
+  头饰: 44×15 cm
+  上衣: 通高 88 / 宽 117 / 摆 55 cm
+  褂: 通高 57 / 摆 55 cm
+  裤: 腰 25 / 长 98 cm
+  围腰: 57×46 cm
+measured_by: 馆方著录（第三方聚合页转录）
+measured_at: ''
+photo_set: ''
+era: 近现代
+topic: 上装
+branches:
+- dali-yunnan
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 近现代白族女子套装，馆方给出逐件尺寸；支系未标，按 L1 记，待查馆藏卡。

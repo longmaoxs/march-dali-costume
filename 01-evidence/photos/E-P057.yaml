@@ -8,7 +8,7 @@ license: reference-only
 license_class: internal-only
 photo_type: web
 observed_at: '2026-12-02'
-angle: 斜前
+angle: 斜侧
 parts:
 - bag
 variants: []
@@ -27,3 +27,4 @@ height_px: 607
 note: 云龙山地通层，未定位到村。 媒体转载图，仅作形制核对与画稿参照，不可分发。
 gender: women
 gender_source: inferred_from_title
+angle_raw: 斜前

@@ -9,7 +9,7 @@ license_class: internal-only
 photo_type: web
 observed_at: '2026-12-03'
 gender: mixed
-angle: 正面（双人）
+angle: 正面
 parts:
 - head
 - coat
@@ -36,4 +36,6 @@ width_px: 600
 height_px: 900
 note: 一张覆盖两个性别、两个变体；新娘花冠是周城最缺的「整顶」证据。 媒体转载图，仅作形制核对与画稿参照，不可分发。
 occasion: wedding
-age_group: young
+age_group: 青年
+angle_raw: 正面（双人）
+age_group_raw: young

@@ -1,0 +1,19 @@
+id: E-L032
+type: literature
+branch: eryuan-fengyu
+branches:
+- eryuan-fengyu
+title: 民间传说·白族姑娘戴凤凰帽的由来（洱源凤羽鸟吊山）
+source: web-qulishi-2016
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+locator: 传说正文
+excerpt: excerpts/E-L032.md
+era: 不详
+topic: 传说
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 传说文本，解释凤凰帽的来历与象征；只能作文化语境，不能当形制证据。
+genre: legend

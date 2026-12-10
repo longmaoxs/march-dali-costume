@@ -1,0 +1,35 @@
+id: E-P088
+type: photo
+branch: eryuan-fengyu
+branches:
+- eryuan-fengyu
+title: 凤凰帽银饰与红宝石特写
+source: http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/content_1988831137840074752.html
+url: http://www.eryuan.gov.cn/eyxrmzf/c102744/1988831137840074752/toDijLAo.jpg
+storage: external
+grade: C
+license: reference-only
+license_class: reference-only
+observed_at: '2026-12-06'
+recorded_by: mausbot（已核图）
+angle: 特写
+parts:
+- head
+- silver
+age_group: 中年
+distance: 中景
+wear_state: worn
+staged: false
+occlusion: 0.1
+gender: women
+gender_source: inferred_from_title
+photo_type: web
+width_px: 648
+height_px: 461
+visual_check: done
+candidate_only: true
+portrait_rights: unknown
+status: provisional
+review: pending
+branch_basis: 页面为洱源县政府“图说洱源·凤凰帽”，正文明确凤羽；图无独立图注，按页面级锚点记。
+note: 凤凰帽局部：满缀银珠、银花与红色宝石，顶部银丝花冠；可作银饰工艺与冠面结构参照。

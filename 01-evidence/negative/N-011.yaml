@@ -1,0 +1,22 @@
+id: N-011
+type: negative
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 抖音凤凰帽页面正文为空，不能核验
+source: https://www.douyin.com/video/7431160426068462911
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+claim: 抖音凤凰帽页面本次仅落得空正文，不能据此建立照片、人物或器物记录。
+against: eryuan-dengchuan
+basis:
+- fetch_page.py 已落盘 HTML 与正文文件，正文文件为 0 字节。
+- 搜索摘要中的文字没有对应可核正文，不能补写图注、讲述人或尺寸。
+confidence: open
+action: 不建记录；如需继续，须取得可见正文、图注或直接联系发布者。
+fills:
+- eryuan-dengchuan×2010后×源流
+status: provisional
+review: pending

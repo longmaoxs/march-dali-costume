@@ -16,3 +16,14 @@ links:
   - shirt
   - trousers
   - shoes
+
+# --- annotated ---
+era: "不详"
+topic: "礼俗"
+era_basis: "州政府（丧葬习俗）"
+review: "pending"
+recorded_by: "mausbot"
+
+# --- annotated ---
+branches: ["multi"]
+branch_basis: "初判：据标题/正文所指支系，待核"

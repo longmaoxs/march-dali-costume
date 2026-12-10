@@ -1,0 +1,33 @@
+id: E-P082
+type: photo
+branch: jianchuan-shaxi
+title: 沙溪白族妇女四人合影（剑川县政府页）
+source: https://www.jianchuan.gov.cn/jcxrmzf/c102367/pc/content/1984052161221332992/content_1984052161221332992.html
+grade: C
+license: reference-only
+license_class: reference-only
+observed_at: '2026-12-06'
+angle: 斜侧
+angle_raw: 图为四人合影，多为斜侧/正面混排
+parts:
+- head
+- upper
+- lower
+age_group: 混合
+age_group_raw: 四人均为中青年，混合
+distance: 中景
+wear_state: worn
+staged: false
+occlusion: 0.2
+gender: women
+gender_source: inferred_from_title
+photo_type: web
+storage: external
+width_px: 2371
+url: https://www.jianchuan.gov.cn/jcxrmzf/c102367/1984052161221332992/hfYSNhlE.jpg
+portrait_rights: unknown
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 剑川县政府《沙溪白族妇女服饰》页唯一配图。四人分别为白布包头、黑布包头、绿呢帽、黑布包头；上装均为领褂＋右衽长袖，下系围腰与绣花腰带。人物可辨、摄影者与授权不明，肖像权
+  unknown，只能内部参考，不得对外发布。EXIF 显示 2011 年经 Photoshop 处理，原拍摄年代不详。

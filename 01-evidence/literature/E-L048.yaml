@@ -1,0 +1,18 @@
+id: E-L048
+type: literature
+branch: dali-yunnan
+branches:
+- dali-yunnan
+title: 云南民族博物馆·金花帽（大理沙村白族）
+source: ynnmuseum-5528
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+locator: 正文
+excerpt: excerpts/E-L048.md
+era: 2010后
+topic: 头饰
+status: provisional
+review: pending
+recorded_by: mausbot
+note: “金花帽”的结构描述（盘辫、红头绳、绣花头巾、左侧白缨穗）；沙村支系待考，暂按 L1 记。

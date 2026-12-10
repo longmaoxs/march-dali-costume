@@ -1,0 +1,21 @@
+id: E-L020
+type: literature
+grade: B
+title: 搜狐·剑川三河村服饰（少女装与中老年装）
+source: S021
+license: reference-only
+excerpt: excerpts/E-L020.md
+locator: 全文（网络页，已存快照）
+observed_at: '2026-12-02'
+era_note: 三河分中老年装／少女装两类；中老年头巾黑或靛蓝、白花线边、多层叠加；少女头巾层少、顶部作「喜鹊尾」、红或五彩绒线肩缨穗；上装内衣外衣对比色、前后摆前短后长；下装宽裤口宽裤裆＋绣花围裙；背披千层布＋白色绵羊皮；挂巾＝多块须边方巾叠挂腰前
+links:
+- branch: jianchuan-sanhe
+  outfit: girl
+  parts:
+  - head
+  - blouse
+  - vest
+  - apron
+  - trousers
+  - shawl
+  - scarf

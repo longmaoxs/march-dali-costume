@@ -1,0 +1,13 @@
+id: N-006
+type: negative
+branch: yangbi
+claim: 漾濞“白族服饰”检索命中的《漾濞彝族腊罗服饰剪纸艺术研究》不是白族服饰证据
+against: yangbi
+basis:
+- 标题与正文均写“彝族腊罗”
+- 研究对象为彝族剪纸纹样（串枝莲），非白族服饰
+confidence: settled
+observed_at: '2026-12-06'
+action: 不收为白族证据；漾濞白族服饰另找
+source: web-zzxx-2023
+recorded_by: mausbot

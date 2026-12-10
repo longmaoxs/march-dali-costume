@@ -15,7 +15,7 @@ parts:
 variants:
 - girl
 occasion: daily
-age_group: young
+age_group: 青年
 distance: full
 wear_state: worn
 near: true
@@ -34,3 +34,4 @@ photo_type: web
 license_class: internal-only
 gender: women
 gender_source: inferred_from_title
+age_group_raw: young

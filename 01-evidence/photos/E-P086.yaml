@@ -1,0 +1,39 @@
+id: E-P086
+type: photo
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 右所镇团结村绣花鞋垫与童鞋特写（页面级候选）
+source: http://www.wenlvnews.com/p/2769.html
+url: http://img.wenlvnews.com/a/10001/201905/8ab118fa2ed740604be919495e0409ba.jpeg
+local: ''
+grade: C
+license: unknown
+portrait_rights: unknown
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+era: 2010后
+topic: 工艺
+angle: 特写
+distance: 特写
+wear_state: flat
+person_count: 0
+width_px: 800
+height_px: 450
+sha256: 25ea134fca74afe403e5376eb4a6f30fbf6824b234d151f9c3da45b40697b730
+phash: 306691ef81b847d6
+parts:
+- 工艺
+visual_check: done
+visual_review_file: output/visual/E-P904.md
+candidate_only: true
+fills:
+- eryuan-dengchuan×2010后×工艺
+use_for:
+- 工艺
+branch_basis: 正文明确写右所镇团结村、以白族为主的多民族聚居村；为页面级支系锚点，不是单件作品持有人或年代证明。
+note: 正文页面级锚点，无独立图注，不能据此指定每件绣品的制作者或持有人。画面无人，俯视可见约8-9只绣花鞋垫和1只儿童绣花鞋。仅为候选照片，不是馆藏器物记录。
+  主 Agent 已核图与来源页。
+status: provisional
+review: pending
+storage: external

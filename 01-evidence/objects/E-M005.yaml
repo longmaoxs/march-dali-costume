@@ -1,0 +1,23 @@
+id: E-M005
+type: object
+branch: appendix
+branches:
+- appendix
+title: 贵州省博物馆·白素衣（大方青山，1955 年征集）
+source: gzmuseum-baisuyi
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+object_type: 上衣
+holder: 贵州省博物馆
+dimensions: {}
+measured_by: 馆方著录
+condition: ''
+photo_set: ''
+era: ''
+topic: 礼俗
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 白族“礼服”，娘家为女儿婚前准备的婚丧专用衣；1955 年 4 月征集于大定（大方）青山，馆方称孤品；无尺寸。 馆方未列尺寸。
+measured: false

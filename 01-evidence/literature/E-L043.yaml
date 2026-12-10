@@ -1,0 +1,18 @@
+id: E-L043
+type: literature
+branch: multi
+branches:
+- multi
+title: 《中国白族群像》（白族百村百人影像志）
+source: book-zhongguo-baizu-qunxiang
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+locator: 书目信息与展览报道
+excerpt: excerpts/E-L043.md
+era: 2010后
+topic: 支系归属
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 可能覆盖弥渡、巍山白族村，但未核目录，先作线索；需查书内村名清单。

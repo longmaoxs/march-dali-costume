@@ -1,0 +1,37 @@
+id: E-P087
+type: photo
+branch: eryuan-fengyu
+branches:
+- eryuan-fengyu
+title: 凤羽白族妇女编织场景（凤凰帽与花头巾）
+source: http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/content_1988831137840074752.html
+url: http://www.eryuan.gov.cn/eyxrmzf/c102744/1988831137840074752/h7XY6NKr.jpg
+storage: external
+grade: C
+license: reference-only
+license_class: reference-only
+observed_at: '2026-12-06'
+recorded_by: mausbot（已核图）
+angle: 斜侧
+parts:
+- head
+- vest
+- shirt
+- apron
+age_group: 中年
+distance: 中景
+wear_state: worn
+staged: false
+occlusion: 0.1
+gender: women
+gender_source: inferred_from_title
+photo_type: web
+width_px: 648
+height_px: 386
+visual_check: done
+candidate_only: true
+portrait_rights: unknown
+status: provisional
+review: pending
+branch_basis: 页面为洱源县政府“图说洱源·凤凰帽”，正文明确凤羽；图无独立图注，按页面级锚点记。
+note: 两位妇女对坐编织；右者戴凤凰帽（银饰冠、红绒球），左者戴深蓝白点花头巾；均穿领褂＋白袖上衣＋浅色围腰。

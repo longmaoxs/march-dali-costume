@@ -1,0 +1,26 @@
+id: E-L018
+type: literature
+grade: B
+title: 云南网·周城村（四档服饰与新婚礼俗）
+source: S020
+license: reference-only
+excerpt: excerpts/E-L018.md
+locator: 全文（网络页，已存快照）
+observed_at: '2026-12-02'
+era_note: 周城妇女服饰「最原汁原味」；年轻＝风花雪月绣花包头，老年＝扎染布包头帕＋黑/深蓝衣＋分头鞋；新娘＝红底高顶绒球花冠＋大红长袍（进婆家前扯去前襟下半）＋胸前小镜＋墨镜；末段记扎染与南诏「裙襦鸟兽草木，文以八彩杂革」
+links:
+- branch: dali-zhoucheng
+  outfit: bride
+  parts:
+  - head
+  - coat
+  - shirt
+  - trousers
+  - shoes
+- branch: dali-zhoucheng
+  outfit: elder
+  parts:
+  - head
+  - coat
+  - trousers
+  - shoes

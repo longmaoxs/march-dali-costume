@@ -19,7 +19,7 @@ parts:
 - apron
 variants: []
 occasion: null
-age_group: elder
+age_group: 老年
 distance: full
 wear_state: flat
 near: false
@@ -40,3 +40,4 @@ note: 展厅人台，两人同框；女装为已婚青年（帽饰带绒球、�
   3096x4128，入库为长边 ≤3000 访问副本（sha256 66d552bc64a17414）。
 gender: women
 gender_source: inferred_from_title
+age_group_raw: elder

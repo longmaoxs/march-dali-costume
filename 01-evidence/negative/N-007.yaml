@@ -1,0 +1,16 @@
+id: N-007
+type: negative
+branch: midu
+branches:
+- midu
+- weishan
+claim: 弥渡、巍山“白族服饰”检索命中的是彝族服饰（朵祜、瓦哲、大仓），不能作白族证据
+against: midu,weishan
+basis:
+- 检索结果标题明写“彝族服饰”“彝族腊罗”
+- 服饰描述（阴丹蓝大襟衣、无袖斜襟马甲、打籽绣围腰）对应彝族支系
+confidence: settled
+observed_at: '2026-12-06'
+action: 不收；弥渡、巍山白族服饰另找
+source: web-sohu-xiaohongshu-2024
+recorded_by: mausbot

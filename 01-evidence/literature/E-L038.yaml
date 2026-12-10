@@ -1,0 +1,18 @@
+id: E-L038
+type: literature
+branch: yangbi
+branches:
+- yangbi
+title: 漾濞·白塔箐白族特色村寨（刺绣与大王庙）
+source: baike-baitaqing
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+locator: “概况”段
+excerpt: excerpts/E-L038.md
+era: 2010后
+topic: 工艺
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 漾濞目前唯一找到的白族服饰线索：白族村寨、传统刺绣、节日盛装；无形制细节，需田野。

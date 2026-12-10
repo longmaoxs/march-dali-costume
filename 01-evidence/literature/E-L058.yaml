@@ -1,0 +1,30 @@
+id: E-L058
+type: literature
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 右所镇团结村白族刺绣报道：凤凰帽形制与传说
+source: http://www.wenlvnews.com/p/2769.html
+author: 就爱去-大观周刊
+year: '2018'
+publisher: 文旅头条
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+era: 2010后
+topic: 传说
+genre: legend
+locator: 阿杰慧介绍凤凰帽段；发布时间 2018-01-05 16:55
+excerpt: excerpts/E-L058.md
+fills:
+- eryuan-dengchuan×2010后×传说
+- eryuan-dengchuan×2010后×头饰
+use_for:
+- 头饰
+- 传说
+- 工艺
+branch_basis: 正文写右所镇团结村，并在凤凰帽传说中明确提到“洱源、邓川一带”。
+note: 这是新闻报道中的传说与形制描述，不是合规田野口述；不能据“二寸来长”当作馆藏测量。 主 Agent 已核原文。
+status: provisional
+review: pending

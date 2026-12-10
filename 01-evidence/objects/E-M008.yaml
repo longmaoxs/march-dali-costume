@@ -1,0 +1,24 @@
+id: E-M008
+type: object
+branch: pending
+branches:
+- pending
+title: 北京服装学院民族服饰博物馆·白族黑地彩绣圆头女花鞋
+source: bift-hua-xie
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+object_type: 鞋
+holder: 北京服装学院民族服饰博物馆
+dimensions:
+  鞋长: 24.5 cm
+  鞋头宽: 10 cm（单只）
+measured_by: 馆方著录
+condition: ''
+photo_set: ''
+era: ''
+topic: 下装
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 黑地彩绣圆头女花鞋；与三峡博物馆船形鞋同为 24.5 cm 长，可互校。

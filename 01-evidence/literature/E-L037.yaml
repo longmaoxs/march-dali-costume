@@ -1,0 +1,18 @@
+id: E-L037
+type: literature
+branch: dali-yunnan
+branches:
+- dali-yunnan
+title: 白族服饰源流：新石器时代纺织遗存
+source: web-wechat-baizu-culture
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+locator: 历史沿革段
+excerpt: excerpts/E-L037.md
+era: 不详
+topic: 源流
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 服饰源流的考古线索，可作历史背景；不涉及具体支系形制。

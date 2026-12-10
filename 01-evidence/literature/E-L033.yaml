@@ -1,0 +1,19 @@
+id: E-L033
+type: literature
+branch: heqing
+branches:
+- heqing
+title: 超星慕课·白族服饰（鹤庆白鹤传说与服饰比拟）
+source: mooc-chaoxing
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+locator: 第五节“白族服饰”鹤庆段
+excerpt: excerpts/E-L033.md
+era: 不详
+topic: 传说
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 把鹤庆服饰结构与白鹤形象对应的民间解释；属传说/观念，不作尺寸依据。
+genre: legend

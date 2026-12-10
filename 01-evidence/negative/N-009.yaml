@@ -1,0 +1,13 @@
+id: N-009
+type: negative
+branch: weishan
+claim: 巍山公开“民族服饰”资料以彝族扎染与彝族服饰为主，未见白族服饰
+against: weishan
+basis:
+- 州内报道中巍山扎染品牌为彝族企业（三彝扎染）
+- 检索“巍山 白族 服饰”返回结果为彝族大仓服饰
+confidence: open
+observed_at: '2026-12-06'
+action: 巍山白族服饰标待考，需县志/田野
+source: dlzrm-2026-0825
+recorded_by: mausbot

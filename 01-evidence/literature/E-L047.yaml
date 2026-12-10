@@ -1,0 +1,19 @@
+id: E-L047
+type: literature
+branch: eryuan-xishan-qiaohou
+branches:
+- eryuan-xishan-qiaohou
+- midu
+title: 《白族社会历史调查》·洱源西山习俗调查（服饰与婚姻）／弥渡县
+source: book-baizu-shehui-lishi-diaocha
+grade: A
+license: reference-only
+observed_at: '2026-12-06'
+locator: 目录：“洱源县西山地区白族习俗调查 三、服饰和婚姻”“七、弥渡县”
+excerpt: excerpts/E-L047.md
+era: 1950–1980
+topic: 礼俗
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 一手调查资料，含西山“服饰和婚姻”专节与弥渡县调查；需找原书正文与图版，是补齐西山、弥渡的关键文献。

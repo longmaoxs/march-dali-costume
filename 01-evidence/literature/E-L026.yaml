@@ -12,3 +12,14 @@ links:
 - branch: dali-yunnan
   parts:
   - shoes
+
+# --- annotated ---
+era: "2010后"
+topic: "下装"
+era_basis: "绣鞋汇总"
+review: "pending"
+recorded_by: "mausbot"
+
+# --- annotated ---
+branches: ["multi"]
+branch_basis: "初判：据标题/正文所指支系，待核"

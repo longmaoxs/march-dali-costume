@@ -1,0 +1,24 @@
+id: E-M007
+type: object
+branch: pending
+branches:
+- pending
+title: 重庆中国三峡博物馆·现代白族头巾
+source: sanxia-90018
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+object_type: 头巾
+holder: 重庆中国三峡博物馆
+dimensions:
+  长: 35.5 cm
+  宽: 11 cm
+measured_by: 馆方著录
+condition: ''
+photo_set: ''
+era: ''
+topic: 头饰
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 藏品编号 90018；织绣；1977–2000 年入藏；状态完整。

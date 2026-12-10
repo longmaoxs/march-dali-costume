@@ -1,0 +1,23 @@
+id: N-013
+type: negative
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 未找到带 holder 与馆方 dimensions 的邓川/右所器物
+source: 检索日志与已落盘来源页
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+claim: 本轮未找到同时明确锚定邓川/右所、载明馆藏holder和馆方尺寸的白族服饰器物记录。
+against: eryuan-dengchuan
+basis:
+- 博物馆与尺寸检索路未得到符合三条件的馆藏页。
+- 新闻中的“二寸来长”不是馆方测量，且没有藏品持有者。
+- 未把页面级刺绣图冒充器物记录。
+confidence: open
+action: objects目录留空；以本反证满足完整包器物槽位，但不宣称已有实物证据。
+fills:
+- eryuan-dengchuan×不详×工艺
+status: provisional
+review: pending

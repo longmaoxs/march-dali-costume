@@ -1,0 +1,27 @@
+id: E-L057
+type: literature
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 洱源梅花文化季走秀报道：邓川镇、右所镇服饰色彩
+source: https://k.sina.com.cn/article_2774046380_a55896ac040015hue.html
+author: 新浪新闻转载稿
+year: '2025'
+publisher: 新浪新闻
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+era: 2010后
+topic: 上装
+locator: 洱源县非遗保护中心主任杨盈川介绍段
+excerpt: excerpts/E-L057.md
+fills:
+- eryuan-dengchuan×2010后×上装
+use_for:
+- 上装
+- 下装
+branch_basis: 正文并列点名邓川镇、右所镇，并给出当地白族妇女服饰配色判断。
+note: 单篇新闻转述非遗工作人员判断；可用于配色线索，不能据此细化款式结构。 主 Agent 已核原文。
+status: provisional
+review: pending

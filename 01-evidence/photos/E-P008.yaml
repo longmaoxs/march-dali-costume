@@ -11,7 +11,7 @@ parts:
 variants:
 - girl
 occasion: daily
-age_group: child
+age_group: 儿童
 distance: half
 wear_state: worn
 staged: false
@@ -26,3 +26,4 @@ photo_type: web
 license_class: internal-only
 gender: women
 gender_source: inferred_from_title
+age_group_raw: child

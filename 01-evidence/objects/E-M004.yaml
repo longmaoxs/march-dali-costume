@@ -1,0 +1,27 @@
+id: E-M004
+type: object
+branch: dali-yunnan
+branches:
+- dali-yunnan
+title: 云南民族博物馆·白族女服（中老年五件套）
+source: ynnmuseum-4105
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+object_type: 套装
+holder: 云南民族博物馆
+dimensions:
+  头帕: 绣花缀丝穗
+  上衣: 白布圆领右衽长袖
+  坎肩: 红丝绒圆领右衽
+  围裙: 黑丝绒绣花长围裙
+  裤: 蓝布长裤
+measured_by: 馆方著录
+condition: ''
+photo_set: ''
+era: ''
+topic: 上装
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 馆方描述五件构成与纹样（牡丹、梅花、串枝花、盘长纹），未列尺寸；需向藏品部索取。

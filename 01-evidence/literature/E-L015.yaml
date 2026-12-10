@@ -24,3 +24,14 @@ links:
 - branch: binchuan
   outfit: bride
   parts: [head, coat, trousers, shoes]
+
+# --- annotated ---
+era: "不详"
+topic: "支系归属"
+era_basis: "博物馆展签，服饰年代未记"
+review: "pending"
+recorded_by: "mausbot"
+
+# --- annotated ---
+branches: ["multi"]
+branch_basis: "初判：据标题/正文所指支系，待核"

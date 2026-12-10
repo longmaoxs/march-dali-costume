@@ -1,0 +1,21 @@
+id: E-L029
+type: literature
+branch: dali-haidong
+branches:
+- dali-haidong
+- dali-wase
+- dali-xizhou
+- dali-zhoucheng
+title: 大理州文旅局·白族服饰（海东挖色／周城喜洲／青山成年礼）
+source: web-dali-gov-2026-04-07
+grade: B
+license: reference-only
+observed_at: '2026-12-06'
+locator: 正文第 2–4 段（“以大理市为主要代表的洱滨区白族服饰…”）
+excerpt: excerpts/E-L029.md
+era: 2010后
+topic: 上装
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 官方页面，图片为主、文字少；可作“海东/挖色/喜洲/周城同属洱滨区”的支系归属依据，形制细节不足。

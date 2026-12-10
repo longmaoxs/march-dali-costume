@@ -1,0 +1,21 @@
+id: E-L022
+type: literature
+grade: B
+title: 中国民族文化资源网·白族服饰（云龙山区少女服逐件）
+source: S026
+license: reference-only
+excerpt: excerpts/E-L022.md
+locator: 「山区白族服饰」一节
+observed_at: '2026-12-02'
+era_note: 云龙山区少女服：黑菱形大包头、右顶端插花、右侧串珠飘带（宽 5 cm 长至腰）、左侧黄珠＋洋红缨须；内穿红绣花长袖、外右衽黑金绒衣（衽部洋红白线绣）、袖口绣菊；黑宽长大围腰（下摆牡丹＋山茶，两侧对称双凤）；红绣花飘带、黑长裤绣花脚边、胶底绣花鞋、白羊皮褂
+links:
+- branch: yunlong-shandi
+  outfit: girl
+  parts:
+  - head
+  - coat
+  - apron
+  - ribbon
+  - trousers
+  - shoes
+  - shawl

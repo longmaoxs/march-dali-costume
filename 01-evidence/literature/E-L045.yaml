@@ -1,0 +1,19 @@
+id: E-L045
+type: literature
+branch: yunlong-baishi
+branches:
+- yunlong-baishi
+- yunlong-guanping
+title: 云龙纪事：山地白族服饰流传于长新、关坪一带
+source: web-wechat-yunlong-jishi
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+locator: “长新、关坪”段
+excerpt: excerpts/E-L045.md
+era: 2010后
+topic: 上装
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 把云龙山地白族拆成“长新”与“关坪”两处并指出差异；无具体形制。

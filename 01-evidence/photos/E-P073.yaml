@@ -9,7 +9,7 @@ license_class: internal-only
 photo_type: web
 observed_at: '2026-12-03'
 gender: women
-angle: 斜侧—背面
+angle: 斜侧
 parts:
 - head
 - shirt
@@ -34,4 +34,6 @@ width_px: 1000
 height_px: 667
 note: 补「背面」视角；杨士斌摄，州政府页原图。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
 occasion: festival
-age_group: middle
+age_group: 中年
+angle_raw: 斜侧—背面
+age_group_raw: middle

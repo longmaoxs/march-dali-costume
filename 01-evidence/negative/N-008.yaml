@@ -1,0 +1,13 @@
+id: N-008
+type: negative
+branch: midu
+claim: 弥渡公开资料中的刺绣传承人（盛文慧）为汉族，不能作白族服饰证据
+against: midu
+basis:
+- 云南非遗保护网传承人页标注“民族：汉族”
+- 其擅长婚庆喜单、床上饰物、周岁鞋，非白族服饰
+confidence: open
+observed_at: '2026-12-06'
+action: 弥渡白族服饰仍空白，需县志或田野
+source: ynich-shengwenhui
+recorded_by: mausbot

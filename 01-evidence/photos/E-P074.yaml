@@ -9,7 +9,7 @@ license_class: internal-only
 photo_type: web
 observed_at: '2026-12-03'
 gender: women
-angle: 正面（群体）
+angle: 正面
 parts:
 - head
 - shirt
@@ -32,4 +32,6 @@ width_px: 600
 height_px: 400
 note: 同框四人、四种头帕，是「地域内差异」的最好一页。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
 occasion: festival
-age_group: elder
+age_group: 老年
+angle_raw: 正面（群体）
+age_group_raw: elder

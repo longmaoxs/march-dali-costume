@@ -14,7 +14,7 @@ parts:
 - silver
 variants: []
 occasion: daily
-age_group: elder
+age_group: 老年
 distance: close
 wear_state: worn
 near: true
@@ -34,3 +34,4 @@ note: 高分辨率原作 3577×5360（CC BY-SA 2.0，Flickr 经 FlickreviewR 复
   原图 3577x5360，入库为长边 ≤3000 访问副本（sha256 cf7b0d57832b4517）。
 gender: women
 gender_source: inferred_from_title
+age_group_raw: elder

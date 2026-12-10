@@ -17,7 +17,7 @@ parts:
 - silver
 variants: []
 occasion: stage
-age_group: young
+age_group: 青年
 distance: full
 wear_state: worn
 near: false
@@ -36,3 +36,4 @@ note: GFDL 不进书稿（与 CC 不兼容），仅内部核对；闪光灯直�
   05505224ac47a1c6）。
 gender: women
 gender_source: inferred_from_title
+age_group_raw: young

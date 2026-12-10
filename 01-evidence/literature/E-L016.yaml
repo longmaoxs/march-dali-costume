@@ -12,3 +12,14 @@ links:
 - branch: heqing-diannan
   outfit: bride
   parts: [cloud-collar, embroidery]
+
+# --- annotated ---
+era: "2010后"
+topic: "支系归属"
+era_basis: "媒体专题"
+review: "pending"
+recorded_by: "mausbot"
+
+# --- annotated ---
+branches: ["heqing-diannan"]
+branch_basis: "初判：据标题/正文所指支系，待核"

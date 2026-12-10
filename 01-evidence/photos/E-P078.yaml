@@ -9,7 +9,7 @@ license_class: internal-only
 photo_type: web
 observed_at: '2026-12-03'
 gender: none
-angle: 斜侧（俯）
+angle: 斜侧
 parts:
 - shoes
 variants: []
@@ -28,3 +28,4 @@ width_px: 544
 height_px: 376
 note: 第一批「鞋」的平铺照；此前鞋只有脚上那一点点。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
 occasion: wedding
+angle_raw: 斜侧（俯）

@@ -9,7 +9,7 @@ license_class: internal-only
 photo_type: web
 observed_at: '2026-12-03'
 gender: none
-angle: 斜侧（俯）
+angle: 斜侧
 parts:
 - shoes
 variants: []
@@ -28,3 +28,4 @@ width_px: 772
 height_px: 583
 note: 红蜻蜓鞋文化博物馆藏品，给出「凤头鞋」这一独立鞋型。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
 occasion: festival
+angle_raw: 斜侧（俯）

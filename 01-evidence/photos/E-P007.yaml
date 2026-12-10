@@ -12,7 +12,7 @@ parts:
 - textile
 variants: []
 occasion: daily
-age_group: young
+age_group: 青年
 distance: full
 wear_state: worn
 staged: false
@@ -21,7 +21,8 @@ use_for:
 - 撞色搭配、黑裙满绣
 storage: external
 url: https://aka.doubaocdn.com/l/bL5A7pccuM
-note: 'N-002 已判为云龙关坪包头，不属黑布帕。原归 yunlong-heibupa，现改挂 yunlong-guanping；仅作形制参照，不入库分发。 媒体转引图，仅可作形制核对，不可分发（license_class: internal-only）。'
+note: 'N-002 已判为云龙关坪包头，不属黑布帕。原归 yunlong-heibupa，现改挂 yunlong-guanping；仅作形制参照，不入库分发。
+  媒体转引图，仅可作形制核对，不可分发（license_class: internal-only）。'
 angle: 正面
 photo_type: web
 license_class: internal-only
@@ -29,3 +30,4 @@ gender: women
 gender_source: inferred_from_title
 reassigned_from: yunlong-heibupa
 reassigned_by: N-002
+age_group_raw: young

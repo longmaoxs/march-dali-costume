@@ -1,0 +1,26 @@
+id: E-L056
+type: literature
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 白族服饰：邓川未婚女子头饰
+source: http://www.wenwuchina.com/a/183/80104.html
+author: 中国文物网综合编辑
+year: '2011'
+publisher: 中国文物网
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+era: 2010后
+topic: 头饰
+locator: 白族妇女服饰段；发布时间 2011-01-14 09:20:37
+excerpt: excerpts/E-L056.md
+fills:
+- eryuan-dengchuan×2010后×头饰
+use_for:
+- 头饰
+branch_basis: 正文明确写“邓川一带的未婚女子”。
+note: 单一二手汇编；文章发布时间不等于所述习俗年代，仅记录为2010后发表材料。 主 Agent 已核原文。
+status: provisional
+review: pending

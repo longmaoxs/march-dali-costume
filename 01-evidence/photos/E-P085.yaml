@@ -1,0 +1,41 @@
+id: E-P085
+type: photo
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 右所镇团结村白族刺绣培训场景（页面级候选）
+source: http://www.wenlvnews.com/p/2769.html
+url: http://img.wenlvnews.com/a/10001/201905/7b4ebb8e21e57ddb83b71046f9b9711d.jpeg
+local: ''
+grade: C
+license: unknown
+portrait_rights: unknown
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+era: 2010后
+topic: 工艺
+angle: 正面
+age_group: 中年
+gender: women
+distance: 中景
+wear_state: worn
+person_count: 20
+width_px: 800
+height_px: 533
+sha256: 2518a5860f93b642a4e32d9abe29136eff9d7890d1c659e10636d9d694428fc6
+phash: 7152e5eab4454693
+parts:
+- 工艺
+visual_check: done
+visual_review_file: output/visual/E-P903.md
+candidate_only: true
+fills:
+- eryuan-dengchuan×2010后×工艺
+use_for:
+- 工艺
+branch_basis: 正文明确写右所镇团结村、以白族为主的多民族聚居村；为页面级支系锚点，不是逐人身份证明。
+note: 正文页面级锚点，无独立图注，不能据此指定每位穿者所属支系。约20余名成年女性参加刺绣培训，多为日常服装，桌子和绣绷遮挡下半身。仅为候选照片。 主 Agent
+  已核图与来源页。
+status: provisional
+review: pending
+storage: external

@@ -1,0 +1,26 @@
+id: N-010
+type: negative
+branch: eryuan-dengchuan
+branches:
+- eryuan-dengchuan
+title: 邓川镇服饰段同文转载，不能互证
+source: http://www.cnenc.net/b443475.html
+related_sources:
+- https://www.jj22.net/doc/邓川镇
+- https://town.xumap.com
+grade: C
+license: reference-only
+observed_at: '2026-12-06'
+recorded_by: 邓川验证（已核）
+claim: 中文百科全书、氢原子百科和 xumap 的邓川镇服饰段属于同文转载，不能当作三条独立证据。
+against: eryuan-dengchuan
+basis:
+- 三页“头饰、领褂、围裙”段落用词和语序高度一致。
+- 没有分别署名的作者、采访或原始出处。
+- 检索命中数量不能替代来源独立性。
+confidence: open
+action: 只保留 cnenc 为 E-L901 主记录；其余仅作转载线索，不增加覆盖条数。
+fills:
+- eryuan-dengchuan×不详×源流
+status: provisional
+review: pending

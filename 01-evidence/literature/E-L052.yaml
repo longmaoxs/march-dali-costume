@@ -1,0 +1,18 @@
+id: E-L052
+type: literature
+branch: weishan
+branches:
+- weishan
+title: 《巍山彝族回族自治县志》第六节 白族（含生活习俗）
+source: shizhiku-weishan-xianzhi
+grade: A
+license: reference-only
+observed_at: '2026-12-06'
+locator: 目录：第六节 白族／五 生活习俗
+excerpt: excerpts/E-L052.md
+era: 1980–2010
+topic: 礼俗
+status: provisional
+review: pending
+recorded_by: mausbot
+note: 县志设“白族”专节，含源流、社会形态、语言文字、教育文化、生活习俗五目；服饰应在“生活习俗”内，需查原书正文。

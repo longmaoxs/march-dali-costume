@@ -9,7 +9,7 @@ license_class: internal-only
 photo_type: web
 observed_at: '2026-12-03'
 gender: none
-angle: 正面（俯）
+angle: 正面
 parts:
 - head
 - silver
@@ -29,3 +29,4 @@ width_px: 648
 height_px: 461
 note: 可量可数：银泡层数与红宝尺寸。 媒体／机构图，仅作形制核对与画稿参照，不可分发。
 occasion: festival
+angle_raw: 正面（俯）
