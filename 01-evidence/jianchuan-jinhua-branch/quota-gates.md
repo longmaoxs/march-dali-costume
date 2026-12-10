@@ -7,8 +7,11 @@
 | 基线 | PASS，3 张 | FAIL，1 人物，2 部件 | FAIL，3 照片，2 文献 | FAIL／FAIL／FAIL／FAIL |
 | 第一批 | PASS，4 张 | FAIL，1 人物，3 部件 | FAIL，4 照片，5 文献 | FAIL／FAIL／FAIL／FAIL |
 | 定向批 | PASS，4 张 | FAIL，1 人物，3 部件 | FAIL，4 照片，6 文献 | FAIL／FAIL／FAIL／FAIL |
+| 三入口再查 | PASS，4 张 | FAIL，1 人物，3 部件 | FAIL，4 照片，7 文献 | FAIL／FAIL／FAIL／FAIL |
 
 项目 G1、G1.5、G1.6、G1.5b 均 BLOCKED，退出码 10；照片审计退出 0，照片配额和两个整包闸均退出 1。技术包续采结论未新增冻结问题答案，旧包结论沿原冻结输入。
+
+离线报告用 Chrome 验证 44 张图全数解码、44 条图注、无远程图片请求，含本轮 12 张；狭窄视口无横向溢出，并检查了桌面版图文。
 
 ```text
 
@@ -64,19 +67,19 @@ exit=1
 
 ## check_package
 未纳入配额的受检照片 0 张
-branch jianchuan-jinhua: 照片=4, 文献=6, 器物=1, 口述=0, 传说=0, 反证=1, reference_excluded=2
+branch jianchuan-jinhua: 照片=4, 文献=7, 器物=1, 口述=0, 传说=0, 反证=1, reference_excluded=2
 angles: 斜侧×4
 已核证据照片=4，可公开使用=0
-完整包分类数量 FAIL: 照片 4/>=101、文献 6/>=36、口述 0/>=1（田野级）、传说 0/>=1
+完整包分类数量 FAIL: 照片 4/>=101、文献 7/>=36、口述 0/>=1（田野级）、传说 0/>=1
 publishable=0/4
-literature records / independent = 6 / 5
+literature records / independent = 7 / 6
 当前支系照片可发布 0 张，仅供内部研究
-专业字段 FAIL: 照片 4/>=101；文献 6/>=36；口述 0/>=1（田野级）；传说 0/>=1；文献记录和独立来源不足（records / independent = 6 / 5，独立来源要求 ≥36）；器物缺可核实尺寸：E-MJ001；有明确公开授权的口述不足 1 条
+专业字段 FAIL: 照片 4/>=101；文献 7/>=36；口述 0/>=1（田野级）；传说 0/>=1；文献记录和独立来源不足（records / independent = 7 / 6，独立来源要求 ≥36）；器物缺可核实尺寸：E-MJ001；有明确公开授权的口述不足 1 条
 exit=1
 
 ## check_professional_gate
 核心 FAIL / 技术 FAIL / 完整包 FAIL / 专业 FAIL
 批次核对，继续检索或交接
-batch03.gate.md
+
 exit=1
 ```
