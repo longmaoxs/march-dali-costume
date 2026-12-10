@@ -1,0 +1,74 @@
+# 五类证据统一模板：按 type 保留对应字段，删掉不适用的段
+id: E-P000            # E-P 照片 / E-M 器物 / E-L 文献 / E-O 口述 / N 反证
+type: photo           # photo | object | literature | oral | negative
+branch: ""            # 支系代码；县域待定写 pending
+title: ""
+source: ""            # 来源编号或 URL；专业照片须有可核验的发布页 URL
+reference_only: false # 同形或背景参照，不计目标支系配额
+publishable: false    # 逐条复核许可与适用权利后更新
+grade: ""             # A | B | C
+license: ""           # public | reference-only | internal-only | unknown
+observed_at: ""       # 采集/核对日期
+recorded_by: ""       # 录入者（姓名/缩写）
+supersedes: ""        # 若为更正，填被更正的旧 id
+era: ""               # 年代：清 / 民国 / 1950-1980 / 1980-2010 / 2010后 / 不详
+dimension: []          # 见 references/core-evidence.md； 可用单个标识或列表
+historical_anchors: [] # when / locator / aspect；最早可核文献另填 anchor_kind: earliest_available
+topic: ""             # 主题：头饰 / 上装 / 下装 / 银饰 / 工艺 / 礼俗 / 支系归属
+
+# --- photo ---
+subject_type: person   # person | garment | part
+derived_from: ""       # 从已登记原照裁切时填该照片 ID
+angle: ""             # 正面 | 斜侧 | 严格侧面 | 背面 | 特写
+age_group: ""
+distance: ""          # 全身 | 半身 | 中景 | 特写
+wear_state: ""        # worn | flat | display | mannequin
+occlusion: 0.0
+width_px: 0
+phash: ""
+local: ""
+url: ""
+portrait_rights: ""   # 肖像权：public | consented | not-applicable | internal-only | unknown
+
+# --- object ---
+object_type: ""
+holder: ""
+material: ""
+technique: ""
+dimensions: {}        # {length_cm: , width_cm: , height_cm: }
+dimensions_verified: false # 正式测绘已核实且尺寸另存时填 true，并附定位
+condition: ""
+measured_by: ""
+measured_at: ""
+
+# --- literature ---
+independent: false    # 人工复核后只标记独立来源代表条目
+source_family: ""      # 同源摘录或转载用同一个来源家族标识
+author: ""
+year: ""
+publisher: ""
+locator: ""           # 第X节 / 第X页 / 图X
+excerpt: ""           # excerpts/E-L###.md
+
+# --- oral ---
+speaker: ""
+speaker_role: ""
+interviewed_at: ""
+place: ""
+recording: ""
+transcript: ""
+consent: ""           # known | authorized | internal-only | unknown
+publication_scope: "" # 授权范围及凭据定位
+topics: []
+
+# --- negative ---
+claim: ""
+against: ""
+basis: []
+confidence: ""        # settled | open | reversed
+action: ""
+
+# --- 公共尾 ---
+use_for: []
+note: ""
+status: ""            # provisional | settled

@@ -1,0 +1,26 @@
+# 一批候选的清单；每批一个文件，放在 photo-candidates/<branch>/ 下
+branch: pending
+claimed_area: ""
+status: candidate_only
+attribution: no_text_anchor          # explicit | village_only | county_only | no_text_anchor
+attribution_reason: ""
+licence_status: unknown
+publishable: false
+reviewed_visually: false
+candidates:
+- id: C-XX-00000000
+  file: ""
+  sha256: ""
+  image_url: ""
+  page_url: ""
+  title: ""
+  query: ""
+  view: ""            # 正面 | 斜侧 | 严格侧面 | 背面 | 特写
+  age: ""             # 幼童 | 儿童 | 少女 | 青年 | 中年 | 老年
+  persons: 1
+  shot: ""            # 全身 | 半身 | 中景 | 特写
+  wearing: true
+  clarity: ""         # high | medium | low
+  keep: true
+  drop_code: ""       # R1..R9
+  note: ""
