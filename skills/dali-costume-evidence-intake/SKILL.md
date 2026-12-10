@@ -3,7 +3,7 @@ name: dali-costume-evidence-intake
 description: "Use when building or auditing evidence for a Bai branch or village, including its community, historical origins, costume development, production, customs, texts, oral accounts, photographs, and objects."
 metadata:
   source: person-rule
-  version: "2.8.0"
+  version: "2.9.0"
 ---
 
 # 白族服饰 · 证据入库
@@ -35,7 +35,8 @@ metadata:
 | 4 | 评级：A/B/C + 许可（`references/grades.md`） | 评级有依据，不凭感觉 |
 | 5 | 交叉核对：同结论最好两条独立来源 | 单条标 `provisional` |
 | 6 | 入册：照片走流水线，其它类型用编号器 + 记录器 | `pipeline_photos.py` / `next_id.py` / `new_record.py` | 目录、命名、yaml 三者一致 |
-| 7 | 回填：矩阵 / claims / negative；出批次报告 | `gap_matrix.py` + `report_batch.py` | 四件套齐全 |
+| 7 | 回填矩阵、claims、反证和批次报告 | `gap_matrix.py` + `report_batch.py` | 四件套齐全 |
+| 8 | 按任务目标验收并续跑 | `check_professional_gate.py --continuation` | 目标 PASS、已证饱和或已证外部阻断，见[验收续跑](references/acceptance-retry.md) |
 
 ## Rules
 
@@ -72,7 +73,7 @@ metadata:
 31. **没有视觉能力时不猜画面**：照片只登记 URL、图注、页面标题、像素尺寸；`angle / parts / age_group` 留空，标 `candidate_only: true`、`visual_check: pending`，交由有视觉的一步补；禁止按图注猜正/侧/背。
 32. **完整包保留高覆盖门槛**。照片总数 ≥101、人物 ≥71、成衣部件 ≥30。核视角、七档年龄、五个核心年龄档和九类部件。文献 ≥36 条且独立来源 ≥36，器物 ≥1 并记录持有者，口述 ≥1、叙事传说 ≥1。五档、许可与专业要求见规则 57–64，配额详见[专业审核](references/professional-audit.md)。
 33. **同一页面最多 12 张，且必须场景不同**：同一篇报道的组图，只有人物、场景、景别、年龄或部件不同才分别计数；同场景连拍只算 1 张。单页超过 4 张时，报告里标为“同源组”，不计作独立来源覆盖。
-34. **上下文预算硬上限（强制闸门，不是嘱咐）**：单轮最多抓 40 页、累计进上下文不超过 15 万字；`fetch_page.py` 默认只回 600 字，读正文用 `--grep` 取命中行，批量抓用 `--quiet`。**所有 shell 命令必须经 `scripts/budget_guard.py --max-bytes 6000 -- ...` 包裹（或至少以 `| head -c 6000` 收尾）；禁止 `cat`、`grep -r`、`find` 扫整个证据库或主库；校验脚本用 `| tail -20` 只留结论。** 每抓一页用 `scripts/checkpoint.py page` 记账；到 60% 预算先写 `HANDOFF.md`；到 80% 只停当前线程，不等于任务收工。按规则 75–78 判断续查、饱和归档或完成目标。实测三次机器人都在 60～120 次调用时撑爆（150 万～350 万 token），原因都是单次 `cat` 或整库 `grep` 把预算一次击穿。
+34. **上下文预算硬上限（强制闸门，不是嘱咐）**：单轮最多抓 40 页、累计进上下文不超过 15 万字；`fetch_page.py` 默认只回 600 字，读正文用 `--grep` 取命中行，批量抓用 `--quiet`。**所有 shell 命令必须经 `scripts/budget_guard.py --max-bytes 6000 -- ...` 包裹（或至少以 `| head -c 6000` 收尾）；禁止 `cat`、`grep -r`、`find` 扫整个证据库或主库；校验脚本用 `| tail -20` 只留结论。** 每抓一页用 `scripts/checkpoint.py page` 记账；到 60% 预算先写 `HANDOFF.md`；到 80% 只停当前线程，不等于任务收工。按[验收续跑](references/acceptance-retry.md)判断续查、饱和归档或完成目标。实测三次机器人都在 60～120 次调用时撑爆（150 万～350 万 token），原因都是单次 `cat` 或整库 `grep` 把预算一次击穿。
 35. **历史采集范围 web / field**（规则 57 定义当前验收结论）：`web` 级 = 照片 ≥12、文献 ≥6、传说 ≥1、反证有则记（允许缺侧面/背面/器物/口述）；`field` 级 = 再加严格侧面/背面/特写各 ≥1、器物 ≥1、口述 ≥2。网络跑只能报 web 级，不得冒充 field 级。
 36. **登记饱和后的缺口**。见规则 77–78。
 37. **照片路要跑满**：图片站、县融媒、抖音/快手、小红书、微博、公众号、旅游攻略、摄影社区、博物馆图录、地方志图版、电商详情，每条都记日志；没跑满不得写“完成”，只能写“缺口＋已跑路线”。
@@ -81,8 +82,8 @@ metadata:
 ## 主动压缩协议（防上下文超限）
 
 39. **三段式预算**：40 页是单线程硬顶；到 60% 先写 handoff；到 80% 只停当前线程，不许“再抓一页看看”，但必须把剩余队列交给下一批新线程继续，不能把停批当成任务完成。任何一次工具输出超过 6000 字节都算违规，先截断再继续。
-40. **状态落盘，不靠记忆**：每抓一页执行 `python3 scripts/checkpoint.py page --state run-state.json --route <路> --url <URL> --hits <N> --usable <N>`；每建一条记录执行 `record`。对话里只保留计数，不保留整页正文。
-41. **换线程不换任务**：接近上限时跑 `checkpoint.py handoff --out HANDOFF.md`；新线程先 `resume` 再读 `HANDOFF.md`，只做剩余队列。禁止重读旧页面、禁止重放旧对话。
+40. **状态落盘，不靠记忆**：验收续跑用 `retry_acceptance.py visit` 记账。首轮独立采集每抓一页执行 `python3 scripts/checkpoint.py page --state run-state.json --route <路> --url <URL> --hits <N> --usable <N>`；每建一条记录执行 `record`。对话里只保留计数，不保留整页正文。
+41. **换线程不换任务**：验收续跑用交接收据换批。首轮独立采集接近上限时跑 `checkpoint.py handoff --out HANDOFF.md`；新线程先 `resume` 再读 `HANDOFF.md`，只做剩余队列。禁止重读旧页面、禁止重放旧对话。
 42. **爆过的线程直接废弃**：某线程一旦出现 context length exceeded，就不再向该线程派活——它的历史会在每次新任务时被原样重发，派什么都会再爆，只能换全新线程。
 43. **抓页只进摘要**：`fetch_page.py` 必须 `--quiet` 落盘，再用 `--grep` 取命中行；图片只登记 URL、像素、图注，不把 base64、整页 HTML 或整篇原文灌进对话。
 44. **禁止把二进制/整页读进上下文**：不得对图片、HTML、PDF 执行 `base64`、`xxd`、`cat`、`strings` 或整文件打印；图片只许 `sips -g pixelWidth -g pixelHeight`，看图用缩略图/人工复核。单条命令输出一旦超过 6000 字节即视为违规，立即停，改用 `--grep`、`sips`、`checkpoint` 摘要。
@@ -187,8 +188,12 @@ python scripts/report_batch.py --manifest ... --before before.csv --after after.
 ```bash
 python3 scripts/check_professional_gate.py --records "$records" --branch "$branch" \
   --audit "$audit_csv" --questions questions.frozen.yaml --answers answers.yaml \
-  --report "$report_md" --out output/professional-audit.md
+  --report "$report_md" --search-log search-log.csv --expect professional \
+  --continuation output/acceptance-run \
+  --out output/professional-audit.md
 ```
+
+FAIL 当场读续跑收据并领取第一项，按[验收续跑](references/acceptance-retry.md)执行到停止条件。冻结问题试点把 `--expect` 设为 `technical`，完整包目标设为 `complete`。
 
 ## 参考文档
 

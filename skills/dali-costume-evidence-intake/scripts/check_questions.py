@@ -84,7 +84,7 @@ def matches(record, need):
     return not view or (CORE_AGE_ANGLES.get(angle) == view if view == "侧面" else angle == view)
 
 
-def assess_questions(branch, records, plan_path, results_path):
+def assess_questions(branch, records, plan_path, results_path, *, gaps=None):
     if plan_path is None or results_path is None:
         return False, False, ["- 缺少冻结问题计划或逐项结论。"]
     frozen = plan_path.read_bytes()
@@ -122,6 +122,10 @@ def assess_questions(branch, records, plan_path, results_path):
                 raise ValueError(f"{qid}/{nid} 须填布尔型 met，满足项须引用合格证据")
             if not met and not all(text(check.get(key)) for key in ("gap", "offline")):
                 raise ValueError(f"{qid}/{nid} 未满足项须列缺口及线下补证")
+            if gaps is not None and question["required"] and not met:
+                gaps.append(dict(key=f"{qid}/{nid}", question=question["question"],
+                                 scope=question["scope"], requirement=need,
+                                 detail=check["gap"], offline=check["offline"]))
             covered += met
             filters = "、".join(f"{key}={need[key]}" for key in ("age_group", "occasion", "part") if key in need)
             details.append((

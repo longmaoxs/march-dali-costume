@@ -13,10 +13,14 @@
 到 60% 预算提示压缩，到 80% 强制停止并写 handoff；已爆过的线程永不复用。
 """
 import argparse
+from contextlib import contextmanager
+from fcntl import flock, LOCK_EX
 import json
 import os
 import sys
 import time
+from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 FIELDS = ("branch", "pages_cap", "chars_cap", "pages", "chars", "records", "routes", "gaps", "queue", "started")
 
@@ -27,10 +31,42 @@ def load(p):
     return json.load(open(p, encoding="utf-8"))
 
 
+@contextmanager
+def locked(path):
+    with open(str(path) + ".lock", "a") as lock:
+        flock(lock, LOCK_EX)
+        yield
+
+
+def atomic_write(path, content):
+    path = Path(path)
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as handle:
+        temp = Path(handle.name)
+    try:
+        temp.write_text(content, encoding="utf-8")
+        temp.replace(path)
+    finally:
+        temp.unlink(missing_ok=True)
+
+
 def save(p, d):
     d["updated"] = time.strftime("%Y-%m-%dT%H:%M:%S")
-    with open(p, "w", encoding="utf-8") as f:
-        json.dump(d, f, ensure_ascii=False, indent=1)
+    atomic_write(p, json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+
+
+def new_state(branch, pages=40, chars=150000):
+    state = {k: ([] if k in ("routes", "gaps", "queue") else ({} if k == "records" else 0)) for k in FIELDS}
+    state.update(branch=branch, pages_cap=pages, chars_cap=chars, batch=1)
+    state["started"] = time.strftime("%Y-%m-%dT%H:%M:%S")
+    return state
+
+
+def next_batch(state):
+    state.update(batch=state.get("batch", 1) + 1, pages=0, chars=0)
+
+
+def budget_fraction(state):
+    return max(state["pages"] / state["pages_cap"], state["chars"] / state["chars_cap"])
 
 
 def main():
@@ -52,14 +88,16 @@ def main():
     a = ap.parse_args()
 
     if a.cmd == "init":
-        d = {k: ([] if k in ("routes", "gaps", "queue") else ({} if k == "records" else 0)) for k in FIELDS}
-        d.update(branch=a.branch, pages_cap=a.pages, chars_cap=a.chars)
-        d["started"] = time.strftime("%Y-%m-%dT%H:%M:%S")
+        if a.pages <= 0 or a.chars <= 0:
+            ap.error("预算须为正数")
+        d = new_state(a.branch, a.pages, a.chars)
         save(a.state, d)
         print(f"init {a.state}: branch={a.branch} pages=0/{a.pages} chars=0/{a.chars}")
         return
 
     d = load(a.state)
+    if "continuation" in d:
+        ap.error("请用 retry_acceptance.py 操作验收续跑状态")
 
     if a.cmd == "page":
         d["pages"] += 1
@@ -115,6 +153,8 @@ def main():
         return
 
     if a.cmd == "resume":
+        next_batch(d)
+        save(a.state, d)
         pct = 100 * d["pages"] / d["pages_cap"] if d["pages_cap"] else 0
         print(f"resume {d['branch']}: pages={d['pages']}/{d['pages_cap']} ({pct:.0f}%) records={len(d['records'])}")
         print("next: " + ("; ".join(d["queue"][:5]) if d["queue"] else "看 HANDOFF.md"))

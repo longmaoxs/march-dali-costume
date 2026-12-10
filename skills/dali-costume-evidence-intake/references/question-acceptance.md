@@ -15,7 +15,8 @@
 ```bash
 python3 scripts/check_professional_gate.py --records "$records" --branch "$branch" \
   --audit "$audit_csv" --questions questions.frozen.yaml --answers answers.yaml \
-  --search-log search-log.csv --expect technical --out output/acceptance.md
+  --search-log search-log.csv --expect technical \
+  --continuation output/acceptance-run --out output/acceptance.md
 ```
 
 ## 图鉴生产的判定
@@ -28,7 +29,7 @@ python3 scripts/check_professional_gate.py --records "$records" --branch "$branc
 
 ## 批次和检索终点
 
-批次报告记录新增、淘汰、许可、缺口和下一批入口。单线程到预算线写 HANDOFF，交下一线程继续，保持原冻结计划、日志和未跑队列。技术目标已证可交目标范围的结果；用户要求整包时沿完整包缺口继续补证。
+验收 FAIL 进入[验收续跑](acceptance-retry.md)。技术目标已证可交目标范围的结果。用户要求整包时沿完整包缺口继续补证。
 
 只有日志覆盖下列八条路线，且最后连续两轮均已结束、每轮新增唯一 SHA 和可用记录都为 0，才记公开检索饱和。路线使用下列名称：360、县融媒、州日报/云南网、博物馆/展讯、地方文献/方志、短视频/社交、论坛/问答、馆藏/档案。日志逐路记录查询、命中、可用数、相对已见材料新增的唯一 SHA 数。轮次从 1 顺序登记，实际完成一轮再用 `log_search.py --log search-log.csv --branch "$branch" --round N --close-round` 追加结束行。有新增时继续计轮。旧日志可用于盘点，缺轮次或 SHA 的日志无法证明饱和。
 

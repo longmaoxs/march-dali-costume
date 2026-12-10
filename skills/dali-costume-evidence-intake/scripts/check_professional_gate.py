@@ -13,8 +13,10 @@ from audit_metrics import (
     AGES, CORE_AGE_MIN, OBJECT_CLASSES, package_failures, package_metrics,
     photo_failures, photo_metrics,
 )
+from checkpoint import atomic_write, locked
+from retry_acceptance import setup, sync
 from check_core_evidence import assess_core, core_summary, markdown_table as table
-from check_image_audit import qualified_scope
+from check_image_audit import qualified_scope, load_branch_records
 from check_package import package_check
 from check_photo_quota import PARTS, quota_check
 from check_questions import assess_questions
@@ -89,6 +91,8 @@ def report(args, photos, refs, checks, core, questions, saturation, excluded, wa
     branch = args.branch
     audit_name = Path(args.audit).name if args.audit else "无"
     log_name = args.search_log.name if args.search_log else "无"
+    if args.continuation:
+        log_name = "round-search.csv"
     total = len(photos)
     publishable = package["publishable"]
     independent = len(photo["independent"])
@@ -190,6 +194,51 @@ def report(args, photos, refs, checks, core, questions, saturation, excluded, wa
     return "\n".join(lines) + "\n", headline, delivery, outcomes[args.expect]
 
 
+def evaluate(args, state=None):
+    records, refs, excluded, warnings = qualified_scope(args.records, args.branch, args.audit)
+    gaps = []
+    questions = assess_questions(args.branch, records, args.questions, args.answers, gaps=gaps)
+    core = assess_core(records, args.report.read_text(encoding="utf-8") if args.report else None)
+    photos = [record for record in records if record["type"] == "photo"]
+    photo = photo_metrics(photos)
+    package = package_metrics(records)
+    checks = complete_checks(args, records, photos, refs, excluded, warnings, package, questions[0])
+    saturation = assess_saturation(args.search_log, args.branch)
+    if state is not None:
+        professional = photo_failures(photo) + package_failures(package)
+        complete = not core["failures"] and all(ok for _, ok, _ in checks)
+        outcomes = dict(core=not core["failures"], technical=questions[0], complete=complete,
+                        professional=complete and not professional)
+        details = dict(core=core["failures"], complete=[(name, detail) for name, ok, detail in checks if not ok],
+                       professional=professional)
+        if args.expect != "technical":
+            for layer, failures in details.items():
+                if layer == "professional" and args.expect != "professional":
+                    continue
+                for failure in failures:
+                    name, detail = failure if isinstance(failure, tuple) else (failure.split("：")[0], failure)
+                    if name == "冻结问题":
+                        continue
+                    repair = name == "记录字段" or detail in core["report_failures"] or name == "未知 dimension"
+                    gap = dict(key=f"{layer}/{name}", question=name, detail=detail,
+                               requirement=dict(need=detail, type="repair" if repair else "evidence"))
+                    if any(item["key"] == gap["key"] for item in gaps):
+                        next(item for item in gaps if item["key"] == gap["key"])["detail"] += "；" + detail
+                    else:
+                        gaps.append(gap)
+        registered, _ = load_branch_records(args.records, args.branch, include_references=True)
+        saturation = sync(args, state, records, gaps, outcomes, details, registered)
+    content, headline, delivery, passed = report(
+        args, photos, refs, checks, core, questions, saturation, excluded, warnings, photo, package,
+    )
+    if state is not None:
+        run = state["continuation"]
+        retry_status = run["status"]
+        content += (f"\n## 验收续跑\n\n- 目标 `{args.expect}`，状态 `{retry_status}`。\n"
+                    "- 复验命令、剩余缺口及经验见 `handoff.json`，尝试明细见 `run-state.json`。\n")
+    return content, headline, delivery, passed
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--records", required=True, help="受检支系证据目录")
@@ -202,6 +251,7 @@ def main():
                         help="决定退出码的验收层，默认保持专业整体验收")
     parser.add_argument("--report", type=Path, help="同时核验正式报告 Markdown 的结构与引用")
     parser.add_argument("--out", type=Path, help="写 Markdown 核验摘要")
+    parser.add_argument("--continuation", type=Path, help="自动续跑状态目录，须有冻结计划和逐项结论")
     args = parser.parse_args()
 
     if any(word in args.branch.lower() for word in ("comparison", "package")):
@@ -216,26 +266,36 @@ def main():
         parser.error("核验摘要请写在证据目录和输入文件之外")
 
     try:
-        records, refs, excluded, warnings = qualified_scope(args.records, args.branch, args.audit)
-        questions = assess_questions(args.branch, records, args.questions, args.answers)
-        saturation = assess_saturation(args.search_log, args.branch)
+        if args.continuation:
+            if not args.questions or not args.answers:
+                parser.error("续跑须传入 --questions 和 --answers")
+            args.continuation = args.continuation.resolve()
+            managed = {"run-state.json", "run-state.json.lock", "handoff.json", "round-search.csv"}
+            if any(path.resolve() == args.continuation / "acceptance.md" for path in inputs):
+                parser.error("acceptance.md 保留给续跑核验摘要")
+            if (args.continuation.is_relative_to(Path(args.records).resolve())
+                or any(path.resolve().parent == args.continuation and path.resolve().name in managed for path in inputs)
+                or (args.out and args.out.resolve().parent == args.continuation and args.out.resolve().name in managed)):
+                parser.error("续跑目录及其管理文件须与证据输入和核验摘要分开")
+            args.continuation.mkdir(parents=True, exist_ok=True)
+            with locked(args.continuation / "run-state.json"):
+                content, headline, delivery, passed = evaluate(args, setup(args))
+                atomic_write(args.continuation / "acceptance.md", content)
+        else:
+            content, headline, delivery, passed = evaluate(args)
     except (OSError, ValueError, yaml.YAMLError) as exc:
         parser.error(str(exc))
-    photos = [record for record in records if record["type"] == "photo"]
-    core = assess_core(records, args.report.read_text(encoding="utf-8") if args.report else None)
-    package = package_metrics(records)
-    checks = complete_checks(args, records, photos, refs, excluded, warnings, package, questions[0])
-    content, headline, delivery, passed = report(
-        args, photos, refs, checks, core, questions, saturation, excluded, warnings, photo_metrics(photos), package,
-    )
     if args.out:
-        args.out.parent.mkdir(parents=True, exist_ok=True)
-        args.out.write_text(content, encoding="utf-8")
+        if not args.continuation or args.out.resolve() != args.continuation / "acceptance.md":
+            args.out.parent.mkdir(parents=True, exist_ok=True)
+            atomic_write(args.out, content)
         print(headline)
         print(delivery)
         print(args.out)
     else:
         print(content, end="")
+    if args.continuation:
+        print(args.continuation / "handoff.json", file=sys.stderr)
     return 0 if passed else 1
 
 

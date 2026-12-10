@@ -23,7 +23,7 @@ OBJECT_CLASSES = ("vest", "apron", "shoes", "silver", "sash", "ribbon", "trouser
 DIMENSION_TEXT = re.compile(r"(?<![\d.−-])(\d+(?:\.\d+)?)\s*(?:mm|cm|m|毫米|厘米|米)(?![a-z])", re.I)
 
 
-def load_branch_records(folder, branch=None, *, photos_only=False):
+def load_branch_records(folder, branch=None, *, photos_only=False, include_references=False):
     records = []
     reference_excluded = 0
     for root, dirs, names in os.walk(folder):
@@ -49,7 +49,8 @@ def load_branch_records(folder, branch=None, *, photos_only=False):
                 continue
             if is_reference(record):
                 reference_excluded += 1
-                continue
+                if not include_references:
+                    continue
             records.append(record)
     return records, reference_excluded
 
