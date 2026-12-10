@@ -1,0 +1,50 @@
+{
+  "object": "packs/P-2026-1210-jianchuan-jinhua-bride-head",
+  "ran_at": "2026-12-10T15:54:54",
+  "rules": [
+    {
+      "rule": "G1",
+      "status": "BLOCKED",
+      "fails": [
+        "独立来源仅 1 份（要求 ≥2）",
+        "verdict.drawable = false"
+      ]
+    },
+    {
+      "rule": "G1.5",
+      "status": "BLOCKED",
+      "fails": [
+        "E-P090 为摆拍/演出照，不能单独定形制",
+        "E-P066 为摆拍/演出照，不能单独定形制"
+      ]
+    },
+    {
+      "rule": "G1.6",
+      "status": "BLOCKED",
+      "fails": [
+        "measure 仅 0 条（要求 ≥6）",
+        "测绘仅用 0 个角度（要求 ≥2）",
+        "drawing_params 缺 teeth_count（画法输入必须可核）",
+        "drawing_params 缺 pin_count（画法输入必须可核）",
+        "status=blocked（须 measured/verified）"
+      ]
+    },
+    {
+      "rule": "G1.5b",
+      "status": "BLOCKED",
+      "fails": [
+        "实拍 2 张，出书线要求 ≥30",
+        "局部/微距 0 张，出书线要求 ≥10",
+        "未穿戴平铺/翻里/人台 0 张，出书线要求 ≥4",
+        "缺角度 侧面/背面（裁切件不计）",
+        "场合仅 1 类（wedding），要求 ≥3",
+        "人群仅 1 类（青年），要求 ≥2",
+        "可分发（版权干净、能进书）仅 0 张，要求 ≥8"
+      ]
+    }
+  ],
+  "inputs": {
+    "01-evidence/packs/P-2026-1210-jianchuan-jinhua-bride-head/pack.yaml": "14ad02f3b5075502"
+  },
+  "verdict": "BLOCKED"
+}
