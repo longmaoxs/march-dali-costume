@@ -40,5 +40,7 @@ sha256: 81b734ad971d035b5456af6363c44b72bcd0de1f1d4d2909235c92509cf61b96
 visual_check: done
 status: provisional
 legacy_copy_sha256: 3bb38df5bda7cfb48d2d13a39933ca3c56b74dfba4e099d3053c617312fd0de9
+legacy_source_page: https://m.kunming.cn/news/c/2020-06-09/12968995.shtml
+legacy_source_image_url: https://www.kunming.cn/news/upload/resources/image/2020/06/09/543589.jpg?1591683678394
 note: 搜狐图与原 600×900 昆明信息港水印版同一曝光；两只眼可见，身体斜转，仅供观察额上叠缘及近侧耳旁走向。头面转角小于躯干，后脑与系结不可见。
 use_for: [额上叠缘, 近耳轮廓]
