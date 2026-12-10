@@ -1,135 +1,131 @@
 #!/usr/bin/env python3
-"""Cross-check a vision audit CSV against photo records, strictly.
-
-Audit CSV columns: id,category,angle,issue
-  category: 人物-传统服饰 | 人物-非传统服饰 | 只有成衣 | 只有部件 |
-            图标或食物或风景 | 看不清
-  issue:    无 | 重复场景 | 低清 | 遮挡 | 裁切 | 无关内容 | ...
-
-Exit 1 with --strict when an error is found. Warnings do not fail.
-
-Usage:
-  python scripts/check_image_audit.py --records 01-evidence --audit audit.csv
-  python scripts/check_image_audit.py --records 01-evidence --audit audit.csv \
-      --out image-audit-report.md --strict
-"""
-from __future__ import annotations
-
+"""用同一逐图审计结果筛选配额证据并核验受检照片。"""
 import argparse
 import csv
-import glob
-import os
-import sys
+import re
+from collections import Counter
+from pathlib import Path
 
-import yaml
+from audit_metrics import can_publish_photo, load_branch_records
+from check_records import record_problems
 
-from audit_metrics import load_branch_records
-
-BAD_CATEGORIES = ("图标", "食物", "风景", "看不清", "无关")
-NON_TRAD = ("非传统", "现代装", "便装")
-
-
-def norm(s: str) -> str:
-    return (s or "").strip()
+PHOTO_CATEGORIES = {
+    "person": {"人物-传统服饰"},
+    "garment": {"只有成衣", "只有部件"},
+    "part": {"只有部件", "只有成衣"},
+}
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--records", required=True)
-    ap.add_argument("--audit", required=True)
-    ap.add_argument("--branch", help="仅核验本支系计数照片")
-    ap.add_argument("--out", default=None)
-    ap.add_argument("--strict", action="store_true")
-    args = ap.parse_args()
+def read_audit(path):
+    rows, duplicates = {}, set()
+    if path:
+        with open(path, encoding="utf-8-sig", newline="") as handle:
+            aliases = [("id", "ID", "照片ID"), ("category", "类别"),
+                       ("angle", "视角"), ("issue", "问题")]
+            reader = csv.DictReader(handle)
+            if not all(set(names) & set(reader.fieldnames or []) for names in aliases):
+                raise ValueError("审计 CSV 须包含 ID、类别、视角和问题列")
+            for row in reader:
+                rid, category, angle, issue = [
+                    next((row[name].strip() for name in names if row.get(name)), "")
+                    for names in aliases
+                ]
+                if not rid:
+                    continue
+                if rid in rows:
+                    duplicates.add(rid)
+                rows[rid] = (category, angle, issue)
+    return rows, duplicates
 
-    audit = {}
-    duplicate_ids = set()
-    with open(args.audit, encoding="utf-8-sig", newline="") as f:
-        rd = csv.DictReader(f)
-        for row in rd:
-            rid = norm(row.get("id") or row.get("ID") or row.get("照片ID"))
-            if not rid:
-                continue
-            if rid in audit:
-                duplicate_ids.add(rid)
-            audit[rid] = {
-                "category": norm(row.get("category") or row.get("类别")),
-                "angle": norm(row.get("angle") or row.get("视角")),
-                "issue": norm(row.get("issue") or row.get("问题")),
-            }
 
-    if args.branch:
-        photos, _ = load_branch_records(args.records, args.branch, photos_only=True)
-        records = {d.get("id"): d for d in photos}
-    else:
-        records = {}
-        paths = sorted(glob.glob(os.path.join(args.records, "photos", "**", "*.yaml"), recursive=True))
-        for path in paths:
-            with open(path, encoding="utf-8") as handle:
-                d = yaml.safe_load(handle)
-            if isinstance(d, dict) and d.get("type") == "photo":
-                records[d.get("id")] = d
+def photo_issues(photo, row):
+    if row is None:
+        return ["未审计"], []
+    category, angle, issue = row
+    errors, warnings = record_problems(photo), []
+    if str(photo.get("visual_check", "")).strip().lower() in {"pending", "unreviewed", "failed", "rejected"}:
+        errors.append(f"记录视觉核验状态为 {photo['visual_check']}")
+    subject = photo.get("subject_type") or "person"
+    if category not in PHOTO_CATEGORIES.get(subject, ()):
+        errors.append(f"类别不可用或不符（{category or '空'}）")
+    if subject == "person" and photo.get("wear_state") != "worn":
+        errors.append("人物记录须为实穿")
+    if angle != photo.get("angle"):
+        errors.append(f"视角未核实（记录 {photo.get('angle')} / 审计 {angle or '空'}）")
+    issue_tags = {tag.strip() for tag in re.split(r"[、，,；;]", issue)}
+    acceptable_issues = {"低清", "裁切", "遮挡"}
+    if issue != "无" and not issue_tags <= acceptable_issues:
+        errors.append(issue or "审计问题列为空")
+    elif issue_tags & acceptable_issues:
+        warnings.append(issue)
+    if photo.get("duplicate_of"):
+        errors.append(f"重复照片（{photo['duplicate_of']}）")
+    return errors, warnings
 
-    errors = [(rid, "重复审计 ID", "同一照片须有唯一审计行") for rid in sorted(duplicate_ids & records.keys())]
-    warnings, rows = [], []
-    for rid, d in records.items():
-        a = audit.get(rid)
-        subject = d.get("subject_type") or "person"
-        if not a:
-            errors.append((rid, "未审计", "audit CSV 缺这一行"))
+
+def assess_images(photos, path=None):
+    audit, duplicate_rows = read_audit(path)
+    id_counts = Counter(photo.get("id") for photo in photos)
+    qualified, excluded, warnings = [], [], []
+    seen_hashes = {}
+    for photo in sorted(photos, key=lambda item: str(item.get("id") or "")):
+        rid = photo.get("id")
+        problems, notes = photo_issues(photo, audit.get(rid))
+        if id_counts[rid] > 1 or rid in duplicate_rows:
+            problems.append("照片 ID 或审计行重复")
+        digest = str(photo.get("sha256") or "").strip().lower()
+        if digest and digest in seen_hashes:
+            problems.append(f"SHA 重复（{seen_hashes[digest]}）")
+        if problems:
+            excluded.append((rid or "未标 ID", "、".join(problems)))
             continue
-        cat, iss = a["category"], a["issue"]
-        if any(k in cat for k in BAD_CATEGORIES):
-            errors.append((rid, "类别不可用", cat or "空"))
-        elif subject == "person":
-            if any(k in cat for k in NON_TRAD):
-                errors.append((rid, "人物但非传统服饰", cat))
-            elif "人物" not in cat:
-                errors.append((rid, "人物记录但审计不是人物", cat))
-        elif subject == "garment":
-            if "人物" in cat:
-                errors.append((rid, "成衣记录但画面有人物", cat))
-            elif "成衣" not in cat and "部件" not in cat:
-                errors.append((rid, "成衣记录类别不符", cat))
-        elif subject == "part":
-            if "人物" in cat:
-                errors.append((rid, "部件记录但画面有人物", cat))
-            elif "部件" not in cat and "成衣" not in cat:
-                errors.append((rid, "部件记录类别不符", cat))
-        if "重复" in iss:
-            errors.append((rid, "重复场景", iss))
-        elif any(k in iss for k in ("低清", "裁切", "遮挡")):
-            warnings.append((rid, "画质/构图", iss))
-        if a["angle"] and d.get("angle") and a["angle"] not in ("无法判断",) and a["angle"] != d.get("angle"):
-            warnings.append((rid, "视角标注不一致", f"record={d.get('angle')} audit={a['angle']}"))
-        rows.append((rid, subject, cat, d.get("angle", ""), a["angle"], iss))
+        if notes:
+            warnings.append((rid, "、".join(notes)))
+        qualified.append(photo)
+        if digest:
+            seen_hashes[digest] = rid
+    return qualified, excluded, warnings
 
-    lines = ["# 图片审计报告", ""]
-    lines.append(f"- 记录数：{len(records)}")
-    lines.append(f"- 已审计：{len(audit)}")
-    lines.append(f"- 错误：{len(errors)}")
-    lines.append(f"- 警告：{len(warnings)}")
-    lines.append("")
-    if errors:
-        lines += ["## 错误（必须处理）", "", "| id | 问题 | 详情 |", "|---|---|---|"]
-        lines += [f"| {r} | {m} | {html_escape(x)} |" for r, m, x in errors]
-        lines.append("")
-    if warnings:
-        lines += ["## 警告（复核）", "", "| id | 问题 | 详情 |", "|---|---|---|"]
-        lines += [f"| {r} | {m} | {html_escape(x)} |" for r, m, x in warnings]
-        lines.append("")
-    lines += ["## 逐张对照", "", "| id | 记录类型 | 审计类别 | 记录视角 | 审计视角 | 问题 |",
-              "|---|---|---|---|---|---|"]
-    lines += [f"| {r} | {s} | {c} | {ra} | {aa} | {html_escape(i)} |" for r, s, c, ra, aa, i in rows]
+
+def qualified_scope(folder, branch, audit):
+    records, references = load_branch_records(folder, branch)
+    photos = [record for record in records if record["type"] == "photo"]
+    qualified, excluded, warnings = assess_images(photos, audit)
+    return [record for record in records if record["type"] != "photo"] + qualified, references, excluded, warnings
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--records", required=True)
+    parser.add_argument("--audit", required=True)
+    parser.add_argument("--branch", help="目标支系 ID")
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--strict", action="store_true")
+    args = parser.parse_args()
+    if not Path(args.records).is_dir():
+        parser.error("证据目录不存在")
+    photos, _ = load_branch_records(args.records, args.branch, photos_only=True)
+    try:
+        qualified, excluded, warnings = assess_images(photos, args.audit)
+    except (OSError, ValueError) as exc:
+        parser.error(str(exc))
+    lines = [
+        "# 图片审计报告", "", f"- 受检照片：{len(photos)}",
+        f"- 已核合格照片：{len(qualified)}",
+        f"- 可公开使用：{sum(map(can_publish_photo, qualified))}",
+        f"- 错误：{len(excluded)}", f"- 警告：{len(warnings)}", "",
+    ]
+    lines.extend(f"- 排除 {rid} · {why}" for rid, why in excluded)
+    lines.extend(f"- 提醒 {rid} · {why}" for rid, why in warnings)
+    lines += ["", "已核合格 ID：" + ("、".join(p["id"] for p in qualified) or "无")]
     report = "\n".join(lines) + "\n"
     if args.out:
-        open(args.out, "w", encoding="utf-8").write(report)
-    print(report[:6000])
-    return 1 if (args.strict and errors) else 0
-
-
-def html_escape(s: str) -> str:
-    return (s or "").replace("|", "\\|").replace("\n", " ")
+        args.out.write_text(report, encoding="utf-8")
+        print("\n".join(lines[:7]))
+        print(args.out)
+    else:
+        print(report, end="")
+    return int(args.strict and (not qualified or bool(excluded)))
 
 
 if __name__ == "__main__":

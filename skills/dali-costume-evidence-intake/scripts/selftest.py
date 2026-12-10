@@ -6,6 +6,8 @@
 """
 import json, os, re, subprocess, sys, tempfile
 
+from acceptance_selftest import check_acceptance, check_complete_package
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 PY = sys.executable
 
@@ -78,7 +80,9 @@ def main():
         run([PY, os.path.join(HERE, "gap_matrix.py"), "--records", recdir,
              "--out-csv", os.path.join(t, "m.csv"), "--out-md", os.path.join(t, "g.md")])
 
-        print("SELFTEST OK: pipeline / new_record / check_records / gap_matrix")
+        check_acceptance(t)
+        check_complete_package(t)
+        print("SELFTEST OK: pipeline / new_record / check_records / gap_matrix / evidence acceptance")
 
 if __name__ == "__main__":
     main()

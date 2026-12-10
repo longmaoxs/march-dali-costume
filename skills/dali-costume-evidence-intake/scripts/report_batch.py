@@ -28,6 +28,7 @@ def main():
     ap.add_argument("--out", default="report.md")
     ap.add_argument("--before")
     ap.add_argument("--after")
+    ap.add_argument("--next", help="下一批入口或 HANDOFF 路径")
     a = ap.parse_args()
 
     m = yaml.safe_load(open(a.manifest, encoding="utf-8"))
@@ -35,6 +36,8 @@ def main():
     lic = Counter(i.get("licence_status", "unknown") for i in items)
 
     lines = [f"# 入库批次报告 · {m.get('branch', '')}", ""]
+    lines += [f"- 批次 {m.get('batch') or '未编号'} / 候选复核与交接",
+              f"- 下一批入口：{a.next or '待登记查询队列或 HANDOFF 路径'}"]
     lines.append(f"- 候选数：{len(items)}")
     lines.append(f"- 许可：{dict(lic)}")
     lines.append(f"- 状态：candidate_only / publishable:false")

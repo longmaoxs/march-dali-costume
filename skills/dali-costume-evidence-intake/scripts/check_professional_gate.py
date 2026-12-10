@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
-"""运行支系核心、技术与专业门禁，并生成 Markdown 核验摘要。"""
+"""运行支系问题、核心、完整包与专业门禁，并生成 Markdown 核验摘要。"""
 import argparse
 import csv
-import re
 import subprocess
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+import yaml
+
 from audit_metrics import (
-    AGES, CORE_AGE_MIN, OBJECT_CLASSES, load_branch_records, package_failures, package_metrics,
+    AGES, CORE_AGE_MIN, OBJECT_CLASSES, package_failures, package_metrics,
     photo_failures, photo_metrics,
 )
 from check_core_evidence import assess_core, core_summary, markdown_table as table
-from check_photo_quota import PARTS
+from check_image_audit import qualified_scope
+from check_package import package_check
+from check_photo_quota import PARTS, quota_check
+from check_questions import assess_questions
+from search_saturation import assess_saturation
 
 
 HERE = Path(__file__).resolve().parent
@@ -26,46 +31,64 @@ def run_check(script, *args):
     )
 
 
-def technical_checks(records, branch, audit):
-    scope = ("--records", records, "--branch", branch)
-    quota = run_check("check_photo_quota.py", *scope)
-    package = run_check("check_package.py", *scope)
-    images = run_check("check_image_audit.py", *scope, "--audit", audit, "--strict")
+def metadata_check(records):
     with TemporaryDirectory() as tmp:
         csv_path = Path(tmp) / "records.csv"
         metadata = run_check("check_records.py", records, "--csv", str(csv_path))
-        problems = warnings = 0
-        if metadata.returncode == 0:
-            with csv_path.open(encoding="utf-8", newline="") as handle:
-                for row in csv.DictReader(handle):
-                    problems += bool(row["problems"])
-                    warnings += bool(row["warnings"])
-        if metadata.returncode or problems:
-            record_detail = f"{problems} 条问题记录" if not metadata.returncode else "执行失败"
-        else:
-            record_detail = f"0 条问题记录，{warnings} 条记录有警告"
+        if metadata.returncode:
+            return False, "执行失败"
+        with csv_path.open(encoding="utf-8", newline="") as handle:
+            rows = list(csv.DictReader(handle))
+        problems = sum(bool(row["problems"]) for row in rows)
+        warnings = sum(bool(row["warnings"]) for row in rows)
+    return not problems, f"{problems} 条问题记录，{warnings} 条记录有警告"
 
-    audit_detail = re.search(r"错误：(\d+)\s*- 警告：(\d+)", images.stdout)
-    image_detail = (
-        f"{audit_detail[1]} 个错误，{audit_detail[2]} 个警告"
-        if audit_detail else "无法读取审计结果"
-    )
-    return [
-        ("check_photo_quota.py", quota.returncode == 0, quota.stdout.strip().splitlines()[-1:] or ["执行失败"]),
-        ("check_package.py", package.returncode == 0, package.stdout.strip().splitlines()[-1:] or ["执行失败"]),
-        ("check_records.py", metadata.returncode == 0 and not problems, [record_detail]),
-        ("check_image_audit.py --strict", images.returncode == 0 and bool(audit_detail), [image_detail]),
+
+def complete_checks(args, records, photos, refs, excluded, warnings, package, technical_ok):
+    quota_lines, package_lines = [], []
+    quota = quota_check(photos, refs, args.branch, emit=quota_lines.append)
+    inventory = package_check(records, refs, args.branch, emit=package_lines.append)
+    metadata, metadata_detail = metadata_check(args.records)
+    independent = package["independent"]
+    checks = [
+        ("照片覆盖配额", quota == 0, quota_lines[-1].strip()),
+        ("完整包类型与数量", inventory == 0, "；".join(package_lines)),
+        ("独立文献来源", package["independent"] >= 36,
+         f"{independent}/36，差 {max(0, 36 - independent)}"),
+        ("记录字段", metadata, metadata_detail),
+        ("严格逐图审计", bool(photos) and not excluded, f"合格 {len(photos)} 张，排除 {len(excluded)} 张，提醒 {len(warnings)} 张"),
     ]
+    if args.questions or args.answers:
+        checks.append(("冻结问题", technical_ok, "必答项全部已证" if technical_ok else "见逐项证据结论"))
+    return checks
 
 
 def status(passed):
     return "PASS" if passed else "FAIL"
 
 
-def report(branch, photos, refs, technical, photo, package, core, records_name, audit_name):
-    technical_ok = all(passed for _, passed, _ in technical)
+def report(args, photos, refs, checks, core, questions, saturation, excluded, warnings, photo, package):
+    technical_ok, questions_ready, question_lines = questions
+    saturated, search_detail = saturation
+    core_ok = not core["failures"]
+    complete_ok = core_ok and all(ok for _, ok, _ in checks)
     failures = photo_failures(photo) + package_failures(package)
-    professional_ok = technical_ok and not failures
+    professional_ok = complete_ok and not failures
+    headline = (
+        f"核心 {status(core_ok)} / 技术 {status(technical_ok)} / "
+        f"完整包 {status(complete_ok)} / 专业 {status(professional_ok)}"
+    )
+    if complete_ok:
+        delivery = "完整包达标"
+    elif saturated and questions_ready:
+        delivery = "饱和后可交付有边界档案"
+    elif technical_ok:
+        delivery = "目标问题可交付"
+    else:
+        delivery = "批次核对，继续检索或交接"
+    branch = args.branch
+    audit_name = Path(args.audit).name if args.audit else "无"
+    log_name = args.search_log.name if args.search_log else "无"
     total = len(photos)
     publishable = package["publishable"]
     independent = len(photo["independent"])
@@ -76,17 +99,21 @@ def report(branch, photos, refs, technical, photo, package, core, records_name, 
 
     lines = [
         f"# {branch} · 专业门禁实测", "",
-        f"**核心 {status(not core['failures'])} / 技术 {status(technical_ok)} / 专业 {status(professional_ok)}**", "",
-        f"证据目录 `{records_name}`，逐图审计 `{audit_name}`。", "",
+        f"**{headline}**", "",
+        f"交付状态 · **{delivery}**。", "",
+        f"证据目录 `{Path(args.records).name}`，逐图审计 `{audit_name}`。", "",
         "## 1 支系与历史", "",
         "本页为门禁核验摘要。历史叙述与证据引文见支系正式报告。", "",
-        "## 2 维度覆盖", "", "### 核心证据覆盖", "", *core_summary(core),
+        "## 2 维度覆盖", "", "### 支系关键问题", "", *question_lines,
+        "", "### 档案边界", "",
+        f"- 检索{'已饱和' if saturated else '未证饱和'}。日志 `{log_name}`。{search_detail}",
+        "- 已证、部分已证、未证与线下补证见问题表。待核素材和审计排除项见附录。",
+        "- 形制与绘图按项目实拍、比例和出图规范另行验收。公开使用按逐张许可与适用权利复核。",
+        "", "### 核心证据覆盖", "", *core_summary(core),
         "### 专业覆盖与权利", "",
-        f"- 支系专属照片 {total} 张（人物 {people} 张，独立物件 {independent} 张，细节裁切 {crops} 张）。",
+        f"- 支系已核证据照片 {total} 张（人物 {people} 张，独立物件 {independent} 张，细节裁切 {crops} 张）。可公开使用 {publishable} 张。",
         f"- 同形参照及其他参照记录排除 {refs} 条。",
         f"- 文献 {package['records']} 条，器物 {package['objects']} 件，口述 {package['oral']} 条。",
-        f"- 照片 `publishable` 为 **{publishable}/{total}** 张。"
-        + ("当前支系照片仅供内部研究。" if not publishable else "公开范围及商业用途按逐张许可核对。"),
         "", "### 版权与可发布性", "",
     ]
     permissions = package["permissions"]
@@ -96,13 +123,13 @@ def report(branch, photos, refs, technical, photo, package, core, records_name, 
         for label in sorted({label for label, _ in permissions})
     ])
 
-    lines += [f"### 核心年龄技术配额（各至少 {CORE_AGE_MIN} 张）", ""]
-    lines += table(("年龄／婚礼身份", "n", "正面", "侧面", "背面", "数量缺口", "缺视角", "技术结果"), [
+    lines += [f"### 核心年龄完整包配额（各至少 {CORE_AGE_MIN} 张）", ""]
+    lines += table(("年龄／婚礼身份", "n", "正面", "侧面", "背面", "数量缺口", "缺视角", "配额结果"), [
         (row["age"], row["count"], *row["views"].values(), row["shortfall"],
          "、".join(row["missing_views"]) or "—", status(not row["shortfall"] and not row["missing_views"]))
         for row in photo["core_ages"]
     ])
-    lines.append("侧面合计斜侧与严格侧面。技术结果同时检查照片数量和三个视角。")
+    lines.append("侧面合计斜侧与严格侧面。配额结果同时检查照片数量和三个视角。")
     lines.append("")
 
     lines += [
@@ -116,11 +143,10 @@ def report(branch, photos, refs, technical, photo, package, core, records_name, 
         for key, label in PARTS.items()
         if key in OBJECT_CLASSES or photo["independent_parts"][key] or photo["crop_parts"][key]
     ])
-    ages = photo["ages"]
     lines += ["各件可登记多个部件，部件行用于覆盖核对。", ""]
     ages = photo["ages"]
-    lines += ["### 技术覆盖（人物七档各至少 1 张）", ""]
-    lines += table(("年龄／婚礼身份", "人物照 n", "技术覆盖"), [
+    lines += ["### 完整包覆盖（人物七档各至少 1 张）", ""]
+    lines += table(("年龄／婚礼身份", "人物照 n", "配额结果"), [
         (age, ages[age], status(ages[age] >= 1)) for age in AGES
     ])
     lines += ["### 专业覆盖（鞋、腰带独立原图）", ""]
@@ -144,59 +170,73 @@ def report(branch, photos, refs, technical, photo, package, core, records_name, 
         f"- 单页最多 {max_count} 张（`{max_page}`）。", "",
         "## 附录 验收记录与专业缺口", "",
     ]
-    lines += table(("脚本", "结果", "核验摘要"), [
-        (f"`{name}`", status(ok), " ".join(details)) for name, ok, details in technical
+    lines += table(("完整包项目", "结果", "核验摘要"), [
+        (name, status(ok), detail) for name, ok, detail in checks
     ])
-
+    lines += ["### 待核与筛除照片", ""]
+    lines += table(("照片 ID", "审计结果"), [
+        (rid, "待核 · " + reason if reason == "未审计" else "筛除 · " + reason)
+        for rid, reason in excluded
+    ])
+    if warnings:
+        lines += ["### 合格照片复核提醒", ""] + [f"- {rid} · {reason}" for rid, reason in warnings]
     lines += ["### 专业缺口", ""]
     lines += [f"- {reason}。" for reason in failures]
-    if not technical_ok:
-        lines.append("- 技术验收失败项见上表。")
     if professional_ok:
         lines.append("- 专业门禁各项达标。")
     if any(reason.startswith("来源集中") for reason in failures):
         lines.append("- 后续可补博物馆著录和有出处的田野独立记录。")
-    return "\n".join(lines) + "\n", professional_ok
+    outcomes = {"technical": technical_ok, "complete": complete_ok, "professional": professional_ok}
+    return "\n".join(lines) + "\n", headline, delivery, outcomes[args.expect]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--records", required=True, help="受检支系证据目录")
     parser.add_argument("--branch", required=True)
-    parser.add_argument("--audit", required=True, help="逐图视觉审计 CSV")
+    parser.add_argument("--audit", type=Path, help="逐图视觉审计 CSV，省略时无已核照片")
+    parser.add_argument("--questions", type=Path, help="开跑前冻结的问题 YAML")
+    parser.add_argument("--answers", type=Path, help="逐项结论 YAML")
+    parser.add_argument("--search-log", type=Path, help="核验检索饱和的逐轮 CSV")
+    parser.add_argument("--expect", choices=("technical", "complete", "professional"), default="professional",
+                        help="决定退出码的验收层，默认保持专业整体验收")
     parser.add_argument("--report", type=Path, help="同时核验正式报告 Markdown 的结构与引用")
     parser.add_argument("--out", type=Path, help="写 Markdown 核验摘要")
     args = parser.parse_args()
 
     if any(word in args.branch.lower() for word in ("comparison", "package")):
         parser.error("请使用真实支系 ID")
-    if not Path(args.records).is_dir() or not Path(args.audit).is_file():
-        parser.error("证据目录或审计 CSV 不存在")
-    if args.report and not args.report.is_file():
-        parser.error("待核验的正式报告不存在")
+    inputs = [path for path in (args.audit, args.questions, args.answers, args.search_log, args.report) if path]
+    if not Path(args.records).is_dir() or any(not path.is_file() for path in inputs):
+        parser.error("证据目录或输入文件不存在")
     if args.out and (
-        args.out.resolve() == Path(args.audit).resolve()
-        or (args.report and args.out.resolve() == args.report.resolve())
+        any(args.out.resolve() == path.resolve() for path in inputs)
         or Path(args.records).resolve() in args.out.resolve().parents
     ):
-        parser.error("核验摘要请写在证据目录、审计 CSV 及正式报告之外")
+        parser.error("核验摘要请写在证据目录和输入文件之外")
 
-    records, refs = load_branch_records(args.records, args.branch)
-    photos = [record for record in records if record.get("type") == "photo"]
+    try:
+        records, refs, excluded, warnings = qualified_scope(args.records, args.branch, args.audit)
+        questions = assess_questions(args.branch, records, args.questions, args.answers)
+        saturation = assess_saturation(args.search_log, args.branch)
+    except (OSError, ValueError, yaml.YAMLError) as exc:
+        parser.error(str(exc))
+    photos = [record for record in records if record["type"] == "photo"]
     core = assess_core(records, args.report.read_text(encoding="utf-8") if args.report else None)
-    technical = technical_checks(args.records, args.branch, args.audit)
-    content, passed = report(
-        args.branch, photos, refs, technical, photo_metrics(photos), package_metrics(records), core,
-        Path(args.records).name, Path(args.audit).name,
+    package = package_metrics(records)
+    checks = complete_checks(args, records, photos, refs, excluded, warnings, package, questions[0])
+    content, headline, delivery, passed = report(
+        args, photos, refs, checks, core, questions, saturation, excluded, warnings, photo_metrics(photos), package,
     )
     if args.out:
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_text(content, encoding="utf-8")
-        print(f"核心 {status(not core['failures'])} / 技术 {status(all(ok for _, ok, _ in technical))} / 专业 {status(passed)}")
+        print(headline)
+        print(delivery)
         print(args.out)
     else:
         print(content, end="")
-    return 0 if passed and not core["failures"] else 1
+    return 0 if passed else 1
 
 
 if __name__ == "__main__":

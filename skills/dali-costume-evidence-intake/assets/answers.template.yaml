@@ -1,0 +1,15 @@
+# 示例只用于展示部分已证的登记方式。填写实际审核结果并替换证据 ID。
+plan_sha256: "<冻结副本的 SHA-256>"
+answers:
+  - id: Q1
+    checks:
+      - id: front
+        met: true
+        evidence:
+          - id: E-P000
+            supports: "图注标明示例村婚礼；画面上沿可见头饰前缘，底部固定方式不可辨。"
+      - id: back
+        met: false
+        evidence: []
+        gap: 未见本支系婚礼头饰背面系结
+        offline: 经同意访问新娘或馆藏持有者，补拍对应穿戴方式的背面近景

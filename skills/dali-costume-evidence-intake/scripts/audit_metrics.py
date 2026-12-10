@@ -23,26 +23,34 @@ OBJECT_CLASSES = ("vest", "apron", "shoes", "silver", "sash", "ribbon", "trouser
 DIMENSION_TEXT = re.compile(r"(?<![\d.−-])(\d+(?:\.\d+)?)\s*(?:mm|cm|m|毫米|厘米|米)(?![a-z])", re.I)
 
 
-def load_branch_records(folder, branch, *, photos_only=False):
+def load_branch_records(folder, branch=None, *, photos_only=False):
     records = []
     reference_excluded = 0
     for root, dirs, names in os.walk(folder):
-        dirs[:] = [d for d in dirs if not d.startswith(".") and d not in ("_dups", "_bad")]
-        for name in names:
-            if not name.endswith(".yaml"):
+        dirs[:] = sorted(d for d in dirs if not d.startswith(".") and d not in ("_dups", "_bad", "photo-candidates"))
+        for name in sorted(names):
+            if not name.endswith((".yaml", ".yml")):
                 continue
             try:
                 with open(os.path.join(root, name), encoding="utf-8") as handle:
                     record = yaml.safe_load(handle)
             except (OSError, UnicodeError, yaml.YAMLError):
                 continue
-            if not isinstance(record, dict) or (photos_only and record.get("type") != "photo"):
+            if not isinstance(record, dict) or not record.get("type") or (photos_only and record.get("type") != "photo"):
+                continue
+            scope = record.get("branches") or record.get("branch")
+            branches = scope if isinstance(scope, list) else [scope]
+            if branch is not None and branch not in branches:
+                continue
+            status = str(record.get("status") or "").strip().lower()
+            if str(record.get("candidate_only")).strip().lower() == "true" or status in {
+                "candidate_only", "candidate", "rejected", "failed", "duplicate", "superseded",
+            }:
                 continue
             if is_reference(record):
                 reference_excluded += 1
                 continue
-            if branch in (record.get("branches") or [record.get("branch")]):
-                records.append(record)
+            records.append(record)
     return records, reference_excluded
 
 

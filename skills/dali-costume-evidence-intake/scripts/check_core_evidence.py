@@ -6,7 +6,8 @@ from collections import Counter, defaultdict
 from itertools import combinations
 from pathlib import Path
 
-from audit_metrics import load_branch_records, page_key
+from audit_metrics import page_key
+from check_image_audit import qualified_scope
 
 
 DIMENSIONS = {
@@ -258,6 +259,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--records", type=Path, required=True)
     parser.add_argument("--branch", required=True)
+    parser.add_argument("--audit", type=Path, help="逐图审计 CSV。省略时照片不参与核心验收")
     parser.add_argument("--report", type=Path, help="核验正式报告的 Markdown")
     parser.add_argument("--out", type=Path, help="写门禁核验 Markdown")
     args = parser.parse_args()
@@ -268,15 +270,20 @@ def main():
     if args.out and (
         args.records.resolve() in args.out.resolve().parents
         or (args.report and args.out.resolve() == args.report.resolve())
+        or (args.audit and args.out.resolve() == args.audit.resolve())
     ):
         parser.error("核验摘要请写在输入目录与报告之外")
 
-    records, excluded = load_branch_records(args.records, args.branch)
+    try:
+        records, excluded, pending_photos, _ = qualified_scope(args.records, args.branch, args.audit)
+    except (OSError, ValueError) as exc:
+        parser.error(str(exc))
     core = assess_core(records, args.report.read_text(encoding="utf-8") if args.report else None)
     status = "FAIL" if core["failures"] else "PASS"
     content = "\n".join([
         f"# {args.branch} · 核心证据门禁", "", f"**核心 {status}**", "",
         f"证据目录 `{args.records.name}`。本支系记录 {len(records)} 条，排除参照 {excluded} 条。",
+        f"逐图审计筛除 {len(pending_photos)} 张未核或不合格照片。",
         *([f"受检报告 `{args.report.name}`。"] if args.report else []), "",
         "## 九个核心维度", "", *core_summary(core),
     ])

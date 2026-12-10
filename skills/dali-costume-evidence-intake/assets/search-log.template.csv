@@ -1,2 +1,2 @@
-date,branch,route,query,hits,usable,note
-2026-12-06,<支系>,展讯与政务通稿,<查询词>,0,0,示例行：跑完一条路记一行
+date,branch,route,query,hits,usable,note,round,new_sha
+2026-12-06,example-branch,县融媒,示例村 新娘头饰,0,0,示例，实际运行时替换,1,0

@@ -1,0 +1,28 @@
+# 冻结前替换示例支系、范围和要求。每个待核视角单列。
+branch: example-branch
+questions:
+  - id: Q1
+    question: 婚礼当天新娘头饰的正面与背面各能看到什么？
+    scope:
+      place_period: 示例村，2020 年代
+      age_identity: 新娘
+      occasion: 婚礼
+      component: 头饰
+    required: true
+    requirements:
+      - id: front
+        need: 图注能定位本支系婚礼的新娘实穿正面，能看清头饰前缘
+        type: photo
+        view: 正面
+        dimension: form_components
+        age_group: 新娘
+        occasion: wedding
+        part: head
+      - id: back
+        need: 能定位同一范围的新娘头饰背面，能看清系结位置
+        type: photo
+        view: 背面
+        dimension: form_components
+        age_group: 新娘
+        occasion: wedding
+        part: head

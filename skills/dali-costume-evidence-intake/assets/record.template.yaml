@@ -21,6 +21,7 @@ subject_type: person   # person | garment | part
 derived_from: ""       # 从已登记原照裁切时填该照片 ID
 angle: ""             # 正面 | 斜侧 | 严格侧面 | 背面 | 特写
 age_group: ""
+occasion: ""          # 沿用项目场合值，如 daily / wedding；按图注或原记录核实
 distance: ""          # 全身 | 半身 | 中景 | 特写
 wear_state: ""        # worn | flat | display | mannequin
 occlusion: 0.0
@@ -71,4 +72,4 @@ action: ""
 # --- 公共尾 ---
 use_for: []
 note: ""
-status: ""            # provisional | settled
+status: ""            # provisional | settled | candidate_only | rejected | superseded

@@ -28,6 +28,23 @@ def license_class(v):
         return "public"
     return "unrecognized"
 
+
+def record_problems(rec):
+    kind = rec.get("type")
+    if kind not in REQUIRED:
+        return [f"unknown type {kind}"]
+    problems = [f"missing:{key}" for key in REQUIRED[kind] if not rec.get(key)]
+    if not str(rec.get("id", "")).startswith(PREFIX[kind]):
+        problems.append("id-prefix")
+    if rec.get("grade") and rec["grade"] not in GRADES:
+        problems.append("bad-grade")
+    license_status = license_class(rec.get("license"))
+    if license_status == "unrecognized":
+        problems.append("license-unrecognized")
+    if license_status == "unknown" and rec.get("publishable"):
+        problems.append("unknown-license-but-publishable")
+    return problems
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("folder")
@@ -48,20 +65,7 @@ def main():
             if not isinstance(rec, dict) or "type" not in rec:
                 continue
             t = rec.get("type")
-            problems, warns = [], []
-            if t not in REQUIRED:
-                problems.append(f"unknown type {t}")
-            else:
-                if not str(rec.get("id", "")).startswith(PREFIX[t]):
-                    problems.append("id-prefix")
-                problems += [f"missing:{k}" for k in REQUIRED[t] if not rec.get(k)]
-            if rec.get("grade") and rec["grade"] not in GRADES:
-                problems.append("bad-grade")
-            lc = license_class(rec.get("license"))
-            if lc == "unrecognized":
-                problems.append("license-unrecognized")
-            if lc == "unknown" and rec.get("publishable"):
-                problems.append("unknown-license-but-publishable")
+            problems, warns = record_problems(rec), []
             rid = rec.get("id")
             if rid in seen:
                 problems.append("duplicate-id")

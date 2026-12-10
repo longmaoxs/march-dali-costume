@@ -7,6 +7,9 @@
 import argparse, os, sys
 import yaml
 
+from check_image_audit import qualified_scope
+from check_core_evidence import tags
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 VOCAB = yaml.safe_load(open(os.path.join(HERE, "..", "assets", "vocab.yaml"), encoding="utf-8"))
 DRESS = set(VOCAB.get("dress_topics", []))
@@ -16,21 +19,18 @@ def main():
     ap.add_argument("--records", required=True)
     ap.add_argument("--min-dress", type=int, default=1)
     ap.add_argument("--min-total", type=int, default=1)
+    ap.add_argument("--branch", help="可选支系 ID")
+    ap.add_argument("--audit", help="逐图审计 CSV。省略时仅计非照片记录")
     a = ap.parse_args()
 
-    rows = []
-    for root, dirs, names in os.walk(a.records):
-        dirs[:] = [d for d in dirs if not d.startswith(".") and d not in ("_dups", "_bad", ".venv")]
-        for n in names:
-            if n.endswith(".yaml"):
-                try:
-                    d = yaml.safe_load(open(os.path.join(root, n), encoding="utf-8"))
-                except Exception:
-                    continue
-                if isinstance(d, dict) and "type" in d:
-                    rows.append(d)
-    dress = [r for r in rows if r.get("topic") in DRESS or r.get("type") == "photo"]
-    print(f"total {len(rows)} / dress {len(dress)} / min-dress {a.min_dress}")
+    if not os.path.isdir(a.records):
+        ap.error("证据目录不存在")
+    try:
+        rows, _, excluded, _ = qualified_scope(a.records, a.branch, a.audit)
+    except (OSError, ValueError) as exc:
+        ap.error(str(exc))
+    dress = [r for r in rows if r.get("type") == "photo" or any(topic in DRESS for topic in tags(r.get("topic")))]
+    print(f"total {len(rows)} / dress {len(dress)} / min-dress {a.min_dress} / 未核或未通过审计照片 {len(excluded)}")
     for r in rows:
         tag = "DRESS" if r in dress else "bg"
         print(f"  {tag:5} {r.get('id','?'):8} {r.get('topic','?')} {str(r.get('title',''))[:40]}")
