@@ -1,0 +1,22 @@
+{
+  "type": "literature",
+  "grade": "B",
+  "license": "internal-only",
+  "dimension": [
+    "history",
+    "craft"
+  ],
+  "id": "E-LJ015",
+  "title": "大理“非遗”过端午 白族布扎祈安康",
+  "source": "https://society.yunnan.cn/system/2023/06/22/032640390.shtml",
+  "source_family": "2023胡妤雅古城银梅布扎",
+  "independent": true,
+  "author": "胡妤雅",
+  "year": 2023,
+  "locator": "正文第1–3段及逐图",
+  "excerpt": "杨银梅具名介绍端午佩串作法，原稿定位剑川古城工作室；并记布扎也用于摆件。",
+  "branch": "jianchuan-jinhua",
+  "recorded_by": "Codex",
+  "observed_at": "2026-12-10",
+  "reference_only": false
+}

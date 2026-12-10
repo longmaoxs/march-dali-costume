@@ -1,0 +1,22 @@
+{
+  "type": "literature",
+  "grade": "B",
+  "license": "internal-only",
+  "dimension": [
+    "history",
+    "craft"
+  ],
+  "id": "E-LJ014",
+  "title": "针尖上的舞蹈：探访云南剑川布扎工艺",
+  "source": "https://politics.people.com.cn/n/2013/1012/c70731-23177048-9.html",
+  "source_family": "2013秦朗西门鲁宅访问",
+  "independent": true,
+  "author": "秦朗／新华社",
+  "year": 2013,
+  "locator": "2013-10-12正文第二至三段及第9图说明",
+  "excerpt": "西门街鲁宅；张德和与孙女鲁授楣为传承关系。工艺先依图样剪布，缝制并填香草，再刺绣；报道提及端午儿童佩挂。",
+  "branch": "jianchuan-jinhua",
+  "recorded_by": "Codex",
+  "observed_at": "2026-12-10",
+  "reference_only": false
+}

@@ -1,0 +1,36 @@
+{
+  "id": "E-PJ006",
+  "type": "photo",
+  "branch": "jianchuan-jinhua",
+  "title": "杨银梅作品组学步鞋之二",
+  "source": "https://www.wenlvnews.com/p/328522.html",
+  "url": "http://img.wenlvnews.com/a/10001/202006/42ed0e4057bef5693d44f7f8d8598160.png",
+  "source_family": "A03",
+  "source_group": "A03",
+  "grade": "B",
+  "license": "unknown",
+  "license_class": "internal-only",
+  "publishable": false,
+  "reference_only": false,
+  "portrait_rights": "not-applicable",
+  "subject_type": "part",
+  "photo_type": "web",
+  "wear_state": "flat",
+  "angle": "斜侧",
+  "parts": [
+    "shoes"
+  ],
+  "width_px": 1080,
+  "height_px": 723,
+  "sha256": "a1e4d8393cab2043b7e7fed37ff2b6830acab17c647de6a4c0e8f7d4e8082d36",
+  "independent_capture": true,
+  "recorded_by": "Codex",
+  "observed_at": "2026-12-10",
+  "capture_date": "不详，2020-06-24刊载",
+  "photographer": "剑川县文化馆",
+  "locator": "儿童学步鞋合注黑面红缘鞋",
+  "branch_basis": "新仁村杨银梅具名制作，黑面红缘为另一双实物",
+  "dimension": [
+    "form_components"
+  ]
+}

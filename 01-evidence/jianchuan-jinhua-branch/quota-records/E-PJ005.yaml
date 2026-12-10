@@ -1,0 +1,36 @@
+{
+  "id": "E-PJ005",
+  "type": "photo",
+  "branch": "jianchuan-jinhua",
+  "title": "杨银梅作品组学步鞋之一",
+  "source": "https://www.wenlvnews.com/p/328522.html",
+  "url": "http://img.wenlvnews.com/a/10001/202006/57ee07f44245976b34eb5a79cec8df37.png",
+  "source_family": "A03",
+  "source_group": "A03",
+  "grade": "B",
+  "license": "unknown",
+  "license_class": "internal-only",
+  "publishable": false,
+  "reference_only": false,
+  "portrait_rights": "not-applicable",
+  "subject_type": "part",
+  "photo_type": "web",
+  "wear_state": "flat",
+  "angle": "斜侧",
+  "parts": [
+    "shoes"
+  ],
+  "width_px": 1019,
+  "height_px": 742,
+  "sha256": "9cb44b104fce56cbbc3110f3f65e86c75528a9dc26a6f435d906caaf03e27b15",
+  "independent_capture": true,
+  "recorded_by": "Codex",
+  "observed_at": "2026-12-10",
+  "capture_date": "不详，2020-06-24刊载",
+  "photographer": "剑川县文化馆",
+  "locator": "儿童学步鞋合注红面蓝口鞋",
+  "branch_basis": "新仁村杨银梅具名制作，文化馆儿童学步鞋作品组图",
+  "dimension": [
+    "form_components"
+  ]
+}

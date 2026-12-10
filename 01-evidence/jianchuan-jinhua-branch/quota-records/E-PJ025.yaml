@@ -1,0 +1,36 @@
+{
+  "id": "E-PJ025",
+  "type": "photo",
+  "branch": "jianchuan-jinhua",
+  "title": "赵怀珠制作的生肖纹童鞋",
+  "source": "https://ojs.utlib.ee/index.php/JEF/article/view/24345",
+  "url": "https://ojs.utlib.ee/index.php/JEF/article/download/24345/18785#page=7",
+  "grade": "A",
+  "license": "CC BY-NC-ND 4.0",
+  "license_class": "internal-only",
+  "publishable": false,
+  "portrait_rights": "not-applicable",
+  "reference_only": false,
+  "subject_type": "part",
+  "photo_type": "object",
+  "wear_state": "flat",
+  "angle": "斜侧",
+  "parts": [
+    "shoes"
+  ],
+  "independent_capture": true,
+  "source_group": "2019-05-24赵怀珠家访",
+  "source_family": "2019-05-24中美田野组赵怀珠",
+  "locator": "刊页158／图7／PDF第7页，原始嵌入图像流",
+  "branch_basis": "图注指明制作人赵怀珠、地点金华、拍摄者Jon Kay、日期2019-05-24；画面为同组实物，按一个曝光计",
+  "recorded_by": "Codex",
+  "photographer": "Jon Kay",
+  "observed_at": "2026-12-10",
+  "capture_date": "2019-05-24",
+  "width_px": 1594,
+  "height_px": 1053,
+  "sha256": "3f9f4f5249b113f1bdf319b55fa2eb8fa136189a7700c96b4da9b3e66bf41627",
+  "dimension": [
+    "form_components"
+  ]
+}
