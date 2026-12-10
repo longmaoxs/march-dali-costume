@@ -1,0 +1,33 @@
+pack: P-2026-1210-jianchuan-jinhua-bride-head
+target_subject: subj-jianchuan-jinhua-bride-head
+branch: jianchuan-jinhua
+outfit: outfit-jianchuan-jinhua-bride
+evidence:
+- {id: E-L007, use: 馆方展讯同名小节，头饰名称和颜色}
+- {id: E-P066, use: 同展讯资料链斜侧摆拍参考}
+- {id: E-P090, use: 同展讯资料链正面摆拍参考}
+photos:
+- {id: E-P066, angle: 斜侧, covers: [额上叠缘, 近侧耳旁外缘]}
+- {id: E-P090, angle: 正面, covers: [额上弧边]}
+evidence_mode: partial_visible
+evidence_set:
+  ensemble_id: outfit-jianchuan-jinhua-bride
+  branch: jianchuan-jinhua
+  variant: bride
+  age_group: 青年
+  era: 2020展讯发表；拍摄和服装年代不详
+  occasion: wedding
+  view_scope: worn
+  status: provisional
+  supported_views: [front, three_quarter]
+  angles:
+    front: [E-P090]
+    three_quarter: [E-P066]
+  anchors:
+  - {photo: E-P090, parts: [head], reason: 额头上方见深色弧边，暗背景中顶缘不清}
+  - {photo: E-P066, parts: [head], reason: 额上可辨可见叠缘，近侧沿向耳旁收束，后脑未入视}
+  inference_limits: 此处登记实拍可见范围，两图均为展讯摆拍，G1.5 待过；包裹层数、系结、内部材料和其他视角留空。
+proportions: jianchuan-jinhua-bride-head
+verdict:
+  drawable: false
+  limits: 单源与摆拍，缺严格侧面、背面、结构近景、可靠头宽基准和授权，所有制图阶段待启。

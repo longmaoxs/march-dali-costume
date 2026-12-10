@@ -1,0 +1,20 @@
+id: E-L061
+type: literature
+title: 剑川县行政区划（2023年）
+source: S036
+url: https://www.xzqh.org/show/china/2023/53/532931.html
+source_family: xzqh-jianchuan-2023
+grade: B
+license: reference-only
+reference_only: false
+publishable: false
+observed_at: '2026-12-10'
+published_at: '2023（政区年）'
+recorded_by: Codex
+branch: jianchuan-jinhua
+branches: [jianchuan-jinhua]
+dimension: branch_profile
+topic: 行政区划
+locator: 政区划分，金华镇 532931101000 下的三河村 532931101213
+excerpt: excerpts/E-L061.md
+independent: true

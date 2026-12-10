@@ -1,0 +1,43 @@
+id: E-P090
+type: photo
+branch: jianchuan-jinhua
+title: 剑川金华白族新娘服（省博供图正面）
+source: S007
+source_family: ynmuseum-bai-2020
+source_page: https://society.yunnan.cn/system/2020/06/08/030704156.shtml
+url: https://society.yunnan.cn/pic/003/017/725/00301772504_270f7a68.png
+locator: 同名图注“剑川金华白族新娘服 云南省博物馆 供图”
+branch_basis: 图注直接标定金华与新娘服，本人籍贯和婚礼角色未证
+grade: B
+license: reference-only
+license_class: internal-only
+reference_only: true
+publishable: false
+portrait_rights: unknown
+photo_type: web
+observed_at: '2026-12-10'
+published_at: '2020-06-08'
+capture_date: null
+photographer: null
+recorded_by: Codex
+dimension: form_components
+gender: women
+angle: 正面
+parts: [head, shirt, vest, apron, shawl, trousers, shoes]
+variants: [bride]
+distance: full
+wear_state: worn
+staged: true
+occasion: wedding
+occasion_basis: 图注为婚服类别；实拍为背景布前服饰展示，婚礼事件未证
+age_group: 青年
+age_group_raw: young
+occlusion: 0.1
+storage: external
+width_px: 588
+height_px: 872
+sha256: 99dc56dce0812fdb95f4a840f1a2084ace9edd02bfdab2e8f1466e147a108bfa
+visual_check: done
+status: provisional
+note: 另一次曝光；双肩和双眼近正对镜头。额上可见黑色弧边，黑背景吞没顶边，耳外缘无法同时可靠取点。按小组语义去重与 E-P066 合计一组。
+use_for: [额上弧边, 展示套装各部件的位置]

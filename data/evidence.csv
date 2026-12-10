@@ -64,7 +64,7 @@ E-P062,dali-zhoucheng,textile,,正面,,,medium,flat,0.0,640,B,reference-only,web
 E-P063,dali-zhoucheng,textile,,正面,,,medium,flat,0.0,800,B,reference-only,web,internal-only,S030,0,0,
 E-P064,dali-zhoucheng,textile,,正面,,,close,flat,0.0,637,B,reference-only,web,internal-only,S030,0,0,
 E-P065,dali-yunnan,head/shirt/vest/trousers/shoes/bag,,正面,festival,young,full,worn,0.0,1000,B,reference-only,web,internal-only,S023,0,0,
-E-P066,jianchuan-jinhua,head/shirt/vest/apron/shawl,bride,正面,wedding,young,half,worn,0.0,600,B,reference-only,web,internal-only,S018,0,0,
+E-P066,jianchuan-jinhua,head/shirt/vest/apron/shawl,bride,斜侧,wedding,young,half,worn,0.1,640,B,reference-only,web,internal-only,S007,0,1,
 E-P067,heqing-dianbei,head/shirt/vest/apron/trousers,,正面（群体）,daily,elder,full,worn,0.0,960,B,reference-only,web,internal-only,S032,0,0,
 E-P068,eryuan-fengyu,head/silver,,斜侧（后）,festival,,close,object,0.0,1080,B,reference-only,web,internal-only,S033,0,0,
 E-P069,eryuan-fengyu,head/silver,,正面（俯）,festival,,close,object,0.0,648,B,reference-only,web,internal-only,S033,0,0,
@@ -80,3 +80,4 @@ E-P078,dali-yunnan,shoes,,斜侧（俯）,wedding,,close,flat,0.0,544,B,referenc
 E-P079,dali-yunnan,shoes,,斜侧,festival,,close,flat,0.0,1000,B,reference-only,web,internal-only,S033,0,0,
 E-P080,dali-yunnan,shoes,,正面（俯）,festival,,close,flat,0.0,1000,B,reference-only,web,internal-only,S032,0,0,
 E-P081,dali-yunnan,shoes,,斜侧（俯）,festival,,close,flat,0.0,772,B,reference-only,web,internal-only,S033,0,0,
+E-P090,jianchuan-jinhua,head/shirt/vest/apron/shawl/trousers/shoes,bride,正面,wedding,young,full,worn,0.1,588,B,reference-only,web,internal-only,S007,0,1,

@@ -5,8 +5,10 @@ group: bazi-jianchuan
 names: {zh: 剑川·金华, en: Jinhua, Jianchuan}
 place: {county: 剑川县, township: 金华镇（县城）, zone: 坝区}
 status: reviewed
-confidence: A
-aliases: ["jinhua", "金华"]
+confidence: B
+aliases: [jinhua, 金华]
 superseded_by: null
-gender_scope: ["women"]
-open_questions: ["与三河同县不同形；黑包头的具体层数与系法待实物照"]
+gender_scope: [women]
+scope_basis: 项目档名指馆方具名的剑川金华服饰样本及可另证归属的县城传承；三河行政上隶属金华镇，服饰档独立。仅有“金华镇”拍摄地或“剑川白族”称谓不能归档。
+boundary_source: https://www.xzqh.org/show/china/2023/53/532931.html
+open_questions: [具体采集社区与适用年代, 金华与三河形制的历史关系, 黑包头层数与系法]

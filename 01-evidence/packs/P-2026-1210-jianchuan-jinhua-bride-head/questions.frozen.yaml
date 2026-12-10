@@ -1,0 +1,71 @@
+branch: jianchuan-jinhua
+questions:
+- id: Q1
+  question: 项目金华档的归属边界是什么？
+  scope:
+    place_period: 县城金华；资料年代依件
+    age_identity: 不限
+    occasion: 不限
+    component: 支系
+  required: true
+  requirements:
+  - id: scope
+    need: 具名材料可追到金华；说明三河行政重叠和县级泛称的边界
+    type: literature
+- id: Q2
+  question: 婚礼新娘黑包头能否按正式四视图定形？
+  scope:
+    place_period: 金华档，服饰及拍摄年代待核
+    age_identity: 新娘
+    occasion: 婚礼
+    component: 头饰
+  required: true
+  requirements:
+  - id: front
+    need: 同支系新娘实际婚礼穿戴，清楚呈现头饰外缘
+    type: photo
+    part: head
+    occasion: wedding
+    view: 正面
+  - id: side
+    need: 同支系新娘实际婚礼穿戴，见单眼侧影及头饰厚度倾角
+    type: photo
+    part: head
+    occasion: wedding
+    view: 严格侧面
+  - id: back
+    need: 同支系新娘实际婚礼穿戴，见后缘、收束和系结
+    type: photo
+    part: head
+    occasion: wedding
+    view: 背面
+  - id: oblique
+    need: 同支系新娘实际婚礼穿戴，斜侧展示正面结构与侧缘，到腰且包含肩袖
+    type: photo
+    part: head
+    occasion: wedding
+    view: 斜侧
+  - id: text
+    need: 可定位到金华新娘头饰著录，并区分与邻节服饰
+    type: literature
+  - id: proportions
+    need: 可复核的两角度以上同图头宽比例及结构参数
+    type: photo
+    part: head
+    occasion: wedding
+- id: Q3
+  question: 日常和丧葬如何适用，哪些身份和部件仍缺证？
+  scope:
+    place_period: 金华档，资料年代依件
+    age_identity: 分别核儿童、少女、青年、已婚／中年、老年与礼俗角色
+    occasion: 日常／丧葬
+    component: 套装
+  required: true
+  requirements:
+  - id: daily
+    need: 可定位本支并分辨身份、日常服主要部件
+    type: literature
+  - id: funeral
+    need: 可定位本支并区分亡者、服丧家属和其他参加者的穿戴及公开界线
+    type: literature
+frozen_at: '2026-12-10T07:12:54.021671+00:00'

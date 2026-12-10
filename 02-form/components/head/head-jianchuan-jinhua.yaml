@@ -1,35 +1,26 @@
 id: head-jianchuan-jinhua
 type: head
 branch: jianchuan-jinhua
-name:
-  zh: 黑包头
-  local: 黑包头
-  en: Black turban
+name: {zh: 黑包头, local: null, en: Black head wrap}
 gender: women
 form:
-  shape: 黑色布帕包头，配青色右衽衬衫与黑蓝拼接比甲
+  shape: null
+  color: 黑色（展讯著录）
+  layers: null
+  fastening: null
 materials: []
 craft: []
 motifs: []
-variants: []
+variants: [bride]
 era:
-  observed_at: 2026-11
-  period:
-  - 1980
-  - 2026
-  change_note: 省博展品年代待补
+  observed_at: '2026-12-10'
+  period: null
+  change_note: 仅展讯发表于 2020；器物年代未证
+views:
+  front: {reference: E-P090, status: reference_only, visible: 额上弧边}
+  side: {reference: null, status: unresolved}
+  back: {reference: null, status: unresolved}
+  three_quarter: {reference: E-P066, status: reference_only, visible: 额部叠缘与近耳处走向}
 claims:
-- field: head.form.shape
-  value: 新娘黑色包头
-  src: E-L007
-  conf: recorded
-  note: 原句待补（见 excerpts/）
-- field: head.form.pairing
-  value: 配青色右衽衬衫、黑蓝拼接比甲
-  src: E-L007
-  conf: recorded
-  note: 原句待补（见 excerpts/）
-open_questions:
-- 包头的层数与系法无著录
-- 与三河叠帕是否同源待核
-note: 剑川县城（金华镇）；与三河同县不同形，是「剑川新娘」口径冲突的另一半
+- {field: head.form.color, value: 展示套装头饰为黑色包头, src: E-L007, conf: recorded, note: 单源，限该展示套装}
+open_questions: [布种与色样, 层数与系结, 器物采集地和使用年代, 当代婚礼采用情况]

@@ -1,0 +1,55 @@
+plan_sha256: 06406efb9d820880b1a5ada5dd84029f208b484ae3c566019ee087c3828602fc
+answers:
+- id: Q1
+  checks:
+  - id: scope
+    met: true
+    evidence:
+    - id: E-L007
+      supports: 展讯“剑川金华白族新娘服”独立小节给出项目样本的具名归属。
+    - id: E-L061
+      supports: “金华镇”条下列三河村，行政隶属与本项目服饰分类可以并存。
+- id: Q2
+  checks:
+  - id: front
+    met: false
+    evidence: []
+    gap: E-P090 正面明确，但仅可核实是婚服展示，耳缘及顶轮廓也不足以测量。
+    offline: 同套婚礼使用档案或有来源证明并同意的穿戴对拍，补正面及双耳露边。
+  - id: side
+    met: false
+    evidence: []
+    gap: E-P066 两眼可见，不能支持严格侧面厚度和倾角。
+    offline: 以人物头轴为准近 90 度，依次拍左右侧，露近侧耳及后收束。
+  - id: back
+    met: false
+    evidence: []
+    gap: 无背面；尾端与结位不明。
+    offline: 同套背面和系结特写，另拍解开前后状态并注明穿戴或器物。
+  - id: oblique
+    met: false
+    evidence: []
+    gap: E-P066 为斜侧展示候选，头和躯干转角不同，真实婚礼身份未证。
+    offline: 同套头轴和躯干都向斜侧，头顶到腰，双肩与上臂入镜。
+  - id: text
+    met: true
+    evidence:
+    - id: E-L007
+      supports: 馆方署名展讯“精彩展品展示”金华小节记黑色包头；盘盘帽属于下一个小节。
+  - id: proportions
+    met: false
+    evidence: []
+    gap: 无两角度同图可核 H 和关键点位，纤维、层数与可计部件未核。
+    offline: 正面取双耳外缘及头饰端点，补可标尺度的另一角度、平铺及分层近景。
+- id: Q3
+  checks:
+  - id: daily
+    met: false
+    evidence: []
+    gap: 县城报道只说仍见传统女装，缺金华分档的具体样本与部件。
+    offline: 查志书服饰页和县城社区同意公开的日常穿戴照片、原始图注及使用者记录。
+  - id: funeral
+    met: false
+    evidence: []
+    gap: 仅知县级丧葬章目，本支穿戴、角色差异和公开范围待核。
+    offline: 先核方志和经同意的非识别性访谈；由家属与社区确认适用性及公开边界。

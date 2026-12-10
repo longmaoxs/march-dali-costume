@@ -1,0 +1,14 @@
+id: jianchuan-jinhua-bride-head
+status: blocked
+unit:
+  name: H
+  basis: 同图两耳外缘水平间距
+sources: []
+measures: []
+drawing_params:
+  teeth_count: null
+  pin_count: null
+gaps:
+- E-P090 暗背景与发际遮挡，头饰顶缘及两耳外缘无法同时稳定取点
+- E-P066 脸有转角，远侧耳缘遮挡，不能用脸宽或近侧投影代 H
+- 摄影尺度、六项可量结构及齿簪适用性均未证

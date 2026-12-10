@@ -2,29 +2,20 @@ id: outfit-jianchuan-jinhua-bride
 branch: jianchuan-jinhua
 gender: women
 occasion: wedding
-lifecycle: married
-authenticity: native
+lifecycle: bride
+authenticity: unresolved
+staged: true
 layers:
-- n: 1
-  type: head
-  item: 黑包头
-  src: S007
-- n: 2
-  type: under-layer
-  item: 青色右衽衬衫
-  src: S007
-- n: 3
-  type: vest
-  item: 黑蓝拼接比甲
-  src: S007
-- n: 4
-  type: apron
-  item: 围腰
-  src: S007
+- {n: 1, type: head, item: 黑色包头, src: E-L007}
+- {n: 2, type: under-layer, item: 青色右衽衬衫, src: E-L007}
+- {n: 3, type: vest, item: 黑蓝拼接比甲, src: E-L007}
+- {n: 4, type: apron, item: 带挑花飘带及浅蓝镶边的大围腰, src: E-L007}
+- {n: 5, type: shawl, item: 白色长方形羊皮披毡, src: E-L007}
+- {n: 6, type: trousers, item: 深色长裤, src: E-L007}
+- {n: 7, type: shoes, item: 千层底圆口绣花鞋, src: E-L007}
 head:
   component: head-jianchuan-jinhua
 silver: []
-sources:
-- S007
-notes: 省博展品，四件可确；下装待补
+sources: [S007]
+notes: 2020 展讯单源著录；次序仅列清单，实际穿戴流程、采集年代及银饰适用性待核
 status: draft

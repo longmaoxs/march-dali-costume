@@ -1,37 +1,44 @@
 id: E-P066
 type: photo
 branch: jianchuan-jinhua
-title: 剑川金华·新娘（黑包头＋白羊皮披毡）
+title: 剑川金华白族新娘服（展讯摆拍斜侧）
 source: S007
+source_family: ynmuseum-bai-2020
+source_page: https://www.sohu.com/a/400687038_120207611
+url: https://p6.itc.cn/q_70/images03/20200609/87ce5d7b59604a359527cb74579c4a2a.jpeg
+locator: “剑川金华白族新娘服”小节，段后同名图注
+branch_basis: 同名图注明记金华和新娘服；集藏点、模特籍贯及真实婚礼身份未见著录
 grade: B
 license: reference-only
 license_class: internal-only
+reference_only: true
+publishable: false
+portrait_rights: unknown
 photo_type: web
-observed_at: '2026-12-03'
+observed_at: '2026-12-10'
+published_at: '2020-06-09'
+capture_date: null
+photographer: null
+recorded_by: Codex
+dimension: form_components
 gender: women
-angle: 正面
-parts:
-- head
-- shirt
-- vest
-- apron
-- shawl
-variants:
-- bride
+angle: 斜侧
+parts: [head, shirt, vest, apron, shawl]
+variants: [bride]
 distance: half
 wear_state: worn
-staged: false
-occlusion: 0.0
-use_for:
-- 羊皮披毡的搭法
-- 黑包头体量
-- 比甲拼接
-storage: local
-local_path: 01-evidence/photos/jianchuan-jinhua/j01-bride-sheepskin.jpg
-url: http://m.toutiao.com/group/6836231636133085710/
-width_px: 600
-height_px: 900
-note: 补「披毡／羊皮」这一类部件，此前全库为零。 媒体转载图，仅作形制核对与画稿参照，不可分发。
+staged: true
 occasion: wedding
+occasion_basis: 图注为婚服类别；实拍为背景布前服饰展示，婚礼事件未证
 age_group: 青年
 age_group_raw: young
+occlusion: 0.1
+storage: external
+width_px: 640
+height_px: 960
+sha256: 81b734ad971d035b5456af6363c44b72bcd0de1f1d4d2909235c92509cf61b96
+visual_check: done
+status: provisional
+legacy_copy_sha256: 3bb38df5bda7cfb48d2d13a39933ca3c56b74dfba4e099d3053c617312fd0de9
+note: 搜狐图与原 600×900 昆明信息港水印版同一曝光；两只眼可见，身体斜转，仅供观察额上叠缘及近侧耳旁走向。头面转角小于躯干，后脑与系结不可见。
+use_for: [额上叠缘, 近耳轮廓]
