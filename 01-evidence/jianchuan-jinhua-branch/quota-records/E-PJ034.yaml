@@ -1,0 +1,33 @@
+{
+  "id": "E-PJ034",
+  "type": "photo",
+  "branch": "jianchuan-jinhua",
+  "title": "新仁村聚艺轩绣花童鞋两双（绿花与猪头鞋）",
+  "source": "https://cul.sohu.com/a/826336957_121117446",
+  "source_family": "E08",
+  "source_group": "E08",
+  "grade": "B",
+  "license": "unknown",
+  "license_class": "internal-only",
+  "publishable": false,
+  "reference_only": false,
+  "portrait_rights": "not-applicable",
+  "subject_type": "part",
+  "photo_type": "object",
+  "wear_state": "flat",
+  "angle": "斜侧",
+  "parts": [
+    "shoes"
+  ],
+  "width_px": 1080,
+  "height_px": 460,
+  "sha256": "68e77dc082a26a6e1177068309e15b6cc00d342fe552815844bd6bc88bdc7db4",
+  "independent_capture": true,
+  "recorded_by": "Claude",
+  "observed_at": "2026-12-11",
+  "branch_basis": "剑川融媒 2024-11 杨银梅聚艺轩稿；正文锚金华镇新仁村，画面为其工作室托盘陈列的两双童鞋，同曝光按一件计",
+  "dimension": [
+    "form_components"
+  ],
+  "locator": "ym1 组第1张；1080×460；绿缎绣花绊带鞋与黄缎猪头童鞋各一双，ym1-11 同托盘构图语义去重"
+}
