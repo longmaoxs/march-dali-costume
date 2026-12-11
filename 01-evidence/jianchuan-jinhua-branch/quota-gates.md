@@ -9,6 +9,7 @@
 | 定向批 | PASS，4 张 | FAIL，1 人物，3 部件 | FAIL，4 照片，6 文献 | FAIL／FAIL／FAIL／FAIL |
 | 三入口再查 | PASS，4 张 | FAIL，1 人物，3 部件 | FAIL，4 照片，7 文献 | FAIL／FAIL／FAIL／FAIL |
 | 第五批收尾（claude 接手） | PASS，7 张 | FAIL，4 人物，3 部件 | FAIL，7 照片，7 文献 | FAIL／FAIL／FAIL／FAIL |
+| 第五批续采（claude） | PASS，10 张 | FAIL，7 人物，3 部件 | FAIL，10 照片，7 文献 | FAIL／FAIL／FAIL／FAIL |
 
 项目 G1、G1.5、G1.6、G1.5b 均 BLOCKED，退出码 10；照片审计退出 0，照片配额和两个整包闸均退出 1。技术包续采结论未新增冻结问题答案，旧包结论沿原冻结输入。
 

@@ -1,0 +1,18 @@
+date,branch,route,query,hits,usable,note,round,new_sha
+2026-12-11,jianchuan-jinhua,360图片接口,剑川金华 白族 服饰／剑川古城 白族 包头／剑川 太子会／剑川 火把节 白族／剑川 白族 新娘／剑川 白族 婚礼／剑川 白族 男装／新仁村 白族／剑川 白族 儿童／赵怀珠 布扎／杨银梅／剑川 白族 围腰（12 词各 sn=0、30 两页）,987,3,987 结果行聚合 441 个来源页、0 错误；按 link 聚合发现书影旅行 115118 两篇人物稿；最终 3 张合格（E-PJ029~031），其余候选/排除；本路线只发现页面不直接下图,5b,0
+2026-12-11,jianchuan-jinhua,以图搜图（Google Lens）,F11/F36 公开图 URL 反查,0,0,连接超时（curl 20s timeout），不可用；未冒充图搜图结果,5b,0
+2026-12-11,jianchuan-jinhua,以图搜图（TinEye）,F11/F36 公开图 URL 反查,0,0,连接超时，不可用,5b,0
+2026-12-11,jianchuan-jinhua,以图搜图（Bing 识图）,searchbyimage URL 反查,0,0,连接被重置（Recv failure）；按规则51不换UA重试,5b,0
+2026-12-11,jianchuan-jinhua,以图搜图（Yandex）,公开图 URL 反查,0,0,区域重定向 back-soon 拦截页，不可用,5b,0
+2026-12-11,jianchuan-jinhua,以图搜图（360识图）,F11 全图与局部图浏览器反查,0,0,页面返回“暂时无法为您识别该图片”；只有文字图检可用，图搜图不可用,5b,0
+2026-12-11,jianchuan-jinhua,文章页全文收图（书影旅行赵怀珠稿）,sohu.com/a/301906870_115118,14,3,14 图全取；3 独立场景合格（展厅正面/大门全身/展柜侧背），F11 同族坐姿 3 帧语义去重，其余为布扎物件/门景,5b,14
+2026-12-11,jianchuan-jinhua,文章页全文收图（书影旅行段昆云稿）,sohu.com/a/302283476_115118,12,0,男性三弦传承人，男式领褂实拍但文章只到县级、村社未给，规则4不填 branch，登记县域候选 F54,5b,12
+2026-12-11,jianchuan-jinhua,文章页全文收图（中国日报太子会）,column.chinadaily.com.cn 201903 李映青稿,1,0,仅 1 图且正文明写金华坝/沙溪坝分别办会，无逐图题注；配合环球游报兴教寺帧确认整组跨坝；单图手动下载 1 个新 SHA,5b,1
+2026-12-11,jianchuan-jinhua,文章页全文收图（环球游报太子会）,ynmzly.com/mobile/content/74-3260.html,4,0,兴教寺帧证沙溪寺登，整组混金华/沙溪，无逐图锚点，邻支对照排除 F58；raw 为上轮已存，本轮复核,5b,0
+2026-12-11,jianchuan-jinhua,文章页全文收图（妈妈会田野日志）,sohu.com/a/756670981_121124391,4,0,甸南妈妈会跨镇赴桑岭奠土，参与者非金华支系，邻支对照排除 F59；raw 为上轮已存，本轮复核,5b,0
+2026-12-11,jianchuan-jinhua,文章页全文收图（YunnanExplorer 2009）,yunnanexplorer.com/slideshows/baidress2009,11,0,英文锚 Shibaoshan/Jianchuan County，石宝山/沙溪片区，县级不入金华，排除 F60；raw 为上轮已存，本轮复核,5b,0
+2026-12-11,jianchuan-jinhua,文章页全文收图（妇联杨银梅稿）,sohu.com/a/698726062_121106902,1,0,正文锚金华镇新仁村；盛装尖耳花帽无逐图说明、场合待核，登记待核 F55；另 2 帧为 52×68 表情图 P4；raw 为上轮已存,5b,0
+2026-12-11,jianchuan-jinhua,文章页全文收图（今日大理剑川年味）,dalidaily.com/xs/jcx/2026/0305/67116.html,1,0,剑阳楼文艺队全景，面具道具占主体、个人衣装不可读，活动背景 F61；raw 为上轮已存,5b,0
+2026-12-11,jianchuan-jinhua,县融媒（动态壳）,dalidaily.com/xs/jcx/2026/0710/74415.html 赵怀珠布扎培训,0,0,curl 只得 JS 壳 6.6KB，正文图异步加载未渲染；无浏览器渲染不硬抓，留待 ego-browser 或文字检索,5b,0
+2026-12-11,jianchuan-jinhua,旧刊图注同场（新浪古城稿）,k.sina.com.cn 20180823 晓岚边画边游,8,0,张瑞珍/王记凉粉具名但人物多为现代便服与街景，族属/包头关键部位不达标；王奶奶 F56 待核；raw 为上轮已存,5b,0
+2026-12-11,jianchuan-jinhua,承接库存复核（绒绣/工作坊/短视频等）,turn.tsv 39 候选 + 既有 contact 表,97,0,south26 展会表演身份未锚；workshop 教学调研无传统穿戴；bili 旅游写真；liu25 刘丽湖布扎物件；均不进人物配额,5b,0
