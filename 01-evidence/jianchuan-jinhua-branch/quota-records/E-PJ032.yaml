@@ -1,0 +1,42 @@
+{
+  "id": "E-PJ032",
+  "type": "photo",
+  "branch": "jianchuan-jinhua",
+  "title": "杨银梅红绣领褂正面坐姿",
+  "source": "https://www.sohu.com/a/791575846_121117446",
+  "source_family": "E09",
+  "source_group": "E09",
+  "grade": "B",
+  "license": "unknown",
+  "license_class": "internal-only",
+  "publishable": false,
+  "reference_only": false,
+  "subject_type": "person",
+  "photo_type": "web",
+  "wear_state": "worn",
+  "angle": "正面",
+  "parts": [
+    "vest",
+    "shirt",
+    "sash"
+  ],
+  "width_px": 1080,
+  "height_px": 608,
+  "sha256": "dd9912f49f0d3f40ba4845aad6e6e49fb5647b7a766b5b80e87035b8a1425829",
+  "independent_capture": true,
+  "recorded_by": "Claude",
+  "observed_at": "2026-12-11",
+  "branch_basis": "正文逐字“剑川县金华镇新仁村的杨银梅”（2024-07 让你爱上一座城稿）；2019 省级白族布扎传承人，两篇均为剑川融媒内容",
+  "dimension": [
+    "form_components"
+  ],
+  "gender": "women",
+  "occasion": "craft",
+  "staged": "unconfirmed",
+  "distance": "坐姿半身",
+  "locator": "2024-07 巧手绣出精彩人生稿，聚艺轩工作室中坐缝布扎，红底白边绣领褂、黑高领内搭、绣花袖缘与绣花腰带清楚，盘发无包头",
+  "branch_basis_note": "1080px 高于 800px 优选线；无包头，头饰格不计；出生年份公开资料未给，规则5不从外观猜年龄，age_group 留空计未标",
+  "age_basis": "公开报道未给出生年份或年龄，规则5禁止按外观推断；留空，门禁计未标，不占年龄档",
+  "portrait_rights": "unknown",
+  "license_note": "摄影再版及可识别人物肖像同意未核，内部阅览。"
+}

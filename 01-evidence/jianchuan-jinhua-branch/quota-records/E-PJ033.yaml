@@ -1,0 +1,41 @@
+{
+  "id": "E-PJ033",
+  "type": "photo",
+  "branch": "jianchuan-jinhua",
+  "title": "杨银梅蓝领褂斜侧做活",
+  "source": "https://cul.sohu.com/a/826336957_121117446",
+  "source_family": "E08",
+  "source_group": "E08",
+  "grade": "B",
+  "license": "unknown",
+  "license_class": "internal-only",
+  "publishable": false,
+  "reference_only": false,
+  "subject_type": "person",
+  "photo_type": "web",
+  "wear_state": "worn",
+  "angle": "斜侧",
+  "parts": [
+    "vest",
+    "shirt"
+  ],
+  "width_px": 1080,
+  "height_px": 607,
+  "sha256": "aae544776d8413454766b2fc0903287734e00c1f97b434697e331ae01f54368e",
+  "independent_capture": true,
+  "recorded_by": "Claude",
+  "observed_at": "2026-12-11",
+  "branch_basis": "正文逐字“剑川县金华镇新仁村的杨银梅”（2024-07 让你爱上一座城稿）；2019 省级白族布扎传承人，两篇均为剑川融媒内容",
+  "dimension": [
+    "form_components"
+  ],
+  "gender": "women",
+  "occasion": "craft",
+  "staged": "unconfirmed",
+  "distance": "坐姿半身",
+  "locator": "2024-11 数十年匠心不改稿，店内展柜旁坐姿做活，蓝领褂配浅蓝绣花袖缘，身体约30–40度侧转、低头引线；左侧学员着现代黑衣不计",
+  "branch_basis_note": "1080px；与 E-PJ032 不同领褂颜色（蓝/红）、不同房间与发布链，按规则33独立计数；年龄同样无公开年份，留空计未标",
+  "age_basis": "公开报道未给出生年份或年龄，规则5禁止按外观推断；留空，门禁计未标，不占年龄档",
+  "portrait_rights": "unknown",
+  "license_note": "摄影再版及可识别人物肖像同意未核，内部阅览。"
+}
