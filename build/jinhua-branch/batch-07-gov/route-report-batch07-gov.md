@@ -110,7 +110,7 @@
 ## 八、产出文件清单（文本）
 
 - `findings-manifest.csv`：26 行，含建议 ID、来源 URL、机构、日期、栏目、图 URL、本地路径、SHA256、像素、逐字锚点/判定理由、主体/视角/性别/年龄/场合/部件、授权字段。
-- `search-log-batch07-gov.csv`：16 条方法日志（查询词、命中、可用、成本、新 SHA）。
+- `search-log-batch07-gov.csv`：20 条方法日志（查询词、命中、可用、成本、新 SHA、引擎可用性）。
 - `logs/`：ynich 全量名录、县级名单 TSV、gov_search 各词 TSV、候选排序表、抓取日志。
 - `scripts/`：mine_ynich_lists.py、xlsx_rows.py、serp.py、img360.py、gov_search.py、harvest 复用说明、consolidate.py、page_text.py、build_manifest.py（均 stdlib only，可复跑）。
 - 原始图 282 张与离线 HTML/JSON 留 `raw/`、`pages/`（gitignored），SHA 已写入 manifest 供复核。
