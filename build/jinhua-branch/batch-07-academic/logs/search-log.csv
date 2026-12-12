@@ -1,0 +1,21 @@
+date,branch,route,query,hits,usable,note,round,new_sha
+2026-12-12,jianchuan-jinhua,JEF开放期刊（OJS全站）,Bai/Yunnan/China/Jianchuan 4 词站内检索,16,1,"Jianchuan 0 命中；唯一 Bai 相关为 Kay2024(24345)；同辑 Hertz24354 经摘要核为广西白裤瑶/三江侗，排除（AC-L09）；成本：查询4、页面6、耗时中",7a,0
+2026-12-12,jianchuan-jinhua,JEF全文雪球,Kay 2024 全文 PDF（5.0MB/21页）,14,2,"14 张照片图注全部逐字锚 Jinhua；旧批已取 F25/F26/F27（Photo7/1/12）；本批新核 Photo4（赵怀珠+童帽架，本人现代衬衫）AC-F01 候选、Photo10（男女布扎人偶旧服式）AC-F02 候选；男性旧服口述（白衫白腰/黑袄/宽松短裤）摘入 excerpts；成本：下载1+图15张+读14图注，耗时高",7a,2
+2026-12-12,jianchuan-jinhua,MAR 期刊（IU ScholarWorks）,Wuerxiya 2022 全文与 2021 研讨会报告,2,1,"33.8MB 全文两次后台下载均被限速（约2.4KB/s）超时，仅得 landing 与 E-LJ012 既有摘录；同 host 小文件 2021 报告(299KB/8页)成功，含 2019 田野二手综述（Jinchuan=Jianchuan 拼写误，仅县级）AC-L02；成本：尝试3次、成功1篇，耗时高",7a,0
+2026-12-12,jianchuan-jinhua,OpenAlex API,15 组英文/中文查询（Jianchuan Bai/buzha/wedding/costume/dissertation/作者雪球等）,约120,0,"Wuerxiya 全部3作已核（2022 survey/2021报告/2017内蒙）；Kay 2024 被引3篇均非剑川服饰；Wuerxiya 被引4篇同项目圈；学位论文70条 Jianchuan 无服饰主题；杨庆毓2010婚俗仅大理坝区排除(AC-L03)、河尾村刺绣2010排除(AC-L10)；成本：API调用约20、耗时中",7a,0
+2026-12-12,jianchuan-jinhua,Semantic Scholar API,Jianchuan Bai clothing,0,0,"首请求即 429（共享IP日预算，无reset头）；按协议不重试，任务note已报协调方（02:26重置后续跑改OpenAlex/Crossref）",7a,0
+2026-12-12,jianchuan-jinhua,Crossref API,Jianchuan Bai,0,0,"429（同IP共享限流）；不重试，OpenAlex 替代",7a,0
+2026-12-12,jianchuan-jinhua,CORE API v3,Jianchuan Bai,0,0,"无 key 429；注册账号违反硬约束，记受阻",7a,0
+2026-12-12,jianchuan-jinhua,BASE/Bing/DDG/Google Scholar,多引擎中文学术词,约40,0,"BASE 两次超时；DDG 超时；Google Scholar 302 拦截；Bing 中文分词失效（site:/引号算子均被忽略，回退泛结果），仅用于死链排查未获学术新源；成本：查询约10、耗时中",7a,0
+2026-12-12,jianchuan-jinhua,NCPSSD国家哲社文献中心,剑川 白族（base64查询构造）,0,0,"articlelist 为 Vue 动态壳，搜索 API 参数逆向未完整、autocomplete 500；不登录不渲染政策下记受阻；成本：查询3+JS分析4文件，耗时高",7a,0
+2026-12-12,jianchuan-jinhua,万方/维普/百度学术/OATD,剑川 白族等,0,0,"万方 JS 壳无服务端结果；维普 412；百度学术 403；OATD Cloudflare 403；均按不绕墙停止",7a,0
+2026-12-12,jianchuan-jinhua,CNKI 开放摘要页,YNZZ201005015,1,0,"oversea 详情页仅得门户壳（106KB 导航无摘要正文），全文付费不绕；登记 AC-L03 排除依据",7a,0
+2026-12-12,jianchuan-jinhua,国家级非遗库 ihchina JSON API,keywords=剑川/布扎,4,1,"匿名接口可读：剑川传承人2（姜宗德白曲、段四兴木雕）+项目2，均无服饰类；布扎国家级唯一命中在青海囊谦；从名录侧印证服饰/布扎镇籍结构性空缺（AC-D01）；成本：接口4次，耗时低",7a,0
+2026-12-12,jianchuan-jinhua,云南省情网数字方志（SPA逆向）,目录284组+剑川3书,3,1,"逆向 app.393b307a.js 得 /api/record 与 /api/readRight 签名接口；《光绪剑川志稿》139页全量签名下载（接触印样5张+逐页目视），确认此抄本无风俗/服饰卷（AC-L05 阴性发现）；《石宝山小志》属沙溪片区排除（AC-L06）；成本：JS分析6文件+API约10+扫描139页，耗时高",7a,139
+2026-12-12,jianchuan-jinhua,史志库（商业方志站）,剑川县民族宗教志,1,1,"目录350项逐字可见，卷四民族风俗考含服饰/婚嫁/丧葬节，全文19元付费；不付费，登记 AC-L04 为线下首选线索",7a,0
+2026-12-12,jianchuan-jinhua,TMU 机构库雪球,楊川力2015全文PDF参考文献,约30,1,"19页全文取得；p18-19 书目雪球得张春继西湖一镇四村个案、杨晓2012民居、剑川县志1999等4条镇域潜力书目（AC-L08），公开全文均未见；论文本身无服饰图",7a,0
+2026-12-12,jianchuan-jinhua,PMC 开放全文,染织植物 Bai Dali,1,0,"五县344人调查、剑川71人但无镇村锚点无服饰照片，县级排除（AC-L07）",7a,0
+2026-12-12,jianchuan-jinhua,uOttawa 机构库,Ma & Cao 2020 白族本土知识学位论文,1,0,"两个 bitstream 均被 F5 WAF 拒绝（Request Rejected 244B）；不绕，记受阻；摘要显示城市语境大理研究，镇籍可能性低",7a,0
+2026-12-12,jianchuan-jinhua,死链/旧源复核,JCC 2018「Forty Years with Zhao Huaizhu and Buza」、ChinaVine,2,0,"dljjjc.gov.cn 原 URL 404（http/https 均败）；Wayback 两次超时不可达；Bing 中文检索未获转载；chinavine.org 域名已停放跳转 /lander；均记死链",7a,0
+2026-12-12,jianchuan-jinhua,剑川县政府门户,年鉴/方志入口,0,0,"首页6.9MB无年鉴栏目、无form、检索JS驱动；预期收益低未深逆向，记低优先受阻",7a,0
+2026-12-12,jianchuan-jinhua,J-STAGE/CiNii/Wikimedia API,剑川/剣川/白族,约12,0,"J-STAGE API ERR_001 无命中；CiNii 两次超时；Commons 简体剑川0命中、日文剣川仅9条民国《亜東印画輯》等旧册页，无金华镇服饰图",7a,0
