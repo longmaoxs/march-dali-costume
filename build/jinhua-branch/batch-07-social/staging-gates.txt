@@ -1,0 +1,16 @@
+## check_records
+19 records checked, 0 with problems, 1 warnings -> records-check.csv
+  /Users/louis/orca/workspaces/march-dali-costume/jinhua-atlas-pilot/build/jinhua-branch/batch-07-social/staging/records/E-MJ001.yaml 
+
+## check_photo_quota
+branch jianchuan-jinhua: photos=13 (人物 9 / 成衣部件 4), reference_excluded=0
+independent_object=4, derived_crop=0
+独立鞋原图=4，独立腰带原图=0
+person views: 斜侧×5, 正面×4
+person ages:  老年×7, 未标×2
+object views: 斜侧×4
+
+## check_package
+branch jianchuan-jinhua: 照片=13, 文献=5, 器物=1, 口述=0, 传说=0, 反证=0, reference_excluded=0
+angles: 斜侧×9, 正面×4
+PARTIAL/FAIL: 缺 照片、文献、口述、传说

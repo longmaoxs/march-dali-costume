@@ -1,0 +1,26 @@
+{
+ "1400x1000": {
+  "viewport": 1400,
+  "count": 57,
+  "valid": 57,
+  "remote": 0,
+  "captions": 57,
+  "batch7": true,
+  "scrollW": 1400,
+  "clientW": 1400,
+  "overflow": false,
+  "ready": "complete"
+ },
+ "390x844": {
+  "viewport": 500,
+  "count": 57,
+  "valid": 57,
+  "remote": 0,
+  "captions": 57,
+  "batch7": true,
+  "scrollW": 500,
+  "clientW": 500,
+  "overflow": false,
+  "ready": "complete"
+ }
+}
