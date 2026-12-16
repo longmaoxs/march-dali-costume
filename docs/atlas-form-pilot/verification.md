@@ -29,4 +29,6 @@
 
 ## 交付校验
 
-`python3 build/atlas-form-pilot/verify.py` 校验 36 行交换记录、18 个研究照 SHA-256、三对精确重复、本地路径、URL 查询参数、存在的媒体解码与 18 张图片的 HTML 嵌入。图像源文件、缓存、接触表、阶段脚本和内部报告均在 Git 已忽略的 `build/atlas-form-pilot/`。内嵌报告文件为 `build/atlas-form-pilot/internal-report.html`，直接在本机打开即可查看已收图章和说明。
+`python3 build/atlas-form-pilot/verify.py` 完成首轮交换表核验，包括 36 行记录、18 个研究照 SHA-256、三对精确重复、本地路径和 URL 查询参数。图像源文件、缓存、接触表、阶段脚本和内部报告均在 Git 已忽略的 `build/atlas-form-pilot/`。
+
+第二轮增量见 [admission.md](admission.md)。运行 `python3 build/atlas-form-pilot/offline.py` 生成最终单文件 `build/atlas-form-pilot/internal-report.html`，逐张解码并核对原始 SHA-256，验证 22 个内部锚点；来源地址仅作为文本。将文件单独复制到验证目录，以 `ego-browser nodejs < build/atlas-form-pilot/offline-browser.js` 在断网配置打开，18／18 图片解码，外部请求 0，外部链接 0，完整来源索引 37 条（36 行交换素材、1 条 E-L013 对照）。1280px 视口无整页横向溢出，核看首页审查表及图文说明可读。单文件字节数为 8,564,304。
