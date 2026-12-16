@@ -14,7 +14,7 @@ FIELDS = """record_id source_url source_family locator quote branch locality era
 sha256 local_path person_or_object gender age marital_status role occasion parts view
 wear_state rights status limits legacy_id legacy_grade legacy_status attribution
 research_grade admission publishable review_ref media_url caption variants age_band
-cohort scope origin origin_path width height dhash asset_id local_sha256 pixel_basis""".split()
+cohort scope origin origin_path width height dhash asset_id local_sha256 pixel_basis view_id""".split()
 REQUIRED = FIELDS[:23]
 JINHUA = "01-evidence/jianchuan-jinhua-branch"
 LANES = ("academic", "gov", "ugc", "overseas")
@@ -84,10 +84,10 @@ def git(root, *args):
 
 class Snapshot:
     """Pin HEAD, and expose changed files only through a separate overlay."""
-    def __init__(self, root, label):
+    def __init__(self, root, label, revision="HEAD"):
         self.root = root.resolve()
         self.label = label
-        self.head = git(root, "rev-parse", "HEAD").decode().strip()
+        self.head = git(root, "rev-parse", "--verify", revision + "^{commit}").decode().strip()
         self.files = set(git(root, "ls-tree", "-rz", "--name-only", self.head).decode().strip("\0").split("\0"))
         tracked_changes = git(root, "diff", "--no-renames", "--name-only", "-z", self.head, "--")
         untracked = git(root, "ls-files", "-z", "--others", "--exclude-standard")

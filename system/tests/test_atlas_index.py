@@ -12,9 +12,42 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools/atlas_index"
 from build import (count_material, identify, image_info, link_media, matrix, relation,
                    visual_outputs)
 from inputs import REQUIRED, digest, exchange, ledger_record, normalized, rows, url
+from reviews import apply_identity_reviews
 
 
 class AtlasIndexTest(unittest.TestCase):
+    def test_reviewed_picture_retains_bytes_and_rejects_changed_local_proof(self):
+        records = [normalized(dict(record_id=rid, kind="photo", status="research",
+                                   sha256=digest(rid.encode()), branch=branch),
+                              "fixture", "photos.csv")
+                   for rid, branch in (("one", "north"), ("two", "south"))]
+        review = {"review_id": "VIS-test", "decision": "same_view"}
+        for row, side in zip(records, "ab"):
+            row["asset_id"] = identify(row)
+            row["local_sha256"] = row["sha256"]
+            review.update({f"asset_{side}": row["asset_id"], f"origin_{side}": row["origin"],
+                           f"record_{side}": row["record_id"], f"local_sha_{side}": row["local_sha256"]})
+        self.assertEqual(apply_identity_reviews(records, [review])[0]["application"], "并排核验已应用")
+        self.assertEqual(count_material(records)["research"], 1)
+        self.assertEqual(count_material(records, key="asset_id")["research"], 2)
+        self.assertEqual([r["branch"] for r in records], ["north", "south"])
+        records[0]["local_sha256"] = digest(b"changed")
+        self.assertEqual(apply_identity_reviews(records, [review])[0]["application"], "本地核验文件缺失或字节变更")
+        self.assertEqual(count_material(records)["research"], 2)
+
+    def test_one_strict_photo_is_queue_evidence_not_form_maturity(self):
+        row = normalized(dict(record_id="one", kind="photo", status="strict",
+                              branch="other", wear_state="worn", parts="head"),
+                         "fixture", "photos.csv")
+        row["asset_id"] = identify(row)
+        branches = {"other": {"level": "L3"}, "eryuan-fengyu": {"level": "L3"}}
+        revision = "2544449cb5dc1dc66ecece17e2f11371313b1074"
+        coverage, _, _ = matrix(branches, [row], ["head"], revision)
+        self.assertEqual(coverage[0]["queue_evidence"], "有严格记录")
+        self.assertEqual(coverage[0]["form_maturity"], "未专项评估")
+        self.assertEqual(coverage[1]["form_maturity"], "L3 局部可见")
+        self.assertEqual(coverage[1]["strict"], 0)
+
     def test_exchange_header_and_unicode(self):
         output = io.StringIO(newline="")
         writer = csv.DictWriter(output, fieldnames=REQUIRED)

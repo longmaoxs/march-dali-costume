@@ -7,7 +7,7 @@ import re
 import sys
 import tempfile
 from collections import Counter, defaultdict
-from itertools import combinations, product
+from itertools import combinations
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageOps
@@ -16,6 +16,8 @@ import yaml
 from inputs import (AGES, COHORTS, FIELDS, IMAGE_KINDS, JINHUA, LANES, REQUIRED, VIEWS,
                     Snapshot, candidates, clean_urls, digest, exchange, lane_records, ledger_record,
                     many, normalized, relative, rows, text, url)
+
+from reviews import AUDIT_FIELDS, apply_identity_reviews, reviewed_form
 
 LOCAL = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(LOCAL / "skills/dali-costume-evidence-intake/scripts"))
@@ -289,11 +291,11 @@ def buckets(row):
     return cols
 
 
-def count_material(records):
+def count_material(records, *, key="view_id"):
     status = {}
     publishable = set()
     for row in records:
-        asset = row["asset_id"]
+        asset = row.get(key) or row["asset_id"]
         if row["status"] in RANK and RANK[row["status"]] < RANK.get(status.get(asset), 99):
             status[asset] = row["status"]
         if "publishable" in buckets(row):
@@ -303,52 +305,14 @@ def count_material(records):
     return {label: counts[label] for label in COUNTS}
 
 
-def maturity(records):
-    positive = [r for r in records if r["status"] in {"research", "strict"} and
-                r["attribution"] in {"ledger", "pilot-audited", "pilot-reviewed", "verified", "caption", "field", "catalogue"}
-                and r["source_url"]]
-    research = [r for r in positive if r["kind"] in {"photo", "literature", "object", "oral"}]
-    if not research:
-        return "L1"
-    strict = [r for r in research if r["status"] == "strict"]
-    if not strict:
-        return "L2"
-    # For higher levels require compatible, same-cohort silhouette evidence.
-    # Group photographs and unknown compatibility never create certification.
-    compatible = defaultdict(list)
-    for row in strict:
-        if (row["person_or_object"] == "person" and row["wear_state"] == "worn"
-                and row["attribution"] in {"verified", "caption", "field"} and row["era"]
-                and row["occasion"] and row["cohort"] and row["review_ref"]
-                and row["role"] and row["variants"]):
-            key = tuple(row[k] for k in ("era", "occasion", "cohort", "role", "variants", "review_ref"))
-            compatible[key].append(row)
-    possible = []
-    for group in compatible.values():
-        families = {r["source_family"] for r in group if r["source_family"]}
-        if len(families) < 2:
-            continue
-        views = defaultdict(set)
-        for row in group:
-            for view in value(row, "view"):
-                views[view].add(row["asset_id"])
-        if any(len(set(assets)) == 3 for assets in product(views["正面"], views["严格侧面"], views["背面"])):
-            possible.append(group)
-    if not possible:
-        return "L3"
-    for group in possible:
-        public_views = defaultdict(set)
-        for row in group:
-            if row["publishable"] == "yes":
-                for view in value(row, "view"):
-                    public_views[view].add(row["asset_id"])
-        if any(len(set(assets)) == 4 for assets in product(
-                *(public_views[v] for v in ("正面", "严格侧面", "背面", "斜侧")))):
-            return "L5"
-    return "L4"
+def queue_evidence(counts):
+    for key, label in (("strict", "有严格记录"), ("research", "有研究线索"), ("candidate", "有待核候选")):
+        if counts[key]:
+            return label
+    return "待搜证"
 
 
-def matrix(branches, records, part_ids):
+def matrix(branches, records, part_ids, form_revision=""):
     groups = defaultdict(list)
     for row in records:
         groups[row["branch"]].append(row)
@@ -358,8 +322,10 @@ def matrix(branches, records, part_ids):
         counts = count_material(subset)
         families = {row["source_family"] for row in subset if row["source_family"]
                     and row["status"] in {"strict", "research"}}
+        maturity, form_scope, form_source = reviewed_form(branch, form_revision)
         coverage.append(dict(branch=branch, name=metadata.get("names", {}).get("zh", ""),
-                             catalogue_level=metadata.get("level", ""), maturity=maturity(subset),
+                             catalogue_level=metadata.get("level", ""), queue_evidence=queue_evidence(counts),
+                             form_maturity=maturity or "未专项评估", form_scope=form_scope, form_source=form_source,
                              documented_families=len(families), **counts))
         for axis, expected in AXES.items():
             seen = defaultdict(list)
@@ -375,14 +341,16 @@ def matrix(branches, records, part_ids):
                 if item in expected and not counts["strict"] and metadata.get("level") == "L3":
                     weight = {"cohort×view": 0, "parts": 1, "cohort": 2, "view": 3, "age_band": 4}.get(axis, 5)
                     gaps.append(dict(branch=branch, axis=axis, value=item, priority=weight,
-                                     next="复核已登记影像" if counts["candidate"] else
-                                          "回溯图版、原刊图注及授权" if counts["research"] else
+                                     current_evidence=queue_evidence(counts), research=counts["research"],
+                                     candidate=counts["candidate"], form_scope=form_scope,
+                                     next="保留局部研究用途，补原刊图注、相应视角与授权" if counts["research"] else
+                                          "复核已登记影像及其归属" if counts["candidate"] else
                                           "查具名服式、地点与原始图版"))
     gaps.sort(key=lambda row: (row["priority"], row["axis"], row["value"], row["branch"]))
     return coverage, cells, gaps
 
 
-def visual_outputs(out, records, media):
+def visual_outputs(out, records, media, reviews=()):
     qual = []
     images = {}
     for row in records:
@@ -397,13 +365,18 @@ def visual_outputs(out, records, media):
                          basis=row["pixel_basis"], local_thumbnail="yes" if key in media else ""))
         if re.fullmatch(r"[a-fA-F0-9]{16}", row["dhash"]):
             images.setdefault(key, row["dhash"])
+    checked = {frozenset((r["asset_a"], r["asset_b"])): r for r in reviews
+               if r["application"] == "并排核验已应用"}
     near = []
     for (left, a), (right, b) in combinations(sorted(images.items()), 2):
         distance = ham(a, b)
         if distance <= 6:
-            near.append(dict(asset_a=left, asset_b=right, distance=distance, decision="待人工复判"))
+            review = checked.get(frozenset((left, right)))
+            near.append(dict(asset_a=left, asset_b=right, distance=distance,
+                             decision="人工确认同画面" if review else "待人工复判",
+                             review_id=review["review_id"] if review else ""))
     csv_file(out / "image-quality.csv", "asset_id record_id origin branch width height quality basis local_thumbnail".split(), qual)
-    csv_file(out / "near-images.csv", "asset_a asset_b distance decision".split(), near)
+    csv_file(out / "near-images.csv", "asset_a asset_b distance decision review_id".split(), near)
     # Generate a local paginated contact sheet with stable evidence labels.
     label_by_asset = {}
     for row in records:
@@ -475,11 +448,12 @@ def reconcile(main, branches, records):
                 photo_extra_export=sorted(export_photos-actual_photos))
 
 
-def load_exchange(target, branches):
+def load_exchange(target, branches, revisions=None):
     if target.is_dir():
         root, path = target, target / "evidence.csv"
         nested = target / "docs" / target.name / "evidence.csv"
-        if not path.exists() and nested.exists():
+        nested_label = f"exchange:{target.name}:{nested.relative_to(target).as_posix()}"
+        if nested_label in (revisions or {}) or (not path.exists() and nested.exists()):
             path = nested
     elif target.parent.parent.name == "docs" and (target.parent.parent.parent / ".git").exists():
         root, path = target.parent.parent.parent, target
@@ -488,12 +462,13 @@ def load_exchange(target, branches):
     local_path = path.relative_to(root).as_posix()
     label = "exchange:" + root.name + ":" + local_path
     try:
-        content = path.read_bytes()
+        revision = (revisions or {}).get(label)
+        snap = Snapshot(root, label, revision or "HEAD") if (root / ".git").exists() else None
+        committed = snap.read(local_path) if snap else path.read_bytes()
+        content = committed if revision else path.read_bytes()
         header = next(csv.reader(io.StringIO(content.decode("utf-8-sig"))), [])
         if not set(REQUIRED).issubset(header):
             raise ValueError("exchange schema")
-        snap = Snapshot(root, label) if (root / ".git").exists() else None
-        committed = snap.read(local_path) if snap else content
         if committed:
             committed_header = next(csv.reader(io.StringIO(committed.decode("utf-8-sig"))), [])
             if not set(REQUIRED).issubset(committed_header):
@@ -532,16 +507,20 @@ def run():
                         help="directory containing the pilot and the four lane workspaces")
     parser.add_argument("--exchange", action="append", default=[], type=Path,
                         help="workspace with evidence.csv or an individual CSV")
+    parser.add_argument("--revisions", type=Path, help="pin repository commits and suppress live overlays")
+    parser.add_argument("--image-review", type=Path, default=LOCAL / "docs/atlas-image-identity-audit.csv")
     parser.add_argument("--out", type=Path, default=LOCAL / "build/atlas-index")
     args = parser.parse_args()
+    revisions = json.loads(args.revisions.read_bytes()) if args.revisions else {}
     out = args.out.resolve()
     if not out.is_relative_to((LOCAL / "build").resolve()):
         parser.error("--out 必须位于本工具工作区的 build/ 内")
     out.mkdir(parents=True, exist_ok=True)
     (out / "thumbs").mkdir(exist_ok=True)
-    snapshots = {"main": Snapshot(args.main, "main"),
-                 "pilot": Snapshot(args.workspaces / "jinhua-atlas-pilot", "pilot")}
-    snapshots.update({f"lane-{name}": Snapshot(args.workspaces / f"jinhua-lane-{name}", f"lane-{name}")
+    snapshots = {"main": Snapshot(args.main, "main", revisions.get("main", "HEAD")),
+                 "pilot": Snapshot(args.workspaces / "jinhua-atlas-pilot", "pilot", revisions.get("pilot", "HEAD"))}
+    snapshots.update({f"lane-{name}": Snapshot(args.workspaces / f"jinhua-lane-{name}", f"lane-{name}",
+                                                       revisions.get(f"lane-{name}", "HEAD"))
                       for name in LANES})
     main, pilot = snapshots["main"], snapshots["pilot"]
     branches = {}
@@ -557,7 +536,7 @@ def run():
     for snap in snapshots.values():
         baseline = scan(snap, False, failures)
         records.extend(baseline)
-        current = scan(snap, True, failures) if snap.changed else baseline
+        current = scan(snap, True, failures) if snap.changed and snap.label not in revisions else baseline
         old = {relation(row): row for row in baseline}
         new = {relation(row): row for row in current}
         for key in sorted(old.keys() | new.keys()):
@@ -566,13 +545,14 @@ def run():
             changes.append(dict(new.get(key) or old[key],
                                 scope="snapshot-change" if key in new else "snapshot-removal"))
         logs.extend(ledger_logs(snap))
-        logs.extend(ledger_logs(snap, True))
+        if snap.label not in revisions:
+            logs.extend(ledger_logs(snap, True))
         inventory[snap.label] = dict(commit=snap.head, baseline_rows=len(baseline),
-                                     changed_paths=sorted(snap.changed),
+                                     changed_paths=[] if snap.label in revisions else sorted(snap.changed),
                                      relevant_changed_rows=sum(r["origin"] == snap.label for r in changes))
     exchange_roots = {}
     for target in dict.fromkeys(path.resolve() for path in args.exchange):
-        label, root, imported, pending, info, failure = load_exchange(target, branches)
+        label, root, imported, pending, info, failure = load_exchange(target, branches, revisions)
         if label in exchange_roots:
             if root == exchange_roots[label]:
                 continue
@@ -597,6 +577,10 @@ def run():
                snapshots, exchange_roots, out, cache, failures)
     link_media(records)
     family_groups(records, source_meta(main, False), pilot_families(pilot))
+    review_bytes = args.image_review.read_bytes()
+    reviews = apply_identity_reviews(records, rows(review_bytes))
+    csv_file(out / "image-identity-audit.csv", [*AUDIT_FIELDS, "application"], reviews)
+    prior_views = {r["view_id"] for r in records if r["scope"] == "baseline" and r["kind"] in IMAGE_KINDS}
     indexed_assets = {r["asset_id"] for r in records if r["scope"] == "baseline"}
     indexed_relations = {(r["asset_id"], r["branch"]) for r in records if r["scope"] == "baseline"}
     for label in sorted(exchange_roots):
@@ -605,20 +589,27 @@ def run():
         imported = [r for r in records if r["origin"] == label]
         assets = {r["asset_id"] for r in imported}
         associations = {(r["asset_id"], r["branch"]) for r in imported}
+        picture_views = {r["view_id"] for r in imported if r["kind"] in IMAGE_KINDS}
         inventory[label].update(
+            indexed_picture_views=len(picture_views),
+            picture_views_unmatched_to_baseline=len(picture_views - prior_views),
             unique_assets=len(assets), new_assets=len(assets - indexed_assets),
             new_associations=len(associations - indexed_relations),
             kinds=dict(Counter(r["kind"] for r in imported)),
             status_counts=dict(Counter(r["status"] for r in imported)),
         )
+        prior_views.update(picture_views)
         indexed_assets.update(assets)
         indexed_relations.update(associations)
-    coverage, cells, gaps = matrix(branches, records, slots)
-    n_thumbs, n_near = visual_outputs(out, records, media)
-    fields = "branch name catalogue_level maturity documented_families".split() + list(COUNTS)
+    form_origin = "exchange:atlas-form-pilot:docs/atlas-form-pilot/evidence.csv"
+    form_revision = inventory.get(form_origin, {}).get("commit", "")
+    coverage, cells, gaps = matrix(branches, records, slots, form_revision)
+    n_thumbs, n_near = visual_outputs(out, records, media, reviews)
+    fields = ("branch name catalogue_level queue_evidence form_maturity form_scope form_source "
+              "documented_families").split() + list(COUNTS)
     csv_file(out / "coverage.csv", fields, coverage)
     csv_file(out / "matrix.csv", ["branch", "axis", "value", *COUNTS, "evidence_state"], cells)
-    csv_file(out / "priority-gaps.csv", "branch axis value priority next".split(), gaps)
+    csv_file(out / "priority-gaps.csv", "branch axis value priority current_evidence research candidate form_scope next".split(), gaps)
     # Full provenance holds every input observation. Exchange view is one asset
     # association per branch with provenance/captions available through asset_id.
     csv_file(out / "observations.csv", FIELDS, records)
@@ -629,7 +620,7 @@ def run():
              [dict(row, record_id="AX-" + digest((row["asset_id"] + "\0" + row["branch"]).encode())[:24])
               for row in associations.values()])
     csv_file(out / "captions.csv",
-             "asset_id record_id branch source_url locator quote caption limits origin origin_path".split(),
+             "asset_id view_id record_id branch source_url locator quote caption limits origin origin_path".split(),
              [r for r in records if r["caption"] or r["quote"] or r["locator"]])
     csv_file(out / "workspace-snapshot.csv", FIELDS, changes)
     csv_file(out / "search-history.csv", "origin input_path scope payload".split(), logs)
@@ -650,7 +641,13 @@ def run():
     json_file(cache_path, cache)
     counts = count_material(records)
     summary = dict(catalogue=reconcile(main, branches, records), inputs=inventory, records=len(records),
+                   image_review_sha256=digest(review_bytes),
                    associations=len(associations), unique_assets=len({r["asset_id"] for r in records}),
+                   independent_units=len({r["view_id"] for r in records}),
+                   picture_asset_keys=len({r["asset_id"] for r in records if r["kind"] in IMAGE_KINDS}),
+                   independent_picture_keys=len({r["view_id"] for r in records if r["kind"] in IMAGE_KINDS}),
+                   image_review_states=dict(Counter(r["application"] for r in reviews)),
+                   byte_counts=count_material(records, key="asset_id"),
                    counts=counts, kinds=dict(Counter(r["kind"] for r in records)),
                    snapshot_rows=len(changes), snapshot_strict=sum(r["status"] == "strict" and
                    r["scope"] == "snapshot-change" for r in changes),
@@ -658,12 +655,13 @@ def run():
                    matrix_cells=len(cells), gap_cells=len(gaps), failure_events=len(failures))
     json_file(out / "run.json", summary)
     lines = ["# 全支系证据覆盖", "", f'唯一素材 {summary["unique_assets"]}，素材—支系关联 {len(associations)}，'
-             f'输入观察 {len(records)}，工作区变更快照 {len(changes)}。', "",
-             "|支系|目录层|证据成熟度|家族|严格|候选|研究|可发布|反证|",
-             "|---|---|---|---:|---:|---:|---:|---:|---:|"]
+             f'输入观察 {len(records)}，逐图审后汇总单位 {summary["independent_units"]}，'
+             f'工作区变更快照 {len(changes)}。', "",
+             "|支系|地理层级|排队证据|形制专项复核|家族|严格|候选|研究|可发布|反证|",
+             "|---|---|---|---|---:|---:|---:|---:|---:|---:|"]
     for row in coverage:
         lines.append("|" + "|".join(str(row[k]) for k in
-                     ("branch", "catalogue_level", "maturity", "documented_families", "strict",
+                     ("branch", "catalogue_level", "queue_evidence", "form_maturity", "documented_families", "strict",
                       "candidate", "research", "publishable", "counterevidence")) + "|")
     lines.extend(["", "分支计数可以重叠。逐轴补缺见 priority-gaps.csv，来源与文字定位见 observations.csv。"])
     atomic(out / "coverage.md", ("\n".join(lines) + "\n").encode())
