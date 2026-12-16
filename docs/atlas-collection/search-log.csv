@@ -1,0 +1,37 @@
+key,channel,source_url,page_http,asset_attempts,decoded,selected,note
+gx,展陈和馆藏预览,https://www.wenlvnews.com/p/488532.html,000,0,0,0,TLS 证书链失败，改找云南网展方供图
+xb,展陈和馆藏预览,https://news.cjn.cn/hbpd_19912/xg_19934/202405/t4900582.htm,200,28,9,0,正文可读，15幅正文图片响应403。留下三河少女、周城双服、甸南新娘图注路径
+bs,展陈和馆藏预览,https://www.baoshan.gov.cn/info/4889/10117184.htm,200,16,12,6,展方组图，4款附件403；临时附件参数留本地
+yb,展陈和馆藏预览,https://www.wenlvnews.com/p/320977.html,000,0,0,0,TLS 证书链失败，改找云南网展方供图
+portrait,生活摄影与肖像,https://www.sohu.com/a/297629742_120068597,403,0,0,0,403，停在公开访问路径
+daily,生活摄影与肖像,https://www.dalidaily.com/xs/dls/2026/0416/69389.html,200,7,7,2,采集公开正文静态图片，逐页筛选
+mountain,工艺、穿戴实物与名录,https://www.dalidaily.com/wl/cydl/2026/0106/64007.html,200,31,31,7,采集公开正文静态图片，逐页筛选
+festival,地方节庆与婚礼,https://www.wenlvnews.com/p/721779.html,000,0,0,0,TLS 失败，改走西山现场报道
+wedding,地方节庆与婚礼,https://www.thepaper.cn/newsDetail_forward_34453385,200,48,40,4,仅检正文静图；动画GIF与出处不明的过程画面未用
+houxi,地方节庆与婚礼,https://www.sohu.com/a/541795728_121106902,403,0,0,0,403，不尝试会话
+craft,工艺、穿戴实物与名录,https://yn.people.com.cn/n2/2024/0608/c378439-40873102.html,000,0,0,0,TLS 主机名不匹配，改走新华社与大理融媒
+jiuhe,工艺、穿戴实物与名录,https://www.lijiang.cn/article/9903604.html,200,7,6,3,采集公开正文静态图片，逐页筛选
+eryuan,地方节庆与婚礼,https://yn.yunnan.cn/system/2023/11/15/032835044.shtml,200,23,18,3,采集公开正文静态图片，逐页筛选
+ich,工艺、穿戴实物与名录,https://www.ynich.cn/item/2719.html,200,0,0,0,可读项目总述，本轮未取得实拍文件
+maiyuan,工艺、穿戴实物与名录,https://www.maiyuan.cc/k/6197,200,1,1,1,公开260像素预览可读，下载原件需登录，本轮止步
+explorer,工艺、穿戴实物与名录,https://yunnanexplorer.com/culture/fushi/,200,5,2,0,链接导航页，无可收入的正文照片
+lanping,地方节庆与婚礼,https://www.wenlvnews.com/p/700085.html,000,0,0,0,TLS 失败，未重试
+redmuseum,展陈和馆藏预览,https://www.hh.gov.cn/info/11971/739622.htm,000,0,0,0,TLS 失败，未重试
+ynmuseum,展陈和馆藏预览,https://minzu.yunnan.cn/system/2020/06/09/030705352.shtml,200,26,17,3,公开供图部分403，周城新娘、海东老年、腊坪新娘留图注线索
+provincial,展陈和馆藏预览,https://mz.yn.gov.cn/html/2020/gongzuodongtai_0612/35683.html,404,0,0,0,采集公开正文静态图片，逐页筛选
+heqing,工艺、穿戴实物与名录,https://mz.yn.gov.cn/html/2025/difangdongtai_0606/4059544.html,404,0,0,0,采集公开正文静态图片，逐页筛选
+xinhua,工艺、穿戴实物与名录,https://www2.xinhuanet.com/culture/20251124/bdd959b9e0a04142a7ab8f6f211f4afe/c.html,200,33,33,6,采集公开正文静态图片，逐页筛选
+dye,工艺、穿戴实物与名录,https://www.kunming.cn/news/c/2026-10-20/14081075.shtml,200,17,17,0,新华网图，多为技艺与游客背景，2026组照未进入服饰首批
+fengyu,工艺、穿戴实物与名录,https://www.ynich.cn/item/163.html,404,0,0,0,404，未获正文
+geography,生活摄影与肖像,https://www.dili360.com/cng/article/p5350c3d6a6a7665.htm,200,8,1,0,正文可读，未获得适用的正文图
+fashionmuseum,展陈和馆藏预览,https://museum.jift.edu.cn/info/1081/1970.htm,403,0,0,0,403，终止此路径
+guide,工艺、穿戴实物与名录,https://www.dalitravel.cn/content/read/353.html,000,0,0,0,TLS 失败，未重试
+jiuhe2,工艺、穿戴实物与名录,https://www.lijiang.cn/article/132536.html,200,9,9,0,文章讨论多民族互嵌，群照人物与服饰未逐一指认
+exhibition,展陈和馆藏预览,https://art.icity.ly/events/mnsh7my,200,19,19,2,旧展页，按2020展览一家族，对展陈近景仅作旧图索引
+eryuancraft,工艺、穿戴实物与名录,https://dali.yunnan.cn/system/2026/08/10/034117619.shtml,200,29,24,5,采集公开正文静态图片，逐页筛选
+qisheng,工艺、穿戴实物与名录,https://www.dlggfu.com/html/fwzd/ey/ys/qsc/index.html,200,1,1,0,公开服务页给地名复审线索，未获得服饰图
+yn2026,展陈和馆藏预览,https://yn.yunnan.cn/system/2026/05/18/034012017.shtml,200,27,14,0,命中文博综述，图片多为其他博物馆与展品
+kaiyuan,展陈和馆藏预览,https://hhky.gov.cn/info/1061/790542.htm,000,0,0,0,TLS 失败，未重试
+heqingpress,工艺、穿戴实物与名录,https://minzu.yunnan.cn/system/2025/06/09/033507522.shtml,200,26,18,3,采集公开正文静态图片，逐页筛选
+wasephoto,生活摄影与肖像,https://dp.pconline.com.cn/dphoto/list_3364848.html,200,32,32,0,正文多为巷景、民居，未见有足够服饰信息的图
+beijing,生活摄影与肖像,https://m.bjnews.com.cn/detail/1708661999168633.html,200,20,20,2,公开转载的拼图，现场服饰属混穿；同篇周城旅拍仅留线索
