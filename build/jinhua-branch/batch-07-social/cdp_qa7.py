@@ -102,6 +102,10 @@ def run(width, height):
                     return msg
 
         call('Page.enable')
+        call('Emulation.setDeviceMetricsOverride', {
+            'width': width, 'height': height, 'deviceScaleFactor': 1,
+            'mobile': width < 600,
+        })
         call('Page.navigate', {'url': URL})
         time.sleep(5.0)
         expr = '''(function(){const im=[...document.images];
