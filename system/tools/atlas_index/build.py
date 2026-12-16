@@ -499,9 +499,11 @@ def load_exchange(target, branches):
             if not set(REQUIRED).issubset(committed_header):
                 raise ValueError("committed exchange schema")
         form_pilot = root.name == "atlas-form-pilot" and local_path == "docs/atlas-form-pilot/evidence.csv"
-        base = [normalized(exchange(item, branches, form_pilot=form_pilot), label, local_path, scope="exchange")
+        collection = root.name == "atlas-collection" and local_path == "docs/atlas-collection/evidence.csv"
+        base = [normalized(exchange(item, branches, form_pilot=form_pilot, collection=collection),
+                           label, local_path, scope="exchange")
                 for item in rows(committed)]
-        pending = [normalized(exchange(item, branches, form_pilot=form_pilot), label, local_path,
+        pending = [normalized(exchange(item, branches, form_pilot=form_pilot, collection=collection), label, local_path,
                               scope="snapshot-change")
                    for item in rows(content)] if committed != content else []
         if committed != content:
@@ -513,7 +515,8 @@ def load_exchange(target, branches):
             after = {relation(row) for row in pending}
             pending.extend(dict(row, scope="snapshot-removal") for row in base if relation(row) not in after)
             pending = [r for r in pending if r["scope"] != "unchanged"]
-        info = dict(digest=digest(content), imported_rows=len(base), pending_rows=len(pending),
+        info = dict(digest=digest(content), baseline_digest=digest(committed),
+                    imported_rows=len(base), pending_rows=len(pending),
                     commit=snap.head if snap else "", source_path=local_path)
         return label, root, base, pending, info, None
     except (OSError, ValueError, UnicodeError, csv.Error) as err:

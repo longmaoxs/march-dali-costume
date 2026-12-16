@@ -247,7 +247,7 @@ def lane_records(records, path):
                                 "检索靶点金华；逐件归属待复审"]))
 
 
-def exchange(data, known_branches, *, form_pilot=False):
+def exchange(data, known_branches, *, form_pilot=False, collection=False):
     row = dict(data)
     status = row.get("status")
     authority = row.get("attribution") in {"verified", "caption", "field", "catalogue"}
@@ -257,6 +257,13 @@ def exchange(data, known_branches, *, form_pilot=False):
         # the explicit comparison scope and retain its research/candidate tier.
         valid = status in {"research", "candidate"}
         row["attribution"] = "pilot-reviewed" if status == "research" else "pilot-search-target"
+    if collection and row.get("kind") in {"exhibition", "catalogue-preview"} and status == "research":
+        branch = known_branches.get(row.get("branch"), {})
+        name = branch.get("names", {}).get("zh", "").split("·")[-1].split("（")[0]
+        label = text(row.get("quote"))
+        if name and name in label and any(word in label for word in ("服饰", "新娘装", "新娘服", "新郎服", "少女服")):
+            valid = bool(url(row.get("source_url")) and row.get("locator"))
+            row["attribution"] = "caption"
     if not valid:
         requested_branch = row.get("branch")
         row["branch"] = ""
