@@ -1,0 +1,88 @@
+branch: jianchuan-jinhua
+batch: 8
+scope_note: 第八批起点问题，只适用于剑川金华全支系，与 P-2026-1210-jianchuan-jinhua-bride-head 新娘头饰试点无关。冻结时间由
+  check_questions.py freeze 在实际执行时写入，不倒签。
+questions:
+- id: Q01
+  question: 能否补到金华镇或剑川古城事件现场、主体完整且可计数的人物纯背面？
+  required: true
+  scope:
+    place_period: 2026-12-16 本轮核查；金华镇／剑川古城硬锚，具名人物沿用原规则
+    age_identity: 无具名者年龄只接受发布者文字，不逐人赋村籍
+    occasion: 事件现场或具名人物拍摄，视频帧不使用
+    component: 完整传统着装的背部、头饰、领褂、围腰或飘带
+  requirements:
+  - id: Q01-R1
+    need: 一张通过逐图审计的人物背面原照
+    type: photo
+    view: 背面
+- id: Q02
+  question: 能否补到少年、少女或年轻婚后女性的合格人物照？
+  required: true
+  scope:
+    place_period: 金华镇／剑川古城或具名新仁等村社，规则4文字锚点
+    age_identity: 少女须有发布者文字或可核身份依据；不从外观判定未婚
+    occasion: 日常、节庆、婚礼或制作现场均可，旅拍和舞台队降级
+    component: 完整传统装，至少可核头饰或上衣与领褂
+  requirements:
+  - id: Q02-R1
+    need: 少女或未婚身份有文字依据的人物照
+    type: photo
+    age_group: 少女
+  - id: Q02-R2
+    need: 中年或婚后身份有文字依据的人物照
+    type: photo
+    age_group: 中年
+- id: Q03
+  question: 能否补到同一场真实村社婚礼中的新娘与新郎，而不是县级婚宴、商业跟妆或旅拍？
+  required: true
+  scope:
+    place_period: 金华镇／剑川古城及所辖村社，须有逐字镇村锚点或具名身份延续
+    age_identity: 新娘为婚礼身份；新郎须由同场文字或画面角色支持，不凭外观猜年龄
+    occasion: 真实婚礼，排除舞台、旅拍和纯婚服陈列
+    component: 新娘与新郎各自传统礼服；只有西式服装时只作婚俗线索
+  requirements:
+  - id: Q03-R1
+    need: 真实金华婚礼中的新娘照片
+    type: photo
+    age_group: 新娘
+    occasion: wedding
+  - id: Q03-R2
+    need: 同场真实金华婚礼中的新郎照片
+    type: photo
+    occasion: wedding
+- id: Q04
+  question: 能否补到鞋以外、可独立计数的金华成衣或服饰部件原图？
+  required: true
+  scope:
+    place_period: 金华镇／剑川古城或具名村社、具名制作者；县级无征集地者只作对照
+    age_identity: 无人物时不涉及年龄，不据物件反推使用者村籍
+    occasion: 实穿人物、制作现场或有出处的实物图版均可
+    component: 优先头饰、领褂、上衣、围腰、裤、银饰、腰带、飘带；未完成绣片和挂件不冒充
+  requirements:
+  - id: Q04-R1
+    need: 头饰或童帽独立原图
+    type: photo
+    part: head
+  - id: Q04-R2
+    need: 领褂独立原图或合格人物穿着记录
+    type: photo
+    part: vest
+  - id: Q04-R3
+    need: 围腰独立原图或合格人物穿着记录
+    type: photo
+    part: apron
+- id: Q05
+  question: 两条新路径能否形成可复核的来源增量、逐图结论和下一批线索？
+  required: true
+  scope:
+    place_period: 优先未核来源家族、原摄影组图、图注和村社地名，不重复前10轮同词检索
+    age_identity: 候选可保留县级或跨支系材料，但不得写 branch=jianchuan-jinhua
+    occasion: 婚俗、青少年、背面和非鞋物件优先
+    component: 保存 URL、图号、图注、像素、SHA、锚点原文和排除理由
+  requirements:
+  - id: Q05-R1
+    need: 本轮新发现或新复核的文献／图版来源，含定位或原文摘录
+    type: literature
+    dimension: literature
+frozen_at: '2026-12-16T12:31:00.529435+00:00'

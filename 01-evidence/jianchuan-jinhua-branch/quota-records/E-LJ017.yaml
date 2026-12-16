@@ -1,0 +1,24 @@
+{
+  "id": "E-LJ017",
+  "type": "literature",
+  "branch": "jianchuan-jinhua",
+  "grade": "B",
+  "license": "internal-only",
+  "publishable": false,
+  "reference_only": false,
+  "independent": true,
+  "recorded_by": "Claude",
+  "observed_at": "2026-12-16",
+  "title": "【文脉剑川 博物春秋】剑川县民族博物馆与历史文化博物馆：文脉双璧映名城",
+  "source": "https://www.jianchuan.gov.cn/jcxrmzf/c102087/pc/content/2064606064328888320/content_2064606064328888320.html",
+  "source_family": "E33",
+  "publisher": "剑川县人民政府门户网站（2026-06-09）",
+  "locator": "正文第4–6段（县民族博物馆位置与2025年服饰展）、第8段（历史文化博物馆位置）",
+  "excerpt": "主馆位于剑川县金华镇景风公园内……2025年，展馆经提升改造后以见证民族交流交融的剑川民族服饰为主题进行陈展。展览分两个部分，第一部分为各美其美 美美与共为主题的剑川世居民族传统服饰展，第二部分为手艺守艺 传统与现代交织为主题的中央美院白族服装改良设计展。……剑川县历史文化博物馆位于剑川县金华镇南门社区忠义巷。",
+  "excerpt_note": "只证明馆址、展览主题和改展时间；没有给任何单件服饰的征集地、村社、件号或尺寸，不能据此把馆藏定为金华镇本地物件。",
+  "dimension": [
+    "literature"
+  ],
+  "excerpt_file": "excerpts/E-LJ017.md",
+  "license_note": "政府网页文字与图片再利用范围未核，内部研究。"
+}

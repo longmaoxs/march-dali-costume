@@ -153,3 +153,20 @@ exit=1
 完整输出：`build/jinhua-branch/batch-07-merge/gates/batch07m.gates.txt`、`batch07m.professional-gate.md`、`batch07m.core-evidence.md`。
 
 离线报告 `build/jinhua-branch/report.html` 实际嵌入 62 张 base64 图；第七批专区含终审 5 张及研究候选 E-PJ038。CDP 双视口（1400×1000、390×844）实测 62/62 解码、62 条图注、0 远程图片、无横向溢出，见 `gates/cdp-qa.json`。
+
+## 第八批冻结问答与复验（2026-12-16）
+
+冻结计划 `acceptance-batch08/questions.frozen.yaml`，SHA-256 `34725b00a37bf7629eb80cd34e916603236125078adceb65980408c4abb3f113`，冻结时间 2026-12-16T12:31:00.529435+00:00。该计划属于全支系，与新娘头饰试点无关；逐项答案 `answers.yaml`。
+
+| 阶段 | 严格逐图审计 | 照片配额及矩阵 | 完整包分类 | 核心／技术／完整包／专业 |
+| --- | --- | --- | --- | --- |
+| 第八批（净增0，新增文献2） | PASS，18 张 | FAIL，13 人物，5 部件 | FAIL，18 照片，7 文献 | FAIL／FAIL／FAIL／FAIL |
+
+- check_records：26 records，0 problems，1 warnings（E-MJ001 旧尺寸），exit 0。
+- check_image_audit --strict：受检18、合格18、0错误0警告，exit 0。
+- check_photo_quota：photos=18（人物13/部件5）；年龄老年7/未标5/儿童1；人物正面6、斜侧6、严格侧面1；exit 1。
+- check_package：照片18、文献7、器物1、口述0、传说0；文献 records/independent=7/6；exit 1。
+- check_professional_gate：Q05-R1 由 E-LJ017 满足；Q01–Q04 全部未证；检索8/8路线、15轮但第14/15轮仍有新增，未证饱和；exit 1。
+- check_core_evidence：服饰来源与制作、礼俗与使用等既有标签有效；仍缺支系本体、历史渊源、历史演变、口述与传说；未知 dimension 无；exit 1。
+
+完整输出见 `build/jinhua-branch/batch-08/gates/gates.txt` 及同目录 Markdown。离线报告71图，CDP 1400/390 双视口均71/71解码、0远程、无横向溢出；`gates/cdp-qa.json`。
