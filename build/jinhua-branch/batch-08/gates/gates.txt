@@ -1,0 +1,88 @@
+## check_records
+26 records checked, 0 with problems, 1 warnings -> /Users/louis/orca/workspaces/march-dali-costume/jinhua-atlas-pilot/build/jinhua-branch/batch-08/logs/records-check.csv
+  01-evidence/jianchuan-jinhua-branch/quota-records/E-MJ001.yaml 
+exit=0
+
+## check_image_audit
+# 图片审计报告
+
+- 受检照片：18
+- 已核合格照片：18
+- 可公开使用：0
+- 错误：0
+- 警告：0
+
+
+已核合格 ID：E-PJ005、E-PJ006、E-PJ011、E-PJ025、E-PJ026、E-PJ027、E-PJ028、E-PJ029、E-PJ030、E-PJ031、E-PJ032、E-PJ033、E-PJ034、E-PJ035、E-PJ036、E-PJ037、E-PJ039、E-PJ040
+exit=0
+
+## check_photo_quota
+未纳入配额的受检照片 0 张
+branch jianchuan-jinhua: photos=18 (人物 13 / 成衣部件 5), reference_excluded=0
+已核证据照片=18，可公开使用=0
+independent_object=5, derived_crop=0
+独立鞋原图=5，独立腰带原图=0
+person views: 斜侧×6, 正面×6, 严格侧面×1
+person ages:  老年×7, 未标×5, 儿童×1
+object views: 斜侧×5
+核心年龄完整包配额：
+  少女：0/10 张，差 10 张；正面 0，侧面 0，背面 0；缺视角：正面、侧面、背面
+  青年：0/10 张，差 10 张；正面 0，侧面 0，背面 0；缺视角：正面、侧面、背面
+  新娘：0/10 张，差 10 张；正面 0，侧面 0，背面 0；缺视角：正面、侧面、背面
+  中年：0/10 张，差 10 张；正面 0，侧面 0，背面 0；缺视角：正面、侧面、背面
+  老年：7/10 张，差 3 张；正面 3，侧面 4，背面 0；缺视角：背面
+
+[覆盖矩阵] 年龄 × 视角
+年龄      正面      斜侧      严格侧面    背面      特写      合计
+儿童      0       0       1       0       0       1
+老年      3       4       0       0       0       7
+未标      3       7       0       0       0       10
+
+[部件覆盖]
+  头饰(head): 10
+  领褂(vest): 12
+  上衣(shirt): 13
+  围腰(apron): 7
+  裤(trousers): 5
+  鞋(shoes): 6
+  腰带(sash): 3
+
+[来源分布]
+  https://yn.yunnan.cn/system/2020/10/28/031077621.shtml: 3
+  https://www.sohu.com/a/301906870_115118: 3
+  https://www.wenlvnews.com/p/328522.html: 2
+  https://cul.sohu.com/a/826336957_121117446: 2
+  https://www.sohu.com/a/315977060_115118: 1
+  https://ojs.utlib.ee/index.php/JEF/article/view/24345: 1
+  https://www.sohu.com/a/791575846_121117446: 1
+  https://www.xiaohongshu.com/explore/69c87d4c0000000023016461: 1
+  https://weibo.com/1672345224/QykPcrKyx: 1
+  https://www.jianchuan.gov.cn/jcxrmzf/c102087/pc/content/1984299880703692800/content_1984299880703692800.html: 1
+  https://www.jianchuan.gov.cn/jcxrmzf/c102087/pc/content/1984344724432064512/content_1984344724432064512.html: 1
+  https://www.jianchuan.gov.cn/jcxrmzf/c102087/pc/content/1984343530338881536/content_1984343530338881536.html: 1
+完整包照片配额 FAIL: 总数>=101（差 83 张）; 人物>=71（差 58 张）; 成衣/部件>=30（差 25 张）; 人物背面>=1; 人物特写>=1; 人物年龄7档各>=1; 人物穿着9类; 成衣/部件9类齐全; 成衣/部件正/斜/背>=1; 少女实拍人物原照>=10（差10张）; 少女正面>=1; 少女侧面>=1; 少女背面>=1; 青年实拍人物原照>=10（差10张）; 青年正面>=1; 青年侧面>=1; 青年背面>=1; 新娘实拍人物原照>=10（差10张）; 新娘正面>=1; 新娘侧面>=1; 新娘背面>=1; 中年实拍人物原照>=10（差10张）; 中年正面>=1; 中年侧面>=1; 中年背面>=1; 老年实拍人物原照>=10（差3张）; 老年背面>=1
+专业 FAIL: 总数>=101（差 83 张）; 人物>=71（差 58 张）; 成衣/部件>=30（差 25 张）; 人物背面>=1; 人物特写>=1; 人物年龄7档各>=1; 人物穿着9类; 成衣/部件9类齐全; 成衣/部件正/斜/背>=1; 少女实拍人物原照>=10（差10张）; 少女正面>=1; 少女侧面>=1; 少女背面>=1; 青年实拍人物原照>=10（差10张）; 青年正面>=1; 青年侧面>=1; 青年背面>=1; 新娘实拍人物原照>=10（差10张）; 新娘正面>=1; 新娘侧面>=1; 新娘背面>=1; 中年实拍人物原照>=10（差10张）; 中年正面>=1; 中年侧面>=1; 中年背面>=1; 老年实拍人物原照>=10（差3张）; 老年背面>=1; 独立物件 5 张，要求 ≥8 张; 指定独立物件类别 1/7 类，要求 ≥5 类; 独立腰带原图 0 张，要求 ≥1 张; 薄年龄档（要求各 ≥3 张）：幼童 0 张、儿童 1 张、少女 0 张、青年 0 张、中年 0 张、新娘 0 张; 混合与未标年龄 5/13（38.5%），要求 ≤20%
+exit=1
+
+## check_package
+未纳入配额的受检照片 0 张
+branch jianchuan-jinhua: 照片=18, 文献=7, 器物=1, 口述=0, 传说=0, 反证=0, reference_excluded=0
+angles: 斜侧×11, 正面×6, 严格侧面×1
+已核证据照片=18，可公开使用=0
+完整包分类数量 FAIL: 照片 18/>=101、文献 7/>=36、口述 0/>=1（田野级）、传说 0/>=1
+publishable=0/18
+literature records / independent = 7 / 6
+当前支系照片可发布 0 张，仅供内部研究
+专业字段 FAIL: 照片 18/>=101；文献 7/>=36；口述 0/>=1（田野级）；传说 0/>=1；文献记录和独立来源不足（records / independent = 7 / 6，独立来源要求 ≥36）；器物缺可核实尺寸：E-MJ001；有明确公开授权的口述不足 1 条
+exit=1
+
+## check_professional_gate
+核心 FAIL / 技术 FAIL / 完整包 FAIL / 专业 FAIL
+批次核对，继续检索或交接
+/Users/louis/orca/workspaces/march-dali-costume/jinhua-atlas-pilot/build/jinhua-branch/batch-08/gates/professional-gate.md
+exit=1
+
+## check_core_evidence
+core FAIL
+/Users/louis/orca/workspaces/march-dali-costume/jinhua-atlas-pilot/build/jinhua-branch/batch-08/gates/core-evidence.md
+exit=1
