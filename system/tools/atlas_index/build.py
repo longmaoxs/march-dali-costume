@@ -18,6 +18,7 @@ from inputs import (AGES, COHORTS, FIELDS, IMAGE_KINDS, JINHUA, LANES, REQUIRED,
                     many, normalized, relative, rows, text, url)
 
 from reviews import AUDIT_FIELDS, apply_identity_reviews, reviewed_form
+from continuation import Batch, PILOT_REVISION
 
 LOCAL = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(LOCAL / "skills/dali-costume-evidence-intake/scripts"))
@@ -312,7 +313,7 @@ def queue_evidence(counts):
     return "待搜证"
 
 
-def matrix(branches, records, part_ids, form_revision=""):
+def matrix(branches, records, part_ids, form_revision="", stock_revision=""):
     groups = defaultdict(list)
     for row in records:
         groups[row["branch"]].append(row)
@@ -322,7 +323,7 @@ def matrix(branches, records, part_ids, form_revision=""):
         counts = count_material(subset)
         families = {row["source_family"] for row in subset if row["source_family"]
                     and row["status"] in {"strict", "research"}}
-        maturity, form_scope, form_source = reviewed_form(branch, form_revision)
+        maturity, form_scope, form_source = reviewed_form(branch, form_revision, stock_revision)
         coverage.append(dict(branch=branch, name=metadata.get("names", {}).get("zh", ""),
                              catalogue_level=metadata.get("level", ""), queue_evidence=queue_evidence(counts),
                              form_maturity=maturity or "未专项评估", form_scope=form_scope, form_source=form_source,
@@ -509,16 +510,20 @@ def run():
                         help="workspace with evidence.csv or an individual CSV")
     parser.add_argument("--revisions", type=Path, help="pin repository commits and suppress live overlays")
     parser.add_argument("--image-review", type=Path, default=LOCAL / "docs/atlas-image-identity-audit.csv")
+    parser.add_argument("--continuation", action="store_true", help="apply the pinned December follow-up")
     parser.add_argument("--out", type=Path, default=LOCAL / "build/atlas-index")
     args = parser.parse_args()
     revisions = json.loads(args.revisions.read_bytes()) if args.revisions else {}
+    if args.continuation and not revisions:
+        parser.error("--continuation requires --revisions for the original baseline")
     out = args.out.resolve()
     if not out.is_relative_to((LOCAL / "build").resolve()):
         parser.error("--out 必须位于本工具工作区的 build/ 内")
     out.mkdir(parents=True, exist_ok=True)
     (out / "thumbs").mkdir(exist_ok=True)
     snapshots = {"main": Snapshot(args.main, "main", revisions.get("main", "HEAD")),
-                 "pilot": Snapshot(args.workspaces / "jinhua-atlas-pilot", "pilot", revisions.get("pilot", "HEAD"))}
+                 "pilot": Snapshot(args.workspaces / "jinhua-atlas-pilot", "pilot",
+                                   PILOT_REVISION if args.continuation else revisions.get("pilot", "HEAD"))}
     snapshots.update({f"lane-{name}": Snapshot(args.workspaces / f"jinhua-lane-{name}", f"lane-{name}",
                                                        revisions.get(f"lane-{name}", "HEAD"))
                       for name in LANES})
@@ -564,6 +569,14 @@ def run():
             failures.append(failure)
         else:
             inventory[label] = info
+    batch = Batch(args.workspaces) if args.continuation else None
+    if batch:
+        for name in ("atlas-collection", "atlas-form-pilot"):
+            label = f"exchange:{name}:docs/{name}/evidence.csv"
+            if label not in inventory or inventory[label]["commit"] != revisions.get(label):
+                parser.error(f"--continuation requires the pinned --exchange input {name}")
+        batch.integrate(records, branches, exchange_roots, inventory)
+        logs.extend(batch.search_logs())
     by_relation = {relation(row): row for row in records}
     records = [by_relation[key] for key in sorted(by_relation)]
     for row in records + changes:
@@ -578,7 +591,7 @@ def run():
     link_media(records)
     family_groups(records, source_meta(main, False), pilot_families(pilot))
     review_bytes = args.image_review.read_bytes()
-    reviews = apply_identity_reviews(records, rows(review_bytes))
+    reviews = apply_identity_reviews(records, rows(review_bytes) + (batch.identity if batch else []))
     csv_file(out / "image-identity-audit.csv", [*AUDIT_FIELDS, "application"], reviews)
     prior_views = {r["view_id"] for r in records if r["scope"] == "baseline" and r["kind"] in IMAGE_KINDS}
     indexed_assets = {r["asset_id"] for r in records if r["scope"] == "baseline"}
@@ -603,7 +616,11 @@ def run():
         indexed_relations.update(associations)
     form_origin = "exchange:atlas-form-pilot:docs/atlas-form-pilot/evidence.csv"
     form_revision = inventory.get(form_origin, {}).get("commit", "")
-    coverage, cells, gaps = matrix(branches, records, slots, form_revision)
+    coverage, cells, gaps = matrix(branches, records, slots, form_revision,
+                                   inventory.get("exchange:atlas-form-pilot:docs/atlas-existing-review/evidence.csv",
+                                                 {}).get("commit", ""))
+    if batch:
+        batch.outputs(out, csv_file)
     n_thumbs, n_near = visual_outputs(out, records, media, reviews)
     fields = ("branch name catalogue_level queue_evidence form_maturity form_scope form_source "
               "documented_families").split() + list(COUNTS)

@@ -46,7 +46,7 @@ def apply_identity_reviews(records, reviews):
     return audited
 
 
-def reviewed_form(branch, form_revision):
+def reviewed_form(branch, form_revision, stock_revision=""):
     """Use form review outcomes only at revisions actually checked by the pilot."""
     if form_revision not in {"734a3b6dada48a4b09b6ea0925f838448e340114",
                              "2544449cb5dc1dc66ecece17e2f11371313b1074"}:
@@ -58,5 +58,12 @@ def reviewed_form(branch, form_revision):
     }
     if branch not in local_scopes:
         return "", "", ""
+    stock_scopes = {
+        "dali-zhoucheng": "本主节黑包头斜侧、彩缘和挂带；迎亲与出街仅有文字新证",
+        "heqing-diannan": "老年劳作正向半身和挡袖、帽盘、云肩、手巾画样、衣领局部；缺同套侧背与固定点",
+    }
+    if stock_revision and branch in stock_scopes:
+        return ("L3 局部可见", stock_scopes[branch],
+                f"atlas-form-pilot@{stock_revision[:7]}:docs/atlas-existing-review/README.md")
     return ("L3 局部可见", local_scopes[branch],
             f"atlas-form-pilot@{form_revision[:7]}:docs/atlas-form-pilot/README.md")
