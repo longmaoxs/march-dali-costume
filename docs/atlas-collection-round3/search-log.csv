@@ -1,0 +1,22 @@
+seq,route,method,url,public_status,candidates_or_pages,net_new,stop_or_switch,notes
+1,规范与旧库基线,本地只读：00-standards、首轮/复核/二轮/宾川挖色交付、evidence-index@2bbfd4e与7c31ab4、form-pilot@08761d4婚礼表,local + /Users/louis/orca/workspaces/march-dali-costume/atlas-evidence-index + atlas-form-pilot,只读完成,3轮台账+索引矩阵+婚礼38图,0,"未修改原账；以2,381个旧SHA/1,276个旧URL/1,144个旧dHash建查重库",旧库图片含主仓01-evidence/photos中未入exchange的历史照；据此发现云龙2026、洱源凤凰帽、鹤庆甸北两图全为旧图
+2,辅仁旧站目录,GET 检索结果5页（page4首次超时，重试成功）；逐件拉取209个馆藏卡页(现有缓存36+补取173)；下载299张图廊图,https://ctccc.tc.fju.edu.tw/index.php?t=查詢&fm=tcdmsearch&search_ch=result&Ethnic_Group=白族,200；无登录,209件/299图,254,全量读图+去重；无连续两轮零增,177件纳入254图；3件6图旧库已收；37件钱包/钱袋、2件藤碗盛/戥按范围筛除；部分图廊浏览器曲线重试/curl取齐
+3,高建辉目录,GET 8个未收条目页及28个kcover预览,"https://www.maiyuan.cc/k/6192,6198,6199,6200,6205,6206,6207,6208",200；原件需登录未取,8条/28图,26,2图与旧库m6195-01/m6196-01同字节，去重后26图,公开预览260×185；条目摘要与人台陈列仅研究；登录入口未绕
+4,大理州政府白族服饰,GET 正文与6图,https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html,200（首图urllib TLS失败后curl取齐）,6图,5,1图与旧库三河兔耳帽群舞同图异字节排除,360×240小图；图注分别落男子头饰/海东挖色/青山少女成年礼/剑川
+5,云龙山地白族2026,GET 正文与10图；SHA/像面比对旧库,https://m.yunnan.cn/system/2026/01/30/033850749.shtml,200,10图,0,10/10与旧库主仓yunlong-shandi/旧索引同图（7张同SHA+3张同像面）；本轮不再据此计图，转2025关坪稿,文字补山地服饰层次/围腰三段式；符合“同源同法连续两轮无新增换路”
+6,云南网大理·关坪刺绣2025,GET 正文与11图（data-src取原图）,http://dali.yunnan.cn/system/2025/02/25/033402366.shtml,200,11图,10,1图山景无服饰主体排除；余10图净新，继续整理,关坪乡关坪村/元里场组/龙棚组；杨会芬/杨明祥/杨强凤姓名年龄见正文，不逐图绑定
+7,洱源县政府凤凰帽,GET 正文与3图；与旧库逐字节比对,http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/content_1988831137840074752.html,200,3图,0,3/3与旧库eryuan-fengyu同字节；图增0，转其他薄弱支系,文字补凤凰帽别名/鱼尾帽结构与凌峰署名；符合换路规则
+8,鹤庆甸北已婚服饰2026,GET 网易号正文；4静态图+3动图分隔；下载4静态图,https://www.163.com/dy/article/KQNTM8OV0550AN9P.html,200,4静图,1,2图与旧库p16/p17同图异字节；1横幅排除；1街巷队列净新；gif未取帧,黑巾=出嫁后/白头巾=劳作/圆帽替代；群像无逐人题注
+9,宾川鸡足山刺绣2021,GET 正文与14图,http://www.bcrmtzx.com/folder50/folder58/2021-04-29/80fYDaLEbZFgYvHF.html,200,14图,11,2横幅排除；BC-03与BC-11同画面低清/高清版并计1帧（保留7952×4472原图）,万莲72岁/李泽芬等见正文；无逐图题注；大图显示副本入报告
+10,沙溪太子会2016,GET 正文与24图；缩略图审后按图注改取7幅全尺寸.jpg,https://www.dili360.com/article/p56f0e3cca23a035.htm,200（需Referer取图）,24图,7,17幅排除：建筑/景观7、戏服/现代便装/老照片等10；选7幅节庆研究,赵艳青投稿；图注逐幅在imginfo；非视频帧
+11,三联旅人旧梦历史影像,GET 正文与29图；下载10幅候选，选6幅,https://mpre.lifeweek.com.cn/h5/article/detail?artId=2465,200,29图/下载10,6,10幅候选中4幅（建筑/鱼鹰/骡马市/相面摊）无服饰主体排除；6幅入历史对照,1903–1952大理历史影像；含纳西族对照/费子智斗笠；仅研究
+12,兰坪年猪饭2026,GET 正文与5图,https://k.sina.com.cn/article_5952915720_162d24908067058uwj.html,200,5图,2,3图现代便装/无明确传统服式排除；2幅作兰坪活动语境,营盘镇黄登村拉玛人；无逐图题注
+13,农视网/中国农网云龙关坪2025,GET 正文与32图（正文区无独立摄影图）,https://www.ntv.cn/content/1/439/991439027.html,200,32 img（模板/侧栏为主）,0,无可用正文配图，改记文献,正文“新娘无绣不成婚”等可核文字；作者杨梓逸
+14,中国文物网/云南非遗/河海大学/人民日报海外版,GET 正文或版面文字,http://www.wenwuchina.com/a/183/80104.html ; https://www.ynich.cn/item/2416.html ; https://sdxy.hhu.edu.cn/2014/0901/c5763a83680/pagem.htm,200,文字4篇,0,仅作历史/地理/研究语境文献；配图未采用或版面图不计,文献逐条见literature.csv
+15,微信两篇（大理新娘/凤羽）,GET 公开页,http://mp.weixin.qq.com/s?__biz=MzIwOTA4NzM5Nw==&mid=2248232296&idx=1&sn=2e19e3315e9ea544fee527b917480ceb ; http://mp.weixin.qq.com/s?__biz=MzI4ODQ2NjE0Mw==&mid=2247611280&idx=1&sn=25a994a7880e36f05d3393e9bce4da75,返回“环境异常/完成验证”,0,0,验证页即停，未绕过、未登录,只作检索结果线索；不据此取图
+16,今日头条·鹤庆甸南新娘装,GET 公开页,https://www.toutiao.com/article/7359784899923935779/,返回JS壳/无正文,0,0,无内容即停，未绕过,搜索结果摘要仅作检索线索，不引用未读正文
+17,小红书·剑川三河/挖色/海东/兰坪,未访问（搜索结果显示需登录/JS）,https://www.xiaohongshu.com/...,未取,0,0,按规则不登录、不绕限制，直接放弃该渠道,已用公开政府/媒体稿替代；弱点留待后续
+18,丽江融媒·九河乡,GET 公开页,https://ljw.e.lijiang.cn/article/132536.html,403,0,0,403即停，不换UA重试,旧库已有九河平女摄影与市场稿；本轮未获新九河图
+19,云南网·凤羽服饰(云南网转中华网),GET 公开页（urllib EOF/TLS，curl超时）,https://yunnan.china.com/city/dl/20003425/20241010/25926833_all.html,连接超时/Eof,0,0,两次尝试失败后换用洱源县政府凤凰帽页,未绕过TLS；搜索结果摘要仅作线索
+20,新浪博客旧文/新浪网中读旧稿,GET 公开页,https://blog.sina.com.cn/s/blog_4ab97cd4010083vo.html ; https://mpre.lifeweek.com.cn/h5/article/detail?artId=2465,博客JS无正文；中读200,0/6,0/6,博客无内容放弃；中读历史影像已计6图,新浪博客检索摘要仅线索
+21,大理日报弥渡稿（上一停留快照）,读取缓存页 midu.html（未取图）,https://www.dalidaily.com/wl/whdl/2026/0724/75257.html,200,20图（足赛/市集/专题）,0,审题为足球赛季与大理非遗集市综述，未取服饰图入账,未登账；保留检索记录
