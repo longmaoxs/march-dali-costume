@@ -1,0 +1,126 @@
+{
+  "task": "辅仁第三轮形制研究离线验收（空目录副本）",
+  "date": "2026-12-20",
+  "reportPath": "build/atlas-furen-form-r3/research-page.html",
+  "reportBytes": 10762597,
+  "reportSha256": "859a6110d60a1fea8f4273c328349f2a29fba370b692912b40301e9bd57c5efb",
+  "copiedIntoEmptyDir": "空目录副本（位于 build/atlas-furen-form-r3/offline-*；验收后清理）",
+  "offlineMode": {
+    "networkOffline": true,
+    "cacheDisabled": true
+  },
+  "expected": {
+    "images": 311,
+    "originals": 31,
+    "crops": 280,
+    "boxes": 280,
+    "observations": 82,
+    "items": 10,
+    "stages": 31,
+    "evidenceRows": 158
+  },
+  "checks": [
+    {
+      "onLine": false,
+      "images": 311,
+      "embedded": 311,
+      "decoded": 311,
+      "externalLinks": 0,
+      "externalAnchors": 0,
+      "nonDataSrc": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "width": 1280,
+      "height": 93934,
+      "items": 10,
+      "stages": 31,
+      "boxes": 280,
+      "boxChecks": {
+        "total": 280,
+        "inStage": 280,
+        "failures": []
+      },
+      "chips": 82,
+      "obsRows": 82,
+      "zoomImages": 280,
+      "originalImages": 31,
+      "evidenceRows": 158,
+      "firstItemBoxes": 9,
+      "firstItemChips": 8,
+      "toggle": {
+        "afterChip": {
+          "hidden": 1,
+          "expectHidden": 1,
+          "active": 7,
+          "expectActive": 7,
+          "pressed": "false",
+          "dimRows": 1,
+          "expectDimRows": 1
+        },
+        "afterOff": {
+          "hidden": 9,
+          "expectHidden": 9,
+          "active": 0
+        },
+        "afterOn": {
+          "hidden": 0,
+          "active": 8,
+          "expectActive": 8,
+          "dimRows": 0
+        }
+      }
+    },
+    {
+      "onLine": false,
+      "images": 311,
+      "embedded": 311,
+      "decoded": 311,
+      "externalLinks": 0,
+      "externalAnchors": 0,
+      "nonDataSrc": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "width": 390,
+      "height": 176436,
+      "items": 10,
+      "stages": 31,
+      "boxes": 280,
+      "boxChecks": {
+        "total": 280,
+        "inStage": 280,
+        "failures": []
+      },
+      "chips": 82,
+      "obsRows": 82,
+      "zoomImages": 280,
+      "originalImages": 31,
+      "evidenceRows": 158,
+      "firstItemBoxes": 9,
+      "firstItemChips": 8,
+      "toggle": {
+        "afterChip": {
+          "hidden": 1,
+          "expectHidden": 1,
+          "active": 7,
+          "expectActive": 7,
+          "pressed": "false",
+          "dimRows": 1,
+          "expectDimRows": 1
+        },
+        "afterOff": {
+          "hidden": 9,
+          "expectHidden": 9,
+          "active": 0
+        },
+        "afterOn": {
+          "hidden": 0,
+          "active": 8,
+          "expectActive": 8,
+          "dimRows": 0
+        }
+      }
+    }
+  ],
+  "passed": true,
+  "failedReasons": []
+}
