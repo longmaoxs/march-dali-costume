@@ -6,6 +6,7 @@
 
 - `evidence.csv` 322 行，`record_id` 322 个唯一；`sha256` 322 个唯一；`dhash` 322 个唯一。
 - 逐行读取 `local_path` 原件并重算 SHA-256：322/322 与 `evidence.csv` 的 `sha256` 一致；文件全部存在。
+- `image-delta.csv` 的 `dhash`/`width`/`height` 于 2026-12-20 索引合并复核后补齐：逐行打开本地忽略目录原件重算 64 位 dHash（9×8 LANCZOS）与像素尺寸。补齐前空值 `dhash`/`width`/`height` 为 322/322/322 行，补齐后为 0/0/0 行；322 个 dHash 全部唯一，并与 `evidence.csv` 的 `sha_dhash` 322/322 逐行一致；`width×height` 与 `pixel_size` 322/322 一致；原件 `sha256` 与 `bytes` 322/322 未变。尺寸共 59 种，宽 260–7952 px、高 185–4472 px（260×185 为脉源公开预览，7952×4472 为宾川大幅原件）。`evidence.csv` 与 `dedup.csv` 的行数、SHA、计数均未改动。
 - 视觉复核覆盖全部 414 条候选（322 纳入 + 67 范围排除 + 25 旧图/同画面去重）；联系表在 `evidence/cache/atlas-collection-round3/qa/`。
 - 旧库查重库：2,381 个 SHA-256、1,276 个 URL、1,144 个旧图 64 位 dHash；候选内部无同字节；dHash 距离 ≤6 的疑似项逐对目检，异物件/异角度保留，旧图同画面已剔除（见 `dedup.csv`）。
 

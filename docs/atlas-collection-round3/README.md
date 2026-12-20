@@ -18,7 +18,7 @@
 ## 导入与口径
 
 - [evidence.csv](evidence.csv)：322 行，沿用交换表字段并追加家族、图注、原件号、归属依据与严格/可发布增量列；一行一画面一关联，`AC3-<SHA-256前16位>-<支系字符串SHA-256前6位>`。空支系保留；Furen 馆卡使用地只到云南省的 196 帧不强行归支系，到 大理州 的 57 帧归 `dali-yunnan`，明确“周城型”的 1 帧归 `dali-zhoucheng`（仅馆卡类型，采集村未证）。人物年龄、性别、婚姻、民族、支系只录原文/图注：未给的一律留空并在 `limits`/`review.csv` 注明，不以外观猜身份。
-- [image-delta.csv](image-delta.csv)：逐图原件 SHA-256、dHash、尺寸、字节、来源页、媒体地址、图注、视角，净增帧计 1；严格/可发布增量均为 0。
+- [image-delta.csv](image-delta.csv)：逐图原件 SHA-256、dHash、尺寸、字节、来源页、媒体地址、图注、视角，净增帧计 1；严格/可发布增量均为 0。2026-12-20 索引合并复核发现 `dhash`/`width`/`height` 三列 322 行空白，已逐行对照本地忽略目录原件重算补齐：填充前空白 322/322/322 行，填充后 0/0/0 行；322 个 dHash 全唯一且与 `evidence.csv` 的 `sha_dhash` 322/322 一致，`width×height` 与 `pixel_size` 322/322 一致；原件 SHA-256 与 `bytes` 未变，`evidence.csv`/`dedup.csv` 其他计数未改。尺寸 59 种，宽 260–7952 px、高 185–4472 px。
 - [dedup.csv](dedup.csv)：414 条候选全量对照（含排除项），列出旧库完整 SHA 命中、64 位 dHash 最近距离与最近旧文件、决定与原因。查重库：2,381 个旧 SHA-256、1,276 个旧 URL、1,144 个本地旧图 dHash；源涵盖 observations.csv、四地核对 101 项、婚礼表 38 项、主仓 `01-evidence/photos` 与各缓存原件。库外转载、深裁切、缺母图旧条目、未索引刊载仍可能漏配，净增以可读基线为界。
 - [review.csv](review.csv)：414 条逐条复核；含视觉类别、年龄/性别/婚姻/民族/支系原注与依据、可见结构、边界、决定。全部候选过联系表（Furen 8 张 42 格、新网页/历史/地方媒体 3 张、脉源 1 张），重复嫌疑、正反衣件、多角度帽与大幅图另做原图/并排复核。
 - [sources.csv](sources.csv)、[literature.csv](literature.csv)、[people.tsv](people.tsv)：来源家族、15 条文献原文摘录、报道中具名人物及其图-人绑定边界。
