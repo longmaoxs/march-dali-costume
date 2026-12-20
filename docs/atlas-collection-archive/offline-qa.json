@@ -1,0 +1,25 @@
+{
+  "task": "网页存档补采离线验收 offline-e8NSGZ",
+  "checks": [
+    {
+      "onLine": false,
+      "images": 24,
+      "embedded": 24,
+      "decoded": 24,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "width": 1280
+    },
+    {
+      "onLine": false,
+      "images": 24,
+      "embedded": 24,
+      "decoded": 24,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "width": 390
+    }
+  ]
+}
