@@ -1,0 +1,53 @@
+{
+  "task": "atlas-geography-check 断网双视口验收 offline-G1343h",
+  "checks": [
+    {
+      "onLine": false,
+      "images": 0,
+      "embedded": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "honestScrollWidth": 1280,
+      "overflowing": 0,
+      "checkCards": 50,
+      "reviewRows": 50,
+      "sourceRows": 73,
+      "findings": 15,
+      "searchVisible": 4,
+      "doubtVisible": 2,
+      "resetVisible": 50,
+      "expected": {
+        "checkCards": 50,
+        "sourceRows": 73,
+        "reviewRows": 50
+      }
+    },
+    {
+      "onLine": false,
+      "images": 0,
+      "embedded": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "honestScrollWidth": 390,
+      "overflowing": 0,
+      "checkCards": 50,
+      "reviewRows": 50,
+      "sourceRows": 73,
+      "findings": 15,
+      "searchVisible": 4,
+      "doubtVisible": 2,
+      "resetVisible": 50,
+      "expected": {
+        "checkCards": 50,
+        "sourceRows": 73,
+        "reviewRows": 50
+      }
+    }
+  ]
+}

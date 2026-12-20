@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白族服饰地名与支系归属公开源核对 · 离线报告</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Songti SC",serif;background:#f6f1e7;color:#2c2721;line-height:1.65;overflow-wrap:anywhere;word-break:break-word}
+a{color:#7a3e22}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px 60px}
+header.top{background:linear-gradient(135deg,#3d2a1d,#6e4526 60%,#8a5a34);color:#fdf8ef;padding:34px 18px 26px;border-bottom:4px solid #c79a5b}
+header.top .inner{max-width:1240px;margin:0 auto}
+header.top h1{font-size:1.75rem;margin:0 0 6px;letter-spacing:.02em}
+header.top p{margin:4px 0;color:#f0e2cd;font-size:.95rem}
+.meta{font-size:.82rem;color:#e6d4ba;margin-top:8px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+nav.toc a{background:#fffaf1;border:1px solid #d8c3a2;border-radius:999px;padding:5px 12px;text-decoration:none;font-size:.86rem;color:#5c3920}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:10px;margin:16px 0 8px}
+.stat{background:#fffaf1;border:1px solid #e2d1b6;border-radius:12px;padding:12px 10px;text-align:center;box-shadow:0 1px 2px rgba(80,50,20,.05)}
+.stat .num{font-size:1.5rem;font-weight:800;color:#6e4526;line-height:1.1}
+.stat .lab{font-size:.78rem;color:#6b5a48;margin-top:3px}
+h2{font-size:1.28rem;margin:30px 0 10px;padding-left:10px;border-left:5px solid #b0703f;color:#3d2a1d}
+h3{font-size:1.02rem;margin:0 0 6px}
+.lead{background:#fffaf1;border:1px solid #e2d1b6;border-radius:12px;padding:14px 16px;margin:12px 0}
+.lead p{margin:4px 0}
+.findings{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.finding{background:#fffdf8;border:1px solid #e2d1b6;border-left:4px solid #b0703f;border-radius:10px;padding:12px 14px}
+.finding h3{color:#5c3920;font-size:.98rem}
+.finding p{margin:4px 0;font-size:.9rem}
+.refs{font-size:.78rem;color:#7b6a55;margin-top:6px}
+.amb{background:#fffdf8;border:1px solid #e2d1b6;border-radius:10px;padding:11px 13px;margin:10px 0}
+.amb p{margin:4px 0;font-size:.9rem}
+.ambhead{font-size:.95rem;margin-bottom:4px}
+.badge{display:inline-block;border-radius:999px;padding:1px 8px;font-size:.75rem;font-weight:700;margin:1px 2px 1px 0;border:1px solid transparent;white-space:nowrap}
+.ok{background:#e3f1e6;color:#225c37;border-color:#b9dcc2}
+.warn{background:#fff1d6;color:#7f4e00;border-color:#f0d39d}
+.fix{background:#e6eefb;color:#234d87;border-color:#b9cff0}
+.bad{background:#f9e4e2;color:#8a2b24;border-color:#eab9b4}
+.ev-explicit{background:#edf4ea;color:#2f5a2c;border-color:#c7dfc0}
+.ev-indirect{background:#fff4dd;color:#7c4f08;border-color:#f0d5a1}
+.ev-doubt{background:#f3e8f3;color:#6a2a63;border-color:#dfc0dc}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#fffaf1;border:1px solid #e2d1b6;border-radius:12px;padding:10px 12px;margin:10px 0}
+.controls input[type=search]{flex:1 1 220px;min-width:0;padding:7px 10px;border:1px solid #cdb79a;border-radius:8px;background:#fff;font-size:.9rem;color:#2c2721}
+.controls button{border:1px solid #cdb79a;background:#fff;border-radius:999px;padding:4px 10px;font-size:.8rem;cursor:pointer;color:#5c3920}
+.controls button.active{background:#6e4526;color:#fff;border-color:#6e4526}
+.count{font-size:.82rem;color:#6b5a48;margin-left:auto}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+.card{background:#fffdf8;border:1px solid #e2d1b6;border-radius:12px;padding:13px 14px;box-shadow:0 1px 2px rgba(80,50,20,.05)}
+.card.hidden{display:none}
+.cardhead{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:baseline;margin-bottom:5px}
+.cardhead h3{margin:0;font-size:1.05rem;color:#3d2a1d}
+.ptype{font-size:.78rem;color:#7b6a55;border:1px dashed #cdb79a;border-radius:6px;padding:0 5px}
+.tags{margin:4px 0 6px;font-size:.8rem}
+.claimed{color:#6b5a48;font-size:.8rem}
+dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:3px 8px;font-size:.88rem}
+dt{color:#7b6a55;font-weight:600}
+dd{margin:0}
+dd.quote{background:#f6efe2;border-left:3px solid #c79a5b;padding:4px 8px;border-radius:4px;font-size:.86rem}
+.src{font-size:.78rem;color:#6b5a48;margin-top:7px;border-top:1px dashed #e2d1b6;padding-top:5px}
+.tablewrap{max-width:100%;overflow-x:auto;background:#fffdf8;border:1px solid #e2d1b6;border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.8rem}
+th,td{padding:6px 7px;border-bottom:1px solid #eee0ca;vertical-align:top;text-align:left;word-break:break-word;overflow-wrap:anywhere}
+th{background:#f0e4d1;color:#4b3522;position:sticky;top:0;white-space:nowrap}
+table.dense{min-width:980px}
+tbody tr:nth-child(even){background:#fbf6ec}
+.url{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.76rem;word-break:break-all}
+footer{margin-top:30px;font-size:.8rem;color:#6b5a48;border-top:1px solid #d8c3a2;padding-top:12px}
+@media (max-width:560px){
+ header.top h1{font-size:1.35rem}
+ .wrap{padding:0 11px 44px}
+ dl{grid-template-columns:1fr;gap:1px 0}
+ dt{margin-top:5px}
+ .stat .num{font-size:1.22rem}
+}
+</style></head>
+<body>
+<header class="top"><div class="inner">
+<h1>白族服饰地名与支系归属公开源核对</h1>
+<p>洱源、大理、鹤庆、剑川、云龙、宾川、保山、兰坪、丽江：乡镇 / 行政村 / 自然村 / 片区与支系称谓逐条核对</p>
+<p>只读公开无登录资料（政府公开页、区划/统计/规划 PDF、官方媒体、馆藏卡原文与公开检索摘要）；未登录、未绕验证码/付费、未联系机构、未上传图片。</p>
+<div class="meta">生成日期 2026-12-20 ｜ 核对项 50 ｜ 来源 73 ｜ 复核 50 ｜ 旧账只读，未改旧文件 ｜ 本页为单文件离线报告：无外链、无图片、无网络请求</div>
+</div></header>
+<div class="wrap">
+<nav class="toc">
+<a href="#summary">摘要</a><a href="#findings">最有价值发现</a><a href="#ambiguities">歧义/更正清单</a>
+<a href="#ledger">逐条核对</a><a href="#review">复核表</a><a href="#sources">来源台账</a><a href="#method">口径与边界</a>
+</nav>
+
+<section id="summary">
+<h2>一、摘要</h2>
+<div class="stats"><div class="stat"><div class="num">50</div><div class="lab">核对项</div></div><div class="stat"><div class="num">73</div><div class="lab">来源</div></div><div class="stat"><div class="num">50</div><div class="lab">复核行</div></div><div class="stat"><div class="num">35</div><div class="lab">确认</div></div><div class="stat"><div class="num">7</div><div class="lab">部分确认</div></div><div class="stat"><div class="num">5</div><div class="lab">更正</div></div><div class="stat"><div class="num">2</div><div class="lab">存疑</div></div><div class="stat"><div class="num">1</div><div class="lab">未找到</div></div></div>
+<div class="lead">
+<p><b>要解决的问题：</b>旧账（atlas-collection 轮3–6、round7、atlas-evidence-index 的 branch-history 与 rounds-r3r4）中，报道/图注常以镇名、片区名或平台名充当“村名/支系名”。本轮把已出现或待补的凤羽、九河、六合/中江、保山阿石寨、邓川/右所、喜洲本村、银桥、双廊、挖色、海东、上关、甸南、周城、沙溪、云龙关坪与山地、兰坪拉玛人，以及报道提到的荛村、彩龙社区、湾桥、瓦窑三寨、关坪元里场组/龙棚组、寺前村、白草龙村等逐条拆到行政层级。</p>
+<p><b>结论概览：</b>确认 35 项；部分确认 7 项；更正 5 项；存疑 2 项；未找到 1 项。行政证据：明确记载 49 / 间接推断 0 / 存疑 1；支系证据：明确记载 41 / 间接推断 4 / 存疑 5。断网验收回执见同目录 offline-qa.json（1280/390 双视口、断网、禁用缓存、外链 0、图片 0）。</p>
+<p><b>最需要改写的三处：</b>①“甸南”是传统片区名，主要对应鹤庆县金墩乡，不是乡镇；②“六合/中江”把六合彝族乡与龙开口镇中江村并作一个支系档，且六合公开服饰主体是彝族支系白依人；③“上关”同时可指上关镇（原江尾镇）与喜洲镇上关村，省博“上关鱼尾帽金花服”不能据标签定镇/村。</p>
+</div>
+</section>
+
+<section id="findings">
+<h2>二、最有价值发现（逐条带核对项/来源）</h2>
+<div class="findings"><article class="finding"><h3>1. 甸南不是乡镇，是鹤庆坝子南部的传统片区</h3><p>官方《甸南刺绣》明确“主要流传于坝子最南端甸南地区的金墩乡”，金墩乡辖17村委会，含银河村、化龙村。杨文焕（化龙村）与杨芝雄（银河村赵家登自然村）分属两村；彩龙帖标题“鹤庆甸南”不是行政区。</p><div class="refs">GEO-30 / GEO-31 / GEO-32 / S06 / S07 / S46 / S47</div></article><article class="finding"><h3>2. “六合/中江”把两个不同行政单元并作一个支系档</h3><p>六合彝族乡是鹤庆县唯一民族乡（13村委会、距县城70公里）；中江1957年从六合划出设中江乡，今为龙开口镇中江村委会（15村之一）。六合乡公开服饰影像主体是彝族支系白依人火草衣；“松桂六合妇女装”仅见王文铭2005检索摘要/转帖，中江无直接服饰材料。</p><div class="refs">GEO-08 / GEO-09 / S04 / S05 / S33 / S62 / S63</div></article><article class="finding"><h3>3. “上关”同时指上关镇与喜洲镇上关村，省博“上关鱼尾帽金花服”无法据标签定村</h3><p>上关镇=原洱源县江尾镇，2004年1月划归大理市并更名（辖13村，含江尾村）；喜洲镇也有上关村（龙首关、上关花故里，13村之一）。旧账“大理·上关/双廊”未拆分，2020省博展签只写“上关”。</p><div class="refs">GEO-18 / GEO-28 / GEO-29 / S10 / S11 / S14 / S16 / S44</div></article><article class="finding"><h3>4. “彩龙社区”是网站/互动社区，不是村名</h3><p>彩龙社区（clzg.cn）2007年上线、2008年纳入昆明信息港；《鹤庆甸南白族婚礼》帖作者“踏雪轻鸿”，正文只写“大理鹤庆”“甸南”，无村名；作者自述新娘，村籍/摄影者/授权未证。不能把“彩龙社区”写进具体村名单。</p><div class="refs">GEO-33 / S66 / S67 / S07</div></article><article class="finding"><h3>5. “荛村”公开检索无此村，疑为宾川大营镇“萂（Wō）村”形近误写</h3><p>萂村为宾川县大营镇萂村村委会，千年白族古村落，2006年云南省第一批非遗“萂村白族传统文化保护区”、中国传统村落、2007年历史文化名村、2017年中国少数民族特色村寨；“萂”字字典不收、外地书信作“窝/凹/挝”等同音字。旧账round4/5均作“萂村”。未核前只列“疑误”，不写定论。</p><div class="refs">GEO-45 / GEO-46 / S23 / S24</div></article><article class="finding"><h3>6. 松鹤村属茈碧湖镇，不属凤羽/邓川/右所</h3><p>洱源县官方县志概述把“松鹤”列入茈碧湖镇13村委会；2025梅花季梅林走秀在松鹤村举办。旧账将4图仅作活动语境、未归支系是对的；不能据“邓川镇/右所镇色彩明丽”的口头分区把松鹤图归邓川/右所。</p><div class="refs">GEO-04 / S01 / S68</div></article><article class="finding"><h3>7. 喜洲本村、周城村、芸作银绣坊三层要分开</h3><p>喜洲镇13村委会含喜洲村、周城村、上关村；喜洲镇中心镇区主要为喜洲村。央广网明确芸作银绣工作坊在“喜洲镇周城村”，9位绣娘均周城村村民；云南网“坐落于喜洲的芸作”+“喜洲镇周城村绣娘”。喜洲村本身仍无直接服饰单图/馆藏。</p><div class="refs">GEO-16 / GEO-17 / S10 / S11 / S41 / S42</div></article><article class="finding"><h3>8. 邓川/右所合记档需拆分；城西是团结村委会下自然村</h3><p>邓川镇4村委会（新州、旧州、腾龙、中和）；右所镇14村委会（团结、腊坪等）。右所镇团结村委会城西自然村（洱源县政府2020地价表）是“右所镇城西村”简称的来源；阿吉慧/阿杰慧/阿吉会是否同一人未证。腊坪村行政上属右所镇，但旧账单列“洱源·腊坪”支系档。</p><div class="refs">GEO-12 / GEO-13 / GEO-14 / GEO-15 / S01 / S69 / S70 / S71</div></article><article class="finding"><h3>9. 挖色镇与海东镇并列；“海东”另有洱海东岸片区义</h3><p>挖色镇辖6村20自然村，北接双廊、南临海东；海东镇辖8村；《大理市国土空间总体规划》“东育：洱海东岸地区主要包括双廊镇、挖色镇和海东镇区等”。州政府图注“大理海东挖色服饰”归挖色正确，勿因“海东”二字改归海东镇。省博“海东老年赶会服”只到标签，无村名。</p><div class="refs">GEO-26 / GEO-27 / GEO-50 / S12 / S13 / S44</div></article><article class="finding"><h3>10. 双廊镇2004年由洱源县划入；王秉秀在伙山村不在双廊村</h3><p>双廊镇辖7村（双廊、长育、大建旁、青山、伙山、五星、石块），2004年与上关镇（原江尾镇）同批由洱源县划归大理市。2026云南网/省委统战部报道明确“双廊镇伙山村”白族农民画社、王秉秀（93岁/另一稿92岁/2021年88岁）；2021“18岁嫁到双廊”未注村。</p><div class="refs">GEO-24 / GEO-25 / S10 / S40 / S52 / S65 / S16</div></article><article class="finding"><h3>11. 九河白族乡在玉龙县，辖11村；九河≠剑川三河</h3><p>丽江统计年鉴：九河乡11村委会（含龙应、中和、甸头等）；龙应村王四和（市级非遗）、中和村王志先（丽江网2026）；大理市政府2017记“多层头巾流行于剑川三河、丽江九河等地”。旧账三河—九河比较须分县。</p><div class="refs">GEO-05 / GEO-06 / GEO-07 / S15 / S17 / S48</div></article><article class="finding"><h3>12. 云龙关坪：元里场组、龙棚组均属关坪村委会；新荣村大地中组为另一村</h3><p>关坪乡在云龙县东部，山区100%，辖5村委会（关坪、新荣、胜利、高明、自新）、118村民小组。大理日报2025明写“关坪乡关坪村委会元里场组（杨会芬）”“关坪村委会龙棚组（杨明祥）”；昆明信息港2019“新荣村大地中村民小组（字勤飞）”。“山地白族”是报道称谓，不是关坪乡专名。</p><div class="refs">GEO-37 / GEO-38 / GEO-39 / GEO-40 / S18 / S29 / S30 / S31 / S32</div></article><article class="finding"><h3>13. 兰坪拉玛人=那马人（白族支系），与“勒墨人”不能混用</h3><p>云南少数民族语言文化网/兰坪融媒：“那马”又称“拉玛”，为白族支系，主要分布兰坪县营盘镇、石登乡、中排乡、河西乡、啦井镇及维西县。营盘镇黄梅村委会黄登村为“拉玛民间文化摇篮”；河西乡共兴村有“共兴村拉玛人文化保护区”。而云南民族博物馆4104馆卡写“白族支系‘勒墨人’”+“云南兰坪”，公开民族志/论文记勒墨人主要在碧江、泸水、福贡、维西；二者不可直接等同。</p><div class="refs">GEO-41 / GEO-42 / GEO-43 / GEO-44 / S19 / S34 / S35 / S36 / S37 / S54 / S55 / S56</div></article><article class="finding"><h3>14. 保山阿石寨与瓦窑三寨：行政村/合称分清，缺实地公开图</h3><p>瓦窑三寨=保山市隆阳区瓦窑镇阿石寨、阿依寨、旧寨三个行政村，均为传统白族聚居村落；阿石寨村白族占96%以上（百科）。大理市政府2017记“阿石寨用7米多长白布或黑布包头”；中国文物网述对襟衣/彩袖筒/长围裙。旧账瓦窑3图只注“致富产业/笑开颜”，不能当阿石寨实地服饰图。</p><div class="refs">GEO-10 / GEO-11 / S15 / S25 / S26 / S53 / S61 / S64</div></article><article class="finding"><h3>15. 宾川鸡足山：寺前村、白草龙（百草龙）均为沙址村委会下自然村</h3><p>宾川融媒2023：沙址村是典型白族村落，辖寺前村、百草龙、萝卜地等11自然村，是鸡足山镇政治经济文化中心；2021/2026作“白草龙”（2026：79户近400人），2023作“百草龙”；万莲（72岁）、李泽芬、乔素珍均为沙址村人。</p><div class="refs">GEO-47 / GEO-48 / GEO-49 / S20 / S21 / S22</div></article></div>
+</section>
+
+<section id="ambiguities">
+<h2>三、歧义与更正清单（15 项非“确认”）</h2>
+<article class="amb" data-check="GEO-18">
+    <div class="ambhead"><code>GEO-18</code> <b>喜洲镇上关村</b> <span class="badge bad">存疑</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span></div>
+    <p><b>旧账/问题：</b>旧账有dali-shangguan“大理·上关/双廊”，未区分上关镇与喜洲镇上关村</p>
+    <p><b>歧义：</b>上关有两义：①上关镇（原江尾镇，2004划归大理市更名）；②喜洲镇上关村（龙首关/上关花）。省博2020“上关鱼尾帽金花服”未注镇/村，不能判定属哪一个。</p>
+    <p><b>核对后：</b>云南省大理白族自治州大理市喜洲镇上关村（别名龙首关；上关花故里）；喜洲镇上关村（龙首关/上关花故里；属喜洲镇）</p>
+    <div class="src">来源（纯文本）：S10;S11;S14;S58</div></article><article class="amb" data-check="GEO-44">
+    <div class="ambhead"><code>GEO-44</code> <b>云南民族博物馆4104（白族女服/勒墨人/云南兰坪）</b> <span class="badge bad">存疑</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-doubt">支系：存疑</span></div>
+    <p><b>旧账/问题：</b>round7 YNN 4104；branch-scope兰坪 net_new 1；馆卡原始标签“勒墨人”；无馆藏号/年代/尺寸</p>
+    <p><b>歧义：</b>馆卡把“勒墨人”与“云南兰坪”并置；公开民族志/论文记勒墨人主要在碧江、福贡、泸水、维西（S55/S56），兰坪主流为那马/拉玛人（S36/S37）；不能直接把4104当兰坪拉玛人传统服饰标准器，也不能擅自改馆卡。</p>
+    <p><b>核对后：</b>馆卡仅注“云南兰坪”，未注县以下；馆卡原文：“白族支系‘勒墨人’传统服装”</p>
+    <div class="src">来源（纯文本）：S54;S55;S56;S36</div></article><article class="amb" data-check="GEO-46">
+    <div class="ambhead"><code>GEO-46</code> <b>“荛村”（疑误地名）</b> <span class="badge bad">未找到</span> <span class="badge ev-doubt">行政：存疑</span> <span class="badge ev-doubt">支系：存疑</span></div>
+    <p><b>旧账/问题：</b>旧账未见“荛村”；round4/5均作“萂村”</p>
+    <p><b>歧义：</b>公开检索无“荛村”；若报告出现“荛村”，应回查是否指宾川大营镇萂村；未核前不得写成已确认村名。</p>
+    <p><b>核对后：</b>公开检索未见“荛村”；疑为“萂村”形近/OCR误写；未找到</p>
+    <div class="src">来源（纯文本）：S24</div></article><article class="amb" data-check="GEO-04">
+    <div class="ambhead"><code>GEO-04</code> <b>松鹤村</b> <span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span></div>
+    <p><b>旧账/问题：</b>round4 梅林走秀4图仅活动语境，松鹤村镇属报道未注；注记“公开资料多属茈碧湖镇而非凤羽镇”</p>
+    <p><b>歧义：</b>走秀报道只写“洱源县松鹤村”，未写镇属；洱源县官方县志概述把松鹤列入茈碧湖镇。</p>
+    <p><b>核对后：</b>云南省大理白族自治州洱源县茈碧湖镇松鹤村；茈碧湖镇松鹤村（梅林走秀活动语境，不归凤羽/邓川/右所）</p>
+    <div class="src">来源（纯文本）：S01;S68</div></article><article class="amb" data-check="GEO-09">
+    <div class="ambhead"><code>GEO-09</code> <b>中江</b> <span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-doubt">支系：存疑</span></div>
+    <p><b>旧账/问题：</b>heqing-liuhe 鹤庆·六合/中江（待考）；中江乡百度百科人口摘要（白族3725人31.6%）</p>
+    <p><b>歧义：</b>中江1957年从六合划出设中江乡，后并入龙开口镇；旧“中江乡”不是今六合乡；中江白族人口比例仅百科摘要，未见服饰图文。</p>
+    <p><b>核对后：</b>云南省大理白族自治州鹤庆县龙开口镇中江村；中江（今龙开口镇；旧中江乡；不与六合同乡镇）</p>
+    <div class="src">来源（纯文本）：S05;S62;S63</div></article><article class="amb" data-check="GEO-14">
+    <div class="ambhead"><code>GEO-14</code> <b>右所镇团结村城西自然村</b> <span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span></div>
+    <p><b>旧账/问题：</b>round6 2016云南日报右所镇团结村1图；霓裳网右所镇城西村3图；阿吉慧/阿杰慧/阿吉会异体写法</p>
+    <p><b>歧义：</b>城西是自然村、属团结村委会，不是独立行政村；媒体“右所镇城西村”为简称；阿吉慧/阿杰慧/阿吉会是否同一人未证（S70/S71）。</p>
+    <p><b>核对后：</b>云南省大理白族自治州洱源县右所镇团结村委会城西自然村；右所镇团结村城西自然村（白族刺绣；阿吉慧/阿杰慧）</p>
+    <div class="src">来源（纯文本）：S01;S69;S70;S71</div></article><article class="amb" data-check="GEO-30">
+    <div class="ambhead"><code>GEO-30</code> <b>甸南</b> <span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span></div>
+    <p><b>旧账/问题：</b>heqing-diannan 鹤庆·甸南；彩龙婚礼帖标题“鹤庆甸南”；杨芝雄/杨文焕；旧账按“甸南”片区归档</p>
+    <p><b>歧义：</b>甸南不是乡镇名（现行鹤庆县无甸南镇/乡）；是坝子南部传统片区名，官方明确主要流传于金墩乡；报道标题“鹤庆甸南”不讲村。</p>
+    <p><b>核对后：</b>云南省大理白族自治州鹤庆县金墩乡（甸南地区；现行无“甸南镇/乡”）；鹤庆·甸南（甸南刺绣/甸南白族新娘装/甸南新娘装制作技艺）</p>
+    <div class="src">来源（纯文本）：S06;S07;S46;S47;S67</div></article><article class="amb" data-check="GEO-33">
+    <div class="ambhead"><code>GEO-33</code> <b>彩龙社区</b> <span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-doubt">支系：存疑</span></div>
+    <p><b>旧账/问题：</b>round4/5 CLZG-DIANNAN-WEDDING-2021；彩龙社区帖；作者踏雪轻鸿自述新娘；旧账8图同字节</p>
+    <p><b>歧义：</b>彩龙社区是网站/互动社区，不是村名；帖文只到鹤庆/甸南，无村名；“甸南”是片区名非乡镇。</p>
+    <p><b>核对后：</b>昆明信息港彩龙社区（clzg.cn；2007-01-01上线，2008年纳入昆明信息港）；平台名；帖文自述“大理鹤庆的白族婚礼”，标题“鹤庆甸南”；无村名</p>
+    <div class="src">来源（纯文本）：S07;S66;S67</div></article><article class="amb" data-check="GEO-08">
+    <div class="ambhead"><code>GEO-08</code> <b>六合彝族乡</b> <span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-indirect">支系：间接推断</span></div>
+    <p><b>旧账/问题：</b>heqing-liuhe 鹤庆·六合/中江（待考）；基线研究1；王文铭《鹤庆白族服饰》（2005）四类分区“松桂六合妇女装”；中江仅百科人口摘要</p>
+    <p><b>歧义：</b>①“松桂六合妇女装”仅见检索摘要/论坛转帖，未获原刊全文/图；②六合乡公开影像为彝族支系白依人火草衣，非白族六合妇女装；③中江已不在六合（GEO-09）。</p>
+    <p><b>核对后：</b>云南省大理白族自治州鹤庆县六合彝族乡（鹤庆县唯一民族乡；距县城70公里）；鹤庆·六合（王文铭“松桂六合妇女装”）；六合乡公开服饰主体为彝族支系白依人火草衣</p>
+    <div class="src">来源（纯文本）：S04;S33;S62;S63</div></article><article class="amb" data-check="GEO-15">
+    <div class="ambhead"><code>GEO-15</code> <b>右所镇腊坪村</b> <span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-indirect">支系：间接推断</span></div>
+    <p><b>旧账/问题：</b>eryuan-laping 洱源·腊坪；基线研究1；省博2020展签仅标题+描述，无藏品号/年代/采集地</p>
+    <p><b>歧义：</b>旧账把腊坪单列支系档，但行政上腊坪村属右所镇；其与西山/乔后/右所坝区的支系关系缺直接材料。</p>
+    <p><b>核对后：</b>云南省大理白族自治州洱源县右所镇腊坪村；洱源·腊坪（行政属右所镇；与西山/乔后关系待考）</p>
+    <div class="src">来源（纯文本）：S01;S44</div></article><article class="amb" data-check="GEO-16">
+    <div class="ambhead"><code>GEO-16</code> <b>喜洲村（喜洲本村）</b> <span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-doubt">支系：存疑</span></div>
+    <p><b>旧账/问题：</b>dali-xizhou 大理·喜洲（待考）；基线研究1；round4芸作按正文归周城；round6喜洲本村仍0</p>
+    <p><b>歧义：</b>喜洲镇/喜洲村/周城村三层混用；媒体“喜洲小院/坐落于喜洲的芸作银绣坊”实际在周城村（S41/S42）；“喜洲”作为洱滨区风格名不等于喜洲村。</p>
+    <p><b>核对后：</b>云南省大理白族自治州大理市喜洲镇喜洲村（喜洲镇13行政村之一）；大理·喜洲（洱滨区共享风格；本村独立服饰材料仍缺）</p>
+    <div class="src">来源（纯文本）：S10;S11;S41;S42</div></article><article class="amb" data-check="GEO-20">
+    <div class="ambhead"><code>GEO-20</code> <b>银桥茶厂/银桥村</b> <span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span></div>
+    <p><b>旧账/问题：</b>round4 DALIRM-TEA-YOUTH-2022 8图仅群体“白族少男少女”；逐图无姓名/年龄/村籍</p>
+    <p><b>歧义：</b>茶厂为银桥村委会集体资产，可定位银桥镇银桥村；但采茶8图未逐人注村籍，不能把每人都写成银桥村村民。</p>
+    <p><b>核对后：</b>云南省大理白族自治州大理市银桥镇银桥村委会；银桥镇银桥村（银桥茶厂1956年建厂；三阳峰山脚茶园）</p>
+    <div class="src">来源（纯文本）：S43</div></article><article class="amb" data-check="GEO-27">
+    <div class="ambhead"><code>GEO-27</code> <b>海东镇</b> <span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-indirect">支系：间接推断</span></div>
+    <p><b>旧账/问题：</b>dali-haidong 大理·海东；round7 省博“海东老年赶会服”2图；branch-history：宾川州志“海东”≠今海东镇</p>
+    <p><b>歧义：</b>①“海东”可指海东镇或泛指洱海东岸（双廊、挖色、海东镇区）；②省博展签只写“海东”，无村名/镇名；③《宾川州志》“海东”为宾川州属区名，不能当今日海东镇。</p>
+    <p><b>核对后：</b>云南省大理白族自治州大理市海东镇（辖8行政村；镇政府驻向阳村）；大理·海东（镇级；与广义“洱海东岸/海东片区”需区分）</p>
+    <div class="src">来源（纯文本）：S10;S12;S13;S44</div></article><article class="amb" data-check="GEO-28">
+    <div class="ambhead"><code>GEO-28</code> <b>上关镇</b> <span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span></div>
+    <p><b>旧账/问题：</b>dali-shangguan 大理·上关/双廊；round7 省博“上关鱼尾帽金花服”2图；旧账未区分上关镇/喜洲镇上关村</p>
+    <p><b>歧义：</b>①上关镇=原江尾镇（2004划入大理市更名）；②喜洲镇另有上关村（龙首关/上关花，GEO-18）；③省博“上关鱼尾帽金花服”只写“上关”，可能指镇或村，不能定论；④上关镇与双廊镇并列。</p>
+    <p><b>核对后：</b>云南省大理白族自治州大理市上关镇（原洱源县江尾镇；2004年1月划归大理市并更名）；大理·上关镇（原江尾镇；与喜洲镇上关村不同）</p>
+    <div class="src">来源（纯文本）：S10;S16;S44;S59;S65</div></article><article class="amb" data-check="GEO-36">
+    <div class="ambhead"><code>GEO-36</code> <b>沙溪镇联合村米子坪</b> <span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-indirect">支系：间接推断</span></div>
+    <p><b>旧账/问题：</b>FOL-08 沙溪米子坪山花服；CON-06 太子会；无实物/馆藏</p>
+    <p><b>歧义：</b>米子坪为联合村村民小组（百科），非行政村；山花服为传说+婚服，无实物/馆藏，来源为微信文摘要。</p>
+    <p><b>核对后：</b>云南省大理白族自治州剑川县沙溪镇联合村委会米子坪村民小组；沙溪镇联合村米子坪（山花服/婚服传说）</p>
+    <div class="src">来源（纯文本）：S60;S72</div></article>
+</section>
+
+<section id="ledger">
+<h2>四、逐条核对（50 项）</h2>
+<div class="controls">
+<input id="q" type="search" placeholder="搜索地名、乡镇、支系、歧义、备注…" aria-label="搜索">
+<button type="button" data-filter-res="ALL" class="active">全部</button>
+<button type="button" data-filter-res="确认">确认</button>
+<button type="button" data-filter-res="部分确认">部分确认</button>
+<button type="button" data-filter-res="更正">更正</button>
+<button type="button" data-filter-res="存疑">存疑</button>
+<button type="button" data-filter-res="未找到">未找到</button>
+<span class="count" id="visible-count"></span>
+</div>
+<div class="cards" id="ledger-cards"><article class="card" id="GEO-01" data-check="GEO-01" data-res="确认" data-ev="明确记载" data-text="凤羽（镇） 云南省大理白族自治州洱源县凤羽镇（辖9村委会、45自然村、121村民小组） 洱源·凤羽 洱源·凤羽（凤羽白族服饰/凤凰帽） 报道常以“凤羽”指凤羽镇/凤羽坝子，非单一行政村；村籍须看是否写明凤翔/源胜等村。 镇级归属与白族比例明确；洱源县政府图说称凤凰帽原名鱼尾帽、别称凤冠帽/姑姑帽/底弟帽/鼓钉帽（s03）。">
+      <div class="cardhead"><code>GEO-01</code><h3>凤羽（镇）</h3><span class="ptype">乡镇</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：洱源·凤羽</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州洱源县凤羽镇（辖9村委会、45自然村、121村民小组）</dd>
+        <dt>支系/片区称谓</dt><dd>洱源·凤羽（凤羽白族服饰/凤凰帽）</dd>
+        <dt>原文摘录</dt><dd class="quote">凤羽镇……下辖凤翔、凤河、起凤、振兴、上寺、源胜、白米、江登、庄上9个村委会，45个自然村……白族占总人口的98%</dd>
+        <dt>旧账/报道原说法</dt><dd>洱源·凤羽；基线研究19；轮3/4/5定向补证；凤凰帽原刊待补</dd>
+        <dt>歧义/边界</dt><dd>报道常以“凤羽”指凤羽镇/凤羽坝子，非单一行政村；村籍须看是否写明凤翔/源胜等村。</dd>
+        <dt>备注</dt><dd>镇级归属与白族比例明确；洱源县政府图说称凤凰帽原名鱼尾帽、别称凤冠帽/姑姑帽/底弟帽/鼓钉帽（S03）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S01;S02;S03;S27</div>
+    </article><article class="card" id="GEO-02" data-check="GEO-02" data-res="确认" data-ev="明确记载" data-text="凤翔村（凤翔书院） 云南省大理白族自治州洱源县凤羽镇凤翔村 洱源·凤羽 洱源·凤羽（凤翔书院布扎/凤凰帽传播场景） 报道只写凤羽凤翔书院，未直书院所属行政村；洱源县概述列凤翔村，维基文保列表作凤翔村委会凤翔村（间接）。 布扎/凤凰帽为非遗手作场景，非全村日常服式；赵小会90岁（图注）。">
+      <div class="cardhead"><code>GEO-02</code><h3>凤翔村（凤翔书院）</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：洱源·凤羽</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州洱源县凤羽镇凤翔村</dd>
+        <dt>支系/片区称谓</dt><dd>洱源·凤羽（凤翔书院布扎/凤凰帽传播场景）</dd>
+        <dt>原文摘录</dt><dd class="quote">在云南洱源凤羽凤翔书院内……张灼燕正和姑姑、奶奶一起招呼着往来游客……凤羽镇独有的凤凰帽</dd>
+        <dt>旧账/报道原说法</dt><dd>round5 中国妇女网凤羽布扎3图；round5 云南网凤羽古镇5图（建筑/景观排除）</dd>
+        <dt>歧义/边界</dt><dd>报道只写凤羽凤翔书院，未直书院所属行政村；洱源县概述列凤翔村，维基文保列表作凤翔村委会凤翔村（间接）。</dd>
+        <dt>备注</dt><dd>布扎/凤凰帽为非遗手作场景，非全村日常服式；赵小会90岁（图注）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S01;S27</div>
+    </article><article class="card" id="GEO-03" data-check="GEO-03" data-res="确认" data-ev="明确记载" data-text="源胜村（乡村博物馆） 云南省大理白族自治州洱源县凤羽镇源胜村 洱源·凤羽 洱源·凤羽（源胜村乡村博物馆/田家乐） “乡村绣花服饰/田家乐”为展陈与民俗展演语境，不证明源胜村日常支系服式。 源胜为行政村，报道明写“凤羽镇源胜村”。">
+      <div class="cardhead"><code>GEO-03</code><h3>源胜村（乡村博物馆）</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：洱源·凤羽</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州洱源县凤羽镇源胜村</dd>
+        <dt>支系/片区称谓</dt><dd>洱源·凤羽（源胜村乡村博物馆/田家乐）</dd>
+        <dt>原文摘录</dt><dd class="quote">走进大理白族自治州洱源县凤羽镇源胜村村民杨昆河的乡村博物馆……传统农耕工具、民俗手工艺品、乡村绣花服饰、传统大戏“田家乐”道具</dd>
+        <dt>旧账/报道原说法</dt><dd>round5 云南网乡村博物馆1图（田家乐展演）</dd>
+        <dt>歧义/边界</dt><dd>“乡村绣花服饰/田家乐”为展陈与民俗展演语境，不证明源胜村日常支系服式。</dd>
+        <dt>备注</dt><dd>源胜为行政村，报道明写“凤羽镇源胜村”。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S01;S28</div>
+    </article><article class="card" id="GEO-04" data-check="GEO-04" data-res="更正" data-ev="明确记载" data-text="松鹤村 云南省大理白族自治州洱源县茈碧湖镇松鹤村 旧账列为地域语境；易误归凤羽/邓川/右所 茈碧湖镇松鹤村（梅林走秀活动语境，不归凤羽/邓川/右所） 走秀报道只写“洱源县松鹤村”，未写镇属；洱源县官方县志概述把松鹤列入茈碧湖镇。 旧账判断获官方底图确认；不能据走秀图归邓川/右所/凤羽。">
+      <div class="cardhead"><code>GEO-04</code><h3>松鹤村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：旧账列为地域语境；易误归凤羽/邓川/右所</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州洱源县茈碧湖镇松鹤村</dd>
+        <dt>支系/片区称谓</dt><dd>茈碧湖镇松鹤村（梅林走秀活动语境，不归凤羽/邓川/右所）</dd>
+        <dt>原文摘录</dt><dd class="quote">茈碧湖镇辖……果胜、松鹤、哨横13个村委会（S01）；2月7日下午，在风景如画、梅香四溢的洱源县松鹤村……梅林走秀（S68）</dd>
+        <dt>旧账/报道原说法</dt><dd>round4 梅林走秀4图仅活动语境，松鹤村镇属报道未注；注记“公开资料多属茈碧湖镇而非凤羽镇”</dd>
+        <dt>歧义/边界</dt><dd>走秀报道只写“洱源县松鹤村”，未写镇属；洱源县官方县志概述把松鹤列入茈碧湖镇。</dd>
+        <dt>备注</dt><dd>旧账判断获官方底图确认；不能据走秀图归邓川/右所/凤羽。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S01;S68</div>
+    </article><article class="card" id="GEO-05" data-check="GEO-05" data-res="确认" data-ev="明确记载" data-text="九河白族乡 云南省丽江市玉龙纳西族自治县九河白族乡（辖11村委会、86村民小组） 丽江·九河 丽江·九河（九河白族服饰；白族/纳西族共居） “九河”可指九河乡、九河村委会或九河街；九河白族乡≠剑川三河（剑川县金华镇三河村）。 大理市政府2017：多层头巾流行于剑川三河、丽江九河等地（s15）；九河多民族（白/纳西/普米/傈僳等，s49）。">
+      <div class="cardhead"><code>GEO-05</code><h3>九河白族乡</h3><span class="ptype">民族乡</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：丽江·九河</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省丽江市玉龙纳西族自治县九河白族乡（辖11村委会、86村民小组）</dd>
+        <dt>支系/片区称谓</dt><dd>丽江·九河（九河白族服饰；白族/纳西族共居）</dd>
+        <dt>原文摘录</dt><dd class="quote">九河乡 11 关上村委会 香格里村委会 甸头村委会 中和村委会 北高寨村委会 南高寨村委会 龙应村委会 九河村委会 河源村委会 金普村委会 九安村委会（S17）</dd>
+        <dt>旧账/报道原说法</dt><dd>丽江·九河；旧账收丽江日报2024、搜狐2022、丽江网2026；三河—九河对比</dd>
+        <dt>歧义/边界</dt><dd>“九河”可指九河乡、九河村委会或九河街；九河白族乡≠剑川三河（剑川县金华镇三河村）。</dd>
+        <dt>备注</dt><dd>大理市政府2017：多层头巾流行于剑川三河、丽江九河等地（S15）；九河多民族（白/纳西/普米/傈僳等，S49）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S15;S17;S48;S49</div>
+    </article><article class="card" id="GEO-06" data-check="GEO-06" data-res="确认" data-ev="明确记载" data-text="九河乡龙应村 云南省丽江市玉龙纳西族自治县九河白族乡龙应村 丽江·九河 九河白族服饰（龙应村手艺人王四和） 报道未到自然村/组；王四和为市级非遗，非省级。 龙应村在s17九河乡11村名单中。">
+      <div class="cardhead"><code>GEO-06</code><h3>九河乡龙应村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：丽江·九河</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省丽江市玉龙纳西族自治县九河白族乡龙应村</dd>
+        <dt>支系/片区称谓</dt><dd>九河白族服饰（龙应村手艺人王四和）</dd>
+        <dt>原文摘录</dt><dd class="quote">在白族服饰制作技艺市级非遗代表性传承人、龙应村手艺人王四和的摊位前，不少顾客正在挑选……</dd>
+        <dt>旧账/报道原说法</dt><dd>round4 丽江网2026 王四和（市级非遗，龙应村）；2图与旧库同字节</dd>
+        <dt>歧义/边界</dt><dd>报道未到自然村/组；王四和为市级非遗，非省级。</dd>
+        <dt>备注</dt><dd>龙应村在S17九河乡11村名单中。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S17;S48</div>
+    </article><article class="card" id="GEO-07" data-check="GEO-07" data-res="确认" data-ev="明确记载" data-text="九河乡中和村 云南省丽江市玉龙纳西族自治县九河白族乡中和村 丽江·九河 九河白族服饰（中和村王志先） 洱源县邓川镇也有中和村；两地同名不同县，勿混。 与geo-12邓川镇中和村区分。">
+      <div class="cardhead"><code>GEO-07</code><h3>九河乡中和村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：丽江·九河</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省丽江市玉龙纳西族自治县九河白族乡中和村</dd>
+        <dt>支系/片区称谓</dt><dd>九河白族服饰（中和村王志先）</dd>
+        <dt>原文摘录</dt><dd class="quote">中和村的王志先从小跟着母亲学习缝制白族服饰，熟悉整套服饰的形制、针法和配色……每逢周六便带着成品赶街子售卖。</dd>
+        <dt>旧账/报道原说法</dt><dd>round4 丽江网2026 王志先（中和村）</dd>
+        <dt>歧义/边界</dt><dd>洱源县邓川镇也有中和村；两地同名不同县，勿混。</dd>
+        <dt>备注</dt><dd>与GEO-12邓川镇中和村区分。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S17;S48</div>
+    </article><article class="card" id="GEO-08" data-check="GEO-08" data-res="部分确认" data-ev="间接推断" data-text="六合彝族乡 云南省大理白族自治州鹤庆县六合彝族乡（鹤庆县唯一民族乡；距县城70公里） 鹤庆·六合/中江（待考） 鹤庆·六合（王文铭“松桂六合妇女装”）；六合乡公开服饰主体为彝族支系白依人火草衣 ①“松桂六合妇女装”仅见检索摘要/论坛转帖，未获原刊全文/图；②六合乡公开影像为彝族支系白依人火草衣，非白族六合妇女装；③中江已不在六合（geo-09）。 建议旧账把“六合/中江”拆档：六合乡白族妇女装待补，中江单列；不能把白依人火草衣充白族六合服。">
+      <div class="cardhead"><code>GEO-08</code><h3>六合彝族乡</h3><span class="ptype">民族乡</span></div>
+      <div class="tags"><span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-indirect">支系：间接推断</span> <span class="claimed">旧档称谓：鹤庆·六合/中江（待考）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州鹤庆县六合彝族乡（鹤庆县唯一民族乡；距县城70公里）</dd>
+        <dt>支系/片区称谓</dt><dd>鹤庆·六合（王文铭“松桂六合妇女装”）；六合乡公开服饰主体为彝族支系白依人火草衣</dd>
+        <dt>原文摘录</dt><dd class="quote">六合彝族乡是鹤庆县唯一的民族乡，位于鹤庆坝子东南部，距县城70公里……辖……13个村委会……是云南省最早的白依（彝族支系）文化发祥地（S04）</dd>
+        <dt>旧账/报道原说法</dt><dd>heqing-liuhe 鹤庆·六合/中江（待考）；基线研究1；王文铭《鹤庆白族服饰》（2005）四类分区“松桂六合妇女装”；中江仅百科人口摘要</dd>
+        <dt>歧义/边界</dt><dd>①“松桂六合妇女装”仅见检索摘要/论坛转帖，未获原刊全文/图；②六合乡公开影像为彝族支系白依人火草衣，非白族六合妇女装；③中江已不在六合（GEO-09）。</dd>
+        <dt>备注</dt><dd>建议旧账把“六合/中江”拆档：六合乡白族妇女装待补，中江单列；不能把白依人火草衣充白族六合服。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S04;S33;S62;S63</div>
+    </article><article class="card" id="GEO-09" data-check="GEO-09" data-res="更正" data-ev="存疑" data-text="中江 云南省大理白族自治州鹤庆县龙开口镇中江村 鹤庆·六合/中江（待考） 中江（今龙开口镇；旧中江乡；不与六合同乡镇） 中江1957年从六合划出设中江乡，后并入龙开口镇；旧“中江乡”不是今六合乡；中江白族人口比例仅百科摘要，未见服饰图文。 龙开口镇在鹤庆县东南部金沙江畔，距县城58km，西北与六合相邻（s05）。中江服饰直接材料仍0。">
+      <div class="cardhead"><code>GEO-09</code><h3>中江</h3><span class="ptype">行政村（旧乡）</span></div>
+      <div class="tags"><span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-doubt">支系：存疑</span> <span class="claimed">旧档称谓：鹤庆·六合/中江（待考）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州鹤庆县龙开口镇中江村</dd>
+        <dt>支系/片区称谓</dt><dd>中江（今龙开口镇；旧中江乡；不与六合同乡镇）</dd>
+        <dt>原文摘录</dt><dd class="quote">全镇辖上河川、下河川、炼厂、朵美、后山、洛琅、箐北、龙旦、禾米、禾丰、中江、江东、金河、大箐、龙开口等15个村委会（S05）</dd>
+        <dt>旧账/报道原说法</dt><dd>heqing-liuhe 鹤庆·六合/中江（待考）；中江乡百度百科人口摘要（白族3725人31.6%）</dd>
+        <dt>歧义/边界</dt><dd>中江1957年从六合划出设中江乡，后并入龙开口镇；旧“中江乡”不是今六合乡；中江白族人口比例仅百科摘要，未见服饰图文。</dd>
+        <dt>备注</dt><dd>龙开口镇在鹤庆县东南部金沙江畔，距县城58km，西北与六合相邻（S05）。中江服饰直接材料仍0。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S05;S62;S63</div>
+    </article><article class="card" id="GEO-10" data-check="GEO-10" data-res="确认" data-ev="明确记载" data-text="保山·阿石寨 云南省保山市隆阳区瓦窑镇阿石寨村 保山·阿石寨 保山·阿石寨（瓦窑镇白族村落；瓦窑三寨之一） 阿石寨为行政村、白族占96%以上（百科）；官方公开页仅见村名/村务；无阿石寨实地服饰公开图；“7米包头”为词条式记载，非实测。 瓦窑镇1990年设瓦窑白族彝族乡（s64，二手）；对襟衣/彩袖筒/长围腰见s53（未署原始出处）；“瓦窑三寨”≠“阿石寨”单村。">
+      <div class="cardhead"><code>GEO-10</code><h3>保山·阿石寨</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：保山·阿石寨</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省保山市隆阳区瓦窑镇阿石寨村</dd>
+        <dt>支系/片区称谓</dt><dd>保山·阿石寨（瓦窑镇白族村落；瓦窑三寨之一）</dd>
+        <dt>原文摘录</dt><dd class="quote">人们常说的“三寨”，是指保山市隆阳区瓦窑镇的阿石寨、阿依寨和旧寨。过去，这三个传统的白族聚居村落……（S26）；保山阿石寨则用7米多的长白布或黑布作包头（S15）</dd>
+        <dt>旧账/报道原说法</dt><dd>baoshan-ashizhai 保山·阿石寨；基线研究1；CON-09/E-L031；政府文献述7米长白/黑布包头；缺实地公开图</dd>
+        <dt>歧义/边界</dt><dd>阿石寨为行政村、白族占96%以上（百科）；官方公开页仅见村名/村务；无阿石寨实地服饰公开图；“7米包头”为词条式记载，非实测。</dd>
+        <dt>备注</dt><dd>瓦窑镇1990年设瓦窑白族彝族乡（S64，二手）；对襟衣/彩袖筒/长围腰见S53（未署原始出处）；“瓦窑三寨”≠“阿石寨”单村。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S15;S25;S26;S53;S61;S64</div>
+    </article><article class="card" id="GEO-11" data-check="GEO-11" data-res="确认" data-ev="明确记载" data-text="瓦窑三寨 云南省保山市隆阳区瓦窑镇阿石寨村、阿依寨村、旧寨村 瓦窑三寨（地域语境，未归单一支系） 瓦窑三寨（三个传统白族聚居村落；逐图未注村寨） “三寨”是三个行政村合称，不是单村；旧图未逐图注村寨/民族，不能当阿石寨实地图。 阿石寨村入股凤溪玉叶茶叶有限公司发展集体经济（s26）；阿依寨村有青木坡自然村（s25瓦窑镇大事记）。">
+      <div class="cardhead"><code>GEO-11</code><h3>瓦窑三寨</h3><span class="ptype">三行政村合称</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：瓦窑三寨（地域语境，未归单一支系）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省保山市隆阳区瓦窑镇阿石寨村、阿依寨村、旧寨村</dd>
+        <dt>支系/片区称谓</dt><dd>瓦窑三寨（三个传统白族聚居村落；逐图未注村寨）</dd>
+        <dt>原文摘录</dt><dd class="quote">人们常说的“三寨”，是指保山市隆阳区瓦窑镇的阿石寨、阿依寨和旧寨。过去，这三个传统的白族聚居村落……</dd>
+        <dt>旧账/报道原说法</dt><dd>round6 瓦窑三寨3图未归支系；正文述三寨白族聚居，逐图仅注“致富产业/笑开颜”</dd>
+        <dt>歧义/边界</dt><dd>“三寨”是三个行政村合称，不是单村；旧图未逐图注村寨/民族，不能当阿石寨实地图。</dd>
+        <dt>备注</dt><dd>阿石寨村入股凤溪玉叶茶叶有限公司发展集体经济（S26）；阿依寨村有青木坡自然村（S25瓦窑镇大事记）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S25;S26</div>
+    </article><article class="card" id="GEO-12" data-check="GEO-12" data-res="确认" data-ev="明确记载" data-text="邓川镇 云南省大理白族自治州洱源县邓川镇（辖4村委会） 洱源·邓川/右所 洱源·邓川（邓川坝子；梅林走秀报道述邓川镇色彩明丽） 邓川镇与右所镇为两个镇（旧账合记一支系档）；“邓川坝子”常涵盖右所镇（s71）；邓川镇本身缺可定位服饰单图。 邓川镇东、南与大理市上关镇接壤，西、北毗邻右所镇；洱源县民族宗教志有“流行于20世纪60年代的邓川地区白族少女头饰”目录（付费未取）。">
+      <div class="cardhead"><code>GEO-12</code><h3>邓川镇</h3><span class="ptype">镇</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：洱源·邓川/右所</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州洱源县邓川镇（辖4村委会）</dd>
+        <dt>支系/片区称谓</dt><dd>洱源·邓川（邓川坝子；梅林走秀报道述邓川镇色彩明丽）</dd>
+        <dt>原文摘录</dt><dd class="quote">邓川镇辖新州、旧州、腾龙、中和4个村委会（S01）；邓川镇、右所镇服饰色彩较为明丽（S68）</dd>
+        <dt>旧账/报道原说法</dt><dd>eryuan-dengchuan 洱源·邓川/右所；基线研究9；round6仅右所镇4图；邓川镇本镇仅目录/摘要</dd>
+        <dt>歧义/边界</dt><dd>邓川镇与右所镇为两个镇（旧账合记一支系档）；“邓川坝子”常涵盖右所镇（S71）；邓川镇本身缺可定位服饰单图。</dd>
+        <dt>备注</dt><dd>邓川镇东、南与大理市上关镇接壤，西、北毗邻右所镇；洱源县民族宗教志有“流行于20世纪60年代的邓川地区白族少女头饰”目录（付费未取）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S01;S53;S68</div>
+    </article><article class="card" id="GEO-13" data-check="GEO-13" data-res="确认" data-ev="明确记载" data-text="右所镇 云南省大理白族自治州洱源县右所镇（辖14村委会） 洱源·邓川/右所 洱源·邓川/右所（右所镇白族刺绣；团结村/城西自然村） 右所镇南与邓川镇/大理市上关镇相连，西邻凤羽镇，北接茈碧湖/三营，东与鹤庆西邑/黄坪交界（二手）；右所镇辖腊坪村（旧账单列洱源·腊坪支系档）。 “邓川坝子”为跨镇地方用语；右所镇白族刺绣以团结村（阿吉慧）为代表（s70/s71）。">
+      <div class="cardhead"><code>GEO-13</code><h3>右所镇</h3><span class="ptype">镇</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：洱源·邓川/右所</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州洱源县右所镇（辖14村委会）</dd>
+        <dt>支系/片区称谓</dt><dd>洱源·邓川/右所（右所镇白族刺绣；团结村/城西自然村）</dd>
+        <dt>原文摘录</dt><dd class="quote">右所镇辖右所、三枚、梅和、中所、团结、西湖、幸福、温水、松曲、永安、陈官、焦石、腊坪、起胜14个村委会（S01）</dd>
+        <dt>旧账/报道原说法</dt><dd>洱源·邓川/右所；round6 右所镇团结村1图+城西村3图；阿吉慧/阿杰慧/阿吉会异体</dd>
+        <dt>歧义/边界</dt><dd>右所镇南与邓川镇/大理市上关镇相连，西邻凤羽镇，北接茈碧湖/三营，东与鹤庆西邑/黄坪交界（二手）；右所镇辖腊坪村（旧账单列洱源·腊坪支系档）。</dd>
+        <dt>备注</dt><dd>“邓川坝子”为跨镇地方用语；右所镇白族刺绣以团结村（阿吉慧）为代表（S70/S71）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S01;S53;S68</div>
+    </article><article class="card" id="GEO-14" data-check="GEO-14" data-res="更正" data-ev="明确记载" data-text="右所镇团结村城西自然村 云南省大理白族自治州洱源县右所镇团结村委会城西自然村 洱源·邓川/右所（旧图注“右所镇城西村”） 右所镇团结村城西自然村（白族刺绣；阿吉慧/阿杰慧） 城西是自然村、属团结村委会，不是独立行政村；媒体“右所镇城西村”为简称；阿吉慧/阿杰慧/阿吉会是否同一人未证（s70/s71）。 团结村=省级“十佳刺绣名村”（s70）；2015年田野调查记“团结村委会下的士庞村、绿玉池村、城西村”（检索摘要）。">
+      <div class="cardhead"><code>GEO-14</code><h3>右所镇团结村城西自然村</h3><span class="ptype">自然村</span></div>
+      <div class="tags"><span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：洱源·邓川/右所（旧图注“右所镇城西村”）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州洱源县右所镇团结村委会城西自然村</dd>
+        <dt>支系/片区称谓</dt><dd>右所镇团结村城西自然村（白族刺绣；阿吉慧/阿杰慧）</dd>
+        <dt>原文摘录</dt><dd class="quote">图为被云南省文产办评为“十佳刺绣名村”的洱源右所镇团结村，白族妇女在白族刺绣传承人阿吉慧家相互交流手工刺绣技艺（S70）；团结村委会 城西自然村（S69）</dd>
+        <dt>旧账/报道原说法</dt><dd>round6 2016云南日报右所镇团结村1图；霓裳网右所镇城西村3图；阿吉慧/阿杰慧/阿吉会异体写法</dd>
+        <dt>歧义/边界</dt><dd>城西是自然村、属团结村委会，不是独立行政村；媒体“右所镇城西村”为简称；阿吉慧/阿杰慧/阿吉会是否同一人未证（S70/S71）。</dd>
+        <dt>备注</dt><dd>团结村=省级“十佳刺绣名村”（S70）；2015年田野调查记“团结村委会下的士庞村、绿玉池村、城西村”（检索摘要）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S01;S69;S70;S71</div>
+    </article><article class="card" id="GEO-15" data-check="GEO-15" data-res="部分确认" data-ev="间接推断" data-text="右所镇腊坪村 云南省大理白族自治州洱源县右所镇腊坪村 洱源·腊坪（旧账独立支系档） 洱源·腊坪（行政属右所镇；与西山/乔后关系待考） 旧账把腊坪单列支系档，但行政上腊坪村属右所镇；其与西山/乔后/右所坝区的支系关系缺直接材料。 省博展品标签明确“洱源腊坪白族新娘服”；但展签不提供村以下/山系归属。">
+      <div class="cardhead"><code>GEO-15</code><h3>右所镇腊坪村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-indirect">支系：间接推断</span> <span class="claimed">旧档称谓：洱源·腊坪（旧账独立支系档）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州洱源县右所镇腊坪村</dd>
+        <dt>支系/片区称谓</dt><dd>洱源·腊坪（行政属右所镇；与西山/乔后关系待考）</dd>
+        <dt>原文摘录</dt><dd class="quote">右所镇辖……腊坪……14个村委会（S01）；洱源腊坪白族新娘服 头戴多层挑花带绒球包头……（S44）</dd>
+        <dt>旧账/报道原说法</dt><dd>eryuan-laping 洱源·腊坪；基线研究1；省博2020展签仅标题+描述，无藏品号/年代/采集地</dd>
+        <dt>歧义/边界</dt><dd>旧账把腊坪单列支系档，但行政上腊坪村属右所镇；其与西山/乔后/右所坝区的支系关系缺直接材料。</dd>
+        <dt>备注</dt><dd>省博展品标签明确“洱源腊坪白族新娘服”；但展签不提供村以下/山系归属。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S01;S44</div>
+    </article><article class="card" id="GEO-16" data-check="GEO-16" data-res="部分确认" data-ev="存疑" data-text="喜洲村（喜洲本村） 云南省大理白族自治州大理市喜洲镇喜洲村（喜洲镇13行政村之一） 大理·喜洲（待考） 大理·喜洲（洱滨区共享风格；本村独立服饰材料仍缺） 喜洲镇/喜洲村/周城村三层混用；媒体“喜洲小院/坐落于喜洲的芸作银绣坊”实际在周城村（s41/s42）；“喜洲”作为洱滨区风格名不等于喜洲村。 本村独立服饰图/馆藏仍0；不能把芸作图归喜洲村。建议保持“喜洲（村）待补”。">
+      <div class="cardhead"><code>GEO-16</code><h3>喜洲村（喜洲本村）</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-doubt">支系：存疑</span> <span class="claimed">旧档称谓：大理·喜洲（待考）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市喜洲镇喜洲村（喜洲镇13行政村之一）</dd>
+        <dt>支系/片区称谓</dt><dd>大理·喜洲（洱滨区共享风格；本村独立服饰材料仍缺）</dd>
+        <dt>原文摘录</dt><dd class="quote">包括喜洲村、周城村、上关村……13个村委会……中心镇区：喜洲镇镇政府驻地，主要为喜洲村（S11）</dd>
+        <dt>旧账/报道原说法</dt><dd>dali-xizhou 大理·喜洲（待考）；基线研究1；round4芸作按正文归周城；round6喜洲本村仍0</dd>
+        <dt>歧义/边界</dt><dd>喜洲镇/喜洲村/周城村三层混用；媒体“喜洲小院/坐落于喜洲的芸作银绣坊”实际在周城村（S41/S42）；“喜洲”作为洱滨区风格名不等于喜洲村。</dd>
+        <dt>备注</dt><dd>本村独立服饰图/馆藏仍0；不能把芸作图归喜洲村。建议保持“喜洲（村）待补”。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S11;S41;S42</div>
+    </article><article class="card" id="GEO-17" data-check="GEO-17" data-res="确认" data-ev="明确记载" data-text="周城村 云南省大理白族自治州大理市喜洲镇周城村 大理·周城 大理·周城（白族第一村；扎染/周城新娘新郎服/芸作银绣工作坊） 周城村属喜洲镇，不是独立镇；“喜洲小院”指周城村芸作，非喜洲村。 s10/s11均列周城村为喜洲镇13行政村之一；s15扎染头巾主要流行于大理周城地区。">
+      <div class="cardhead"><code>GEO-17</code><h3>周城村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·周城</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市喜洲镇周城村</dd>
+        <dt>支系/片区称谓</dt><dd>大理·周城（白族第一村；扎染/周城新娘新郎服/芸作银绣工作坊）</dd>
+        <dt>原文摘录</dt><dd class="quote">周城村地处大理市喜洲镇北部，有着“白族第一村”之称，99%的村民为白族……工作坊里的9位绣娘都是周城村村民（S42）</dd>
+        <dt>旧账/报道原说法</dt><dd>dali-zhoucheng 大理·周城；round6 芸作5图归周城；round7 周城新娘/新郎服；8图</dd>
+        <dt>歧义/边界</dt><dd>周城村属喜洲镇，不是独立镇；“喜洲小院”指周城村芸作，非喜洲村。</dd>
+        <dt>备注</dt><dd>S10/S11均列周城村为喜洲镇13行政村之一；S15扎染头巾主要流行于大理周城地区。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S11;S15;S41;S42;S44</div>
+    </article><article class="card" id="GEO-18" data-check="GEO-18" data-res="存疑" data-ev="明确记载" data-text="喜洲镇上关村 云南省大理白族自治州大理市喜洲镇上关村（别名龙首关；上关花故里） 旧账未单列；易与上关镇混 喜洲镇上关村（龙首关/上关花故里；属喜洲镇） 上关有两义：①上关镇（原江尾镇，2004划归大理市更名）；②喜洲镇上关村（龙首关/上关花）。省博2020“上关鱼尾帽金花服”未注镇/村，不能判定属哪一个。 关键歧义项。建议旧账拆档或标“上关（镇/村未定）”；不可把上关村并入上关镇。">
+      <div class="cardhead"><code>GEO-18</code><h3>喜洲镇上关村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge bad">存疑</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：旧账未单列；易与上关镇混</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市喜洲镇上关村（别名龙首关；上关花故里）</dd>
+        <dt>支系/片区称谓</dt><dd>喜洲镇上关村（龙首关/上关花故里；属喜洲镇）</dd>
+        <dt>原文摘录</dt><dd class="quote">作为大理“风花雪月”四绝之上关花，坐落于喜洲镇上关村……龙首关（S14）；喜洲镇……上关村……13个村委会（S11）</dd>
+        <dt>旧账/报道原说法</dt><dd>旧账有dali-shangguan“大理·上关/双廊”，未区分上关镇与喜洲镇上关村</dd>
+        <dt>歧义/边界</dt><dd>上关有两义：①上关镇（原江尾镇，2004划归大理市更名）；②喜洲镇上关村（龙首关/上关花）。省博2020“上关鱼尾帽金花服”未注镇/村，不能判定属哪一个。</dd>
+        <dt>备注</dt><dd>关键歧义项。建议旧账拆档或标“上关（镇/村未定）”；不可把上关村并入上关镇。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S11;S14;S58</div>
+    </article><article class="card" id="GEO-19" data-check="GEO-19" data-res="确认" data-ev="明确记载" data-text="银桥镇 云南省大理白族自治州大理市银桥镇（辖8村委会） 大理·银桥/湾桥/凤仪（待考） 大理·银桥（镇级）；服饰材料为银桥茶厂采茶场景/西城尾老年组 银桥镇≠湾桥镇；旧账合记待考档，应按s09拆为银桥镇、湾桥镇、凤仪镇三块。 银桥镇在苍山三阳峰下；湾桥镇古生村另属（geo-23）。">
+      <div class="cardhead"><code>GEO-19</code><h3>银桥镇</h3><span class="ptype">镇</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·银桥/湾桥/凤仪（待考）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市银桥镇（辖8村委会）</dd>
+        <dt>支系/片区称谓</dt><dd>大理·银桥（镇级）；服饰材料为银桥茶厂采茶场景/西城尾老年组</dd>
+        <dt>原文摘录</dt><dd class="quote">银桥镇……磻溪村委会、新邑村委会、阳波村委会、马久邑村委会、五里桥村委会、双阳村委会、鹤阳村委会、银桥村委会8个村委会（S10）</dd>
+        <dt>旧账/报道原说法</dt><dd>dali-yinqiao 大理·银桥/湾桥/凤仪（待考）；round4银桥茶厂8图；新京报西城尾4图</dd>
+        <dt>歧义/边界</dt><dd>银桥镇≠湾桥镇；旧账合记待考档，应按S09拆为银桥镇、湾桥镇、凤仪镇三块。</dd>
+        <dt>备注</dt><dd>银桥镇在苍山三阳峰下；湾桥镇古生村另属（GEO-23）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S09;S10;S43;S50</div>
+    </article><article class="card" id="GEO-20" data-check="GEO-20" data-res="部分确认" data-ev="明确记载" data-text="银桥茶厂/银桥村 云南省大理白族自治州大理市银桥镇银桥村委会 大理·银桥 银桥镇银桥村（银桥茶厂1956年建厂；三阳峰山脚茶园） 茶厂为银桥村委会集体资产，可定位银桥镇银桥村；但采茶8图未逐人注村籍，不能把每人都写成银桥村村民。 来源为大理融媒微信（验证页未绕，检索索引摘要）及腾讯新闻镜像（s43）；人物身份格仍缺。">
+      <div class="cardhead"><code>GEO-20</code><h3>银桥茶厂/银桥村</h3><span class="ptype">行政村（村企）</span></div>
+      <div class="tags"><span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·银桥</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市银桥镇银桥村委会</dd>
+        <dt>支系/片区称谓</dt><dd>银桥镇银桥村（银桥茶厂1956年建厂；三阳峰山脚茶园）</dd>
+        <dt>原文摘录</dt><dd class="quote">银桥镇三阳峰山脚下有着千亩茶园……我们银桥茶厂1956年建厂到现在，茶园面积有230多亩……银桥茶厂是我们村委会的集体资产</dd>
+        <dt>旧账/报道原说法</dt><dd>round4 DALIRM-TEA-YOUTH-2022 8图仅群体“白族少男少女”；逐图无姓名/年龄/村籍</dd>
+        <dt>歧义/边界</dt><dd>茶厂为银桥村委会集体资产，可定位银桥镇银桥村；但采茶8图未逐人注村籍，不能把每人都写成银桥村村民。</dd>
+        <dt>备注</dt><dd>来源为大理融媒微信（验证页未绕，检索索引摘要）及腾讯新闻镜像（S43）；人物身份格仍缺。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S43</div>
+    </article><article class="card" id="GEO-21" data-check="GEO-21" data-res="确认" data-ev="明确记载" data-text="银桥镇西城尾村 云南省大理白族自治州大理市银桥镇新邑村委会西城尾自然村 大理·银桥 银桥镇新邑村委会西城尾村（白族老人日常装组照） 西城尾是自然村、属新邑村委会；媒体简称“银桥镇西城尾村”。 4图为老年组照，姓名/年龄仅部分原注；原图源小红书，授权/肖像同意未核。">
+      <div class="cardhead"><code>GEO-21</code><h3>银桥镇西城尾村</h3><span class="ptype">自然村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·银桥</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市银桥镇新邑村委会西城尾自然村</dd>
+        <dt>支系/片区称谓</dt><dd>银桥镇新邑村委会西城尾村（白族老人日常装组照）</dd>
+        <dt>原文摘录</dt><dd class="quote">为银桥镇西城尾村的老人策划了这次拍摄……四位奶奶……最年长的95岁（S50）；西城尾自然村，隶属于……银桥镇新邑村委会……是村委会所在地（S51）</dd>
+        <dt>旧账/报道原说法</dt><dd>round4 XINJINGBAO-YINQIAO-2024 4图与旧库/旧索引同画面；记者朱清华；图源小红书@是子鱼呀</dd>
+        <dt>歧义/边界</dt><dd>西城尾是自然村、属新邑村委会；媒体简称“银桥镇西城尾村”。</dd>
+        <dt>备注</dt><dd>4图为老年组照，姓名/年龄仅部分原注；原图源小红书，授权/肖像同意未核。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S50;S51</div>
+    </article><article class="card" id="GEO-22" data-check="GEO-22" data-res="确认" data-ev="明确记载" data-text="湾桥镇 云南省大理白族自治州大理市湾桥镇（辖7村委会） 大理·银桥/湾桥/凤仪（待考） 大理·湾桥（镇级） 旧账把湾桥并入银桥/湾桥/凤仪待考档；行政上湾桥镇独立（7村）。 湾桥镇与银桥镇相邻；古生村属中庄村委会（geo-23）。">
+      <div class="cardhead"><code>GEO-22</code><h3>湾桥镇</h3><span class="ptype">镇</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·银桥/湾桥/凤仪（待考）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市湾桥镇（辖7村委会）</dd>
+        <dt>支系/片区称谓</dt><dd>大理·湾桥（镇级）</dd>
+        <dt>原文摘录</dt><dd class="quote">湾桥镇……石岭村委会、中庄村委会、上阳溪村委会、向阳溪村委会、甸中村委会、云峰村委会、湾桥村委会7个村委会</dd>
+        <dt>旧账/报道原说法</dt><dd>dali-yinqiao含湾桥；round4古生村3图</dd>
+        <dt>歧义/边界</dt><dd>旧账把湾桥并入银桥/湾桥/凤仪待考档；行政上湾桥镇独立（7村）。</dd>
+        <dt>备注</dt><dd>湾桥镇与银桥镇相邻；古生村属中庄村委会（GEO-23）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10</div>
+    </article><article class="card" id="GEO-23" data-check="GEO-23" data-res="确认" data-ev="明确记载" data-text="湾桥镇中庄村古生村 云南省大理白族自治州大理市湾桥镇中庄村委会古生自然村 大理·湾桥 湾桥镇中庄村委会古生自然村（白族传统村落） 正文开头误写“大湾桥古生村”，应为湾桥镇；古生为自然村非行政村。 3图“白族赶早集/扎染/与阿婆合影”为活动语境；不据以定古生村日常支系服式。">
+      <div class="cardhead"><code>GEO-23</code><h3>湾桥镇中庄村古生村</h3><span class="ptype">自然村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·湾桥</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市湾桥镇中庄村委会古生自然村</dd>
+        <dt>支系/片区称谓</dt><dd>湾桥镇中庄村委会古生自然村（白族传统村落）</dd>
+        <dt>原文摘录</dt><dd class="quote">古生自然村属湾桥镇中庄村委会，西靠大丽路，东临洱海，南至石岭村，北与向阳溪村接壤……白族服饰崇尚白色，大理一带的妇女多穿白上衣、红坎肩或是浅蓝色上衣配丝绒黑坎肩……</dd>
+        <dt>旧账/报道原说法</dt><dd>round4 GUSHENG-CNAP-2019 3图；湾桥镇古生村</dd>
+        <dt>歧义/边界</dt><dd>正文开头误写“大湾桥古生村”，应为湾桥镇；古生为自然村非行政村。</dd>
+        <dt>备注</dt><dd>3图“白族赶早集/扎染/与阿婆合影”为活动语境；不据以定古生村日常支系服式。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S45</div>
+    </article><article class="card" id="GEO-24" data-check="GEO-24" data-res="确认" data-ev="明确记载" data-text="双廊镇 云南省大理白族自治州大理市双廊镇（辖7村委会） 大理·上关/双廊 大理·双廊（镇级；2004年由洱源县划归大理市） 双廊镇与上关镇并列（北连上关镇），旧账合记“上关/双廊”；双廊镇≠双廊村。 2004年与上关镇（原江尾镇）同批由洱源县划入大理市（s16/s65）。">
+      <div class="cardhead"><code>GEO-24</code><h3>双廊镇</h3><span class="ptype">镇</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·上关/双廊</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市双廊镇（辖7村委会）</dd>
+        <dt>支系/片区称谓</dt><dd>大理·双廊（镇级；2004年由洱源县划归大理市）</dd>
+        <dt>原文摘录</dt><dd class="quote">双廊镇于2004年从洱源县划归大理市，位于大理市东北端，洱海东北岸，东靠鸡足山，南接挖色镇，北连上关镇（S65）；双廊镇……伙山村委会……7个村委会（S10）</dd>
+        <dt>旧账/报道原说法</dt><dd>dali-shangguan 大理·上关/双廊；round6王秉秀7图；2021人民日报88岁/18岁嫁到双廊</dd>
+        <dt>歧义/边界</dt><dd>双廊镇与上关镇并列（北连上关镇），旧账合记“上关/双廊”；双廊镇≠双廊村。</dd>
+        <dt>备注</dt><dd>2004年与上关镇（原江尾镇）同批由洱源县划入大理市（S16/S65）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S09;S10;S65</div>
+    </article><article class="card" id="GEO-25" data-check="GEO-25" data-res="确认" data-ev="明确记载" data-text="双廊镇伙山村 云南省大理白族自治州大理市双廊镇伙山村 大理·双廊 双廊镇伙山村（白族农民画社；王秉秀居住村） 王秉秀居住/活动在伙山村；2021“18岁嫁到双廊”未注村；年龄88/92/93随年份与稿件不同，按原文分记。 旧账只写“双廊”，建议补至双廊镇伙山村；画社绘画/日常装为当代语境，非新娘装。">
+      <div class="cardhead"><code>GEO-25</code><h3>双廊镇伙山村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·双廊</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市双廊镇伙山村</dd>
+        <dt>支系/片区称谓</dt><dd>双廊镇伙山村（白族农民画社；王秉秀居住村）</dd>
+        <dt>原文摘录</dt><dd class="quote">云南省大理白族自治州大理市双廊镇伙山村春意盎然，白族农民画社里暖意融融……画社成员、93岁的“老外婆”王秉秀（S40）</dd>
+        <dt>旧账/报道原说法</dt><dd>dali-shangguan 王秉秀（2021人民日报88岁/18岁嫁到双廊；2026云南日报92岁；2026-06预览93岁/2026-07另稿92岁）；未到村</dd>
+        <dt>歧义/边界</dt><dd>王秉秀居住/活动在伙山村；2021“18岁嫁到双廊”未注村；年龄88/92/93随年份与稿件不同，按原文分记。</dd>
+        <dt>备注</dt><dd>旧账只写“双廊”，建议补至双廊镇伙山村；画社绘画/日常装为当代语境，非新娘装。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S40;S52</div>
+    </article><article class="card" id="GEO-26" data-check="GEO-26" data-res="确认" data-ev="明确记载" data-text="挖色镇 云南省大理白族自治州大理市挖色镇（辖6行政村、20自然村、106.80平方千米） 大理·挖色 大理·挖色（洱海东岸；北接双廊、南临海东） 州政府图注“大理海东挖色服饰”中的“海东”是洱海东岸片区（广义），不是海东镇；挖色镇与海东镇为并列乡镇（s12）。 旧账把该图归挖色正确；勿因“海东”二字改归海东镇。">
+      <div class="cardhead"><code>GEO-26</code><h3>挖色镇</h3><span class="ptype">镇</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·挖色</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市挖色镇（辖6行政村、20自然村、106.80平方千米）</dd>
+        <dt>支系/片区称谓</dt><dd>大理·挖色（洱海东岸；北接双廊、南临海东）</dd>
+        <dt>原文摘录</dt><dd class="quote">地处大理市中东部，洱海东岸，北与双廊镇接壤，南临海东镇，东与宾川县鸡足山镇毗邻……辖6个行政村……国土面积106.80平方公里……20个自然村（S12）</dd>
+        <dt>旧账/报道原说法</dt><dd>dali-wase 大理·挖色；州政府图注“大理海东挖色服饰”归挖色；省博展签无挖色</dd>
+        <dt>歧义/边界</dt><dd>州政府图注“大理海东挖色服饰”中的“海东”是洱海东岸片区（广义），不是海东镇；挖色镇与海东镇为并列乡镇（S12）。</dd>
+        <dt>备注</dt><dd>旧账把该图归挖色正确；勿因“海东”二字改归海东镇。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S12;S13</div>
+    </article><article class="card" id="GEO-27" data-check="GEO-27" data-res="部分确认" data-ev="间接推断" data-text="海东镇 云南省大理白族自治州大理市海东镇（辖8行政村；镇政府驻向阳村） 大理·海东 大理·海东（镇级；与广义“洱海东岸/海东片区”需区分） ①“海东”可指海东镇或泛指洱海东岸（双廊、挖色、海东镇区）；②省博展签只写“海东”，无村名/镇名；③《宾川州志》“海东”为宾川州属区名，不能当今日海东镇。 海东镇与挖色镇、双廊镇并列（s12/s13）；旧账“海东”档需注明是镇名还是片区名。">
+      <div class="cardhead"><code>GEO-27</code><h3>海东镇</h3><span class="ptype">镇</span></div>
+      <div class="tags"><span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-indirect">支系：间接推断</span> <span class="claimed">旧档称谓：大理·海东</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市海东镇（辖8行政村；镇政府驻向阳村）</dd>
+        <dt>支系/片区称谓</dt><dd>大理·海东（镇级；与广义“洱海东岸/海东片区”需区分）</dd>
+        <dt>原文摘录</dt><dd class="quote">海东镇……向阳村委会、名庄村委会、金梭岛村委会、上登村委会、文武村委会、文笔村委会、南村村委会、上和村委会8个村委会（S10）；东育：洱海东岸地区主要包括双廊镇、挖色镇和海东镇区等（S13）</dd>
+        <dt>旧账/报道原说法</dt><dd>dali-haidong 大理·海东；round7 省博“海东老年赶会服”2图；branch-history：宾川州志“海东”≠今海东镇</dd>
+        <dt>歧义/边界</dt><dd>①“海东”可指海东镇或泛指洱海东岸（双廊、挖色、海东镇区）；②省博展签只写“海东”，无村名/镇名；③《宾川州志》“海东”为宾川州属区名，不能当今日海东镇。</dd>
+        <dt>备注</dt><dd>海东镇与挖色镇、双廊镇并列（S12/S13）；旧账“海东”档需注明是镇名还是片区名。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S12;S13;S44</div>
+    </article><article class="card" id="GEO-28" data-check="GEO-28" data-res="部分确认" data-ev="明确记载" data-text="上关镇 云南省大理白族自治州大理市上关镇（原洱源县江尾镇；2004年1月划归大理市并更名） 大理·上关/双廊 大理·上关镇（原江尾镇；与喜洲镇上关村不同） ①上关镇=原江尾镇（2004划入大理市更名）；②喜洲镇另有上关村（龙首关/上关花，geo-18）；③省博“上关鱼尾帽金花服”只写“上关”，可能指镇或村，不能定论；④上关镇与双廊镇并列。 s16直链现404，引文来自官方站检索索引摘要；2004调整另见s65。上关镇与双廊镇相邻。">
+      <div class="cardhead"><code>GEO-28</code><h3>上关镇</h3><span class="ptype">镇</span></div>
+      <div class="tags"><span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·上关/双廊</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市上关镇（原洱源县江尾镇；2004年1月划归大理市并更名）</dd>
+        <dt>支系/片区称谓</dt><dd>大理·上关镇（原江尾镇；与喜洲镇上关村不同）</dd>
+        <dt>原文摘录</dt><dd class="quote">上关镇……马甲邑村委会、青索村委会、大把关村委会、兆邑村委会、漏邑村委会、沙坪村委会、东沙坪村委会、大排村委会、江尾村委会、大营村委会、河尾村委会、马厂村委会、海潮河村委会13个村委会（S10）；原名为洱源县江尾卫生院。于2004年1月行政区划大理管辖后，更名为大理市上关镇卫生院（S16）</dd>
+        <dt>旧账/报道原说法</dt><dd>dali-shangguan 大理·上关/双廊；round7 省博“上关鱼尾帽金花服”2图；旧账未区分上关镇/喜洲镇上关村</dd>
+        <dt>歧义/边界</dt><dd>①上关镇=原江尾镇（2004划入大理市更名）；②喜洲镇另有上关村（龙首关/上关花，GEO-18）；③省博“上关鱼尾帽金花服”只写“上关”，可能指镇或村，不能定论；④上关镇与双廊镇并列。</dd>
+        <dt>备注</dt><dd>S16直链现404，引文来自官方站检索索引摘要；2004调整另见S65。上关镇与双廊镇相邻。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S16;S44;S59;S65</div>
+    </article><article class="card" id="GEO-29" data-check="GEO-29" data-res="确认" data-ev="明确记载" data-text="上关镇江尾村 云南省大理白族自治州大理市上关镇江尾村 大理·上关（原江尾） 上关镇江尾村（上关镇政府所在地；旧江尾镇） 江尾为行政村；旧江尾镇2004年更名上关镇，江尾村≠江尾镇。 镇政府驻地为二手百科；s10证江尾村属上关镇；s16证原江尾卫生院更名。">
+      <div class="cardhead"><code>GEO-29</code><h3>上关镇江尾村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：大理·上关（原江尾）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州大理市上关镇江尾村</dd>
+        <dt>支系/片区称谓</dt><dd>上关镇江尾村（上关镇政府所在地；旧江尾镇）</dd>
+        <dt>原文摘录</dt><dd class="quote">上关镇……江尾村委会（S10）；江尾村隶属大理市上关镇……现为上关镇镇府所在地（S59，二手）</dd>
+        <dt>旧账/报道原说法</dt><dd>旧账未单列江尾村；“江尾”出现在凤凰帽流行范围（邓川、右所、上关、江尾、双廊）中</dd>
+        <dt>歧义/边界</dt><dd>江尾为行政村；旧江尾镇2004年更名上关镇，江尾村≠江尾镇。</dd>
+        <dt>备注</dt><dd>镇政府驻地为二手百科；S10证江尾村属上关镇；S16证原江尾卫生院更名。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S10;S16;S59</div>
+    </article><article class="card" id="GEO-30" data-check="GEO-30" data-res="更正" data-ev="明确记载" data-text="甸南 云南省大理白族自治州鹤庆县金墩乡（甸南地区；现行无“甸南镇/乡”） 鹤庆·甸南 鹤庆·甸南（甸南刺绣/甸南白族新娘装/甸南新娘装制作技艺） 甸南不是乡镇名（现行鹤庆县无甸南镇/乡）；是坝子南部传统片区名，官方明确主要流传于金墩乡；报道标题“鹤庆甸南”不讲村。 关键更正项：旧账/报告若把甸南当行政区，应改为“鹤庆县金墩乡（甸南片区）”。">
+      <div class="cardhead"><code>GEO-30</code><h3>甸南</h3><span class="ptype">传统片区名（非乡镇）</span></div>
+      <div class="tags"><span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：鹤庆·甸南</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州鹤庆县金墩乡（甸南地区；现行无“甸南镇/乡”）</dd>
+        <dt>支系/片区称谓</dt><dd>鹤庆·甸南（甸南刺绣/甸南白族新娘装/甸南新娘装制作技艺）</dd>
+        <dt>原文摘录</dt><dd class="quote">甸南刺绣属于鹤庆县省级非物质文化遗产项目甸南新娘装制作技艺，主要流传于坝子最南端甸南地区的金墩乡（S07）</dd>
+        <dt>旧账/报道原说法</dt><dd>heqing-diannan 鹤庆·甸南；彩龙婚礼帖标题“鹤庆甸南”；杨芝雄/杨文焕；旧账按“甸南”片区归档</dd>
+        <dt>歧义/边界</dt><dd>甸南不是乡镇名（现行鹤庆县无甸南镇/乡）；是坝子南部传统片区名，官方明确主要流传于金墩乡；报道标题“鹤庆甸南”不讲村。</dd>
+        <dt>备注</dt><dd>关键更正项：旧账/报告若把甸南当行政区，应改为“鹤庆县金墩乡（甸南片区）”。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S06;S07;S46;S47;S67</div>
+    </article><article class="card" id="GEO-31" data-check="GEO-31" data-res="确认" data-ev="明确记载" data-text="金墩乡化龙村 云南省大理白族自治州鹤庆县金墩乡化龙村 鹤庆·甸南 金墩乡化龙村（甸南新娘装/白族刺绣） 报道未逐图题名；杨文焕与杨芝雄不是同一人；图片不等于“新娘装全套”。 化龙村亦为“省级十佳刺绣名村”之一（大理日报微信/检索摘要）；省级非遗项目“白族服饰（鹤庆甸南新娘装）”。">
+      <div class="cardhead"><code>GEO-31</code><h3>金墩乡化龙村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：鹤庆·甸南</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州鹤庆县金墩乡化龙村</dd>
+        <dt>支系/片区称谓</dt><dd>金墩乡化龙村（甸南新娘装/白族刺绣）</dd>
+        <dt>原文摘录</dt><dd class="quote">她出生于鹤庆县金墩乡化龙村，母亲是当地有名的绣娘……白族服饰（甸南新娘装制作技艺）……省级非物质文化遗产代表性传承人杨文焕（S46）</dd>
+        <dt>旧账/报道原说法</dt><dd>round6 杨文焕（金墩乡化龙村，省级非遗，年过七旬）；round6取8图（甸南妇女装/绣坊，非新娘装全套）</dd>
+        <dt>歧义/边界</dt><dd>报道未逐图题名；杨文焕与杨芝雄不是同一人；图片不等于“新娘装全套”。</dd>
+        <dt>备注</dt><dd>化龙村亦为“省级十佳刺绣名村”之一（大理日报微信/检索摘要）；省级非遗项目“白族服饰（鹤庆甸南新娘装）”。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S06;S46</div>
+    </article><article class="card" id="GEO-32" data-check="GEO-32" data-res="确认" data-ev="明确记载" data-text="金墩乡银河村赵家登 云南省大理白族自治州鹤庆县金墩乡银河村委会赵家登自然村 鹤庆·甸南 金墩乡银河村赵家登自然村（杨芝雄；现居云鹤镇振兴小区） 杨芝雄现居云鹤镇，籍贯/出生地金墩乡银河村赵家登；不要把现居地当村籍。 新华网称年过七旬（2026）/鹤庆通讯67岁（2022），随年份不同；杨芝雄为县级非遗（鹤庆县第十批）与杨文焕省级不同。">
+      <div class="cardhead"><code>GEO-32</code><h3>金墩乡银河村赵家登</h3><span class="ptype">自然村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：鹤庆·甸南</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州鹤庆县金墩乡银河村委会赵家登自然村</dd>
+        <dt>支系/片区称谓</dt><dd>金墩乡银河村赵家登自然村（杨芝雄；现居云鹤镇振兴小区）</dd>
+        <dt>原文摘录</dt><dd class="quote">今年67岁的杨芝雄，是金墩乡银河村赵家登自然村人，现居住在云鹤镇振兴小区（S47）</dd>
+        <dt>旧账/报道原说法</dt><dd>round4 新华网杨芝雄（年过七旬、甸南新娘装传承人）；round6 鹤庆通讯2022 67岁/村籍</dd>
+        <dt>歧义/边界</dt><dd>杨芝雄现居云鹤镇，籍贯/出生地金墩乡银河村赵家登；不要把现居地当村籍。</dd>
+        <dt>备注</dt><dd>新华网称年过七旬（2026）/鹤庆通讯67岁（2022），随年份不同；杨芝雄为县级非遗（鹤庆县第十批）与杨文焕省级不同。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S06;S47</div>
+    </article><article class="card" id="GEO-33" data-check="GEO-33" data-res="更正" data-ev="存疑" data-text="彩龙社区 昆明信息港彩龙社区（clzg.cn；2007-01-01上线，2008年纳入昆明信息港） 旧账来源family clzg；帖文标题“鹤庆甸南” 平台名；帖文自述“大理鹤庆的白族婚礼”，标题“鹤庆甸南”；无村名 彩龙社区是网站/互动社区，不是村名；帖文只到鹤庆/甸南，无村名；“甸南”是片区名非乡镇。 必须从“具体村”名单中剔除；只能记作来源平台。作者村籍/摄影者/授权仍未证。">
+      <div class="cardhead"><code>GEO-33</code><h3>彩龙社区</h3><span class="ptype">网络社区/平台（非村）</span></div>
+      <div class="tags"><span class="badge fix">更正</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-doubt">支系：存疑</span> <span class="claimed">旧档称谓：旧账来源family CLZG；帖文标题“鹤庆甸南”</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>昆明信息港彩龙社区（clzg.cn；2007-01-01上线，2008年纳入昆明信息港）</dd>
+        <dt>支系/片区称谓</dt><dd>平台名；帖文自述“大理鹤庆的白族婚礼”，标题“鹤庆甸南”；无村名</dd>
+        <dt>原文摘录</dt><dd class="quote">彩龙社区是目前云南省唯一在运营的具有合法资质的新型互动社区……2008年纳入昆明市委、市政府主办的昆明信息港（S66）；鹤庆甸南白族婚礼 踏雪轻鸿 大理鹤庆的白族婚礼前后有三天（S67）</dd>
+        <dt>旧账/报道原说法</dt><dd>round4/5 CLZG-DIANNAN-WEDDING-2021；彩龙社区帖；作者踏雪轻鸿自述新娘；旧账8图同字节</dd>
+        <dt>歧义/边界</dt><dd>彩龙社区是网站/互动社区，不是村名；帖文只到鹤庆/甸南，无村名；“甸南”是片区名非乡镇。</dd>
+        <dt>备注</dt><dd>必须从“具体村”名单中剔除；只能记作来源平台。作者村籍/摄影者/授权仍未证。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S07;S66;S67</div>
+    </article><article class="card" id="GEO-34" data-check="GEO-34" data-res="确认" data-ev="明确记载" data-text="沙溪镇 云南省大理白族自治州剑川县沙溪镇（国土面积288平方千米） 剑川·沙溪（待考） 剑川·沙溪（白族为主；沙溪镇白族传统文化保护区） 沙溪镇≠沙溪古镇（寺登片区）；“沙溪”可指镇/坝子/古镇。 云南非遗保护网：沙溪镇白族传统文化保护区（2009第二批省级），65自然村，白族92%（旧账ac3-l-ynich）。">
+      <div class="cardhead"><code>GEO-34</code><h3>沙溪镇</h3><span class="ptype">镇</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：剑川·沙溪（待考）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州剑川县沙溪镇（国土面积288平方千米）</dd>
+        <dt>支系/片区称谓</dt><dd>剑川·沙溪（白族为主；沙溪镇白族传统文化保护区）</dd>
+        <dt>原文摘录</dt><dd class="quote">沙溪镇位于剑川县西南部，距县城32公里，下辖14个村委会，49个自然村，88个村民小组……国土面积288平方千米……是一个多数为白族的和汉、彝、傈僳族共居的少数民族聚居镇（S08）</dd>
+        <dt>旧账/报道原说法</dt><dd>jianchuan-shaxi 剑川·沙溪（待考）；round3太子会7图；FOL-08米子坪山花服；云南非遗保护区</dd>
+        <dt>歧义/边界</dt><dd>沙溪镇≠沙溪古镇（寺登片区）；“沙溪”可指镇/坝子/古镇。</dd>
+        <dt>备注</dt><dd>云南非遗保护网：沙溪镇白族传统文化保护区（2009第二批省级），65自然村，白族92%（旧账AC3-L-ynich）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S08;S60</div>
+    </article><article class="card" id="GEO-35" data-check="GEO-35" data-res="确认" data-ev="明确记载" data-text="沙溪镇寺登村 云南省大理白族自治州剑川县沙溪镇寺登村 剑川·沙溪 沙溪镇寺登村（沙溪古镇核心区/寺登街/兴教寺） 太子会报道只写“沙溪古镇”；寺登村为古镇核心区（s08寺登街/兴教寺），不能反推全部图为寺登村。 s73为规划pdf检索摘要；s08官方页提寺登街/兴教寺但未直接写“寺登村属沙溪镇14村之一”。">
+      <div class="cardhead"><code>GEO-35</code><h3>沙溪镇寺登村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：剑川·沙溪</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州剑川县沙溪镇寺登村</dd>
+        <dt>支系/片区称谓</dt><dd>沙溪镇寺登村（沙溪古镇核心区/寺登街/兴教寺）</dd>
+        <dt>原文摘录</dt><dd class="quote">沙溪镇……寺登村委会（S73，规划表段）；2001年沙溪寺登街区域被世界纪念性建筑基金会（WMF）入选为世界濒危建筑遗产名录……兴教寺（S08）</dd>
+        <dt>旧账/报道原说法</dt><dd>round3 沙溪太子会7图；未标具体村（只写沙溪古镇）</dd>
+        <dt>歧义/边界</dt><dd>太子会报道只写“沙溪古镇”；寺登村为古镇核心区（S08寺登街/兴教寺），不能反推全部图为寺登村。</dd>
+        <dt>备注</dt><dd>S73为规划PDF检索摘要；S08官方页提寺登街/兴教寺但未直接写“寺登村属沙溪镇14村之一”。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S08;S73</div>
+    </article><article class="card" id="GEO-36" data-check="GEO-36" data-res="部分确认" data-ev="间接推断" data-text="沙溪镇联合村米子坪 云南省大理白族自治州剑川县沙溪镇联合村委会米子坪村民小组 剑川·沙溪 沙溪镇联合村米子坪（山花服/婚服传说） 米子坪为联合村村民小组（百科），非行政村；山花服为传说+婚服，无实物/馆藏，来源为微信文摘要。 旧账“剑川·沙溪（待考）”可细化至联合村米子坪，但保留来源层级（百科+微信）。">
+      <div class="cardhead"><code>GEO-36</code><h3>沙溪镇联合村米子坪</h3><span class="ptype">村民小组</span></div>
+      <div class="tags"><span class="badge warn">部分确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-indirect">支系：间接推断</span> <span class="claimed">旧档称谓：剑川·沙溪</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州剑川县沙溪镇联合村委会米子坪村民小组</dd>
+        <dt>支系/片区称谓</dt><dd>沙溪镇联合村米子坪（山花服/婚服传说）</dd>
+        <dt>原文摘录</dt><dd class="quote">联合村隶属剑川县沙溪镇，地处沙溪镇最南边……辖上江坪、下江坪、东富乐、西富乐、东北甸、西伙山、米子坪等7个村民小组（S60）；沙溪米子坪“山花服”……留存在沙溪坝子南部米子坪的婚服（S72）</dd>
+        <dt>旧账/报道原说法</dt><dd>FOL-08 沙溪米子坪山花服；CON-06 太子会；无实物/馆藏</dd>
+        <dt>歧义/边界</dt><dd>米子坪为联合村村民小组（百科），非行政村；山花服为传说+婚服，无实物/馆藏，来源为微信文摘要。</dd>
+        <dt>备注</dt><dd>旧账“剑川·沙溪（待考）”可细化至联合村米子坪，但保留来源层级（百科+微信）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S60;S72</div>
+    </article><article class="card" id="GEO-37" data-check="GEO-37" data-res="确认" data-ev="明确记载" data-text="云龙·关坪乡 云南省大理白族自治州云龙县关坪乡（云龙县东部；山区占100%） 云龙·关坪（山地白族） 云龙·关坪/山地白族（关坪乡白族；汉、白、彝、傈僳多民族聚居） ①“山地白族”是报道/研究用语，涵盖云龙山区多个乡镇（关坪/白石/长新/旧州等），不等于关坪乡专称；②关坪乡为汉、白、彝、傈僳等多民族聚居；③非“云龙黑布帕（旧州—宝丰）”同片。 关坪乡距县城20km、州府123km（s31）；s18区片表列关坪/高明/新荣/自新4村，第5村胜利见s32。">
+      <div class="cardhead"><code>GEO-37</code><h3>云龙·关坪乡</h3><span class="ptype">乡</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：云龙·关坪（山地白族）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州云龙县关坪乡（云龙县东部；山区占100%）</dd>
+        <dt>支系/片区称谓</dt><dd>云龙·关坪/山地白族（关坪乡白族；汉、白、彝、傈僳多民族聚居）</dd>
+        <dt>原文摘录</dt><dd class="quote">关坪乡位于大理州西部、云龙县东部……山区占总面积的100%……辖5个村民委员会，118个村民小组（S31）；辖关坪、新荣、胜利、高明、自新5个村民委员会（S32）</dd>
+        <dt>旧账/报道原说法</dt><dd>yunlong-guanping 云龙·关坪；仅当代记录；字勤飞9图、杨会芬/杨明祥、杨昆河等</dd>
+        <dt>歧义/边界</dt><dd>①“山地白族”是报道/研究用语，涵盖云龙山区多个乡镇（关坪/白石/长新/旧州等），不等于关坪乡专称；②关坪乡为汉、白、彝、傈僳等多民族聚居；③非“云龙黑布帕（旧州—宝丰）”同片。</dd>
+        <dt>备注</dt><dd>关坪乡距县城20km、州府123km（S31）；S18区片表列关坪/高明/新荣/自新4村，第5村胜利见S32。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S18;S29;S30;S31;S32</div>
+    </article><article class="card" id="GEO-38" data-check="GEO-38" data-res="确认" data-ev="明确记载" data-text="关坪乡关坪村元里场组 云南省大理白族自治州云龙县关坪乡关坪村委会元里场组 云龙·关坪/山地白族 关坪乡关坪村元里场组（杨会芬；村民小组长/乡人大代表） 元里场组为村民小组；部分地名库作“园里场”（异写待核）；杨会芬与杨明祥为亲属关系（报道），不逐图绑人。 报道原文：围腰太阳花、腰带双鸟、装喜糖小包（s29）；同稿s29另述杨明祥58岁省级传承人。">
+      <div class="cardhead"><code>GEO-38</code><h3>关坪乡关坪村元里场组</h3><span class="ptype">村民小组</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：云龙·关坪/山地白族</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州云龙县关坪乡关坪村委会元里场组</dd>
+        <dt>支系/片区称谓</dt><dd>关坪乡关坪村元里场组（杨会芬；村民小组长/乡人大代表）</dd>
+        <dt>原文摘录</dt><dd class="quote">云龙县关坪乡关坪村委会元里场组 村民 杨会芬……现在我们穿的是我们山地白族的新娘装，围腰上绣有太阳花……腰带上绣有两只小鸟……</dd>
+        <dt>旧账/报道原说法</dt><dd>round3 云南网2025/大理日报2025 杨会芬（元里场组）/杨明祥（龙棚组）；旧账未到组</dd>
+        <dt>歧义/边界</dt><dd>元里场组为村民小组；部分地名库作“园里场”（异写待核）；杨会芬与杨明祥为亲属关系（报道），不逐图绑人。</dd>
+        <dt>备注</dt><dd>报道原文：围腰太阳花、腰带双鸟、装喜糖小包（S29）；同稿S29另述杨明祥58岁省级传承人。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S29</div>
+    </article><article class="card" id="GEO-39" data-check="GEO-39" data-res="确认" data-ev="明确记载" data-text="关坪乡关坪村龙棚组 云南省大理白族自治州云龙县关坪乡关坪村委会龙棚组 云龙·关坪/山地白族 关坪乡关坪村龙棚组（杨明祥，白族刺绣省级传承人） 村组归属明确；年龄/亲属关系按原文，不逐图绑定人物。 与geo-38同属关坪村委会；旧账“关坪乡新荣村大地中”为另一组（geo-40）。">
+      <div class="cardhead"><code>GEO-39</code><h3>关坪乡关坪村龙棚组</h3><span class="ptype">村民小组</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：云龙·关坪/山地白族</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州云龙县关坪乡关坪村委会龙棚组</dd>
+        <dt>支系/片区称谓</dt><dd>关坪乡关坪村龙棚组（杨明祥，白族刺绣省级传承人）</dd>
+        <dt>原文摘录</dt><dd class="quote">云龙县关坪乡关坪村委会龙棚组 村民 杨明祥……58岁的杨明祥目前是白族刺绣省级传承人，她似乎生来就有刺绣天赋。</dd>
+        <dt>旧账/报道原说法</dt><dd>round3 云南网2025 杨明祥（58岁，省级传承人，杨会芬丈夫的姐姐）；仅文本不逐图绑定</dd>
+        <dt>歧义/边界</dt><dd>村组归属明确；年龄/亲属关系按原文，不逐图绑定人物。</dd>
+        <dt>备注</dt><dd>与GEO-38同属关坪村委会；旧账“关坪乡新荣村大地中”为另一组（GEO-40）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S29</div>
+    </article><article class="card" id="GEO-40" data-check="GEO-40" data-res="确认" data-ev="明确记载" data-text="关坪乡新荣村大地中组 云南省大理白族自治州云龙县关坪乡新荣村委会大地中村民小组 云龙·关坪/山地白族 关坪乡新荣村大地中组（字勤飞，省级非遗传承人） 大地中为村民小组；新荣村为关坪乡5村委会之一（s32）。 字勤飞2019年57岁；“山地白族”刺绣/围腰中绣底绣边绣（s30）。">
+      <div class="cardhead"><code>GEO-40</code><h3>关坪乡新荣村大地中组</h3><span class="ptype">村民小组</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：云龙·关坪/山地白族</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州云龙县关坪乡新荣村委会大地中村民小组</dd>
+        <dt>支系/片区称谓</dt><dd>关坪乡新荣村大地中组（字勤飞，省级非遗传承人）</dd>
+        <dt>原文摘录</dt><dd class="quote">循着山路往上……便可走进垛木房错落有致……的新荣村大地中村民小组……今年，字勤飞57岁，也是这一门技艺的省级代表性传承人。</dd>
+        <dt>旧账/报道原说法</dt><dd>round4 KUNMING-ZIQINFEI-2019 9图；关坪乡新荣村大地中村民小组；640px无逐图题注</dd>
+        <dt>歧义/边界</dt><dd>大地中为村民小组；新荣村为关坪乡5村委会之一（S32）。</dd>
+        <dt>备注</dt><dd>字勤飞2019年57岁；“山地白族”刺绣/围腰中绣底绣边绣（S30）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S18;S30</div>
+    </article><article class="card" id="GEO-41" data-check="GEO-41" data-res="确认" data-ev="明确记载" data-text="兰坪拉玛人（白族支系） 云南省怒江傈僳族自治州兰坪白族普米族自治县（澜沧江沿岸乡镇） 兰坪（白族拉玛人） 白族支系“拉玛人”（又称“那马”；纳西称“那马”或“拉玛”；自称白子/白尼/白伙） ①拉玛人/那马人名称并用；②兰坪为白族普米族自治县，14个世居民族（s39）；③博物馆4104标“勒墨人”与兰坪主流支系称谓冲突（见geo-44）。 本条只确认族称/分布/行政区，不证明传统服饰形制；服饰专项证据仍薄。">
+      <div class="cardhead"><code>GEO-41</code><h3>兰坪拉玛人（白族支系）</h3><span class="ptype">支系/族称</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：兰坪（白族拉玛人）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省怒江傈僳族自治州兰坪白族普米族自治县（澜沧江沿岸乡镇）</dd>
+        <dt>支系/片区称谓</dt><dd>白族支系“拉玛人”（又称“那马”；纳西称“那马”或“拉玛”；自称白子/白尼/白伙）</dd>
+        <dt>原文摘录</dt><dd class="quote">“那马”又称“拉玛”，为白族支系，主要分布在兰坪县营盘镇、石登乡、中排乡、河西乡与啦井镇以及维西县等地（S36）；白族拉玛优秀传统民俗文化（S34）</dd>
+        <dt>旧账/报道原说法</dt><dd>lanping 兰坪；基线ACA-12赵佳敏摘要；CON-08年猪饭；round7云南民族博物馆4104“勒墨人”1图</dd>
+        <dt>歧义/边界</dt><dd>①拉玛人/那马人名称并用；②兰坪为白族普米族自治县，14个世居民族（S39）；③博物馆4104标“勒墨人”与兰坪主流支系称谓冲突（见GEO-44）。</dd>
+        <dt>备注</dt><dd>本条只确认族称/分布/行政区，不证明传统服饰形制；服饰专项证据仍薄。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S34;S35;S36;S37;S38;S39;S57</div>
+    </article><article class="card" id="GEO-42" data-check="GEO-42" data-res="确认" data-ev="明确记载" data-text="营盘镇黄梅村委会黄登村 云南省怒江傈僳族自治州兰坪白族普米族自治县营盘镇黄梅村委会黄登村 兰坪·拉玛人（白族） 营盘镇黄梅村委会黄登村（“拉玛民间文化摇篮”；拉玛民俗协会） 黄登为黄梅村委会下自然村；旧账只写营盘镇黄登村；无传统服饰实物/照片。 拉玛“开益”/腊八祭天牛节（s35）；当代定制拉玛服装为活动服（s38），不作传统形制。">
+      <div class="cardhead"><code>GEO-42</code><h3>营盘镇黄梅村委会黄登村</h3><span class="ptype">自然村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：兰坪·拉玛人（白族）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省怒江傈僳族自治州兰坪白族普米族自治县营盘镇黄梅村委会黄登村</dd>
+        <dt>支系/片区称谓</dt><dd>营盘镇黄梅村委会黄登村（“拉玛民间文化摇篮”；拉玛民俗协会）</dd>
+        <dt>原文摘录</dt><dd class="quote">这位从被誉为“拉玛民间文化摇篮”的营盘镇黄梅村委会黄登村走出的老人……（S35）；青山环抱的营盘镇黄梅村委会黄登村……咱们拉玛人讲究和睦……拉玛民俗协会骨干（S34）</dd>
+        <dt>旧账/报道原说法</dt><dd>round3 LANPING-LAMA-2026 年猪饭：营盘镇黄登村；2图活动语境</dd>
+        <dt>歧义/边界</dt><dd>黄登为黄梅村委会下自然村；旧账只写营盘镇黄登村；无传统服饰实物/照片。</dd>
+        <dt>备注</dt><dd>拉玛“开益”/腊八祭天牛节（S35）；当代定制拉玛服装为活动服（S38），不作传统形制。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S34;S35</div>
+    </article><article class="card" id="GEO-43" data-check="GEO-43" data-res="确认" data-ev="明确记载" data-text="河西乡共兴村 云南省怒江傈僳族自治州兰坪白族普米族自治县河西乡共兴村 兰坪·拉玛人（白族） 河西乡共兴村（共兴村拉玛人文化保护区；拉玛人传统文化生态保护区） 共兴村委会驻地高山井（高轩井）；不是“共兴村拉玛人文化保护区”= 行政村/自然村的混同（保护区以村名）。 拉玛文化/习俗保留较完整；有傩戏《杯日往》/州级文化传统村落（s19）。">
+      <div class="cardhead"><code>GEO-43</code><h3>河西乡共兴村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：兰坪·拉玛人（白族）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省怒江傈僳族自治州兰坪白族普米族自治县河西乡共兴村</dd>
+        <dt>支系/片区称谓</dt><dd>河西乡共兴村（共兴村拉玛人文化保护区；拉玛人传统文化生态保护区）</dd>
+        <dt>原文摘录</dt><dd class="quote">共兴村委会地处河西乡北边，距乡政府所在地3公里……2005年，兰坪县人民政府核准公布“共兴村拉玛人文化保护区”，2009年，列入省级非物质文化遗产项目《民歌开益》传习点，2018年，州人民政府核准公布“兰坪县河西乡共兴村拉玛人传统文化生态保护区”。</dd>
+        <dt>旧账/报道原说法</dt><dd>branch-history 兰坪仅学术摘要；未到村；共兴村未收</dd>
+        <dt>歧义/边界</dt><dd>共兴村委会驻地高山井（高轩井）；不是“共兴村拉玛人文化保护区”= 行政村/自然村的混同（保护区以村名）。</dd>
+        <dt>备注</dt><dd>拉玛文化/习俗保留较完整；有傩戏《杯日往》/州级文化传统村落（S19）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S19</div>
+    </article><article class="card" id="GEO-44" data-check="GEO-44" data-res="存疑" data-ev="存疑" data-text="云南民族博物馆4104（白族女服/勒墨人/云南兰坪） 馆卡仅注“云南兰坪”，未注县以下 白族支系“勒墨人”（云南兰坪） 馆卡原文：“白族支系‘勒墨人’传统服装” 馆卡把“勒墨人”与“云南兰坪”并置；公开民族志/论文记勒墨人主要在碧江、福贡、泸水、维西（s55/s56），兰坪主流为那马/拉玛人（s36/s37）；不能直接把4104当兰坪拉玛人传统服饰标准器，也不能擅自改馆卡。 建议：保留馆卡原文；另立“兰坪拉玛人/那马人”档；如要等同需馆方征集卡或分类依据。旧账round7已按馆卡登记，未改。">
+      <div class="cardhead"><code>GEO-44</code><h3>云南民族博物馆4104（白族女服/勒墨人/云南兰坪）</h3><span class="ptype">馆藏藏品卡（支系标签核对）</span></div>
+      <div class="tags"><span class="badge bad">存疑</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-doubt">支系：存疑</span> <span class="claimed">旧档称谓：白族支系“勒墨人”（云南兰坪）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>馆卡仅注“云南兰坪”，未注县以下</dd>
+        <dt>支系/片区称谓</dt><dd>馆卡原文：“白族支系‘勒墨人’传统服装”</dd>
+        <dt>原文摘录</dt><dd class="quote">白族女服｜传统服装｜云南兰坪 麻、贝质｜白族支系“勒墨人”传统服装（S54）；“勒墨”有4000人(1950年)，分布在碧江、维西、福贡等县，其中，以碧江县最多（S55）</dd>
+        <dt>旧账/报道原说法</dt><dd>round7 YNN 4104；branch-scope兰坪 net_new 1；馆卡原始标签“勒墨人”；无馆藏号/年代/尺寸</dd>
+        <dt>歧义/边界</dt><dd>馆卡把“勒墨人”与“云南兰坪”并置；公开民族志/论文记勒墨人主要在碧江、福贡、泸水、维西（S55/S56），兰坪主流为那马/拉玛人（S36/S37）；不能直接把4104当兰坪拉玛人传统服饰标准器，也不能擅自改馆卡。</dd>
+        <dt>备注</dt><dd>建议：保留馆卡原文；另立“兰坪拉玛人/那马人”档；如要等同需馆方征集卡或分类依据。旧账round7已按馆卡登记，未改。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S54;S55;S56;S36</div>
+    </article><article class="card" id="GEO-45" data-check="GEO-45" data-res="确认" data-ev="明确记载" data-text="宾川县大营镇萂村 云南省大理白族自治州宾川县大营镇萂村村委会 宾川（萂村） 宾川·萂村（萂（wō）村；千年白族古村落；萂村白族传统文化保护区） 旧账/任务单出现“荛村”异写；公开检索无“荛村”，仅“萂（wō）村”，疑为形近/ocr误写（见geo-46）。 玄金花（1930年生，萂村人，白族）与《萂村》画册；萂村非遗白族剪纸/刺绣/纸扎（s23）。">
+      <div class="cardhead"><code>GEO-45</code><h3>宾川县大营镇萂村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：宾川（萂村）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州宾川县大营镇萂村村委会</dd>
+        <dt>支系/片区称谓</dt><dd>宾川·萂村（萂（Wō）村；千年白族古村落；萂村白族传统文化保护区）</dd>
+        <dt>原文摘录</dt><dd class="quote">在宾川县大营镇有一个千年白族古村落……它有一个有趣的名字——萂（Wō）村，建村于唐代……2006年5月，萂村白族传统文化保护区被省人民政府列入《云南省第一批非物质文化遗产保护名录》……2007年1月被云南省列为历史文化名村（S24）</dd>
+        <dt>旧账/报道原说法</dt><dd>binchuan 宾川；round4/5 萂村画册/玄金花；旧账用“萂村”</dd>
+        <dt>歧义/边界</dt><dd>旧账/任务单出现“荛村”异写；公开检索无“荛村”，仅“萂（Wō）村”，疑为形近/OCR误写（见GEO-46）。</dd>
+        <dt>备注</dt><dd>玄金花（1930年生，萂村人，白族）与《萂村》画册；萂村非遗白族剪纸/刺绣/纸扎（S23）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S23;S24</div>
+    </article><article class="card" id="GEO-46" data-check="GEO-46" data-res="未找到" data-ev="存疑" data-text="“荛村”（疑误地名） 公开检索未见“荛村”；疑为“萂村”形近/ocr误写 报道/任务单所列“荛村” 未找到 公开检索无“荛村”；若报告出现“荛村”，应回查是否指宾川大营镇萂村；未核前不得写成已确认村名。 不把推断当定论：仅列“疑为萂村之误”，需原报道上下文或作者/地名部门确认。">
+      <div class="cardhead"><code>GEO-46</code><h3>“荛村”（疑误地名）</h3><span class="ptype">疑误地名</span></div>
+      <div class="tags"><span class="badge bad">未找到</span> <span class="badge ev-doubt">行政：存疑</span> <span class="badge ev-doubt">支系：存疑</span> <span class="claimed">旧档称谓：报道/任务单所列“荛村”</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>公开检索未见“荛村”；疑为“萂村”形近/OCR误写</dd>
+        <dt>支系/片区称谓</dt><dd>未找到</dd>
+        <dt>原文摘录</dt><dd class="quote">它有一个有趣的名字——萂（Wō）村……“萂”字，在字典里查不到，在近代地图中找不着，外地来的书信也只用“窝”“凹”“挝”等同音字代替（S24）</dd>
+        <dt>旧账/报道原说法</dt><dd>旧账未见“荛村”；round4/5均作“萂村”</dd>
+        <dt>歧义/边界</dt><dd>公开检索无“荛村”；若报告出现“荛村”，应回查是否指宾川大营镇萂村；未核前不得写成已确认村名。</dd>
+        <dt>备注</dt><dd>不把推断当定论：仅列“疑为萂村之误”，需原报道上下文或作者/地名部门确认。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S24</div>
+    </article><article class="card" id="GEO-47" data-check="GEO-47" data-res="确认" data-ev="明确记载" data-text="宾川县鸡足山镇沙址村 云南省大理白族自治州宾川县鸡足山镇沙址村 宾川·鸡足山 宾川·鸡足山沙址村（典型白族村落；鸡足山镇政治经济文化中心） 沙址村为行政村，寺前/白草龙（百草龙）为自然村；旧账写“沙址村委会白草龙村”与官方“百草龙”并存。 沙址村地处鸡足山南麓；省级旅游名村/中国少数民族特色村寨（s20）。">
+      <div class="cardhead"><code>GEO-47</code><h3>宾川县鸡足山镇沙址村</h3><span class="ptype">行政村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：宾川·鸡足山</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州宾川县鸡足山镇沙址村</dd>
+        <dt>支系/片区称谓</dt><dd>宾川·鸡足山沙址村（典型白族村落；鸡足山镇政治经济文化中心）</dd>
+        <dt>原文摘录</dt><dd class="quote">沙址村是一个典型的白族村落，辖寺前村、百草龙、萝卜地等11个自然村，是鸡足山镇政治、经济、文化中心。</dd>
+        <dt>旧账/报道原说法</dt><dd>binchuan 宾川 / BINCHUAN-JIZUSHAN；round3白草龙/寺前村</dd>
+        <dt>歧义/边界</dt><dd>沙址村为行政村，寺前/白草龙（百草龙）为自然村；旧账写“沙址村委会白草龙村”与官方“百草龙”并存。</dd>
+        <dt>备注</dt><dd>沙址村地处鸡足山南麓；省级旅游名村/中国少数民族特色村寨（S20）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S20</div>
+    </article><article class="card" id="GEO-48" data-check="GEO-48" data-res="确认" data-ev="明确记载" data-text="鸡足山镇沙址村委会寺前村 云南省大理白族自治州宾川县鸡足山镇沙址村委会寺前村 宾川·鸡足山（白族） 鸡足山镇沙址村寺前村（白族刺绣；李泽芬/乔素珍） 寺前村是自然村（沙址村辖），不是行政村；李泽芬/乔素珍人物与图片无逐图绑定。 白族刺绣：荷包/绣花鞋/童帽；火把节丢荷包习俗（s21）。">
+      <div class="cardhead"><code>GEO-48</code><h3>鸡足山镇沙址村委会寺前村</h3><span class="ptype">自然村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：宾川·鸡足山（白族）</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州宾川县鸡足山镇沙址村委会寺前村</dd>
+        <dt>支系/片区称谓</dt><dd>鸡足山镇沙址村寺前村（白族刺绣；李泽芬/乔素珍）</dd>
+        <dt>原文摘录</dt><dd class="quote">家住寺前村的李泽芬还擅长缝制荷包、绣花鞋、凉鞋、小孩各年龄段的帽子等白族绣品（S21）；沙址村……辖寺前村……（S20）</dd>
+        <dt>旧账/报道原说法</dt><dd>round3 BC 寺前村李泽芬；逐图人物未绑定</dd>
+        <dt>歧义/边界</dt><dd>寺前村是自然村（沙址村辖），不是行政村；李泽芬/乔素珍人物与图片无逐图绑定。</dd>
+        <dt>备注</dt><dd>白族刺绣：荷包/绣花鞋/童帽；火把节丢荷包习俗（S21）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S20;S21</div>
+    </article><article class="card" id="GEO-49" data-check="GEO-49" data-res="确认" data-ev="明确记载" data-text="鸡足山镇沙址村委会白草龙村（百草龙） 云南省大理白族自治州宾川县鸡足山镇沙址村委会白草龙村 宾川·鸡足山/沙址白草龙村 鸡足山镇沙址村白草龙村（白族村寨；白族刺绣万莲） 同一官方融媒既作“白草龙”（2021/2026）又作“百草龙”（2023）；自然村，属沙址村委会；不是行政村。 万莲72岁白族刺绣；2026文述79户近400人；与s20/s21/s22同村异写。">
+      <div class="cardhead"><code>GEO-49</code><h3>鸡足山镇沙址村委会白草龙村（百草龙）</h3><span class="ptype">自然村</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：宾川·鸡足山/沙址白草龙村</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>云南省大理白族自治州宾川县鸡足山镇沙址村委会白草龙村</dd>
+        <dt>支系/片区称谓</dt><dd>鸡足山镇沙址村白草龙村（白族村寨；白族刺绣万莲）</dd>
+        <dt>原文摘录</dt><dd class="quote">鸡足山镇沙址村委会白草龙村，全村共七十九户、近四百人……这座秀美的白族村寨（S22）；沙址村……辖寺前村、百草龙、萝卜地等11个自然村（S20）</dd>
+        <dt>旧账/报道原说法</dt><dd>round3 沙址村委会白草龙村万莲（72岁）；11图；逐图人物未绑定</dd>
+        <dt>歧义/边界</dt><dd>同一官方融媒既作“白草龙”（2021/2026）又作“百草龙”（2023）；自然村，属沙址村委会；不是行政村。</dd>
+        <dt>备注</dt><dd>万莲72岁白族刺绣；2026文述79户近400人；与S20/S21/S22同村异写。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S20;S21;S22</div>
+    </article><article class="card" id="GEO-50" data-check="GEO-50" data-res="确认" data-ev="明确记载" data-text="洱海东岸/“海东”片区（广义） 大理市洱海东岸地区（双廊镇、挖色镇、海东镇区等） 旧账“海东”档易混 洱海东岸/东育片区（跨双廊、挖色、海东）；不等于海东镇 “海东”在今日既可指海东镇，也可泛指洱海东岸片区；宾川州志“海东”是宾川州属区名（branch-history）。 建议旧账：涉及“海东”的图注先标“镇/片区未定”，再看原文语境；挖色图已归挖色（geo-26）。">
+      <div class="cardhead"><code>GEO-50</code><h3>洱海东岸/“海东”片区（广义）</h3><span class="ptype">片区名（非乡镇）</span></div>
+      <div class="tags"><span class="badge ok">确认</span> <span class="badge ev-explicit">行政：明确记载</span> <span class="badge ev-explicit">支系：明确记载</span> <span class="claimed">旧档称谓：旧账“海东”档易混</span></div>
+      <dl>
+        <dt>行政隶属</dt><dd>大理市洱海东岸地区（双廊镇、挖色镇、海东镇区等）</dd>
+        <dt>支系/片区称谓</dt><dd>洱海东岸/东育片区（跨双廊、挖色、海东）；不等于海东镇</dd>
+        <dt>原文摘录</dt><dd class="quote">东育：洱海东岸地区主要包括双廊镇、挖色镇和海东镇区等（S13）；挖色镇……北与双廊镇接壤，南临海东镇（S12）</dd>
+        <dt>旧账/报道原说法</dt><dd>旧账“大理·海东”档与州政府图注“大理海东挖色服饰”；“海东”有镇/片区两义</dd>
+        <dt>歧义/边界</dt><dd>“海东”在今日既可指海东镇，也可泛指洱海东岸片区；宾川州志“海东”是宾川州属区名（branch-history）。</dd>
+        <dt>备注</dt><dd>建议旧账：涉及“海东”的图注先标“镇/片区未定”，再看原文语境；挖色图已归挖色（GEO-26）。</dd>
+      </dl>
+      <div class="src">来源（纯文本）：S12;S13</div>
+    </article></div>
+</section>
+
+<section id="review">
+<h2>五、逐条复核表（review.csv，50 行）</h2>
+<p class="refs">证据层级只用“明确记载 / 间接推断 / 存疑”；推断不写成定论。表格可横向滚动查看。</p>
+<div class="tablewrap"><table class="dense"><thead><tr><th>复核ID</th><th>核对ID</th><th>地名</th><th>旧账问题</th><th>核对发现</th><th>证据层级</th><th>结论</th><th>已确认</th><th>歧义/未决</th><th>建议</th><th>来源</th><th>备注</th></tr></thead><tbody><tr><td>RV-01</td><td>GEO-01</td><td>凤羽（镇）</td><td>洱源·凤羽；基线研究19；轮3/4/5定向补证；凤凰帽原刊待补</td><td>凤羽镇……下辖凤翔、凤河、起凤、振兴、上寺、源胜、白米、江登、庄上9个村委会，45个自然村……白族占总人口的98%</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州洱源县凤羽镇（辖9村委会、45自然村、121村民小组）（明确记载）；支系：洱源·凤羽（凤羽白族服饰/凤凰帽）（明确记载）</td><td>报道常以“凤羽”指凤羽镇/凤羽坝子，非单一行政村；村籍须看是否写明凤翔/源胜等村。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S01;S02;S03;S27</td><td>镇级归属与白族比例明确；洱源县政府图说称凤凰帽原名鱼尾帽、别称凤冠帽/姑姑帽/底弟帽/鼓钉帽（S03）。</td></tr><tr><td>RV-02</td><td>GEO-02</td><td>凤翔村（凤翔书院）</td><td>round5 中国妇女网凤羽布扎3图；round5 云南网凤羽古镇5图（建筑/景观排除）</td><td>在云南洱源凤羽凤翔书院内……张灼燕正和姑姑、奶奶一起招呼着往来游客……凤羽镇独有的凤凰帽</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州洱源县凤羽镇凤翔村（明确记载）；支系：洱源·凤羽（凤翔书院布扎/凤凰帽传播场景）（明确记载）</td><td>报道只写凤羽凤翔书院，未直书院所属行政村；洱源县概述列凤翔村，维基文保列表作凤翔村委会凤翔村（间接）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S01;S27</td><td>布扎/凤凰帽为非遗手作场景，非全村日常服式；赵小会90岁（图注）。</td></tr><tr><td>RV-03</td><td>GEO-03</td><td>源胜村（乡村博物馆）</td><td>round5 云南网乡村博物馆1图（田家乐展演）</td><td>走进大理白族自治州洱源县凤羽镇源胜村村民杨昆河的乡村博物馆……传统农耕工具、民俗手工艺品、乡村绣花服饰、传统大戏“田家乐”道具</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州洱源县凤羽镇源胜村（明确记载）；支系：洱源·凤羽（源胜村乡村博物馆/田家乐）（明确记载）</td><td>“乡村绣花服饰/田家乐”为展陈与民俗展演语境，不证明源胜村日常支系服式。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S01;S28</td><td>源胜为行政村，报道明写“凤羽镇源胜村”。</td></tr><tr><td>RV-04</td><td>GEO-04</td><td>松鹤村</td><td>round4 梅林走秀4图仅活动语境，松鹤村镇属报道未注；注记“公开资料多属茈碧湖镇而非凤羽镇”</td><td>茈碧湖镇辖……果胜、松鹤、哨横13个村委会（S01）；2月7日下午，在风景如画、梅香四溢的洱源县松鹤村……梅林走秀（S68）</td><td>明确记载</td><td>更正</td><td>行政：云南省大理白族自治州洱源县茈碧湖镇松鹤村（明确记载）；支系：茈碧湖镇松鹤村（梅林走秀活动语境，不归凤羽/邓川/右所）（明确记载）</td><td>走秀报道只写“洱源县松鹤村”，未写镇属；洱源县官方县志概述把松鹤列入茈碧湖镇。</td><td>旧账修订时更正地名/层级；旧账原记录不改动，新增对照说明。</td><td>S01;S68</td><td>旧账判断获官方底图确认；不能据走秀图归邓川/右所/凤羽。</td></tr><tr><td>RV-05</td><td>GEO-05</td><td>九河白族乡</td><td>丽江·九河；旧账收丽江日报2024、搜狐2022、丽江网2026；三河—九河对比</td><td>九河乡 11 关上村委会 香格里村委会 甸头村委会 中和村委会 北高寨村委会 南高寨村委会 龙应村委会 九河村委会 河源村委会 金普村委会 九安村委会（S17）</td><td>明确记载</td><td>确认</td><td>行政：云南省丽江市玉龙纳西族自治县九河白族乡（辖11村委会、86村民小组）（明确记载）；支系：丽江·九河（九河白族服饰；白族/纳西族共居）（明确记载）</td><td>“九河”可指九河乡、九河村委会或九河街；九河白族乡≠剑川三河（剑川县金华镇三河村）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S15;S17;S48;S49</td><td>大理市政府2017：多层头巾流行于剑川三河、丽江九河等地（S15）；九河多民族（白/纳西/普米/傈僳等，S49）。</td></tr><tr><td>RV-06</td><td>GEO-06</td><td>九河乡龙应村</td><td>round4 丽江网2026 王四和（市级非遗，龙应村）；2图与旧库同字节</td><td>在白族服饰制作技艺市级非遗代表性传承人、龙应村手艺人王四和的摊位前，不少顾客正在挑选……</td><td>明确记载</td><td>确认</td><td>行政：云南省丽江市玉龙纳西族自治县九河白族乡龙应村（明确记载）；支系：九河白族服饰（龙应村手艺人王四和）（明确记载）</td><td>报道未到自然村/组；王四和为市级非遗，非省级。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S17;S48</td><td>龙应村在S17九河乡11村名单中。</td></tr><tr><td>RV-07</td><td>GEO-07</td><td>九河乡中和村</td><td>round4 丽江网2026 王志先（中和村）</td><td>中和村的王志先从小跟着母亲学习缝制白族服饰，熟悉整套服饰的形制、针法和配色……每逢周六便带着成品赶街子售卖。</td><td>明确记载</td><td>确认</td><td>行政：云南省丽江市玉龙纳西族自治县九河白族乡中和村（明确记载）；支系：九河白族服饰（中和村王志先）（明确记载）</td><td>洱源县邓川镇也有中和村；两地同名不同县，勿混。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S17;S48</td><td>与GEO-12邓川镇中和村区分。</td></tr><tr><td>RV-08</td><td>GEO-08</td><td>六合彝族乡</td><td>heqing-liuhe 鹤庆·六合/中江（待考）；基线研究1；王文铭《鹤庆白族服饰》（2005）四类分区“松桂六合妇女装”；中江仅百科人口摘要</td><td>六合彝族乡是鹤庆县唯一的民族乡，位于鹤庆坝子东南部，距县城70公里……辖……13个村委会……是云南省最早的白依（彝族支系）文化发祥地（S04）</td><td>间接推断</td><td>部分确认</td><td>行政：云南省大理白族自治州鹤庆县六合彝族乡（鹤庆县唯一民族乡；距县城70公里）（明确记载）；支系：鹤庆·六合（王文铭“松桂六合妇女装”）；六合乡公开服饰主体为彝族支系白依人火草衣（间接推断）</td><td>①“松桂六合妇女装”仅见检索摘要/论坛转帖，未获原刊全文/图；②六合乡公开影像为彝族支系白依人火草衣，非白族六合妇女装；③中江已不在六合（GEO-09）。</td><td>已确认部分按层级引用；未确认部分继续标待考，勿放大。</td><td>S04;S33;S62;S63</td><td>建议旧账把“六合/中江”拆档：六合乡白族妇女装待补，中江单列；不能把白依人火草衣充白族六合服。</td></tr><tr><td>RV-09</td><td>GEO-09</td><td>中江</td><td>heqing-liuhe 鹤庆·六合/中江（待考）；中江乡百度百科人口摘要（白族3725人31.6%）</td><td>全镇辖上河川、下河川、炼厂、朵美、后山、洛琅、箐北、龙旦、禾米、禾丰、中江、江东、金河、大箐、龙开口等15个村委会（S05）</td><td>存疑</td><td>更正</td><td>行政：云南省大理白族自治州鹤庆县龙开口镇中江村（明确记载）；支系：中江（今龙开口镇；旧中江乡；不与六合同乡镇）（存疑）</td><td>中江1957年从六合划出设中江乡，后并入龙开口镇；旧“中江乡”不是今六合乡；中江白族人口比例仅百科摘要，未见服饰图文。</td><td>旧账修订时更正地名/层级；旧账原记录不改动，新增对照说明。</td><td>S05;S62;S63</td><td>龙开口镇在鹤庆县东南部金沙江畔，距县城58km，西北与六合相邻（S05）。中江服饰直接材料仍0。</td></tr><tr><td>RV-10</td><td>GEO-10</td><td>保山·阿石寨</td><td>baoshan-ashizhai 保山·阿石寨；基线研究1；CON-09/E-L031；政府文献述7米长白/黑布包头；缺实地公开图</td><td>人们常说的“三寨”，是指保山市隆阳区瓦窑镇的阿石寨、阿依寨和旧寨。过去，这三个传统的白族聚居村落……（S26）；保山阿石寨则用7米多的长白布或黑布作包头（S15）</td><td>明确记载</td><td>确认</td><td>行政：云南省保山市隆阳区瓦窑镇阿石寨村（明确记载）；支系：保山·阿石寨（瓦窑镇白族村落；瓦窑三寨之一）（明确记载）</td><td>阿石寨为行政村、白族占96%以上（百科）；官方公开页仅见村名/村务；无阿石寨实地服饰公开图；“7米包头”为词条式记载，非实测。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S15;S25;S26;S53;S61;S64</td><td>瓦窑镇1990年设瓦窑白族彝族乡（S64，二手）；对襟衣/彩袖筒/长围腰见S53（未署原始出处）；“瓦窑三寨”≠“阿石寨”单村。</td></tr><tr><td>RV-11</td><td>GEO-11</td><td>瓦窑三寨</td><td>round6 瓦窑三寨3图未归支系；正文述三寨白族聚居，逐图仅注“致富产业/笑开颜”</td><td>人们常说的“三寨”，是指保山市隆阳区瓦窑镇的阿石寨、阿依寨和旧寨。过去，这三个传统的白族聚居村落……</td><td>明确记载</td><td>确认</td><td>行政：云南省保山市隆阳区瓦窑镇阿石寨村、阿依寨村、旧寨村（明确记载）；支系：瓦窑三寨（三个传统白族聚居村落；逐图未注村寨）（明确记载）</td><td>“三寨”是三个行政村合称，不是单村；旧图未逐图注村寨/民族，不能当阿石寨实地图。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S25;S26</td><td>阿石寨村入股凤溪玉叶茶叶有限公司发展集体经济（S26）；阿依寨村有青木坡自然村（S25瓦窑镇大事记）。</td></tr><tr><td>RV-12</td><td>GEO-12</td><td>邓川镇</td><td>eryuan-dengchuan 洱源·邓川/右所；基线研究9；round6仅右所镇4图；邓川镇本镇仅目录/摘要</td><td>邓川镇辖新州、旧州、腾龙、中和4个村委会（S01）；邓川镇、右所镇服饰色彩较为明丽（S68）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州洱源县邓川镇（辖4村委会）（明确记载）；支系：洱源·邓川（邓川坝子；梅林走秀报道述邓川镇色彩明丽）（明确记载）</td><td>邓川镇与右所镇为两个镇（旧账合记一支系档）；“邓川坝子”常涵盖右所镇（S71）；邓川镇本身缺可定位服饰单图。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S01;S53;S68</td><td>邓川镇东、南与大理市上关镇接壤，西、北毗邻右所镇；洱源县民族宗教志有“流行于20世纪60年代的邓川地区白族少女头饰”目录（付费未取）。</td></tr><tr><td>RV-13</td><td>GEO-13</td><td>右所镇</td><td>洱源·邓川/右所；round6 右所镇团结村1图+城西村3图；阿吉慧/阿杰慧/阿吉会异体</td><td>右所镇辖右所、三枚、梅和、中所、团结、西湖、幸福、温水、松曲、永安、陈官、焦石、腊坪、起胜14个村委会（S01）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州洱源县右所镇（辖14村委会）（明确记载）；支系：洱源·邓川/右所（右所镇白族刺绣；团结村/城西自然村）（明确记载）</td><td>右所镇南与邓川镇/大理市上关镇相连，西邻凤羽镇，北接茈碧湖/三营，东与鹤庆西邑/黄坪交界（二手）；右所镇辖腊坪村（旧账单列洱源·腊坪支系档）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S01;S53;S68</td><td>“邓川坝子”为跨镇地方用语；右所镇白族刺绣以团结村（阿吉慧）为代表（S70/S71）。</td></tr><tr><td>RV-14</td><td>GEO-14</td><td>右所镇团结村城西自然村</td><td>round6 2016云南日报右所镇团结村1图；霓裳网右所镇城西村3图；阿吉慧/阿杰慧/阿吉会异体写法</td><td>图为被云南省文产办评为“十佳刺绣名村”的洱源右所镇团结村，白族妇女在白族刺绣传承人阿吉慧家相互交流手工刺绣技艺（S70）；团结村委会 城西自然村（S69）</td><td>明确记载</td><td>更正</td><td>行政：云南省大理白族自治州洱源县右所镇团结村委会城西自然村（明确记载）；支系：右所镇团结村城西自然村（白族刺绣；阿吉慧/阿杰慧）（明确记载）</td><td>城西是自然村、属团结村委会，不是独立行政村；媒体“右所镇城西村”为简称；阿吉慧/阿杰慧/阿吉会是否同一人未证（S70/S71）。</td><td>旧账修订时更正地名/层级；旧账原记录不改动，新增对照说明。</td><td>S01;S69;S70;S71</td><td>团结村=省级“十佳刺绣名村”（S70）；2015年田野调查记“团结村委会下的士庞村、绿玉池村、城西村”（检索摘要）。</td></tr><tr><td>RV-15</td><td>GEO-15</td><td>右所镇腊坪村</td><td>eryuan-laping 洱源·腊坪；基线研究1；省博2020展签仅标题+描述，无藏品号/年代/采集地</td><td>右所镇辖……腊坪……14个村委会（S01）；洱源腊坪白族新娘服 头戴多层挑花带绒球包头……（S44）</td><td>间接推断</td><td>部分确认</td><td>行政：云南省大理白族自治州洱源县右所镇腊坪村（明确记载）；支系：洱源·腊坪（行政属右所镇；与西山/乔后关系待考）（间接推断）</td><td>旧账把腊坪单列支系档，但行政上腊坪村属右所镇；其与西山/乔后/右所坝区的支系关系缺直接材料。</td><td>已确认部分按层级引用；未确认部分继续标待考，勿放大。</td><td>S01;S44</td><td>省博展品标签明确“洱源腊坪白族新娘服”；但展签不提供村以下/山系归属。</td></tr><tr><td>RV-16</td><td>GEO-16</td><td>喜洲村（喜洲本村）</td><td>dali-xizhou 大理·喜洲（待考）；基线研究1；round4芸作按正文归周城；round6喜洲本村仍0</td><td>包括喜洲村、周城村、上关村……13个村委会……中心镇区：喜洲镇镇政府驻地，主要为喜洲村（S11）</td><td>间接推断</td><td>部分确认</td><td>行政：云南省大理白族自治州大理市喜洲镇喜洲村（喜洲镇13行政村之一）（明确记载）；支系：大理·喜洲（洱滨区共享风格；本村独立服饰材料仍缺）（存疑）</td><td>喜洲镇/喜洲村/周城村三层混用；媒体“喜洲小院/坐落于喜洲的芸作银绣坊”实际在周城村（S41/S42）；“喜洲”作为洱滨区风格名不等于喜洲村。</td><td>已确认部分按层级引用；未确认部分继续标待考，勿放大。</td><td>S10;S11;S41;S42</td><td>本村独立服饰图/馆藏仍0；不能把芸作图归喜洲村。建议保持“喜洲（村）待补”。</td></tr><tr><td>RV-17</td><td>GEO-17</td><td>周城村</td><td>dali-zhoucheng 大理·周城；round6 芸作5图归周城；round7 周城新娘/新郎服；8图</td><td>周城村地处大理市喜洲镇北部，有着“白族第一村”之称，99%的村民为白族……工作坊里的9位绣娘都是周城村村民（S42）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州大理市喜洲镇周城村（明确记载）；支系：大理·周城（白族第一村；扎染/周城新娘新郎服/芸作银绣工作坊）（明确记载）</td><td>周城村属喜洲镇，不是独立镇；“喜洲小院”指周城村芸作，非喜洲村。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S10;S11;S15;S41;S42;S44</td><td>S10/S11均列周城村为喜洲镇13行政村之一；S15扎染头巾主要流行于大理周城地区。</td></tr><tr><td>RV-18</td><td>GEO-18</td><td>喜洲镇上关村</td><td>旧账有dali-shangguan“大理·上关/双廊”，未区分上关镇与喜洲镇上关村</td><td>作为大理“风花雪月”四绝之上关花，坐落于喜洲镇上关村……龙首关（S14）；喜洲镇……上关村……13个村委会（S11）</td><td>存疑</td><td>存疑</td><td>行政：云南省大理白族自治州大理市喜洲镇上关村（别名龙首关；上关花故里）（明确记载）；支系：喜洲镇上关村（龙首关/上关花故里；属喜洲镇）（明确记载）</td><td>上关有两义：①上关镇（原江尾镇，2004划归大理市更名）；②喜洲镇上关村（龙首关/上关花）。省博2020“上关鱼尾帽金花服”未注镇/村，不能判定属哪一个。</td><td>标注存疑/未定，不作定论；补证后再定。</td><td>S10;S11;S14;S58</td><td>关键歧义项。建议旧账拆档或标“上关（镇/村未定）”；不可把上关村并入上关镇。</td></tr><tr><td>RV-19</td><td>GEO-19</td><td>银桥镇</td><td>dali-yinqiao 大理·银桥/湾桥/凤仪（待考）；round4银桥茶厂8图；新京报西城尾4图</td><td>银桥镇……磻溪村委会、新邑村委会、阳波村委会、马久邑村委会、五里桥村委会、双阳村委会、鹤阳村委会、银桥村委会8个村委会（S10）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州大理市银桥镇（辖8村委会）（明确记载）；支系：大理·银桥（镇级）；服饰材料为银桥茶厂采茶场景/西城尾老年组（明确记载）</td><td>银桥镇≠湾桥镇；旧账合记待考档，应按S09拆为银桥镇、湾桥镇、凤仪镇三块。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S09;S10;S43;S50</td><td>银桥镇在苍山三阳峰下；湾桥镇古生村另属（GEO-23）。</td></tr><tr><td>RV-20</td><td>GEO-20</td><td>银桥茶厂/银桥村</td><td>round4 DALIRM-TEA-YOUTH-2022 8图仅群体“白族少男少女”；逐图无姓名/年龄/村籍</td><td>银桥镇三阳峰山脚下有着千亩茶园……我们银桥茶厂1956年建厂到现在，茶园面积有230多亩……银桥茶厂是我们村委会的集体资产</td><td>间接推断</td><td>部分确认</td><td>行政：云南省大理白族自治州大理市银桥镇银桥村委会（明确记载）；支系：银桥镇银桥村（银桥茶厂1956年建厂；三阳峰山脚茶园）（明确记载）</td><td>茶厂为银桥村委会集体资产，可定位银桥镇银桥村；但采茶8图未逐人注村籍，不能把每人都写成银桥村村民。</td><td>已确认部分按层级引用；未确认部分继续标待考，勿放大。</td><td>S43</td><td>来源为大理融媒微信（验证页未绕，检索索引摘要）及腾讯新闻镜像（S43）；人物身份格仍缺。</td></tr><tr><td>RV-21</td><td>GEO-21</td><td>银桥镇西城尾村</td><td>round4 XINJINGBAO-YINQIAO-2024 4图与旧库/旧索引同画面；记者朱清华；图源小红书@是子鱼呀</td><td>为银桥镇西城尾村的老人策划了这次拍摄……四位奶奶……最年长的95岁（S50）；西城尾自然村，隶属于……银桥镇新邑村委会……是村委会所在地（S51）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州大理市银桥镇新邑村委会西城尾自然村（明确记载）；支系：银桥镇新邑村委会西城尾村（白族老人日常装组照）（明确记载）</td><td>西城尾是自然村、属新邑村委会；媒体简称“银桥镇西城尾村”。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S10;S50;S51</td><td>4图为老年组照，姓名/年龄仅部分原注；原图源小红书，授权/肖像同意未核。</td></tr><tr><td>RV-22</td><td>GEO-22</td><td>湾桥镇</td><td>dali-yinqiao含湾桥；round4古生村3图</td><td>湾桥镇……石岭村委会、中庄村委会、上阳溪村委会、向阳溪村委会、甸中村委会、云峰村委会、湾桥村委会7个村委会</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州大理市湾桥镇（辖7村委会）（明确记载）；支系：大理·湾桥（镇级）（明确记载）</td><td>旧账把湾桥并入银桥/湾桥/凤仪待考档；行政上湾桥镇独立（7村）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S10</td><td>湾桥镇与银桥镇相邻；古生村属中庄村委会（GEO-23）。</td></tr><tr><td>RV-23</td><td>GEO-23</td><td>湾桥镇中庄村古生村</td><td>round4 GUSHENG-CNAP-2019 3图；湾桥镇古生村</td><td>古生自然村属湾桥镇中庄村委会，西靠大丽路，东临洱海，南至石岭村，北与向阳溪村接壤……白族服饰崇尚白色，大理一带的妇女多穿白上衣、红坎肩或是浅蓝色上衣配丝绒黑坎肩……</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州大理市湾桥镇中庄村委会古生自然村（明确记载）；支系：湾桥镇中庄村委会古生自然村（白族传统村落）（明确记载）</td><td>正文开头误写“大湾桥古生村”，应为湾桥镇；古生为自然村非行政村。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S10;S45</td><td>3图“白族赶早集/扎染/与阿婆合影”为活动语境；不据以定古生村日常支系服式。</td></tr><tr><td>RV-24</td><td>GEO-24</td><td>双廊镇</td><td>dali-shangguan 大理·上关/双廊；round6王秉秀7图；2021人民日报88岁/18岁嫁到双廊</td><td>双廊镇于2004年从洱源县划归大理市，位于大理市东北端，洱海东北岸，东靠鸡足山，南接挖色镇，北连上关镇（S65）；双廊镇……伙山村委会……7个村委会（S10）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州大理市双廊镇（辖7村委会）（明确记载）；支系：大理·双廊（镇级；2004年由洱源县划归大理市）（明确记载）</td><td>双廊镇与上关镇并列（北连上关镇），旧账合记“上关/双廊”；双廊镇≠双廊村。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S09;S10;S65</td><td>2004年与上关镇（原江尾镇）同批由洱源县划入大理市（S16/S65）。</td></tr><tr><td>RV-25</td><td>GEO-25</td><td>双廊镇伙山村</td><td>dali-shangguan 王秉秀（2021人民日报88岁/18岁嫁到双廊；2026云南日报92岁；2026-06预览93岁/2026-07另稿92岁）；未到村</td><td>云南省大理白族自治州大理市双廊镇伙山村春意盎然，白族农民画社里暖意融融……画社成员、93岁的“老外婆”王秉秀（S40）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州大理市双廊镇伙山村（明确记载）；支系：双廊镇伙山村（白族农民画社；王秉秀居住村）（明确记载）</td><td>王秉秀居住/活动在伙山村；2021“18岁嫁到双廊”未注村；年龄88/92/93随年份与稿件不同，按原文分记。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S10;S40;S52</td><td>旧账只写“双廊”，建议补至双廊镇伙山村；画社绘画/日常装为当代语境，非新娘装。</td></tr><tr><td>RV-26</td><td>GEO-26</td><td>挖色镇</td><td>dali-wase 大理·挖色；州政府图注“大理海东挖色服饰”归挖色；省博展签无挖色</td><td>地处大理市中东部，洱海东岸，北与双廊镇接壤，南临海东镇，东与宾川县鸡足山镇毗邻……辖6个行政村……国土面积106.80平方公里……20个自然村（S12）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州大理市挖色镇（辖6行政村、20自然村、106.80平方千米）（明确记载）；支系：大理·挖色（洱海东岸；北接双廊、南临海东）（明确记载）</td><td>州政府图注“大理海东挖色服饰”中的“海东”是洱海东岸片区（广义），不是海东镇；挖色镇与海东镇为并列乡镇（S12）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S10;S12;S13</td><td>旧账把该图归挖色正确；勿因“海东”二字改归海东镇。</td></tr><tr><td>RV-27</td><td>GEO-27</td><td>海东镇</td><td>dali-haidong 大理·海东；round7 省博“海东老年赶会服”2图；branch-history：宾川州志“海东”≠今海东镇</td><td>海东镇……向阳村委会、名庄村委会、金梭岛村委会、上登村委会、文武村委会、文笔村委会、南村村委会、上和村委会8个村委会（S10）；东育：洱海东岸地区主要包括双廊镇、挖色镇和海东镇区等（S13）</td><td>间接推断</td><td>部分确认</td><td>行政：云南省大理白族自治州大理市海东镇（辖8行政村；镇政府驻向阳村）（明确记载）；支系：大理·海东（镇级；与广义“洱海东岸/海东片区”需区分）（间接推断）</td><td>①“海东”可指海东镇或泛指洱海东岸（双廊、挖色、海东镇区）；②省博展签只写“海东”，无村名/镇名；③《宾川州志》“海东”为宾川州属区名，不能当今日海东镇。</td><td>已确认部分按层级引用；未确认部分继续标待考，勿放大。</td><td>S10;S12;S13;S44</td><td>海东镇与挖色镇、双廊镇并列（S12/S13）；旧账“海东”档需注明是镇名还是片区名。</td></tr><tr><td>RV-28</td><td>GEO-28</td><td>上关镇</td><td>dali-shangguan 大理·上关/双廊；round7 省博“上关鱼尾帽金花服”2图；旧账未区分上关镇/喜洲镇上关村</td><td>上关镇……马甲邑村委会、青索村委会、大把关村委会、兆邑村委会、漏邑村委会、沙坪村委会、东沙坪村委会、大排村委会、江尾村委会、大营村委会、河尾村委会、马厂村委会、海潮河村委会13个村委会（S10）；原名为洱源县江尾卫生院。于2004年1月行政区划大理管辖后，更名为大理市上关镇卫生院（S16）</td><td>间接推断</td><td>部分确认</td><td>行政：云南省大理白族自治州大理市上关镇（原洱源县江尾镇；2004年1月划归大理市并更名）（明确记载）；支系：大理·上关镇（原江尾镇；与喜洲镇上关村不同）（明确记载）</td><td>①上关镇=原江尾镇（2004划入大理市更名）；②喜洲镇另有上关村（龙首关/上关花，GEO-18）；③省博“上关鱼尾帽金花服”只写“上关”，可能指镇或村，不能定论；④上关镇与双廊镇并列。</td><td>已确认部分按层级引用；未确认部分继续标待考，勿放大。</td><td>S10;S16;S44;S59;S65</td><td>S16直链现404，引文来自官方站检索索引摘要；2004调整另见S65。上关镇与双廊镇相邻。</td></tr><tr><td>RV-29</td><td>GEO-29</td><td>上关镇江尾村</td><td>旧账未单列江尾村；“江尾”出现在凤凰帽流行范围（邓川、右所、上关、江尾、双廊）中</td><td>上关镇……江尾村委会（S10）；江尾村隶属大理市上关镇……现为上关镇镇府所在地（S59，二手）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州大理市上关镇江尾村（明确记载）；支系：上关镇江尾村（上关镇政府所在地；旧江尾镇）（明确记载）</td><td>江尾为行政村；旧江尾镇2004年更名上关镇，江尾村≠江尾镇。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S10;S16;S59</td><td>镇政府驻地为二手百科；S10证江尾村属上关镇；S16证原江尾卫生院更名。</td></tr><tr><td>RV-30</td><td>GEO-30</td><td>甸南</td><td>heqing-diannan 鹤庆·甸南；彩龙婚礼帖标题“鹤庆甸南”；杨芝雄/杨文焕；旧账按“甸南”片区归档</td><td>甸南刺绣属于鹤庆县省级非物质文化遗产项目甸南新娘装制作技艺，主要流传于坝子最南端甸南地区的金墩乡（S07）</td><td>明确记载</td><td>更正</td><td>行政：云南省大理白族自治州鹤庆县金墩乡（甸南地区；现行无“甸南镇/乡”）（明确记载）；支系：鹤庆·甸南（甸南刺绣/甸南白族新娘装/甸南新娘装制作技艺）（明确记载）</td><td>甸南不是乡镇名（现行鹤庆县无甸南镇/乡）；是坝子南部传统片区名，官方明确主要流传于金墩乡；报道标题“鹤庆甸南”不讲村。</td><td>旧账修订时更正地名/层级；旧账原记录不改动，新增对照说明。</td><td>S06;S07;S46;S47;S67</td><td>关键更正项：旧账/报告若把甸南当行政区，应改为“鹤庆县金墩乡（甸南片区）”。</td></tr><tr><td>RV-31</td><td>GEO-31</td><td>金墩乡化龙村</td><td>round6 杨文焕（金墩乡化龙村，省级非遗，年过七旬）；round6取8图（甸南妇女装/绣坊，非新娘装全套）</td><td>她出生于鹤庆县金墩乡化龙村，母亲是当地有名的绣娘……白族服饰（甸南新娘装制作技艺）……省级非物质文化遗产代表性传承人杨文焕（S46）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州鹤庆县金墩乡化龙村（明确记载）；支系：金墩乡化龙村（甸南新娘装/白族刺绣）（明确记载）</td><td>报道未逐图题名；杨文焕与杨芝雄不是同一人；图片不等于“新娘装全套”。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S06;S46</td><td>化龙村亦为“省级十佳刺绣名村”之一（大理日报微信/检索摘要）；省级非遗项目“白族服饰（鹤庆甸南新娘装）”。</td></tr><tr><td>RV-32</td><td>GEO-32</td><td>金墩乡银河村赵家登</td><td>round4 新华网杨芝雄（年过七旬、甸南新娘装传承人）；round6 鹤庆通讯2022 67岁/村籍</td><td>今年67岁的杨芝雄，是金墩乡银河村赵家登自然村人，现居住在云鹤镇振兴小区（S47）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州鹤庆县金墩乡银河村委会赵家登自然村（明确记载）；支系：金墩乡银河村赵家登自然村（杨芝雄；现居云鹤镇振兴小区）（明确记载）</td><td>杨芝雄现居云鹤镇，籍贯/出生地金墩乡银河村赵家登；不要把现居地当村籍。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S06;S47</td><td>新华网称年过七旬（2026）/鹤庆通讯67岁（2022），随年份不同；杨芝雄为县级非遗（鹤庆县第十批）与杨文焕省级不同。</td></tr><tr><td>RV-33</td><td>GEO-33</td><td>彩龙社区</td><td>round4/5 CLZG-DIANNAN-WEDDING-2021；彩龙社区帖；作者踏雪轻鸿自述新娘；旧账8图同字节</td><td>彩龙社区是目前云南省唯一在运营的具有合法资质的新型互动社区……2008年纳入昆明市委、市政府主办的昆明信息港（S66）；鹤庆甸南白族婚礼 踏雪轻鸿 大理鹤庆的白族婚礼前后有三天（S67）</td><td>存疑</td><td>更正</td><td>行政：昆明信息港彩龙社区（clzg.cn；2007-01-01上线，2008年纳入昆明信息港）（明确记载）；支系：平台名；帖文自述“大理鹤庆的白族婚礼”，标题“鹤庆甸南”；无村名（存疑）</td><td>彩龙社区是网站/互动社区，不是村名；帖文只到鹤庆/甸南，无村名；“甸南”是片区名非乡镇。</td><td>旧账修订时更正地名/层级；旧账原记录不改动，新增对照说明。</td><td>S07;S66;S67</td><td>必须从“具体村”名单中剔除；只能记作来源平台。作者村籍/摄影者/授权仍未证。</td></tr><tr><td>RV-34</td><td>GEO-34</td><td>沙溪镇</td><td>jianchuan-shaxi 剑川·沙溪（待考）；round3太子会7图；FOL-08米子坪山花服；云南非遗保护区</td><td>沙溪镇位于剑川县西南部，距县城32公里，下辖14个村委会，49个自然村，88个村民小组……国土面积288平方千米……是一个多数为白族的和汉、彝、傈僳族共居的少数民族聚居镇（S08）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州剑川县沙溪镇（国土面积288平方千米）（明确记载）；支系：剑川·沙溪（白族为主；沙溪镇白族传统文化保护区）（明确记载）</td><td>沙溪镇≠沙溪古镇（寺登片区）；“沙溪”可指镇/坝子/古镇。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S08;S60</td><td>云南非遗保护网：沙溪镇白族传统文化保护区（2009第二批省级），65自然村，白族92%（旧账AC3-L-ynich）。</td></tr><tr><td>RV-35</td><td>GEO-35</td><td>沙溪镇寺登村</td><td>round3 沙溪太子会7图；未标具体村（只写沙溪古镇）</td><td>沙溪镇……寺登村委会（S73，规划表段）；2001年沙溪寺登街区域被世界纪念性建筑基金会（WMF）入选为世界濒危建筑遗产名录……兴教寺（S08）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州剑川县沙溪镇寺登村（明确记载）；支系：沙溪镇寺登村（沙溪古镇核心区/寺登街/兴教寺）（明确记载）</td><td>太子会报道只写“沙溪古镇”；寺登村为古镇核心区（S08寺登街/兴教寺），不能反推全部图为寺登村。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S08;S73</td><td>S73为规划PDF检索摘要；S08官方页提寺登街/兴教寺但未直接写“寺登村属沙溪镇14村之一”。</td></tr><tr><td>RV-36</td><td>GEO-36</td><td>沙溪镇联合村米子坪</td><td>FOL-08 沙溪米子坪山花服；CON-06 太子会；无实物/馆藏</td><td>联合村隶属剑川县沙溪镇，地处沙溪镇最南边……辖上江坪、下江坪、东富乐、西富乐、东北甸、西伙山、米子坪等7个村民小组（S60）；沙溪米子坪“山花服”……留存在沙溪坝子南部米子坪的婚服（S72）</td><td>间接推断</td><td>部分确认</td><td>行政：云南省大理白族自治州剑川县沙溪镇联合村委会米子坪村民小组（明确记载）；支系：沙溪镇联合村米子坪（山花服/婚服传说）（间接推断）</td><td>米子坪为联合村村民小组（百科），非行政村；山花服为传说+婚服，无实物/馆藏，来源为微信文摘要。</td><td>已确认部分按层级引用；未确认部分继续标待考，勿放大。</td><td>S60;S72</td><td>旧账“剑川·沙溪（待考）”可细化至联合村米子坪，但保留来源层级（百科+微信）。</td></tr><tr><td>RV-37</td><td>GEO-37</td><td>云龙·关坪乡</td><td>yunlong-guanping 云龙·关坪；仅当代记录；字勤飞9图、杨会芬/杨明祥、杨昆河等</td><td>关坪乡位于大理州西部、云龙县东部……山区占总面积的100%……辖5个村民委员会，118个村民小组（S31）；辖关坪、新荣、胜利、高明、自新5个村民委员会（S32）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州云龙县关坪乡（云龙县东部；山区占100%）（明确记载）；支系：云龙·关坪/山地白族（关坪乡白族；汉、白、彝、傈僳多民族聚居）（明确记载）</td><td>①“山地白族”是报道/研究用语，涵盖云龙山区多个乡镇（关坪/白石/长新/旧州等），不等于关坪乡专称；②关坪乡为汉、白、彝、傈僳等多民族聚居；③非“云龙黑布帕（旧州—宝丰）”同片。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S18;S29;S30;S31;S32</td><td>关坪乡距县城20km、州府123km（S31）；S18区片表列关坪/高明/新荣/自新4村，第5村胜利见S32。</td></tr><tr><td>RV-38</td><td>GEO-38</td><td>关坪乡关坪村元里场组</td><td>round3 云南网2025/大理日报2025 杨会芬（元里场组）/杨明祥（龙棚组）；旧账未到组</td><td>云龙县关坪乡关坪村委会元里场组 村民 杨会芬……现在我们穿的是我们山地白族的新娘装，围腰上绣有太阳花……腰带上绣有两只小鸟……</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州云龙县关坪乡关坪村委会元里场组（明确记载）；支系：关坪乡关坪村元里场组（杨会芬；村民小组长/乡人大代表）（明确记载）</td><td>元里场组为村民小组；部分地名库作“园里场”（异写待核）；杨会芬与杨明祥为亲属关系（报道），不逐图绑人。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S29</td><td>报道原文：围腰太阳花、腰带双鸟、装喜糖小包（S29）；同稿S29另述杨明祥58岁省级传承人。</td></tr><tr><td>RV-39</td><td>GEO-39</td><td>关坪乡关坪村龙棚组</td><td>round3 云南网2025 杨明祥（58岁，省级传承人，杨会芬丈夫的姐姐）；仅文本不逐图绑定</td><td>云龙县关坪乡关坪村委会龙棚组 村民 杨明祥……58岁的杨明祥目前是白族刺绣省级传承人，她似乎生来就有刺绣天赋。</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州云龙县关坪乡关坪村委会龙棚组（明确记载）；支系：关坪乡关坪村龙棚组（杨明祥，白族刺绣省级传承人）（明确记载）</td><td>村组归属明确；年龄/亲属关系按原文，不逐图绑定人物。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S29</td><td>与GEO-38同属关坪村委会；旧账“关坪乡新荣村大地中”为另一组（GEO-40）。</td></tr><tr><td>RV-40</td><td>GEO-40</td><td>关坪乡新荣村大地中组</td><td>round4 KUNMING-ZIQINFEI-2019 9图；关坪乡新荣村大地中村民小组；640px无逐图题注</td><td>循着山路往上……便可走进垛木房错落有致……的新荣村大地中村民小组……今年，字勤飞57岁，也是这一门技艺的省级代表性传承人。</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州云龙县关坪乡新荣村委会大地中村民小组（明确记载）；支系：关坪乡新荣村大地中组（字勤飞，省级非遗传承人）（明确记载）</td><td>大地中为村民小组；新荣村为关坪乡5村委会之一（S32）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S18;S30</td><td>字勤飞2019年57岁；“山地白族”刺绣/围腰中绣底绣边绣（S30）。</td></tr><tr><td>RV-41</td><td>GEO-41</td><td>兰坪拉玛人（白族支系）</td><td>lanping 兰坪；基线ACA-12赵佳敏摘要；CON-08年猪饭；round7云南民族博物馆4104“勒墨人”1图</td><td>“那马”又称“拉玛”，为白族支系，主要分布在兰坪县营盘镇、石登乡、中排乡、河西乡与啦井镇以及维西县等地（S36）；白族拉玛优秀传统民俗文化（S34）</td><td>明确记载</td><td>确认</td><td>行政：云南省怒江傈僳族自治州兰坪白族普米族自治县（澜沧江沿岸乡镇）（明确记载）；支系：白族支系“拉玛人”（又称“那马”；纳西称“那马”或“拉玛”；自称白子/白尼/白伙）（明确记载）</td><td>①拉玛人/那马人名称并用；②兰坪为白族普米族自治县，14个世居民族（S39）；③博物馆4104标“勒墨人”与兰坪主流支系称谓冲突（见GEO-44）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S34;S35;S36;S37;S57</td><td>本条只确认族称/分布/行政区，不证明传统服饰形制；服饰专项证据仍薄。</td></tr><tr><td>RV-42</td><td>GEO-42</td><td>营盘镇黄梅村委会黄登村</td><td>round3 LANPING-LAMA-2026 年猪饭：营盘镇黄登村；2图活动语境</td><td>这位从被誉为“拉玛民间文化摇篮”的营盘镇黄梅村委会黄登村走出的老人……（S35）；青山环抱的营盘镇黄梅村委会黄登村……咱们拉玛人讲究和睦……拉玛民俗协会骨干（S34）</td><td>明确记载</td><td>确认</td><td>行政：云南省怒江傈僳族自治州兰坪白族普米族自治县营盘镇黄梅村委会黄登村（明确记载）；支系：营盘镇黄梅村委会黄登村（“拉玛民间文化摇篮”；拉玛民俗协会）（明确记载）</td><td>黄登为黄梅村委会下自然村；旧账只写营盘镇黄登村；无传统服饰实物/照片。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S34;S35</td><td>拉玛“开益”/腊八祭天牛节（S35）；当代定制拉玛服装为活动服（S38），不作传统形制。</td></tr><tr><td>RV-43</td><td>GEO-43</td><td>河西乡共兴村</td><td>branch-history 兰坪仅学术摘要；未到村；共兴村未收</td><td>共兴村委会地处河西乡北边，距乡政府所在地3公里……2005年，兰坪县人民政府核准公布“共兴村拉玛人文化保护区”，2009年，列入省级非物质文化遗产项目《民歌开益》传习点，2018年，州人民政府核准公布“兰坪县河西乡共兴村拉玛人传统文化生态保护区”。</td><td>明确记载</td><td>确认</td><td>行政：云南省怒江傈僳族自治州兰坪白族普米族自治县河西乡共兴村（明确记载）；支系：河西乡共兴村（共兴村拉玛人文化保护区；拉玛人传统文化生态保护区）（明确记载）</td><td>共兴村委会驻地高山井（高轩井）；不是“共兴村拉玛人文化保护区”= 行政村/自然村的混同（保护区以村名）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S19</td><td>拉玛文化/习俗保留较完整；有傩戏《杯日往》/州级文化传统村落（S19）。</td></tr><tr><td>RV-44</td><td>GEO-44</td><td>云南民族博物馆4104（白族女服/勒墨人/云南兰坪）</td><td>round7 YNN 4104；branch-scope兰坪 net_new 1；馆卡原始标签“勒墨人”；无馆藏号/年代/尺寸</td><td>白族女服｜传统服装｜云南兰坪 麻、贝质｜白族支系“勒墨人”传统服装（S54）；“勒墨”有4000人(1950年)，分布在碧江、维西、福贡等县，其中，以碧江县最多（S55）</td><td>存疑</td><td>存疑</td><td>行政：馆卡仅注“云南兰坪”，未注县以下（明确记载）；支系：馆卡原文：“白族支系‘勒墨人’传统服装”（存疑）</td><td>馆卡把“勒墨人”与“云南兰坪”并置；公开民族志/论文记勒墨人主要在碧江、福贡、泸水、维西（S55/S56），兰坪主流为那马/拉玛人（S36/S37）；不能直接把4104当兰坪拉玛人传统服饰标准器，也不能擅自改馆卡。</td><td>标注存疑/未定，不作定论；补证后再定。</td><td>S54;S55;S56;S36</td><td>建议：保留馆卡原文；另立“兰坪拉玛人/那马人”档；如要等同需馆方征集卡或分类依据。旧账round7已按馆卡登记，未改。</td></tr><tr><td>RV-45</td><td>GEO-45</td><td>宾川县大营镇萂村</td><td>binchuan 宾川；round4/5 萂村画册/玄金花；旧账用“萂村”</td><td>在宾川县大营镇有一个千年白族古村落……它有一个有趣的名字——萂（Wō）村，建村于唐代……2006年5月，萂村白族传统文化保护区被省人民政府列入《云南省第一批非物质文化遗产保护名录》……2007年1月被云南省列为历史文化名村（S24）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州宾川县大营镇萂村村委会（明确记载）；支系：宾川·萂村（萂（Wō）村；千年白族古村落；萂村白族传统文化保护区）（明确记载）</td><td>旧账/任务单出现“荛村”异写；公开检索无“荛村”，仅“萂（Wō）村”，疑为形近/OCR误写（见GEO-46）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S23;S24</td><td>玄金花（1930年生，萂村人，白族）与《萂村》画册；萂村非遗白族剪纸/刺绣/纸扎（S23）。</td></tr><tr><td>RV-46</td><td>GEO-46</td><td>“荛村”（疑误地名）</td><td>旧账未见“荛村”；round4/5均作“萂村”</td><td>它有一个有趣的名字——萂（Wō）村……“萂”字，在字典里查不到，在近代地图中找不着，外地来的书信也只用“窝”“凹”“挝”等同音字代替（S24）</td><td>存疑</td><td>未找到</td><td>行政：公开检索未见“荛村”；疑为“萂村”形近/OCR误写（存疑）；支系：未找到（存疑）</td><td>公开检索无“荛村”；若报告出现“荛村”，应回查是否指宾川大营镇萂村；未核前不得写成已确认村名。</td><td>不写入确认地名；回查原报道上下文再定。</td><td>S24</td><td>不把推断当定论：仅列“疑为萂村之误”，需原报道上下文或作者/地名部门确认。</td></tr><tr><td>RV-47</td><td>GEO-47</td><td>宾川县鸡足山镇沙址村</td><td>binchuan 宾川 / BINCHUAN-JIZUSHAN；round3白草龙/寺前村</td><td>沙址村是一个典型的白族村落，辖寺前村、百草龙、萝卜地等11个自然村，是鸡足山镇政治、经济、文化中心。</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州宾川县鸡足山镇沙址村（明确记载）；支系：宾川·鸡足山沙址村（典型白族村落；鸡足山镇政治经济文化中心）（明确记载）</td><td>沙址村为行政村，寺前/白草龙（百草龙）为自然村；旧账写“沙址村委会白草龙村”与官方“百草龙”并存。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S20</td><td>沙址村地处鸡足山南麓；省级旅游名村/中国少数民族特色村寨（S20）。</td></tr><tr><td>RV-48</td><td>GEO-48</td><td>鸡足山镇沙址村委会寺前村</td><td>round3 BC 寺前村李泽芬；逐图人物未绑定</td><td>家住寺前村的李泽芬还擅长缝制荷包、绣花鞋、凉鞋、小孩各年龄段的帽子等白族绣品（S21）；沙址村……辖寺前村……（S20）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州宾川县鸡足山镇沙址村委会寺前村（明确记载）；支系：鸡足山镇沙址村寺前村（白族刺绣；李泽芬/乔素珍）（明确记载）</td><td>寺前村是自然村（沙址村辖），不是行政村；李泽芬/乔素珍人物与图片无逐图绑定。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S20;S21</td><td>白族刺绣：荷包/绣花鞋/童帽；火把节丢荷包习俗（S21）。</td></tr><tr><td>RV-49</td><td>GEO-49</td><td>鸡足山镇沙址村委会白草龙村（百草龙）</td><td>round3 沙址村委会白草龙村万莲（72岁）；11图；逐图人物未绑定</td><td>鸡足山镇沙址村委会白草龙村，全村共七十九户、近四百人……这座秀美的白族村寨（S22）；沙址村……辖寺前村、百草龙、萝卜地等11个自然村（S20）</td><td>明确记载</td><td>确认</td><td>行政：云南省大理白族自治州宾川县鸡足山镇沙址村委会白草龙村（明确记载）；支系：鸡足山镇沙址村白草龙村（白族村寨；白族刺绣万莲）（明确记载）</td><td>同一官方融媒既作“白草龙”（2021/2026）又作“百草龙”（2023）；自然村，属沙址村委会；不是行政村。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S20;S21;S22</td><td>万莲72岁白族刺绣；2026文述79户近400人；与S20/S21/S22同村异写。</td></tr><tr><td>RV-50</td><td>GEO-50</td><td>洱海东岸/“海东”片区（广义）</td><td>旧账“大理·海东”档与州政府图注“大理海东挖色服饰”；“海东”有镇/片区两义</td><td>东育：洱海东岸地区主要包括双廊镇、挖色镇和海东镇区等（S13）；挖色镇……北与双廊镇接壤，南临海东镇（S12）</td><td>明确记载</td><td>确认</td><td>行政：大理市洱海东岸地区（双廊镇、挖色镇、海东镇区等）（明确记载）；支系：洱海东岸/东育片区（跨双廊、挖色、海东）；不等于海东镇（明确记载）</td><td>“海东”在今日既可指海东镇，也可泛指洱海东岸片区；宾川州志“海东”是宾川州属区名（branch-history）。</td><td>可按核对后表述引用；保留来源层级与原注，勿升级图片/人物证据。</td><td>S12;S13</td><td>建议旧账：涉及“海东”的图注先标“镇/片区未定”，再看原文语境；挖色图已归挖色（GEO-26）。</td></tr></tbody></table></div>
+</section>
+
+<section id="sources">
+<h2>六、来源台账（sources.csv，73 条）</h2>
+<p class="refs">URL 以纯文本展示（不可点击），以保持外链 0；访问状态如实标注“直读正文 / 下载PDF抽取 / 检索索引摘要 / 旧账转引”，未绕验证码或付费墙。</p>
+<div class="tablewrap"><table class="dense"><thead><tr><th>ID</th><th>题名</th><th>发布/作者</th><th>日期</th><th>URL（纯文本）</th><th>页面类型</th><th>读取状态</th><th>来源等级</th><th>原文摘录</th><th>用于</th></tr></thead><tbody><tr><td>S01</td><td>洱源概述</td><td>洱源县人民政府</td><td>2026-04-15</td><td>https://www.eryuan.gov.cn/eyxrmzf/c102724/pc/content/1988830740735954944/content_1988830740735954944.html</td><td>县政府官网·县志概述</td><td>直读正文</td><td>政府官方公开页</td><td>2010年起洱源县辖9个镇乡，90个村委会（社区），分别是茈碧湖镇、邓川镇、右所镇、三营镇、牛街乡、凤羽镇、炼铁乡、乔后镇和西山乡。……茈碧湖镇辖……果胜、松鹤、哨横13个村委会，邓川镇辖新州、旧州、腾龙、中和4个村委会，右所镇辖右所、三枚、梅和、中所、团结、西湖、幸福、温水、松曲、永安、陈官、焦石、腊坪、起胜14个村委会……凤羽镇辖凤翔、源胜、上寺、白米、江登、凤河、庄上、振兴、起凤9个村委会</td><td>洱源县乡镇/村委会底图；松鹤村归茈碧湖镇；腊坪村归右所镇；邓川4村；凤羽9村</td></tr><tr><td>S02</td><td>【旅居洱源】洱源县凤羽镇：以“名人代言+人才回乡”模式打造乡村艺术旅居目的地</td><td>洱源县人民政府</td><td>2026（页面）</td><td>http://www.eryuan.gov.cn/eyxrmzf/c102748/pc/content/1988490023375310848/content_1988490023375310848.html</td><td>县政府官网·乡镇动态</td><td>直读正文</td><td>政府官方公开页</td><td>凤羽镇国土面积209平方公里，平均海拔2200米，下辖凤翔、凤河、起凤、振兴、上寺、源胜、白米、江登、庄上9个村委会，45个自然村，121个村民小组，居住着白、汉、回等11个民族，总人口3.47万人，白族占总人口的98%，是大理州白族人口最为集中的城镇之一。</td><td>凤羽镇9村委会/45自然村/白族98%；凤翔村、源胜村行政隶属</td></tr><tr><td>S03</td><td>【图说洱源】凤凰帽</td><td>洱源县人民政府</td><td>未注（页面）</td><td>http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/content_1988831137840074752.html</td><td>县政府官网·图说洱源</td><td>直读正文</td><td>政府官方公开页</td><td>在凤羽……“凤凰帽”由两片鱼尾形的帽帮缝合成凤头形状，帽子后沿翘起形似鸟尾，造型如凤凰……“凤凰帽”原名“鱼尾帽”，也叫“凤冠帽”“姑姑帽”“底弟帽”“鼓钉帽”。因为凤羽有“凤凰在此羽化”的传说，所以凤羽白族特意称其为“凤凰帽”。</td><td>凤羽/凤凰帽/鱼尾帽称谓与别名；“凤羽白族”称谓</td></tr><tr><td>S04</td><td>六合乡概况</td><td>鹤庆县人民政府</td><td>2026-04-16（页面）</td><td>http://www.heqing.gov.cn/hqxrmzf/c103639/pc/content/1982704522135441408/content_1982704522135441408.html</td><td>县政府官网·乡镇概况</td><td>直读正文</td><td>政府官方公开页</td><td>六合彝族乡是鹤庆县唯一的民族乡，位于鹤庆坝子东南部，乡政府所在地距县城70公里。东南临龙开口镇，西连松桂镇，北与金墩乡接壤……乡内辖六合、大甸、黑水、松坪、麦地、毛谷、和乐、上萼坪、南坡、五星、河东、灵地、松园13个村委会……是云南省最早的白依（彝族支系）文化发祥地。</td><td>六合彝族乡（唯一民族乡）13村委会/距县城70km/与龙开口相邻；白依=彝族支系</td></tr><tr><td>S05</td><td>龙开口镇概况</td><td>鹤庆县人民政府</td><td>2026-04-16（页面）</td><td>https://www.heqing.gov.cn/hqxrmzf/c103638/pc/content/1982704508420067328/content_1982704508420067328.html</td><td>县政府官网·乡镇概况</td><td>直读正文</td><td>政府官方公开页</td><td>龙开口镇位于鹤庆县东南部……西北与六合乡、草海镇相连……镇政府所在地龙开口村坐落在美丽的金沙江畔，距县城58公里……全镇辖上河川、下河川、炼厂、朵美、后山、洛琅、箐北、龙旦、禾米、禾丰、中江、江东、金河、大箐、龙开口等15个村委会。</td><td>中江村委会属龙开口镇（非六合乡）；龙开口镇与六合相邻</td></tr><tr><td>S06</td><td>金墩乡概况</td><td>鹤庆县人民政府</td><td>2026（页面）</td><td>https://www.heqing.gov.cn/hqxrmzf/c103634/pc/content/1982704491265363968/content_1982704491265363968.html</td><td>县政府官网·乡镇概况</td><td>直读正文</td><td>政府官方公开页</td><td>金墩乡位于鹤庆坝子南部，乡政府驻地距县城10公里。北接草海镇，南连松桂镇，东靠六合乡，西邻马耳山……辖和邑、赵屯、积德、康福、金锁、建邑、北溪、金墩、银河、邑头、化龙、河底、西甸、新庄、古乐、磨光17个村委会……白族占总人口的80%……秀雅端庄的甸南白族新娘妆展现了金墩人的文化品位……“奶牛之乡、文化甸南”。</td><td>金墩乡17村委会含银河村、化龙村；甸南新娘妆/文化甸南对应金墩乡</td></tr><tr><td>S07</td><td>甸南刺绣</td><td>鹤庆县人民政府</td><td>2024-05-31</td><td>http://www.heqing.gov.cn/hqxrmzf/c102553/pc/content/1982704630830829568/content/1982704630830829568.html</td><td>县政府官网·非遗项目</td><td>直读正文</td><td>政府官方公开页</td><td>甸南刺绣属于鹤庆县省级非物质文化遗产项目甸南新娘装制作技艺，主要流传于坝子最南端甸南地区的金墩乡……甸南民风淳朴，重礼仪，讲孝道，素有“礼仪之乡”“文墨之乡”的美誉。</td><td>甸南=坝子最南端传统片区名，主要流传于金墩乡；非乡镇名</td></tr><tr><td>S08</td><td>沙溪镇</td><td>剑川县人民政府</td><td>未注（页面）</td><td>http://www.jianchuan.gov.cn/jcxrmzf/c102335/pc/content/2089261290155462656/content_2089261290155462656.html</td><td>县政府官网·乡镇概况</td><td>直读正文</td><td>政府官方公开页</td><td>沙溪镇位于剑川县西南部，距县城32公里，下辖14个村委会，49个自然村，88个村民小组，总人口24229人，国土面积288平方千米，平均海拔2100米……是一个多数为白族的和汉、彝、傈僳族共居的少数民族聚居镇。</td><td>沙溪镇14村委会/49自然村/白族为主；剑川县沙溪镇</td></tr><tr><td>S09</td><td>行政区划</td><td>大理市人民政府</td><td>未注（页面）</td><td>http://www.yndali.gov.cn/dlsrmzf/c103380/pc/content/1985988758795816960/content_1985988758795816960.html</td><td>市政府官网·行政区划</td><td>直读正文</td><td>政府官方公开页</td><td>大理市辖9镇、1乡、3个街道，即大理镇、凤仪镇、上关镇、双廊镇、喜洲镇、海东镇、挖色镇、湾桥镇、银桥镇、太邑彝族乡、下关街道、太和街道、满江街道……下设100个村民委员会，44个社区居民委员会。</td><td>大理市乡镇/街道底图；上关镇、双廊镇、喜洲镇、海东镇、挖色镇、湾桥镇、银桥镇并列</td></tr><tr><td>S10</td><td>大理市户籍人口（分乡镇、村居委会）</td><td>大理市人民政府（统计年鉴PDF）</td><td>未注（PDF，统计年鉴）</td><td>https://www.yndali.gov.cn/dlsrmzf/c106688/2022493694320480256/5sEBHBLG.pdf</td><td>市政府官网·统计年鉴PDF</td><td>下载PDF并抽取文本直读</td><td>政府官方公开页</td><td>喜洲镇：喜洲村委会、永兴、文阁、庆洞、作邑、寺里、河矣江、金河、沙村、仁里邑、桃源、上关村委会、周城村委会（13个）；海东镇8个（向阳、名庄、金梭岛、上登、文武、文笔、南村、上和）；挖色镇6个（挖色、光邑、大城、康廊、高兴、海印）；湾桥镇7个（石岭、中庄、上阳溪、向阳溪、甸中、云峰、湾桥）；银桥镇8个（磻溪、新邑、阳波、马久邑、五里桥、双阳、鹤阳、银桥）；双廊镇7个（伙山、石块、青山、五星、长育、双廊、大建旁）；上关镇13个（马甲邑、青索、大把关、兆邑、漏邑、沙坪、东沙坪、大排、江尾、大营、河尾、马厂、海潮河）</td><td>大理市环洱海各乡镇行政村全表：喜洲镇含喜洲村/周城村/上关村；上关镇含江尾村；各村归属</td></tr><tr><td>S11</td><td>喜洲镇国土空间规划（2021—2035年）草案公示稿</td><td>大理市人民政府</td><td>草案公示稿（2021-2035）</td><td>https://www.yndali.gov.cn/dlsrmzf/c106753/2018963858960453632/4AxcMQDG.pdf</td><td>市政府官网·国土空间规划PDF</td><td>下载PDF并抽取文本直读</td><td>政府官方公开页</td><td>包括喜洲村、周城村、上关村、桃源村、仁里邑村、永兴村、文阁村、沙村、寺里村、金河村、河矣江村、庆洞村、作邑村13个村委会，国土总面积166.95平方千米。……中心镇区：喜洲镇镇政府驻地，主要为喜洲村……基层村：共有54个自然村。</td><td>喜洲镇13行政村含喜洲村、周城村、上关村；中心镇区主要为喜洲村；54自然村</td></tr><tr><td>S12</td><td>挖色镇国土空间规划（2021—2035年）草案公示稿</td><td>大理市人民政府</td><td>草案公示稿（2021-2035）</td><td>https://www.yndali.gov.cn/dlsrmzf/c106753/2018963738441322496/wUplLX2u.pdf</td><td>市政府官网·国土空间规划PDF</td><td>下载PDF并抽取文本直读</td><td>政府官方公开页</td><td>挖色镇行政区域范围，辖6个行政村，包含高兴村委会、大城村委会、光邑村委会、康廊村委会，挖色村委会、海印村委会，国土面积106.80平方公里。……地处大理市中东部，洱海东岸，北与双廊镇接壤，南临海东镇，东与宾川县鸡足山镇毗邻……包含6个行政村，20个自然村。</td><td>挖色镇6行政村20自然村；北接双廊、南临海东；与海东镇并列</td></tr><tr><td>S13</td><td>大理市国土空间总体规划（2021—2035年）</td><td>大理市人民政府</td><td>规划文件</td><td>https://www.yndali.gov.cn/dlsrmzf/c106753/2018963559495536640/4PAIN2EJ.pdf</td><td>市政府官网·国土空间规划PDF</td><td>下载PDF并抽取文本直读</td><td>政府官方公开页</td><td>东育：洱海东岸地区主要包括双廊镇、挖色镇和海东镇区等。……海东山水特色风貌区：包括双廊镇、挖色镇和海东镇，引导小镇集聚发展。</td><td>“洱海东岸/东育”包含双廊、挖色、海东镇区；“海东”可作片区名</td></tr><tr><td>S14</td><td>大理上关花景区</td><td>大理市人民政府（大理市文化和旅游局）</td><td>2026-04-22</td><td>http://www.yndali.gov.cn/dlsrmzf/c103384/pc/content/2067543749163012096/content_2067543749163012096.html</td><td>市政府官网·文旅</td><td>直读正文</td><td>政府官方公开页</td><td>作为大理“风花雪月”四绝之上关花，坐落于喜洲镇上关村，西枕苍山云弄峰、东临洱海，是国家3A级景区。……龙首关 南诏要塞、茶马古道必经之地。</td><td>“上关”亦可指喜洲镇上关村（上关花/龙首关），非上关镇</td></tr><tr><td>S15</td><td>大理白族服饰</td><td>大理市人民政府</td><td>2017-01-06</td><td>http://www.yndali.gov.cn/dlsrmzf/c103383/pc/content/1981555781886119936/content_1981555781886119936.html</td><td>市政府官网·白族服饰词条</td><td>直读正文</td><td>政府官方公开页</td><td>多层头巾。流行于剑川三河、丽江九河等地……扎染头巾。主要流行于大理周城地区……保山阿石寨则用7米多的长白布或黑布作包头。</td><td>三河/九河多层头巾；周城扎染头巾；阿石寨7米长白/黑布包头</td></tr><tr><td>S16</td><td>大理市上关镇卫生院基本情况</td><td>大理市卫生健康局（大理市人民政府网）</td><td>2024-10-23</td><td>https://www.yndali.gov.cn/dlsrmzf/c108646/pc/content/1981553120788975616/content_1981553120788975616.html</td><td>市政府官网·卫生健康</td><td>检索索引摘要（直链返回404，未绕）</td><td>政府官方公开页（索引摘要）</td><td>上关镇卫生院始建于1962年，原名为洱源县江尾卫生院。于2004年1月行政区划大理管辖后，更名为大理市上关镇卫生院。位于大理市北端，与洱源县、鹤庆县相邻。</td><td>上关镇=原洱源县江尾镇/江尾卫生院，2004年1月划归大理市并更名</td></tr><tr><td>S17</td><td>全市行政区划（二）（丽江统计年鉴2019）</td><td>丽江市人民政府（丽江市统计局）</td><td>2020-11（年鉴）</td><td>https://www.lijiang.gov.cn/ljsrmzf/c102169/202307/fee884c381f44a08a99bbc2121a4ded2/files/dbbdd308ff73402196a060f1e29fac6a.pdf</td><td>市政府官网·统计年鉴PDF</td><td>下载PDF并抽取文本直读（第14页）</td><td>政府官方公开页</td><td>九河乡 11 关上村委会 香格里村委会 甸头村委会 中和村委会 北高寨村委会 南高寨村委会 龙应村委会 九河村委会 河源村委会 金普村委会 九安村委会</td><td>九河白族乡11村委会名单（含龙应、中和、甸头）</td></tr><tr><td>S18</td><td>云龙县人民政府关于征求“云龙县2025年区片综合地价沿用2023年标准”意见的公告</td><td>云龙县人民政府</td><td>2025-06-18</td><td>http://www.ylx.gov.cn/ylxrmzf/c106968/pc/content/1988770152743800832/content_1988770152743800832.html</td><td>县政府官网·公告</td><td>检索索引摘要（直链未取全文）</td><td>政府官方公开页（索引摘要）</td><td>关坪乡：关坪村、高明村、新荣村、自新村；</td><td>关坪乡行政村名单（该区片表列4村）</td></tr><tr><td>S19</td><td>文化振兴篇④丨高山井：州级文化传统村落</td><td>兰坪白族普米族自治县人民政府（河西乡人民政府）</td><td>2021（页面）</td><td>https://lanping.gov.cn/xxgk/015280789/info/2021-175090.html</td><td>县政府官网·河西乡</td><td>直读正文</td><td>政府官方公开页</td><td>共兴村委会地处河西乡北边，距乡政府所在地3公里……拉玛文化、习俗保留较为完整……2005年，兰坪县人民政府核准公布“共兴村拉玛人文化保护区”，2009年，列入省级非物质文化遗产项目《民歌开益》传习点，2018年，州人民政府核准公布“兰坪县河西乡共兴村拉玛人传统文化生态保护区”。</td><td>河西乡共兴村=拉玛人文化保护区；村域/乡镇明确</td></tr><tr><td>S20</td><td>【人文宾川】宾川沙址村：古朴灵秀中的慢时光</td><td>宾川县融媒体中心</td><td>2023-07-21</td><td>http://www.bcrmtzx.com/folder50/folder57/2023-07-21/oHvVltXbTN87t8C7.html</td><td>县融媒体中心·人文</td><td>直读正文</td><td>地方官方媒体</td><td>沙址村，地处鸡足山南麓……沙址村是一个典型的白族村落，辖寺前村、百草龙、萝卜地等11个自然村，是鸡足山镇政治、经济、文化中心。</td><td>鸡足山镇沙址村=行政村/白族村落/辖寺前、百草龙等11自然村</td></tr><tr><td>S21</td><td>宾川：鸡足山镇白族刺绣 指尖上的幸福传承</td><td>宾川县融媒体中心（看宾川）</td><td>2021-04-29</td><td>http://www.bcrmtzx.com/folder50/folder58/2021-04-29/80fYDaLEbZFgYvHF.html</td><td>县融媒体中心·文化</td><td>直读正文</td><td>地方官方媒体</td><td>在鸡足山镇沙址村委会……一早，记者来到沙址村委会白草龙村万莲家……她今年72岁，做刺绣已有四五十年了……家住寺前村的李泽芬还擅长缝制荷包、绣花鞋……沙址村委会寺前村村民乔素珍……</td><td>沙址村委会白草龙村（万莲72岁）、寺前村（李泽芬/乔素珍）；白族刺绣</td></tr><tr><td>S22</td><td>【宾川时讯 文化周刊】重阳情满白草龙</td><td>宾川县融媒体中心</td><td>2026-10-19</td><td>http://www.bcrmtzx.com/folder50/folder101/2026-10-19/POE8K8FkHJ1V17pg.html</td><td>县融媒体中心·文化周刊</td><td>直读正文</td><td>地方官方媒体</td><td>鸡足山镇沙址村委会白草龙村，全村共七十九户、近四百人，其中六十岁以上老人七十名……这座秀美的白族村寨……</td><td>白草龙村行政隶属（沙址村委会）、户数人口、白族村寨</td></tr><tr><td>S23</td><td>大营镇：古村非遗“上新”！大手小手接力文化传承路</td><td>宾川县融媒体中心</td><td>2025-10-31</td><td>http://www.bcrmtzx.com/folder50/folder57/2025-10-31/LQnrxUwEVg55gVs3.html</td><td>县融媒体中心·乡镇</td><td>直读正文</td><td>地方官方媒体</td><td>宾川县大营镇萂村村委会非遗工坊内……萂村作为省级历史文化名村、中国传统村落，始终以非遗为魂……白族剪纸、刺绣、纸扎……</td><td>大营镇萂村村委会；萂村=省级历史文化名村/中国传统村落；白族非遗</td></tr><tr><td>S24</td><td>【文化宾川】“萂村”地名的来历，你了解吗？</td><td>宾川县融媒体中心（图文|董继西）</td><td>2024-11-11</td><td>http://www.bcrmtzx.com/folder50/folder57/2024-11-11/51FGRfMMAEON1CXK.html</td><td>县融媒体中心·文化</td><td>直读正文</td><td>地方官方媒体</td><td>在宾川县大营镇有一个千年白族古村落……它有一个有趣的名字——萂（Wō）村，建村于唐代。村旁多生长萂草，故名萂村。2006年5月，萂村白族传统文化保护区被省人民政府列入《云南省第一批非物质文化遗产保护名录》，入选中国传统村落名录（第二批），2007年1月被云南省列为历史文化名村，2017年，被国家民委命名为第二批“中国少数民族特色村寨”。……“萂”字，在字典里查不到，在近代地图中找不着，外地来的书信也只用“窝”“凹”“挝”等同音字代替。</td><td>萂（Wō）村属宾川县大营镇；千年白族古村落/2006省级非遗保护区/中国传统村落/2007历史文化名村</td></tr><tr><td>S25</td><td>瓦窑镇大事记</td><td>隆阳区瓦窑镇人民政府（隆阳区人民政府门户网站）</td><td>2021-07-18</td><td>https://longyang.gov.cn/info/4307/6243309.htm</td><td>区政府官网·乡镇大事记</td><td>直读正文</td><td>政府官方公开页</td><td>2019年10月30日，组织各领导班子成员到阿石寨村、安乐村召开现场会……瓦窑镇各村、社区……隆阳区2020年沪滇扶贫协作……瓦窑镇阿依寨村太阳能路灯安装项目……</td><td>阿石寨村、阿依寨村确为瓦窑镇下辖村（社区）；瓦窑镇村务记录</td></tr><tr><td>S26</td><td>瓦窑“三寨”换新颜，村美日子甜</td><td>云南网-云南扶贫热线</td><td>2019-10-17</td><td>http://ynfprx.yunnan.cn/system/2019/10/17/030400492.shtml</td><td>省级媒体·扶贫专题</td><td>直读正文</td><td>省级官方媒体</td><td>人们常说的“三寨”，是指保山市隆阳区瓦窑镇的阿石寨、阿依寨和旧寨。过去，这三个传统的白族聚居村落曾因语言不通交流不畅……阿石寨村还以入股凤溪玉叶茶叶有限公司的方式发展壮大村集体经济……</td><td>瓦窑三寨=阿石寨/阿依寨/旧寨（三行政村，白族聚居村落）</td></tr><tr><td>S27</td><td>白族祖孙三代接力传承布扎手艺</td><td>中国妇女网/中国妇女报客户端</td><td>2025-12-10</td><td>https://www.cnwomen.com.cn/2025/12/10/99753192.html</td><td>全国妇联媒体·人物</td><td>直读正文</td><td>官方媒体</td><td>12月9日，在云南洱源凤羽凤翔书院内，做工精细的凤凰帽……张灼燕正和姑姑、奶奶一起招呼着往来游客……凤羽镇独有的凤凰帽极具特色……（奶奶赵小会，90岁）</td><td>凤翔书院在凤羽；凤凰帽为“凤羽镇独有”；张灼燕/赵小会（90岁）</td></tr><tr><td>S28</td><td>洱源县乡村博物馆：传承农耕文化 展示农业智慧</td><td>云南网</td><td>2025-04-10</td><td>https://yn.yunnan.cn/system/2025/04/10/033445005.shtml</td><td>省级媒体·文化</td><td>直读正文</td><td>省级官方媒体</td><td>走进大理白族自治州洱源县凤羽镇源胜村村民杨昆河的乡村博物馆……传统农耕工具、民俗手工艺品、乡村绣花服饰、传统大戏“田家乐”道具……</td><td>凤羽镇源胜村（行政村）；乡村博物馆/田家乐展演语境</td></tr><tr><td>S29</td><td>纯手工，寓意好！大理人的超美嫁衣，看过的都慕了</td><td>大理日报/大理融媒</td><td>2025-02-12</td><td>https://www.dlzrm.cn/daliwenl/2025/0212/41919.html</td><td>州级党报客户端·文化</td><td>直读正文</td><td>州级官方媒体</td><td>关坪乡位于云龙县东部，是一个多民族聚居地，主要居住着汉、白、彝、傈僳等民族……云龙县关坪乡关坪村委会元里场组 村民 杨会芬……云龙县关坪乡关坪村委会龙棚组 村民 杨明祥……现在我们穿的是我们山地白族的新娘装，围腰上绣有太阳花……腰带上绣有两只小鸟……</td><td>关坪乡关坪村委会元里场组（杨会芬）、龙棚组（杨明祥）；“山地白族”新娘装称谓</td></tr><tr><td>S30</td><td>山地白族绣娘字勤飞</td><td>昆明信息港（春城晚报）</td><td>2019-02-13</td><td>https://www.kunming.cn/news/c/2019-02-13/12576470.shtml</td><td>省会媒体·人物</td><td>直读正文</td><td>省级官方媒体</td><td>不一会儿，便可走进垛木房错落有致……的新荣村大地中村民小组……关坪乡隶属于大理州云龙县，这里，聚居着不少山地白族……今年，字勤飞57岁，也是这一门技艺的省级代表性传承人……</td><td>关坪乡新荣村大地中村民小组（字勤飞）；“山地白族”称谓</td></tr><tr><td>S31</td><td>云南云龙县关坪乡：党建赋能特色产业发展</td><td>人民网-中国共产党新闻网</td><td>2024-10-12</td><td>http://dangjian.people.com.cn/n1/2024/1012/c458448-40337837.html</td><td>中央媒体·党建</td><td>直读正文</td><td>中央官方媒体</td><td>关坪乡位于大理州西部、云龙县东部，距州府大理市123公里、距县城20公里……全乡国土面积268平方公里，山区占总面积的100%……辖5个村民委员会，118个村民小组，总人口3633户12003人。</td><td>关坪乡位于云龙县东部、山区100%、5村委会/118村民小组</td></tr><tr><td>S32</td><td>民进大理州委会赴云龙县关坪乡开展“送温暖”活动</td><td>中国民主促进会</td><td>2019-11-26（页面）</td><td>https://www.mj.org.cn/xwll/dfyw/201911/t20191126_185606.htm</td><td>民主党派官网·社会服务</td><td>直读正文</td><td>官方/参政党网站</td><td>关坪乡位于云龙县城东部、关坪河上游……乡政府驻地关坪，辖关坪、新荣、胜利、高明、自新5个村民委员会，118个村民小组……</td><td>关坪乡5村委会名单：关坪、新荣、胜利、高明、自新</td></tr><tr><td>S33</td><td>云南大理：野草做衣传千年</td><td>云南网（来源：学习强国云南学习平台）</td><td>2026-11-04</td><td>https://dali.yunnan.cn/system/2026/11/04/034188730.shtml</td><td>省级媒体·县区动态</td><td>直读正文</td><td>省级官方媒体</td><td>在云南省大理白族自治州鹤庆县六合彝族乡，当地的彝族支系白依人，代代传承着用火草和苎麻制作火草衣的技艺……白依人的挎包、头巾、配饰等生活实用物件……</td><td>六合彝族乡公开服饰影像/技艺主体为彝族支系白依人（非白族六合妇女装）</td></tr><tr><td>S34</td><td>怒江兰坪：民俗宴上话法治 烟火人间添蓝韵</td><td>云南网-怒江频道</td><td>2026-12-18</td><td>https://nujiang.yunnan.cn/system/2026/12/18/034223984.shtml</td><td>省级媒体·怒江</td><td>直读正文</td><td>省级官方媒体</td><td>……兰坪白族普米族自治县营盘镇黄梅村，非物质文化遗产代表性传承人和华元……青山环抱的营盘镇黄梅村委会黄登村……咱们拉玛人讲究和睦……拉玛民俗协会骨干……白族拉玛优秀传统民俗文化……</td><td>营盘镇黄梅村委会黄登村；拉玛人=白族；拉玛民俗协会</td></tr><tr><td>S35</td><td>百姓故事 | 和华元：一生守护拉玛文化</td><td>三江之门-兰坪网（兰坪县融媒体中心）</td><td>2026-04-01</td><td>https://www.lpxw.com.cn/2026/0401/25252.html</td><td>县级融媒体·人物</td><td>直读正文</td><td>县级官方媒体</td><td>这位从被誉为“拉玛民间文化摇篮”的营盘镇黄梅村委会黄登村走出的老人……营盘镇——这片浸润着拉玛古老文化的土地……拉玛“开益”……</td><td>营盘镇黄梅村委会黄登村=“拉玛民间文化摇篮”</td></tr><tr><td>S36</td><td>新书｜蔡武森《白族那马人开益编译》出版</td><td>云南少数民族语言文化网（来源：《白语京声》公众号）</td><td>2025-07-03（网页）/2025-05-25（原文）</td><td>https://www.ynmyw.cn/view/cnMb/23/102/view/6846.html</td><td>省级民族语文机构网站·书讯</td><td>直读正文</td><td>省级官方机构网站</td><td>“那马”又称“拉玛”，为白族支系，主要分布在兰坪县营盘镇、石登乡、中排乡、河西乡与啦井镇以及维西县等地。“开益”是白族那马民歌的一种，是白族那马人最具特色的文化之一，2009年被列入云南省第二批非物质文化保护遗产名录。</td><td>那马=拉玛，白族支系；分布兰坪5乡镇+维西；“开益”2009省级非遗</td></tr><tr><td>S37</td><td>兰坪县举行《白族那马人开益编译》文化典籍首发仪式</td><td>三江之门-兰坪网（兰坪融媒）</td><td>2025-04-17</td><td>https://www.lpxw.com.cn/2025/0417/24225.html</td><td>县级融媒体·要闻</td><td>直读正文</td><td>县级官方媒体</td><td>据了解，“那马人”属白族支系，主要分布在兰坪县营盘镇、石登乡、中排乡、河西乡与啦井镇以及维西县等地……《白族那马人开益编译》……填补了白族支系那马人古乐无文字记录的空白……</td><td>那马人属白族支系；分布五乡镇+维西</td></tr><tr><td>S38</td><td>拉玛“开益”唱到北京城</td><td>中国作家网</td><td>未注（网页）</td><td>https://vip.chinawriter.com.cn/member/Zzy861981/viewarchives_428960.html</td><td>文化网站·散文</td><td>检索索引摘要（原页直连返回异常页，未绕）</td><td>文化网站（索引摘要）</td><td>白族拉玛人聚居的营盘、石登、啦井、河西等乡镇，兰坪县人民政府核准公布“共兴村拉玛人文化保护区”……定制了拉玛人服装，建设了营盘黄登“拉玛人民间文艺协会”会馆。</td><td>拉玛人聚居营盘/石登/啦井/河西；共兴村保护区；黄登拉玛协会会馆</td></tr><tr><td>S39</td><td>怒江州“高质量完成‘十四五’规划”系列主题新闻发布会——兰坪县专场</td><td>怒江州人民政府新闻办</td><td>2025（发布）</td><td>https://xwfb.nujiang.cn/2025/68.html</td><td>州政府新闻发布</td><td>检索索引摘要</td><td>政府官方发布会（索引摘要）</td><td>深入挖掘14个世居民族的优秀传统文化，实施民族文化传承和保护项目9个，整理非遗项目72项，普米族“搓蹉舞”、白族“拉玛人民歌”被列入省级非遗名录。</td><td>兰坪县14个世居民族；白族“拉玛人民歌”省级非遗</td></tr><tr><td>S40</td><td>大理市伙山村：“画家奶奶”闯深圳</td><td>云南网（来源：学习强国云南学习平台）</td><td>2026-04-15</td><td>https://dali.yunnan.cn/system/2026/04/15/033967131.shtml</td><td>省级媒体·县区</td><td>直读正文</td><td>省级官方媒体</td><td>云南省大理白族自治州大理市双廊镇伙山村春意盎然，白族农民画社里暖意融融……画社成员、93岁的“老外婆”王秉秀……画社如今已有10余位50至90多岁的白族妇女参与创作。</td><td>双廊镇伙山村；白族农民画社；王秉秀93岁（2026）</td></tr><tr><td>S41</td><td>从谋生手艺到非遗传承，她在喜洲小院绣出白族千年风华</td><td>云南网/大理州融媒体中心</td><td>2026-07-01</td><td>http://dali.yunnan.cn/system/2026/07/01/034063397.shtml</td><td>省级媒体·州市融媒</td><td>直读正文</td><td>省级官方媒体</td><td>这处坐落于喜洲的芸作银绣坊……如今身为白族刺绣市级传承人，这位喜洲镇周城村远近闻名的绣娘……</td><td>芸作银绣坊“坐落于喜洲”，杨美池为“喜洲镇周城村”绣娘</td></tr><tr><td>S42</td><td>针尖起落间，老手艺绣出新图景</td><td>央广网（来源：中共大理州委宣传部）</td><td>2026-02-04</td><td>https://www.cnr.cn/yn/xczx/20260204/t20260204_527515502.shtml</td><td>中央媒体·云南频道</td><td>旧账已读；本次检索索引/搜狐镜像复核（含原文关键句）</td><td>中央官方媒体</td><td>大理市喜洲镇周城村的街巷里飘满了年味。在芸作银绣工作坊内，9位白族绣娘指尖翻飞……周城村地处大理市喜洲镇北部，有着“白族第一村”之称，99%的村民为白族……工作坊里的9位绣娘都是周城村村民。</td><td>芸作银绣工作坊在喜洲镇周城村；9位绣娘均周城村村民；周城村白族第一村/99%白族</td></tr><tr><td>S43</td><td>【文明乡镇】银桥茶香里的光阴故事</td><td>大理融媒（微信公众号）</td><td>2025（发布）</td><td>http://mp.weixin.qq.com/s?__biz=MjM5NDY0NDQ1Ng==&amp;mid=2650447905&amp;idx=6&amp;sn=215dc99e713eff8779b548c0396cc41c</td><td>大理融媒·文明乡镇</td><td>检索索引摘要（微信验证页未绕）；腾讯新闻镜像标题同文</td><td>市级官方媒体（索引摘要）</td><td>银桥镇三阳峰山脚下有着千亩茶园……我们银桥茶厂1956年建厂到现在，茶园面积有230多亩。……洪珮 银桥村党总支副书记：我们银桥村茶树种植历史比较悠久，银桥茶厂是我们村委会的集体资产……</td><td>银桥茶厂在银桥镇三阳峰山脚，为银桥村委会集体资产；1956建厂/230亩</td></tr><tr><td>S44</td><td>白族服饰精品展</td><td>春城文艺（昆明市文联；信息来源：昆明信息港）</td><td>2020-06-09</td><td>http://ccwy.kunming.cn/c/2020-06-09/3572659.shtml</td><td>市文联网站·展览预告</td><td>直读正文</td><td>官方文艺机构网站</td><td>……周城白族新娘、新郎服……海东老年赶会服……洱源腊坪白族新娘服……剑川金华白族新娘服……鹤庆甸南白族新娘服……宾川白族新娘服……大理坝区金花服……上关鱼尾帽金花服 头戴鱼尾帽，身穿蓝色右衽衬衣……</td><td>2020省博展9套展品文字（含海东/上关/周城/腊坪/甸南等）与形制描述</td></tr><tr><td>S45</td><td>“中国最美乡愁”云南大理古生村——《扶贫颂》写生采风项目纪实</td><td>中国国家画院</td><td>2019-09-10</td><td>http://www.cnap.org.cn/cnap/fps/201909/5aef339a17eb448dbe6e1b1c71970eab.shtml</td><td>国家级艺术机构·田野纪实</td><td>直读正文</td><td>官方艺术机构网站</td><td>古生自然村属湾桥镇中庄村委会，西靠大丽路，东临洱海，南至石岭村，北与向阳溪村接壤，下辖5个村民小组……白族服饰崇尚白色，大理一带的妇女多穿白上衣、红坎肩或是浅蓝色上衣配丝绒黑坎肩……</td><td>古生自然村属湾桥镇中庄村委会；白族传统村落；服饰泛述</td></tr><tr><td>S46</td><td>杨文焕：一针六十年，绣活白族魂</td><td>云南网（来源：大理发布）</td><td>2026-09-15</td><td>http://dali.yunnan.cn/system/2026/09/15/034151381.shtml</td><td>省级媒体·非遗人物</td><td>直读正文</td><td>省级官方媒体</td><td>她出生于鹤庆县金墩乡化龙村，母亲是当地有名的绣娘……白族服饰（甸南新娘装制作技艺）……省级非物质文化遗产代表性传承人杨文焕……</td><td>杨文焕=金墩乡化龙村人；甸南新娘装省级非遗</td></tr><tr><td>S47</td><td>醉美鹤庆：一针一线绣出精彩人生</td><td>鹤庆县人民政府门户（来源：鹤庆通讯微信公众号）</td><td>2022-12-22</td><td>http://www.heqing.gov.cn/hqxrmzf/c102552/pc/content/1982704343588114432/content_1982704343588114432.html</td><td>县政府官网·转载</td><td>直读正文</td><td>政府官方公开页</td><td>今年67岁的杨芝雄，是金墩乡银河村赵家登自然村人，现居住在云鹤镇振兴小区，她从小传承了母亲的针线活，坚守刺绣数十载……后期刺绣作品广泛，除甸南新娘妆……</td><td>杨芝雄=金墩乡银河村赵家登自然村人，现居云鹤镇；甸南新娘妆</td></tr><tr><td>S48</td><td>九河乡“街子天”白族手工服饰热销出圈</td><td>丽江网（丽江市融媒体中心）</td><td>2026-12-08</td><td>https://www.lijiang.cn/article/9903604.html</td><td>市级融媒体·非遗市场</td><td>直读正文</td><td>市级官方媒体</td><td>在白族服饰制作技艺市级非遗代表性传承人、龙应村手艺人王四和的摊位前……中和村的王志先从小跟着母亲学习缝制白族服饰……九河白族服饰有自己的结构和风格……</td><td>九河乡龙应村（王四和）、中和村（王志先）；九河白族服饰</td></tr><tr><td>S49</td><td>九河：在历史沉淀下绽放出别样的人文风貌！</td><td>搜狐·看见丽江</td><td>2022-01-04</td><td>https://www.sohu.com/a/514163621_377121</td><td>自媒体·人文</td><td>直读正文</td><td>地方自媒体</td><td>九河也是一个多民族聚居地，主要有白族、纳西族、普米族、傈僳族、藏族和汉族等，其中以白族和纳西族为最多……一般九河白族妇女的头包由12条各色长条形布组成，代表一年有12个月……形成顶部略窄、下部较宽的筒状头饰……</td><td>九河多民族聚居；九河白族头包“12条布=12月”说法（自媒体）</td></tr><tr><td>S50</td><td>故乡里的中国·通过小红书，在大理过别样春节</td><td>新京报（新浪财经转载）</td><td>2024-02-23</td><td>https://finance.sina.com.cn/jjxw/2024-02-23/doc-inaiyvxr5583658.shtml</td><td>全国媒体·春节特写</td><td>直读正文</td><td>全国性媒体</td><td>小红书博主@是子鱼呀，在龙年来临之前，为银桥镇西城尾村的老人策划了这次拍摄……四位奶奶穿着最传统简洁的靛蓝色对襟上衣……最年长的95岁……</td><td>银桥镇西城尾村老年组照（4位奶奶，最年长95岁）</td></tr><tr><td>S51</td><td>西城尾自然村</td><td>360百科</td><td>2022-05-22</td><td>https://baike.so.com/doc/4333030-4537777.html</td><td>百科（二手）</td><td>检索索引摘要</td><td>百科/地名库（二手）</td><td>西城尾自然村，隶属于云南省大理白族自治州大理市银桥镇新邑村委会，属于坝区。距离村委会3公里，距离镇3公里，(是村委会所在地)。</td><td>西城尾自然村属银桥镇新邑村委会</td></tr><tr><td>S52</td><td>隐居云南山村，他教奶奶们当画家</td><td>云南日报-云新闻（来源：《今日民族》2026年第6期）</td><td>2026-07-10</td><td>https://ynrb-wap.yndaily.com/news_details.html?eid=8f91b116050f3424&amp;timestamp=1788425318220</td><td>省级党报客户端</td><td>公开预览页（旧账记48小时预览）</td><td>省级官方媒体</td><td>大理白族自治州双廊镇伙山村，阳光透过核桃树的枝叶洒进院子。92岁的王秉秀……白族……</td><td>双廊镇伙山村；王秉秀92岁（该稿）</td></tr><tr><td>S53</td><td>白族服饰</td><td>中国文物网</td><td>2011-01-14</td><td>http://www.wenwuchina.com/a/183/80104.html</td><td>行业网站·词条</td><td>直读正文</td><td>行业网站（二手汇编）</td><td>邓川一带的未婚女子则戴小帽或满布银铃的“鼓钉帽”、帽檐高翘的“鱼尾帽”……保山阿石寨妇女所穿的对襟衣，前襟齐腰，后襟过膝，臂套彩色袖筒，前系长可及地的围腰……大理海东新婚女子的发饰，梳“凤点头”……鹤庆坝区甸北白族姑娘……甸南坝沙河南妇女戴“千褶百皱荷包形黑色大圆帽”……松桂、北衙妇女用2丈4尺黑布包成尖尖头……</td><td>邓川鼓钉帽/鱼尾帽；阿石寨对襟衣/彩袖筒/长围腰；海东凤点头；甸北/甸南/松桂北衙头饰文字</td></tr><tr><td>S54</td><td>白族女服（白族支系“勒墨人”传统服装）</td><td>云南民族博物馆官网·馆藏精品</td><td>图片URL日期2020-05-05</td><td>https://ynnmuseum.com/detail/4104.html</td><td>省级博物馆官网·藏品卡</td><td>旧账round7已读；本次仅检索复核（证书过期未重取）</td><td>馆藏/原账转引</td><td>白族女服｜传统服装｜云南兰坪 麻、贝质｜白族支系“勒墨人”传统服装。包括缀海贝、白纽扣头箍，麻布无领右衽长袖衣……</td><td>4104馆卡原文：支系“勒墨人”+使用地“云南兰坪”；无馆藏号/年代/尺寸</td></tr><tr><td>S55</td><td>中国的民族识别（施联朱）</td><td>公开PDF（archive.org）</td><td>公开PDF（原书）</td><td>https://archive.org/download/10175678/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%B0%91%E6%97%8F%E8%AF%86%E5%88%AB_%E6%96%BD%E8%81%94%E6%9C%B1_text.pdf</td><td>学术著作·公开PDF</td><td>检索索引摘要</td><td>学术著作（索引摘要）</td><td>“勒墨”有4000人(1950年)，分布在碧江、维西、福贡等县，其中，以碧江县最多。自称“白尼”，意为“白人”……据此认定“勒墨”、“那马”都不是单一民族，而是民家族(白族)的一个支系。</td><td>勒墨分布碧江/维西/福贡（碧江最多）；勒墨与那马均为白族支系</td></tr><tr><td>S56</td><td>略论勒墨人社会的发展</td><td>CNKI会议录《民族学研究第五辑》</td><td>1983-09</td><td>https://cnki.sris.com.tw/KCMS/detail/detail.aspx?filename=ZGMX198309001002&amp;dbcode=CPFD&amp;dbname=cpfd1999</td><td>学术会议录·摘要页</td><td>检索索引摘要</td><td>学术文献（摘要）</td><td>勒墨人是白族的一个支系，约一万人。主要分布在云南省怒江傈僳族自治州的碧江、泸水、福贡等县。</td><td>勒墨人=白族支系，分布碧江/泸水/福贡</td></tr><tr><td>S57</td><td>白族那马人</td><td>百度百科</td><td>未注</td><td>https://baike.baidu.com/item/%E7%99%BD%E6%97%8F%E9%82%A3%E9%A9%AC%E4%BA%BA/2157864</td><td>百科（二手）</td><td>检索索引摘要</td><td>百科/地名库（二手）</td><td>白族那马人是白族支系，主要分布于云南省怒江州澜沧江沿岸的营盘镇、石登乡、中排乡、河西乡、啦井镇及迪庆州维西县，纳西族称其为“那马”或“拉玛”，自称“白子”“白尼”“白伙”。</td><td>那马人分布/纳西称“那马”或“拉玛”/自称</td></tr><tr><td>S58</td><td>上关村</td><td>百度百科</td><td>未注</td><td>https://baike.baidu.com/item/%E4%B8%8A%E5%85%B3%E6%9D%91/55301</td><td>百科（二手）</td><td>检索索引摘要</td><td>百科/地名库（二手）</td><td>上关村，隶属于云南省大理市喜洲镇，地处喜洲镇北边，东邻洱海，南邻蝴蝶泉，西邻苍山……别名龙首关。</td><td>上关村属喜洲镇（非上关镇）；别名龙首关</td></tr><tr><td>S59</td><td>江尾村</td><td>百度百科</td><td>未注</td><td>https://baike.baidu.com/item/%E6%B1%9F%E5%B0%BE%E6%9D%91/8521060</td><td>百科（二手）</td><td>检索索引摘要</td><td>百科/地名库（二手）</td><td>江尾村隶属大理市上关镇，地处上关镇大丽路边，距镇政府所在地0.20公里……现为上关镇镇府所在地。</td><td>江尾村属上关镇，为上关镇政府所在地</td></tr><tr><td>S60</td><td>联合村</td><td>百度百科</td><td>未注</td><td>https://baike.baidu.com/item/%E8%81%94%E5%90%88%E6%9D%91/5928825</td><td>百科（二手）</td><td>检索索引摘要</td><td>百科/地名库（二手）</td><td>联合村隶属剑川县沙溪镇，地处沙溪镇最南边，距沙溪镇政府所在地11.00公里……辖上江坪、下江坪、东富乐、西富乐、东北甸、西伙山、米子坪等7个村民小组。</td><td>米子坪=沙溪镇联合村委会下村民小组</td></tr><tr><td>S61</td><td>阿石寨村</td><td>百度百科</td><td>未注</td><td>https://baike.baidu.com/item/%E9%98%BF%E7%9F%B3%E5%AF%A8%E6%9D%91/6032907</td><td>百科（二手）</td><td>检索索引摘要</td><td>百科/地名库（二手）</td><td>阿石寨村是云南省保山市隆阳区瓦窑镇下辖行政村……该村有农户360户，乡村人口1487人，以白族为主，占总人口的96%以上……白族1465人，彝族7人。</td><td>阿石寨村=瓦窑镇下辖行政村；白族96%以上</td></tr><tr><td>S62</td><td>六合彝族乡</td><td>百度百科</td><td>未注</td><td>https://baike.baidu.com/item/%E5%85%AD%E5%90%88%E5%BD%9D%E6%97%8F%E4%B9%A1/3677607</td><td>百科（二手）</td><td>检索索引摘要</td><td>百科/地名库（二手）</td><td>1957年，撤区并乡时，分为六合、和乐、夸萼（彝族乡）、中江4乡。1958年，合并为红旗公社（中窝、石洞从松桂划入，中江单独设立公社）。1970年，改六合公社。</td><td>1957年六合/中江分乡的历史沿革</td></tr><tr><td>S63</td><td>龙开口镇</td><td>百度百科</td><td>未注</td><td>https://baike.baidu.com/item/%E9%BE%99%E5%BC%80%E5%8F%A3%E9%95%87/12812789</td><td>百科（二手）</td><td>检索索引摘要</td><td>百科/地名库（二手）</td><td>1957年，朵美从松桂划出建立朵美乡，中江从六合划出建立中江乡。1988年，改朵美乡和中江乡……北片的中江、金河、江东、龙开口……8行政村属中江行政区。</td><td>中江1957年从六合划出设中江乡；后并入龙开口镇（今S05中江村委会）</td></tr><tr><td>S64</td><td>隆阳区瓦窑镇</td><td>博雅地名网</td><td>未注</td><td>http://wap.tcmap.com.cn/yunnan/longyangqu_wayaozhen.html</td><td>地名数据库（二手）</td><td>检索索引摘要</td><td>百科/地名库（二手）</td><td>1988年改瓦窑乡，1990年设瓦窑白族彝族乡……阿石寨为白族语，“阿石”意为石多沙厚，“寨”读音为“ye”，意为寨子……语言与大理白族大体相同。</td><td>瓦窑镇1990年设瓦窑白族彝族乡；阿石寨地名释义</td></tr><tr><td>S65</td><td>双廊镇</td><td>CNKI百科/文献摘要</td><td>未注</td><td>https://wiki.cnki.com.cn/hotword/2669605.htm</td><td>学术数据库·词条摘要</td><td>检索索引摘要</td><td>学术/数据库（二手）</td><td>双廊镇于2004年从洱源县划归大理市，位于大理市东北端，洱海东北岸，东靠鸡足山，南接挖色镇，北连上关镇，东北方与鹤庆县黄坪镇接壤，距州府60公里。</td><td>双廊镇2004年从洱源县划归大理市；南接挖色、北连上关</td></tr><tr><td>S66</td><td>关于彩龙—彩龙社区</td><td>彩龙社区（昆明信息港）</td><td>未注</td><td>https://www.clzg.cn/about.html?type=about</td><td>网站关于页</td><td>直读正文</td><td>平台自述</td><td>彩龙社区是目前云南省唯一在运营的具有合法资质的新型互动社区……彩龙社区于2007年1月1日上线运行，2008年纳入昆明市委、市政府主办的昆明信息港，成为独立域名的互动社区。</td><td>彩龙社区=网络互动社区/昆明信息港旗下，不是村名</td></tr><tr><td>S67</td><td>鹤庆甸南白族婚礼</td><td>彩龙社区</td><td>2021-02-25</td><td>https://www.clzg.cn/article/258998.html</td><td>社区帖文</td><td>检索索引摘要+旧账round4/5转引（原页直连返回异常页，未绕）</td><td>用户生成内容（社区帖）</td><td>鹤庆甸南白族婚礼 踏雪轻鸿 大理鹤庆的白族婚礼前后有三天。在第一日的婚礼开始之前……第二天，就是正式的婚礼日……第三日……换上“新妇装”……回门日……</td><td>帖文标题/正文只到“鹤庆/甸南”；无村名；作者自述新娘</td></tr><tr><td>S68</td><td>洱源2025梅花文化季启幕 梅林走秀演绎民族服饰与时尚交融之美</td><td>云视网/红河网（旧账round4）</td><td>2025-02-07/09</td><td>https://www.yntv.cn/news/20250207/1738923953715819.html</td><td>省级媒体·地方</td><td>旧账round4已读；本次检索摘要复核</td><td>省级官方媒体</td><td>2月7日下午，在风景如画、梅香四溢的洱源县松鹤村……杨盈川：邓川镇、右所镇服饰色彩较为明丽；三营镇、茈碧湖镇、凤羽镇、炼铁乡服饰色彩较素净……</td><td>松鹤村为活动地（镇属未写）；邓川/右所色彩明丽为口头分区</td></tr><tr><td>S69</td><td>洱源县2020年区片综合地价（含“团结村委会 城西自然村”表）</td><td>洱源县人民政府</td><td>2020-12</td><td>http://eryuan.gov.cn/eyxrmzf/c106787/202012/4ef87f0b92a3458197edf5b04b783c0e/files/0f2d1a664b424583921619c943c8815b.pdf</td><td>县政府官网·PDF表格</td><td>检索索引摘要（直链返回WAF页，未绕）</td><td>政府官方公开页（索引摘要）</td><td>团结村委会 城西自然村 300 125 450……（表段）</td><td>城西自然村属右所镇团结村委会（非独立行政村）</td></tr><tr><td>S70</td><td>大理保护传统技艺（洱源右所镇团结村阿吉慧家）</td><td>多彩贵州网转云南日报</td><td>2016-10-30</td><td>http://news.gog.cn/system/2016/10/30/015190267.shtml</td><td>省级党报转载</td><td>旧账round6转引（原页正文未直读）</td><td>省级官方媒体</td><td>图为被云南省文产办评为“十佳刺绣名村”的洱源右所镇团结村，白族妇女在白族刺绣传承人阿吉慧家相互交流手工刺绣技艺。</td><td>右所镇团结村=十佳刺绣名村；阿吉慧=白族刺绣传承人；图注明确村/白族</td></tr><tr><td>S71</td><td>少数民族服饰之白族刺绣（洱源右所镇城西村）</td><td>霓裳民族服饰网（昆明霓裳民族服装服饰有限公司）</td><td>未注</td><td>http://m.nsmzfs.com/articles/ssmzfs.html</td><td>商业网站·服饰文章</td><td>直读正文</td><td>商业网站（二手汇编）</td><td>大理洱源县右所镇城西村是一个以白族为主的多民族聚居的村落。在邓川坝子，白族手工刺绣历史悠久……目前，城西村的刺绣以大理州民间刺绣传承人阿杰慧领头……1975年嫁到城西村后……</td><td>右所镇城西村（简称）/白族刺绣/阿杰慧；邓川坝子用语</td></tr><tr><td>S72</td><td>2016年石宝山歌会之白族服饰的盛宴（含“沙溪米子坪山花服”）</td><td>微信公众号文章</td><td>2016（石宝山歌会）</td><td>http://mp.weixin.qq.com/s?__biz=MzA4NjE3OTUyNQ==&amp;mid=2649208255&amp;idx=1&amp;sn=b106f2ce11cfa7ce638e3c58540dfd54</td><td>微信文章·服饰介绍</td><td>检索索引摘要（微信验证页未绕）</td><td>自媒体/机构文（索引摘要）</td><td>沙溪米子坪“山花服”……这是一套留存在沙溪坝子南部米子坪的婚服，相传是茶马古道上的一位赶马汉子送给其心上人山花姑娘的定情物，所以又叫“山花服”。山花服颜色艳丽，整套服饰以红、白两色为主……</td><td>沙溪米子坪“山花服”婚服/定情物传说</td></tr><tr><td>S73</td><td>剑川县沙溪镇国土空间规划（草案）相关表格（含寺登村委会）</td><td>剑川县人民政府</td><td>未注（规划公示稿）</td><td>http://www.jianchuan.gov.cn/jcxrmzf/c102421/2027202473796603904/8bqMcepr.pdf</td><td>县政府官网·规划PDF</td><td>检索索引摘要（PDF直链未取全文）</td><td>政府官方公开页（索引摘要）</td><td>沙溪镇……寺登村委会……（表段）</td><td>确认寺登村为沙溪镇下辖行政村（村委会）</td></tr></tbody></table></div>
+</section>
+
+<section id="method">
+<h2>七、口径、方法与边界</h2>
+<div class="lead">
+<p><b>1. 行政层级：</b>先以官方行政区划/统计/规划页确定“县—乡镇—行政村—自然村/村民小组”，再看报道/图注写到哪一级。镇名（如喜洲、双廊、挖色、海东、上关、银桥、湾桥、周城、沙溪、关坪、九河、凤羽、右所、邓川）不能自动当村名；片区名（甸南、洱海东岸/海东片区、邓川坝子、山地白族）不能当乡镇。</p>
+<p><b>2. 支系称谓：</b>只录原文或可核官方页的称谓（如“洱源·凤羽”“鹤庆·甸南”“白族拉玛人/那马人”“山地白族”“喜洲镇周城村”“沙溪米坪山花服”），不把村/镇/片区名强行升级为民族支系定论。</p>
+<p><b>3. 证据层级：</b>“明确记载”=官方页/馆藏卡/权威媒体原文直接写出该行政隶属或支系名；“间接推断”=可由上下文/同名/邻接关系推得，但原文未直写；“存疑”=来源冲突、只有标签或只有二手摘要。三者均在 village-branch.tsv 与 review.csv 分列。</p>
+<p><b>4. 读取边界：</b>全部公开无登录；社媒/微信/彩龙遇到验证/异常页即停止，不绕；百科/地名库/商业站仅作二手线索并标注；官方PDF以本地文本抽取核对；官方页直链失效（如上关镇卫生院）只引检索索引摘要并注明。未上传图片、未联系机构、未改旧账。</p>
+<p><b>5. 不把推断当定论：</b>“荛村”无公开记录，仅列“疑为萂村之误”；“上关鱼尾帽”镇/村未定；4104“勒墨人/云南兰坪”与兰坪拉玛人/那马人冲突，均保持存疑并给出补证路径。</p>
+</div>
+</section>
+
+<footer>
+<p>本报告由 docs/atlas-geography-check/scripts/build_report.py 生成；数据源文件：village-branch.tsv（50 行）、sources.csv（73 行）、review.csv（50 行）。校验脚本 verify.py，断网验收 offline_qa.js / run_offline_qa.sh。仅安全文本；无图片、无外链、无第三方脚本。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#ledger .card'));
+  var q = document.getElementById('q');
+  var btns = Array.prototype.slice.call(document.querySelectorAll('[data-filter-res]'));
+  var count = document.getElementById('visible-count');
+  var current = 'ALL';
+  function apply(){
+    var term = (q.value || '').trim().toLowerCase();
+    var n = 0;
+    cards.forEach(function(c){
+      var okRes = current === 'ALL' || c.getAttribute('data-res') === current;
+      var okText = !term || (c.getAttribute('data-text') || '').indexOf(term) >= 0;
+      var show = okRes && okText;
+      c.classList.toggle('hidden', !show);
+      if(show) n++;
+    });
+    count.textContent = '显示 ' + n + ' / ' + cards.length + ' 条';
+  }
+  if(q) q.addEventListener('input', apply);
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      current = b.getAttribute('data-filter-res');
+      btns.forEach(function(x){ x.classList.toggle('active', x === b); });
+      apply();
+    });
+  });
+  apply();
+})();
+</script>
+</body></html>

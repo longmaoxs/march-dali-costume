@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-20T12:39:02+08:00",
+  "files": {
+    "village-branch.tsv": {
+      "sha256": "4a78de016f89b1a0d93b12cc8b76d18331dcd9cbbf065c88e48d5f5844e23918",
+      "bytes": 45325
+    },
+    "sources.csv": {
+      "sha256": "5599b664e7c605df2b3d56c520a9cffb670d0f397f734159130c62bb4d24141e",
+      "bytes": 49413
+    },
+    "review.csv": {
+      "sha256": "54e2a05fc82e55d876d46e7127104c6665f3dd990ec8a6013fd88c2c3decf502",
+      "bytes": 45474
+    },
+    "offline-report.html": {
+      "sha256": "419b1bb369ceb083207355e133defa712e00dd97448c667b46e060834965b0d9",
+      "bytes": 233949
+    },
+    "scripts/build_report.py": {
+      "sha256": "4f19902a18c7b0845be1d87dc748858b202c0fcdd7c5c89dd3a3ade413d13c0d",
+      "bytes": 26401
+    },
+    "scripts/verify.py": {
+      "sha256": "15ad6450ca0d3a3bf8a8030dbdaf10a391e848ff5516bb173034345a950b38a4",
+      "bytes": 6688
+    },
+    "scripts/offline_qa.js": {
+      "sha256": "0d55e48f3e8de68bd6536607cbeca5119bf24507f00bfbc85419b1881e44aa4c",
+      "bytes": 4301
+    },
+    "scripts/run_offline_qa.sh": {
+      "sha256": "c2707825b61c7cd826f6f8d3fce0cc692ac823cf1e6e0b8fb9edf25d04c1b898",
+      "bytes": 1137
+    },
+    "scripts/run.sh": {
+      "sha256": "ce395c43dc62f9f36cad2a1f2e09b8398a049e620368b8d9e6126c2914df02ac",
+      "bytes": 239
+    },
+    "README.md": {
+      "sha256": "3aac1ae8bed323fa798b19445461558bee55ba8ca3216856522ed25e0f7fb54f",
+      "bytes": 19432
+    }
+  },
+  "stats": {
+    "checks": 50,
+    "sources": 73,
+    "reviews": 50,
+    "resolution": {
+      "确认": 35,
+      "更正": 5,
+      "部分确认": 7,
+      "存疑": 2,
+      "未找到": 1
+    },
+    "admin_evidence": {
+      "明确记载": 49,
+      "存疑": 1
+    },
+    "branch_evidence": {
+      "明确记载": 41,
+      "间接推断": 4,
+      "存疑": 5
+    },
+    "review_evidence": {
+      "明确记载": 38,
+      "间接推断": 7,
+      "存疑": 5
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "generated_at": "2026-12-20",
+  "pass": true,
+  "errors": [],
+  "checks": [
+    {
+      "check": "village-branch.tsv 表头18列",
+      "pass": true,
+      "detail": "['check_id', 'place_name', 'place_type', 'claimed_branch', 'admin_township', 'admin_village', 'admin_county', 'admin_prefecture', 'admin_affiliation', 'admin_evidence', 'branch_appellation', 'branch_evidence', 'resolution', 'source_ids', 'quote_excerpt', 'old_ledger_claim', 'ambiguity', 'notes']"
+    },
+    {
+      "check": "sources.csv 表头",
+      "pass": true,
+      "detail": "['source_id', 'title', 'publisher', 'author', 'published_at', 'accessed_at', 'url', 'page_type', 'access_status', 'reliability', 'quote_excerpt', 'used_for', 'notes']"
+    },
+    {
+      "check": "review.csv 表头",
+      "pass": true,
+      "detail": "['review_id', 'check_id', 'place_name', 'question', 'finding', 'evidence_level', 'resolution', 'confirmed', 'ambiguous_or_unresolved', 'recommended_action', 'source_ids', 'notes']"
+    },
+    {
+      "check": "village-branch 50行",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "check": "sources 73行",
+      "pass": true,
+      "detail": "73"
+    },
+    {
+      "check": "review 50行",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "check": "check_id 唯一",
+      "pass": true,
+      "detail": "50 vs 50"
+    },
+    {
+      "check": "source_id 唯一",
+      "pass": true,
+      "detail": "73 vs 73"
+    },
+    {
+      "check": "review_id 与 check_id 一一对应",
+      "pass": true,
+      "detail": "order/id"
+    },
+    {
+      "check": "所有来源引用存在",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "所有来源均被引用（无孤儿）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "枚举值合法（行政/支系/结论）",
+      "pass": true,
+      "detail": "admin/branch/resolution"
+    },
+    {
+      "check": "必填字段非空",
+      "pass": true,
+      "detail": "fields"
+    },
+    {
+      "check": "review 证据层级合法且关联存在",
+      "pass": true,
+      "detail": "review"
+    },
+    {
+      "check": "sources URL 均为 http(s)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "sources 均有原文摘录",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "交付目录仅安全文本（无图片/二进制）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "offline-report.html 存在",
+      "pass": true,
+      "detail": "/Users/louis/orca/workspaces/march-dali-costume/atlas-collection-r7/docs/atlas-geography-check/offline-report.html"
+    },
+    {
+      "check": "报告无外部 href",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "报告无 src 属性",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "报告无 img/link/iframe",
+      "pass": true,
+      "detail": "img=0,link=0,iframe=0"
+    },
+    {
+      "check": "报告无 @import/fetch/XMLHttpRequest",
+      "pass": true,
+      "detail": "offline js/css"
+    },
+    {
+      "check": "报告包含全部 check_id",
+      "pass": true,
+      "detail": "check ids embedded"
+    },
+    {
+      "check": "报告包含全部 source_id",
+      "pass": true,
+      "detail": "source ids embedded"
+    },
+    {
+      "check": "报告包含全部 review_id",
+      "pass": true,
+      "detail": "review ids embedded"
+    },
+    {
+      "check": "报告无 data:image 内嵌图",
+      "pass": true,
+      "detail": "no embedded images"
+    }
+  ],
+  "stats": {
+    "checks": 50,
+    "sources": 73,
+    "reviews": 50,
+    "report_bytes": 233949,
+    "report_sha256": "419b1bb369ceb083207355e133defa712e00dd97448c667b46e060834965b0d9"
+  }
+}
