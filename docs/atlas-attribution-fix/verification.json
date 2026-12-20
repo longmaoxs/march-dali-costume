@@ -1,0 +1,223 @@
+{
+  "generated_at": "2026-12-20",
+  "pass": true,
+  "errors": [],
+  "checks": [
+    {
+      "check": "corrections.tsv 表头13列",
+      "pass": true,
+      "detail": "['correction_id', 'topic_id', 'round', 'record_type', 'record_id', 'old_ledger_ref', 'old_attribution_issue', 'action', 'correction_or_annotation', 'evidence_ids', 'evidence_level', 'status', 'notes']"
+    },
+    {
+      "check": "evidence.csv 表头",
+      "pass": true,
+      "detail": "['evidence_id', 'topic_id', 'topic', 'item_or_claim', 'source_ids', 'source_urls', 'quote_excerpt', 'evidence_tier', 'resolution', 'old_records', 'pending', 'notes']"
+    },
+    {
+      "check": "review.csv 表头",
+      "pass": true,
+      "detail": "['review_id', 'topic_id', 'question', 'finding', 'evidence_level', 'resolution', 'confirmed', 'ambiguous_or_unresolved', 'recommended_action', 'source_ids', 'affected_records', 'notes']"
+    },
+    {
+      "check": "sources.csv 表头",
+      "pass": true,
+      "detail": "['source_id', 'title', 'publisher', 'author', 'published_at', 'accessed_at', 'url', 'page_type', 'access_status', 'reliability', 'quote_excerpt', 'used_for', 'notes']"
+    },
+    {
+      "check": "dedup.csv 表头",
+      "pass": true,
+      "detail": "['dedup_id', 'topic_id', 'source_id', 'url', 'match_status', 'matched_ref', 'action', 'notes']"
+    },
+    {
+      "check": "search-log.csv 表头",
+      "pass": true,
+      "detail": "['seq', 'topic_id', 'route', 'method', 'query_or_url', 'public_status', 'result_summary', 'stop_or_switch', 'notes']"
+    },
+    {
+      "check": "corrections 110行",
+      "pass": true,
+      "detail": "110"
+    },
+    {
+      "check": "evidence 42行",
+      "pass": true,
+      "detail": "42"
+    },
+    {
+      "check": "review 17行",
+      "pass": true,
+      "detail": "17"
+    },
+    {
+      "check": "sources 54行",
+      "pass": true,
+      "detail": "54"
+    },
+    {
+      "check": "dedup 54行",
+      "pass": true,
+      "detail": "54"
+    },
+    {
+      "check": "search-log 16行",
+      "pass": true,
+      "detail": "16"
+    },
+    {
+      "check": "correction_id 唯一",
+      "pass": true,
+      "detail": "110 vs 110"
+    },
+    {
+      "check": "evidence_id 唯一",
+      "pass": true,
+      "detail": "42 vs 42"
+    },
+    {
+      "check": "review_id 唯一",
+      "pass": true,
+      "detail": "17 vs 17"
+    },
+    {
+      "check": "source_id 唯一",
+      "pass": true,
+      "detail": "54 vs 54"
+    },
+    {
+      "check": "dedup_id 唯一",
+      "pass": true,
+      "detail": "54 vs 54"
+    },
+    {
+      "check": "seq 唯一",
+      "pass": true,
+      "detail": "16 vs 16"
+    },
+    {
+      "check": "evidence 来源引用存在",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "corrections 证据引用存在",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "corrections 枚举与必填字段合法",
+      "pass": true,
+      "detail": "action/status/level/type/fields"
+    },
+    {
+      "check": "review 来源引用存在",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "review 枚举合法",
+      "pass": true,
+      "detail": "topic/level/resolution"
+    },
+    {
+      "check": "所有来源均被 evidence/review 引用（无孤儿）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "sources URL 均为 http(s)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "sources 均有原文摘录",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "dedup source_id 覆盖全部来源",
+      "pass": true,
+      "detail": "54"
+    },
+    {
+      "check": "dedup URL 均为 http(s)",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "交付目录仅安全文本（无图片/二进制/报告HTML）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "离线报告存在于忽略目录 build/atlas-attribution-fix/",
+      "pass": true,
+      "detail": "/Users/louis/orca/workspaces/march-dali-costume/atlas-collection-r7/build/atlas-attribution-fix/offline-report.html"
+    },
+    {
+      "check": "报告无外部 href",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "报告无 src 属性",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "报告无 img/link/iframe",
+      "pass": true,
+      "detail": "img=0,link=0,iframe=0"
+    },
+    {
+      "check": "报告无 @import/fetch(/XMLHttpRequest",
+      "pass": true,
+      "detail": "offline js/css"
+    },
+    {
+      "check": "报告无 data:image 内嵌图",
+      "pass": true,
+      "detail": "no embedded images"
+    },
+    {
+      "check": "报告包含全部 correction_id",
+      "pass": true,
+      "detail": "correction ids"
+    },
+    {
+      "check": "报告包含全部 evidence_id",
+      "pass": true,
+      "detail": "evidence ids"
+    },
+    {
+      "check": "报告包含全部 review_id",
+      "pass": true,
+      "detail": "review ids"
+    },
+    {
+      "check": "报告包含全部 source_id",
+      "pass": true,
+      "detail": "source ids"
+    },
+    {
+      "check": "报告包含全部 dedup_id",
+      "pass": true,
+      "detail": "dedup ids"
+    },
+    {
+      "check": "build-manifest.json 与报告/数据一致",
+      "pass": true,
+      "detail": "same=True counts=True"
+    }
+  ],
+  "stats": {
+    "corrections": 110,
+    "evidence": 42,
+    "review": 17,
+    "sources": 54,
+    "dedup": 54,
+    "search_log": 16,
+    "report_path": "build/atlas-attribution-fix/offline-report.html",
+    "report_bytes": 269187,
+    "report_sha256": "042d750dea3721e54a198b57c1468db8a173ec5967f55682958e18729e8bcf0a"
+  }
+}

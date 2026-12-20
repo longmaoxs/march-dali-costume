@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-20",
+  "report_path": "build/atlas-attribution-fix/offline-report.html",
+  "report_bytes": 269187,
+  "report_sha256": "042d750dea3721e54a198b57c1468db8a173ec5967f55682958e18729e8bcf0a",
+  "counts": {
+    "corrections": 110,
+    "evidence": 42,
+    "review": 17,
+    "sources": 54,
+    "dedup": 54,
+    "search_log": 16,
+    "findings": 14,
+    "topic_cards": 17
+  },
+  "outputs": {
+    "corrections.tsv": {
+      "bytes": 69533,
+      "sha256": "66dbe2ad9a46a35830b8847957aeb95cf6398147ef44e135d83c56699213f75c"
+    },
+    "evidence.csv": {
+      "bytes": 39418,
+      "sha256": "1f5e5011f68a2eaba024b6c7dfa1cbb4b6876740ccf8475541c6da2aefb50ea6"
+    },
+    "review.csv": {
+      "bytes": 23868,
+      "sha256": "8aaa9ce338311be588b41069dd573d72217f3345d41737150d5b55471e3a856f"
+    },
+    "sources.csv": {
+      "bytes": 35134,
+      "sha256": "3597888d89ba742e5baf2f15416ff078524dd37ecab4edaf535a2bf5e2172fa9"
+    },
+    "dedup.csv": {
+      "bytes": 10246,
+      "sha256": "fee19c2e7b59550fcee293cd83e35e406f02f8726dfc0d2f52907fdfc4a76783"
+    },
+    "search-log.csv": {
+      "bytes": 9717,
+      "sha256": "f1bf3683314d6270cb19b5276b527e7b02ae32c7d36e00d1b9b946a0e422da9e"
+    }
+  }
+}

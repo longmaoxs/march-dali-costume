@@ -1,0 +1,55 @@
+dedup_id,topic_id,source_id,url,match_status,matched_ref,action,notes
+DD-01,T1,AF01,https://minzu.yunnan.cn/system/2020/06/09/030705352.shtml,related-duplicate,"geog-check S44 / round7 wx-23,wx-24",dedup-do-not-double-count,同一2020省博展“上关鱼尾帽金花服”报道/标签；不重复计图。
+DD-02,T1,AF02,http://ccwy.kunming.cn/c/2020-06-09/3572659.shtml,duplicate-existing,geog-check S44,dedup-do-not-double-count,geog-check已引；本条为同源复核。
+DD-03,T1,AF03,https://www.dalibaizu.com/forum.php?mod=viewthread&ordertype=2&tid=97103,new,—,retain-new,2017赛装节同型名“上关地区传统鱼尾服”新线索。
+DD-04,T1,AF04,https://m.yunnan.cn/system/2024/10/10/033260639.shtml,existing-old-round,branch-history CON-23,retain-as-related,branch-history已引；本次作T1线索复核。
+DD-05,T1,AF05,http://mp.weixin.qq.com/s?__biz=MzI4MDY0NzA2MQ==&mid=2247494650&idx=2&sn=30f0939ee5b4ed958d1bdda312f65c4d,new,—,retain-new,馆方公众号检索摘要；微信验证页未绕。
+DD-06,T2,AF06,https://ynnmuseum.com/detail/4104.html,duplicate-existing,round7 AC7-b59014da2c59e06d-378db5 / museum-records,dedup-do-not-double-count,4104馆卡已在round7；不重复计图。
+DD-07,T2,AF07,http://www.ynnmuseum.com/detail/4105.html,existing-old-round,round7 YNN-MZBWG-COLL（4105）,retain-as-related,4105已在round7馆藏筛查；仅作字段对照。
+DD-08,T2,AF08,http://www.dlzbwg.cn/showroom.go?key=3,existing-old-round,round7 DLZ-BWG-2019-COL（展厅页）,retain-as-related,round7缓存；仅作族称/他称文本。
+DD-09,T2,AF09,http://www.dlzbwg.cn/getArticle.go?genre=%E5%B1%95%E8%A7%88&key=%E6%96%B0%E5%B1%95%E9%A2%84%E5%91%8A&id=65,existing-old-round,round7 DLZ-BWG-2019-COL（id=65）,retain-as-related,round7缓存；仅作族称/兰坪文本。
+DD-10,T2,AF10,http://www.360doc.com/content/13/0129/13/9090133_263035368.shtml,new,—,retain-new,检索摘要；360doc超时未绕。
+DD-11,T2,AF11,https://wap.cnki.net/touch/web/Journal/Article/YCJG201206038.html,new,—,retain-new,CNKI摘要；未读全文。
+DD-12,T2,AF12,https://mall.cnki.net/reference/R2006071880002701.html,new,—,retain-new,CNKI工具书摘要。
+DD-13,T2,AF13,https://ethno.ihp.sinica.edu.tw/page/D-BA/D_main-2-BA1-2.htm,new,—,retain-new,中研院村寨網检索摘要；直连超时。
+DD-14,T2,AF14,https://yndaily.yunnan.cn/html/2026/20261029/20261029_006/20261029_006_02.html,new,—,retain-new,云南日报2026-10-29直读；馆藏同类特征旁证。
+DD-15,T2,AF15,https://ylxf.1237125.cn/Html/News/2026/10/19/523752.html,new,—,retain-new,云岭先锋检索摘要；与AF14互证。
+DD-16,T2,AF16,http://mp.weixin.qq.com/s?__biz=MzA4NzgxMDEwNg==&mid=2649695319&idx=5&sn=682d760ecf8dc8d6b3f1e0f2d34d4a10,new,—,retain-new,兰坪融媒微信检索摘要；验证页未绕。
+DD-17,T2,AF17,https://archive.org/download/10175678/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%B0%91%E6%97%8F%E8%AF%86%E5%88%AB_%E6%96%BD%E8%81%94%E6%9C%B1_text.pdf,duplicate-existing,geog-check S55,dedup-do-not-double-count,施联朱PDF已在geog-check；仅作族称对照。
+DD-18,T3,AF18,http://www.bcrmtzx.com/folder50/folder57/2024-11-11/51FGRfMMAEON1CXK.html,duplicate-existing,geog-check S24,dedup-do-not-double-count,萂村地名来历已在geog-check。
+DD-19,T3,AF19,http://www.bcrmtzx.com/folder50/folder57/2025-10-31/LQnrxUwEVg55gVs3.html,duplicate-existing,geog-check S23,dedup-do-not-double-count,萂村非遗已在geog-check。
+DD-20,T3,AF20,https://www.bing.com/search?q=%22%E8%8D%9B%E6%9D%91%22+%E7%99%BD%E6%97%8F,new,—,retain-new,负向检索结果页；非村名来源。
+DD-21,T4,AF21,http://www.heqing.gov.cn/hqxrmzf/c103639/pc/content/1982704522135441408/content_1982704522135441408.html,duplicate-existing,geog-check S04,dedup-do-not-double-count,六合乡概况已在geog-check；本次补录民族共居句。
+DD-22,T4,AF22,https://www.dalibaizu.com/thread-1792-1-1.html,existing-old-round,round6 AC6-L-wangwenming,retain-as-related,round6已读王文铭转帖；本次核对无内容图/仅一处“松桂六合”。
+DD-23,T4,AF23,https://www.bjdclib.com/ztfw/cyzz/clotheLiterature/202301/t20230116_63093.html,new,—,retain-new,公共图书馆论文著录摘要。
+DD-24,T4,AF24,https://www.xuexi.cn/lgpage/public/index.html?id=8711571013520996234,new,—,retain-new,学习强国检索摘要；松桂镇龙珠村≠六合乡。
+DD-25,T4,AF25,https://dali.yunnan.cn/system/2026/11/04/034188730.shtml,existing-old-round,round6 AC6-L-baiyi2026 / baiyi-*,retain-as-related,round6已读/排除；本次维持不混用。
+DD-26,T4,AF26,http://dali.yunnan.cn/system/2025/09/01/033619223.shtml,existing-old-round,round6 AC6-L-liuhe2025,retain-as-related,round6已读；无配图。
+DD-27,T4,AF27,https://www.heqing.gov.cn/hqxrmzf/c103638/pc/content/1982704508420067328/content_1982704508420067328.html,duplicate-existing,geog-check S05,dedup-do-not-double-count,龙开口镇概况已在geog-check。
+DD-28,T6,AF28,https://www.heqing.gov.cn/hqxrmzf/c103634/pc/content/1982704491265363968/content_1982704491265363968.html,duplicate-existing,geog-check S06,dedup-do-not-double-count,金墩乡概况已在geog-check；本次补录17村/80%。
+DD-29,T6,AF29,http://www.heqing.gov.cn/hqxrmzf/c102553/pc/content/1982704630830829568/content_1982704630830829568.html,duplicate-existing,geog-check S07,dedup-do-not-double-count,甸南刺绣已在geog-check。
+DD-30,T6,AF30,https://www.clzg.cn/about.html?type=about,duplicate-existing,geog-check S66,dedup-do-not-double-count,彩龙关于页已在geog-check。
+DD-31,T6,AF31,https://www.clzg.cn/article/258998.html,existing-old-round,round4 AC4-bae89531d7bbeded-9b94eb 等8条 / round5 caption-updates,dedup-do-not-double-count,彩龙帖及18图已在round4/5；不重复计图。
+DD-32,T7,AF32,https://www.dali.gov.cn/dlzrmzf/c101533/pc/content/2097243213293207552/content_2097243213293207552.html,new,—,retain-new,大理州政府2026松鹤村新证。
+DD-33,T5,AF33,https://www.eryuan.gov.cn/eyxrmzf/c102724/pc/content/1988830740735954944/content_1988830740735954944.html,duplicate-existing,geog-check S01,dedup-do-not-double-count,洱源概述已在geog-check；本次直读复核。
+DD-34,T7,AF34,https://dalidaily.dlzrm.cn/202609/08/content_84225.html,new,—,retain-new,大理日报2026-09-08同稿检索摘要。
+DD-35,T7,AF35,http://ynmz.yn.gov.cn/uploads/resource/download/20950/DB53_T%201176.14-2023%e4%ba%91%e5%8d%97%e7%9c%81%e8%a1%8c%e6%94%bf%e6%9d%91%e3%80%81%e7%a4%be%e5%8c%ba%e7%bc%96%e7%a0%81%20%e7%ac%ac14%e9%83%a8%e5%88%86%ef%bc%9a%e5%a4%a7%e7%90%86%e7%99%bd%e6%97%8f%e8%87%aa%e6%b2%bb%e5%b7%9e.pdf,new,—,retain-new,云南省行政区划代码标准检索摘要。
+DD-36,T5,AF36,https://m.kunming.cn/news/c/2026-08-07/14064547.shtml,new,—,retain-new,云南日报2026-08-07邓川镇新州村染甲。
+DD-37,T5,AF37,http://mp.weixin.qq.com/s?__biz=MzIwNjg2Nzg5Mg==&mid=2247649562&idx=1&sn=a74f478f614956dd6581f3a45d081e11,new,—,retain-new,邓川火把节公众号检索摘要；微信验证页未绕。
+DD-38,T5,AF38,https://dalidaily.dlzrm.cn/202608/05/content_83170.html,new,—,retain-new,大理日报2026-08-05洱源火把节检索摘要。
+DD-39,T5,AF39,https://www.bssjw.gov.cn/info/1096/16881.htm,new,—,retain-new,保山市纪委2018-01-31阿石寨村宣讲（含1图）新证。
+DD-40,T5,AF40,https://www.longyang.gov.cn/info/8885/6953919.htm,new,—,retain-new,隆阳区政府2022阿石寨村法治宣传（含1图）新证。
+DD-41,T5,AF41,http://mp.weixin.qq.com/s?__biz=MzIwOTA4NzM5Nw==&mid=2247872329&idx=1&sn=408fb8beaa8d316ef7f3f5736172b4b2,new,—,retain-new,喜洲栽秧会公众号检索摘要；微信验证页未绕。
+DD-42,T5,AF42,https://www.yndali.gov.cn/dlsrmzf/c106753/2018963858960453632/4AxcMQDG.pdf,duplicate-existing,geog-check S11,dedup-do-not-double-count,喜洲镇国土空间规划已在geog-check。
+DD-43,T5,AF43,http://www.yndali.gov.cn/dlsrmzf/c103383/pc/content/1981555781886119936/content_1981555781886119936.html,duplicate-existing,geog-check S15,dedup-do-not-double-count,大理市政府2017白族服饰已在geog-check。
+DD-44,T5,AF44,http://www.wenwuchina.com/a/183/80104.html,duplicate-existing,geog-check S53,dedup-do-not-double-count,中国文物网白族服饰已在geog-check。
+DD-45,T5,AF45,http://ynfprx.yunnan.cn/system/2019/10/17/030400492.shtml,existing-old-round,round6 YUNNAN-WAYAO-2019 / AC6-b512...等3图,retain-as-related,round6已收3图/2019文；本次作三寨关系。
+DD-46,T5,AF46,http://tcmap.com.cn/yunnan/longyangqu_wayaozhen_ashizhaicun.html,new,—,retain-new,博雅地名阿石寨村二手地名线索。
+DD-47,T5,AF47,https://shizhiku.com/p/detail/wpb59b50b5cd/,existing-old-round,round6 AC6-L-eryuan-minzongjiao（史志库目录）,retain-as-related,round6已记史志库目录；付费未取内页。
+DD-48,T5,AF48,https://www.cnr.cn/yn/xczx/20260204/t20260204_527515502.shtml,existing-old-round,round6 CNR-YUNZUO-2026（5图）,retain-as-related,round6已收5图；本次作周城/喜洲分记。
+DD-49,T6,AF49,http://dali.yunnan.cn/system/2026/09/15/034151381.shtml,duplicate-existing,geog-check S46,dedup-do-not-double-count,杨文焕稿已在geog-check。
+DD-50,T6,AF50,http://www.heqing.gov.cn/hqxrmzf/c102552/pc/content/1982704343588114432/content/1982704343588114432.html,duplicate-existing,geog-check S47,dedup-do-not-double-count,杨芝雄稿已在geog-check。
+DD-51,T1,AF51,https://www.yndali.gov.cn/dlsrmzf/c106688/2022493694320480256/5sEBHBLG.pdf,duplicate-existing,geog-check S10,dedup-do-not-double-count,大理市户籍人口PDF已在geog-check。
+DD-52,T1,AF52,http://www.yndali.gov.cn/dlsrmzf/c103384/pc/content/2067543749163012096/content_2067543749163012096.html,duplicate-existing,geog-check S14,dedup-do-not-double-count,上关花景区已在geog-check。
+DD-53,T1,AF53,https://www.yndali.gov.cn/dlsrmzf/c108646/pc/content/1981553120788975616/content_1981553120788975616.html,duplicate-existing,geog-check S16,dedup-do-not-double-count,上关镇卫生院已在geog-check（索引摘要）。
+DD-54,T5,AF54,http://eryuan.gov.cn/eyxrmzf/c106787/202012/4ef87f0b92a3458197edf5b04b783c0e/files/0f2d1a664b424583921619c943c8815b.pdf,duplicate-existing,geog-check S69,dedup-do-not-double-count,洱源县2020区片地价PDF已在geog-check（索引摘要）。
