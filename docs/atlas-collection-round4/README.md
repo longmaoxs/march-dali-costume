@@ -63,9 +63,9 @@
 
 ## 离线单文件报告与核验
 
-- 路径（忽略目录）：`evidence/cache/atlas-collection-round4/report/atlas-collection-round4-report.html`，12,746,340 字节，SHA-256 `62aad356492b0b3d2750457d929e7f3ac9735c6560e0b2c6008400d8e3273906`。
+- 路径（忽略目录）：`evidence/cache/atlas-collection-round4/report/atlas-collection-round4-report.html`，12,752,468 字节，SHA-256 `571ed5aa739749e7ed545d5a0c99272cf20953d4e2898695ff03c18fb4e9fe62`。
 - 92 幅原件逐字节校验与 `evidence.csv` 一致；报告内嵌等比显示副本，逐图原件/内嵌哈希见 [report-image-map.csv](report-image-map.csv)（SHA-256 `7b14ad9ea4da28c27265e902eee6f63f4a7791dd5bd159348fdccd069585b0f2`）。
-- 报告复制到新建空目录，在 Chrome CDP 断网并禁用缓存下，1280 与 390 像素视口均 `navigator.onLine=false`、92/92 为 data:image 内嵌并逐一 `img.decode()` 成功，外部链接 0、外部资源请求 0、无横向溢出；回执见 [offline-qa.json](offline-qa.json) 与 [verification.md](verification.md)。
+- 报告复制到新建空目录，在 Chrome CDP 断网并禁用缓存下，1280 与 390 像素视口均 `navigator.onLine=false`、92/92 为 data:image 内嵌并逐一 `img.decode()` 成功，外部链接 0、外部资源请求 0、无横向溢出；回执见 [offline-qa.json](offline-qa.json) 与 [verification.md](verification.md)。2026-12-20 索引合并复核发现 `literature.csv` 缺 `source_id` 列导致列错位，已逐行插入 `source_id` 修正全部 30 行并重建报告、复跑离线验收（见 verification.md 第 5 节）。
 - 交接断点：[handover.md](handover.md)。
 
 ## 复跑与续跑
