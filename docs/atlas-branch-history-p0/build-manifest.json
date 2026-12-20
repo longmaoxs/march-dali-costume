@@ -1,0 +1,52 @@
+{
+  "built_for": "P0/P1 专项补缺与旧志原书对校",
+  "files": [
+    {
+      "bytes": 97716,
+      "file": "literature.tsv",
+      "sha256": "beceab224807c033d922edc548ff7387ab1a3c8317c735560a19c6066c187b82"
+    },
+    {
+      "bytes": 25701,
+      "file": "review.csv",
+      "sha256": "1d3678b99fa88f4d3ede09e9b0618bbbbb29fa2ae48609c974b77fd764885ea9"
+    },
+    {
+      "bytes": 34741,
+      "file": "gaps-update.md",
+      "sha256": "cff73def0cc2a603279a6331fe077a6e411f000af3479b7885c76b0a8a6e357c"
+    },
+    {
+      "bytes": 2827988,
+      "file": "offline-report.html",
+      "sha256": "b054887972d87e8c3801ad07cfbddabe3c114b770bb1d00c6ef1d4018101764e"
+    }
+  ],
+  "note": "offline-report.html 内嵌压缩截图（data URI），不新增独立图片文件；build-manifest.json 不列入自身哈希。",
+  "project": "docs/atlas-branch-history-p0",
+  "stats": {
+    "branches_covered": 34,
+    "branches_total": 35,
+    "entries": 74,
+    "gazetteer_rows": 14,
+    "missing_shots": [],
+    "priority_rows": 21,
+    "relations": {
+      "context": 36,
+      "direct": 37,
+      "negative": 1
+    },
+    "review_rows": 35,
+    "shots_embedded": 27,
+    "tiers": {
+      "史料": 3,
+      "学术": 11,
+      "当代记录": 19,
+      "志书": 12,
+      "志书目录": 7,
+      "检索线索": 1,
+      "民间说法": 4,
+      "馆藏": 17
+    }
+  }
+}
