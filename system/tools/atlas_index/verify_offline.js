@@ -1,4 +1,6 @@
 // Set reportPath to the absolute report path before submitting to ego-browser.
+// expectedImages is optional for reports other than the original continuation.
+const imageCount = typeof expectedImages === "undefined" ? 27 : expectedImages;
 const fs = await import("node:fs/promises");
 const path = await import("node:path");
 const {pathToFileURL} = await import("node:url");
@@ -37,7 +39,7 @@ for (const width of [1280, 390]) {
 }
 const report = {task: task.name, checks};
 console.log(JSON.stringify(report));
-if (checks.some(check => check.onLine || check.images !== 27 || check.embedded !== 27 ||
-    check.decoded !== 27 || check.externalLinks || check.externalResources ||
+if (checks.some(check => check.onLine || check.images !== imageCount || check.embedded !== imageCount ||
+    check.decoded !== imageCount || check.externalLinks || check.externalResources ||
     check.viewport !== check.width)) throw new Error("Offline evidence report failed");
 await fs.writeFile(path.join(path.dirname(reportPath), "offline-qa.json"), JSON.stringify(report, null, 2) + "\n");
