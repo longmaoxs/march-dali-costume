@@ -1,0 +1,16 @@
+seq,route,method,url,public_status,candidates_or_pages,net_new,stop_or_switch,notes
+1,规范与旧库基线,本地只读：round4、handover、index next-evidence-priorities、旧缓存重建查重库,workspace + atlas-evidence-index + atlas-form-pilot + /Users/louis/project/march-dali-costume,只读完成,"旧库5,622 SHA/1,535 URL/2,252 dHash；候选94",0,以round4及以前全部docs/cache建库；SHA优先，dHash≤6提示人工目检,未改原账；旧库含round4 251候选与round1-3原件
+2,凤羽《大理独具特色的凤羽白族服饰》公开镜像,GET 中华网云南 _all/_1/无_all、http、m.china.com；web_fetch,https://yunnan.china.com/city/dl/20003425/20241010/25926833_all.html 等,连接超时（多次）；m.china.com 404,0,0,3个yunnan.china.com变体+web_fetch均超时；记录止点，不绕TLS/代理,仅搜索索引摘要；未读全文，不作图/身份证据
+3,凤羽服饰/凤凰帽微信原文,GET 洱源发布/风花雪月号/大理旅游/月历壁纸等微信链接,mp.weixin.qq.com（多链接）,200但为verify验证页/“参数错误”,0,0,验证页即停，未绕过、未登录,仅作检索线索
+4,洱源县政府凤凰帽页复核,GET 正文与3图；SHA与旧库比对,http://www.eryuan.gov.cn/.../content_1988831137840074752.html,200；无登录,3图,0,3/3与旧库SHA同字节（旧库eryuan-fengyu凤凰帽3图）；净增0，换路,摄影师凌峰；文字补别名/形制
+5,学习强国/七彩云端《云南白族凤凰帽》,ego-browser公开渲染；检查图片/文本,https://www.xuexi.cn/lgpage/public/index.html?id=4232131826074913360,200；纯文本无配图,0图,0,无图；仅文献；页脚未经书面授权禁止使用,来源七彩云端App；原文2026-01-30
+6,凤羽其他公开页（换路）,中国妇女网+云南网乡村博物馆+云南网2021凤羽古镇,cnwomen.com.cn/2025/12/10/99753192.html ; yn.yunnan.cn/system/2025/04/10/033445005.html ; dali.yunnan.cn/system/2021/11/22/031780706.shtml,200；无登录,3+1+5图,4,cnwomen凤凰帽/布扎3图净新；云南网田家乐1图净新；2021古镇5图建筑景观排除；同源无增量换路线,凤羽支系本轮净新4；均为其他公开刊载，非凌峰原刊图
+7,彩龙社区甸南婚礼帖重查,GET 原页SSR payload + 渲染页；逐图题注/评论,https://www.clzg.cn/article/258998.html,200；无登录；Nuxt数据完整,18图；8评论,0,18图与round4同字节（0净增）；补录逐图原文题注、作者图18“新娘子就是我”、评论回复；同人仅正面/3/4侧，无完整侧背；原帖无授权,回门/新妇装题注见caption-updates.csv
+8,彩龙同作者公开补充,GET 踏雪轻鸿uid199/2023妹妹婚礼帖/田野帖,https://www.clzg.cn/article/535985.html ; https://www.clzg.cn/article/535972.html,200；无登录,8+11图,0,535985仅1张婚礼合影（含作者妹妹新娘，2023家乡/西龙潭，未注甸南），非2021同场同人；535972田野无服饰；换路,作者其他帖未补出2021甸南帖逐图身份/授权
+9,《萂村》画册刊印页再读,GET 2026-01-14画册刊印稿；目录/封面核对,http://www.bcrmtzx.com/folder50/folder57/2026-01-14/MxcY8nJtUhiIDlfv.html,200；无登录,31图（全旧）,0,31图均为round4旧候选；目录页核实板块与页码；正文核编印单位/规模/专家；换路找刊印信息,无出版社/ISBN/定价/印数
+10,玄金花2018旧文镜像（又凡）,GET hbweichw.com公开镜像；检查图注/EXIF/水印；WeChat原文1次,https://hbweichw.com/html/news41057.html,200；镜像页；图片带“大理旅游”水印,13图,9,9净新（金花近照/教学/白族古装长衫坎肩与花边细节）；4村景建筑排除；非画册原摄影文件；微信原文验证页止,年龄88/17岁结婚/2014非遗传承人均原文；文图又凡
+11,大理日报2025-06-03《宾川萂村白族剪纸》,GET 数字报版面与8图；与旧库SHA比对,https://dalidaily.dlzrm.cn/202506/03/content_70462.html,200；无登录,8项,1,图7传承人合影净新；图1/2/5与round2 SHA同字节（旧库已有）；版面/采风/远景/剪纸作品4排除；版权声明禁转,杨宏毅文/图；96岁玄金花、66岁段德秀
+12,宾川融媒2026-03-03《指尖生花承文脉》,GET 正文与29图；EXIF/SHA/dHash核对,http://www.bcrmtzx.com/folder50/folder58/2026-03-03/BaGGuJgNwwa7u0dV.html,200；无登录,29图,3,3净新（群众服饰合影/玄金花段落后配图/李水玉赵志鹏段间配图）；玄金花独立肖像与四妇女绣制高分辨率与旧库同画面；其余装饰/作品/工艺手部/广告排除；换路,部分EXIF保留相机/拍摄日2024-12-26/2025-04-12；图文署画册
+13,宾川融媒2026-03-24《一镜藏千年》,GET 正文与13图,http://www.bcrmtzx.com/folder50/folder102/2026-03-24/Vl9dENOVrojv2mK6.html,200；无登录,13图,0,13图均旧画面（与round4 bc-cun-22/26/28/14/08等）或横幅广告封面；0净增,正文述编印单位/板块/96岁玄金花/79岁赵德庆
+14,画册评审/刊印/授权检索,GET 2025-09-12评审稿、2026-06-01综述、云南民族时报（404）；web_search ISBN/出版社/授权,bcrmtzx 2025-09-12 ; bcrmtzx 2026-06-01 ; ynmzsb.cn ; 搜索引擎,200/404/摘要,0图,0,2025-09-11评审、计划2025-11印刷、2026-01-14刊印；无ISBN/出版社/定价/印数；各页版权声明均为保留所有权利/未经授权禁转；止于公开页,原摄影文件/授权书仍未获
+15,其他检索与平台止点,web_search/搜索页；Sogou/Bing；微信/小红书/知乎等,多查询,Sogou验证码；Bing结果偏离；微信验证页,0,0,遇验证码/登录墙/JS壳即停，未绕过；未能找到《大理独具特色的凤羽白族服饰》其他可读公开镜像,同源同法无增量换路线
