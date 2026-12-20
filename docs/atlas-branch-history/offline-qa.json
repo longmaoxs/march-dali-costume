@@ -1,0 +1,77 @@
+{
+  "task": "atlas-branch-history 离线验收",
+  "offline": true,
+  "cacheDisabled": true,
+  "viewports": [
+    1280,
+    390
+  ],
+  "reportPath": "/Users/louis/orca/workspaces/march-dali-costume/atlas-evidence-index/docs/atlas-branch-history/offline-report.html",
+  "copyPath": "/Users/louis/orca/workspaces/march-dali-costume/atlas-evidence-index/build/atlas-branch-history-qa/offline-xHXnyK/offline-report.html",
+  "expectedEntries": 95,
+  "checks": [
+    {
+      "onLine": false,
+      "viewport": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "overflow": false,
+      "entries": 95,
+      "visibleEntries": 95,
+      "hrefTotal": 196,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "resourceNames": [],
+      "images": 0,
+      "links": 0,
+      "scripts": 2,
+      "scriptSrc": 0,
+      "iframes": 0,
+      "embeddedJsonOk": true,
+      "embeddedJsonEntries": 95,
+      "title": "白族各支系服饰历史来源文献台账 · 离线研究页",
+      "visibleCountText": "显示 95 / 95 条"
+    },
+    {
+      "onLine": false,
+      "viewport": 390,
+      "docScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "overflow": false,
+      "entries": 95,
+      "visibleEntries": 95,
+      "hrefTotal": 196,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "resourceNames": [],
+      "images": 0,
+      "links": 0,
+      "scripts": 2,
+      "scriptSrc": 0,
+      "iframes": 0,
+      "embeddedJsonOk": true,
+      "embeddedJsonEntries": 95,
+      "title": "白族各支系服饰历史来源文献台账 · 离线研究页",
+      "visibleCountText": "显示 95 / 95 条"
+    }
+  ],
+  "interaction": {
+    "total": 95,
+    "tierShiLiao": 6,
+    "branchZhoucheng": 23,
+    "branchAllMatch": true,
+    "queryFenghuang": 9,
+    "queryAllMatch": true,
+    "afterReset": 95,
+    "visibleCountText": "显示 95 / 95 条",
+    "emptyHidden": true
+  },
+  "screenshots": [
+    "/Users/louis/orca/workspaces/march-dali-costume/atlas-evidence-index/build/atlas-branch-history-qa/offline-1280-top.png",
+    "/Users/louis/orca/workspaces/march-dali-costume/atlas-evidence-index/build/atlas-branch-history-qa/offline-1280-entry-MUS-12.png",
+    "/Users/louis/orca/workspaces/march-dali-costume/atlas-evidence-index/build/atlas-branch-history-qa/offline-390-top.png",
+    "/Users/louis/orca/workspaces/march-dali-costume/atlas-evidence-index/build/atlas-branch-history-qa/offline-390-entry-FOL-01.png"
+  ],
+  "ok": true,
+  "failures": []
+}

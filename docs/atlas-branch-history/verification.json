@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "errors": [],
+  "summary": {
+    "entries": 95,
+    "core_entries": 68,
+    "contemporary_entries": 27,
+    "tier_entries": {
+      "史料": 6,
+      "志书": 14,
+      "学术": 18,
+      "馆藏": 19,
+      "民间说法": 11,
+      "当代记录": 27
+    },
+    "tsv_rows": 344,
+    "tsv_direct_rows": 149,
+    "tsv_context_rows": 195,
+    "branches": 35,
+    "branches_with_direct": 34,
+    "branches_with_direct_core": 27,
+    "next_batch_tasks": 21,
+    "html_bytes": 842972,
+    "html_external_hrefs": 0,
+    "html_internal_anchors": 196,
+    "html_entry_cards": 95
+  }
+}

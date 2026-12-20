@@ -1,0 +1,53 @@
+{
+  "generated": "2026-12-20",
+  "counts": {
+    "entries": 95,
+    "core_entries": 68,
+    "contemporary_entries": 27,
+    "tier_entries": {
+      "史料": 6,
+      "志书": 14,
+      "学术": 18,
+      "馆藏": 19,
+      "民间说法": 11,
+      "当代记录": 27
+    },
+    "branch_direct_rows": 149,
+    "branch_context_rows": 195,
+    "branch_rows_total": 344,
+    "branches_total": 35,
+    "branches_with_direct": 34,
+    "branches_with_direct_core": 27,
+    "next_batch_tasks": 21
+  },
+  "files": {
+    "literature-by-branch.tsv": {
+      "sha256": "e4846e0b90d2cf949bc373c9786ca22cd83b7a376263429cc43968cf679bc16d",
+      "bytes": 708212
+    },
+    "literature-entries.json": {
+      "sha256": "070430b9c15a83c38db9727878225e5ef38ba86263c03f88162c38d5bc1299b5",
+      "bytes": 246259
+    },
+    "branch-coverage.csv": {
+      "sha256": "de9faee1c8e39dd68564d08ff999c9c00a9598803ee31adf4892060f2b91bdef",
+      "bytes": 11267
+    },
+    "tier-summary.csv": {
+      "sha256": "270ba4fc1ae66c6f5893234f25c8cf5bf9b91d149786a2cd6414398393a0805c",
+      "bytes": 860
+    },
+    "next-batch-search.csv": {
+      "sha256": "6290c3c5cd729152187b86669a6fa445a6e44420a2cba8936c4b09f9a89e54e6",
+      "bytes": 17871
+    },
+    "gaps-and-next-search.md": {
+      "sha256": "0e569708f0c551580e32acde32af353c5050ee1e729d7b57537489dee4857457",
+      "bytes": 26553
+    },
+    "offline-report.html": {
+      "sha256": "1b4733d0ff1bd4ad6a303f8ddb40e230ea3ef90ac082d9e24341de8dc005da18",
+      "bytes": 842972
+    }
+  }
+}

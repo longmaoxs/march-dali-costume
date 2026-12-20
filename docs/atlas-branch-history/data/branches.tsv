@@ -1,0 +1,36 @@
+branch_id	label	level	parent	county	township	zone
+appendix	州外与散居	L1	dali-yunnan	—	—	州外
+dali-yunnan	大理州	L1		—	—	—
+dalishi	大理市	L2	dali-yunnan	大理市	—	洱滨
+eryuan	洱源县	L2	dali-yunnan	洱源县	—	坝区/山区
+heqing	鹤庆县	L2	dali-yunnan	鹤庆县		坝区
+jianchuan	剑川县	L2	dali-yunnan	剑川县	—	坝区
+other-counties	州内其他县（未录）	L2	dali-yunnan	祥云/漾濞/弥渡/巍山	—	—
+yunlong	云龙县	L2	dali-yunnan	云龙县	—	山区
+baoshan-ashizhai	保山·阿石寨	L3	appendix	保山市（州外）	阿石寨	州外
+binchuan	宾川	L3	binchuan	宾川县	—	坝区
+dali-haidong	大理·海东	L3	dalishi	大理市	海东镇	洱滨
+dali-shangguan	大理·上关/双廊	L3	dalishi	大理市	上关镇、双廊镇	洱滨
+dali-wase	大理·挖色	L3	dalishi	大理市	挖色镇	洱滨
+dali-xizhou	大理·喜洲（待考）	L3	dalishi	大理市	喜洲镇	洱滨
+dali-yinqiao	大理·银桥/湾桥/凤仪（待考）	L3	dalishi	大理市	银桥镇、湾桥镇、凤仪镇	洱滨
+dali-zhoucheng	大理·周城	L3	dalishi	大理市	喜洲镇周城村	洱滨
+eryuan-dengchuan	洱源·邓川/右所	L3	eryuan	洱源县	邓川镇、右所镇	坝区
+eryuan-fengyu	洱源·凤羽	L3	eryuan	洱源县	凤羽镇	坝区
+eryuan-laping	洱源·腊坪	L3	eryuan	洱源县	西山乡腊坪村	山区
+eryuan-xishan-qiaohou	洱源·西山/乔后	L3	eryuan	洱源县	西山乡、乔后镇	山区
+heqing-dianbei	鹤庆·甸北	L3	heqing	鹤庆县	草海镇/板桥一带（坝子北）	坝区
+heqing-diannan	鹤庆·甸南	L3	heqing	鹤庆县	金墩乡（甸南片区）	坝区
+heqing-liuhe	鹤庆·六合/中江（待考）	L3	heqing	鹤庆县	六合乡、中江乡	山区
+jianchuan-jinhua	剑川·金华	L3	jianchuan	剑川县	金华镇（县城）	坝区
+jianchuan-sanhe	剑川·三河	L3	jianchuan	剑川县	三河村（坝子北端，接丽江九河）	坝区
+jianchuan-shaxi	剑川·沙溪（待考）	L3	jianchuan	剑川县	沙溪镇	山区
+lanping	兰坪	L3	appendix	兰坪县（州外）	—	州外
+lijiang-jiuhe	丽江·九河	L3	appendix	玉龙县（州外）	九河白族乡	州外
+midu	弥渡	L3	other-counties	弥渡县	—	坝区
+weishan	巍山	L3	other-counties	巍山县	—	坝区
+xiangyun	祥云（禾甸/米甸）	L3	other-counties	祥云县	禾甸镇、米甸镇	坝区
+yangbi	漾濞	L3	other-counties	漾濞县	—	山区
+yunlong-baishi	云龙·白石/长新（待考）	L3	yunlong	云龙县	白石镇、长新乡	山区
+yunlong-guanping	云龙·关坪	L3	yunlong	云龙县	关坪乡	山区
+yunlong-heibupa	云龙·黑布帕（山地）	L3	yunlong	云龙县	澜沧江流域山村（旧州/宝丰一带）	山区
