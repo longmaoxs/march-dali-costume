@@ -1,0 +1,37 @@
+seq,route,method,url,public_status,candidates_or_pages,net_new,stop_or_switch,notes
+1,规范与旧库基线,本地只读重建：round1–8 docs/cache + r7 worktree + r8 siblings(archive/texts/overseas) + index build + form-pilot + 主仓01-evidence,workspace + 各worktree docs/cache,只读完成,"旧库7,482 SHA / 2,027 URL / 5,031 dHash（扫描10,149图像）",0,SHA-256优先，dHash≤6或目检确认；不改旧账,基线与r8并行缓存一并纳入，避免跨worktree重复
+2,洱源凤羽2026栽秧节,GET 洱源县政府转洱源发布正文与8图,http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/2060269288483246080/content_2060269288483246080.html,200；无登录,8,6,2现代便装采访对象排除；留存6图,凤羽镇起凤村村寨级补充；无逐图注
+3,新华网2026暑期入境游,GET 新华网云南正文与8图,http://yn.xinhuanet.com/20260731/e8b7c2b98a6d4ee2a3f48fc48e673175/c.html,200；无登录,8,2,6图文山/红河范围外排除,凤羽古镇2图（罗新才摄）；图注明确白族手工饰品/凤羽古镇
+4,大理日报2026-08-12凤羽竹鞭,GET 正文与2图,https://dalidaily.dlzrm.cn/202608/12/content_83311.html,200；无登录,2,1,1报纸版面排除,凤羽古镇美国大学生学霸王鞭1图
+5,云南网2026-01-30云龙山地白族服饰,GET 正文与10图；逐图SHA比对,http://m.yunnan.cn/system/2026/01/30/033850749.shtml,200；无登录,10,0,10/10 SHA命中旧库（round8/大理日报同图）→0净新，换路,仅补文本；同源同法无净新即止
+6,宾川融媒2026-04-29萂村白族服饰,GET 正文与28图,http://www.bcrmtzx.com/folder50/folder102/2026-04-29/E1eR9MnTZZ8SId9b.html,200；无登录,28,21,7 logo/横幅/村景/二维码/旧图排除,含白底多视合成/部件平铺/童帽/背扇；21新
+7,宾川融媒2025-08-19萂村童帽,GET 正文与21图,http://www.bcrmtzx.com/folder50/folder57/2025-08-19/q1MAocO2f6UGHV8O.html,200；无登录,21,14,6 logo/横幅/广告/END排除；1与旧库hat-rgb-004同画面排除,分段标题图注；人台正/侧/背多角度
+8,云南日报-云新闻2025-09-21石宝山歌会,GET 预览页图集与10有效图,https://ynrb-wap.yndaily.com/news_details.html?eid=9bdb8d04b555b494,200；页面提示未发布48小时预览,10,9,1观众席现代便装为主排除；页面48小时预览需注明,剑川石宝山/沙溪；9新
+9,大理日报2026-05-06黄龙潭,GET 正文与2图,https://dalidaily.dlzrm.cn/202605/06/content_80330.html,200；无登录,2,1,1报纸整版排除,鹤庆黄龙潭白族传统服饰1图（寸春蕾摄）
+10,大理融媒2026-03-24刘茂菲,GET 正文与12图（17图位含图标/推荐）,https://www.dlzrm.cn/daliwenl/2026/0324/70060.html,200；无登录,12,8,1旧图SHA命中+1上关花logo+1奖牌+1缝纫机场景排除,上关镇兆邑村工作室/人台/2019发布会资料图
+11,云南日报-云新闻2026-07-20乔后布鞋,GET 预览页与7有效图,https://ynrb-wap.yndaily.com/news_details.html?eid=2722fe744a5be8d9,200；48小时预览,7,7,1 loading占位失败排除,洱源乔后镇布鞋/猫头鞋/猪头鞋；陈寿辉79/陈燕飞52仅文本
+12,云南网2025-06-24南博会时装周,GET 正文与2图,https://dali.yunnan.cn/system/2025/06/24/033523357.shtml,200；无登录,2,2,0,大理州专场白族服饰走秀；无逐图注
+13,中国社会科学网2026-03-04新华村婚礼,GET 正文与3图,https://cssn.cn/zkzg/zkzg_gxzkdzyx/zkzg_gxdzyx_ztch/202603/t20260304_5974993.shtml,200；无登录,3,1,2图SHA命中旧库排除,鹤庆草海镇新华村白族婚礼；帮辈群像1新；新娘换帽线索文本
+14,网易·大理融媒2026-08-08火把节,GET 正文与111候选（含相关推荐）；分节复核,https://www.163.com/dy/article/L3P9HHEB0550AN9P.html,200；无登录,111,3,火堆/夜景/航拍/其他民族/现代便装排除；仅周城/海东3图入,下载111候选含相关推荐；正文分节图复核
+15,腾讯新闻·大理融媒2026-08-22双廊非遗,GET 腾讯页12图；大理文旅镜像mmbiz占位,https://view.inews.qq.com/wxn/20260822A0BCF200,腾讯页200可读；img.inews.gtimg.com GET可下（HEAD 404）,12,5,画作/游客现代装/肖像/纪念品排除；文旅镜像mmbiz占位止点,双廊扎染服饰秀/摊主/扎染服饰/绣片/饰品5新
+16,鹤庆县政府2020-04-30甸南刺绣,GET 正文与6图,https://www.heqing.gov.cn/hqxrmzf/c102552/pc/content/1982704325657464832/content_1982704325657464832.html,200；无登录,6,3,2旧库索引同画面+1主仓同照片裁切排除,化龙村/杨文焕/童帽；图：杨立新
+17,鹤庆县政府2024-05-31甸南刺绣,GET 正文与1图,http://www.heqing.gov.cn/hqxrmzf/c102553/pc/content/1982704630830829568/content_1982704630830829568.html,200；无登录,1,1,0,围桌刺绣妇女群像1新
+18,大理日报2025-06-11鹤庆绣娘伦敦,GET 正文与2图,https://dalidaily.dlzrm.cn/202506/11/content_70809.html,200；无登录,2,0,2/2与round6同字节→0净新止,旧图不重复计
+19,大理日报2026-05-07赏非遗,GET 正文与1图,https://www.dalidaily.com/xs/hqx/2026/0507/70667.html,200；无登录,1,0,1图与旧库索引缩略同照片（dHash 0目检）→排除,旧画面不重复计
+20,大理日报2026-10-19周城扎染,GET 正文与2图,https://dalidaily.dlzrm.cn/202610/19/content_85241.html,200；无登录,2,0,版面/院落摊位无服饰主体→0,仅文献
+21,鹤庆县政府2025-07-27合作社,GET,http://heqing.gov.cn/dlzhqx/c102086/202507/525f427353ea486fb49cce9606e46778.shtml,2178字节JS壳；未渲染,0,0,JS壳即停，不绕,止点
+22,云南网2025-12-24长新完小,GET；7图嵌mmbiz,https://dali.yunnan.cn/system/2025/12/24/033797254.shtml,200正文；图片mmbiz返回140×140占位,7,0,微信图床占位不可引用；未绕→0,文本张思阳8岁（round8已记）
+23,大理文旅2026-07-08挖色王丽美,GET；21图位嵌mmbiz,http://www.daliwenlv.com/p/8603.html,200正文；图片占位,21,0,mmbiz占位→0止；仅文本王丽美/迷你包头,挖色支系仍无净新图
+24,云南网2026-05-19洱源夫妇,GET；5图位嵌mmbiz,http://culture.yunnan.cn/system/2026/05/19/034014376.shtml,200正文；图片占位,5,0,mmbiz占位→0；round8已收同人9图,止点
+25,云南网2026-04-24三月街,GET；22图位嵌mmbiz,https://dali.yunnan.cn/system/2026/04/24/033979093.shtml,200正文；图片占位,22,0,mmbiz占位→0,止点
+26,大理文旅2026-08-23双廊,GET；11图位嵌mmbiz,http://www.daliwenlv.com/p/8660.html,200正文；图片占位,11,0,mmbiz占位→改走腾讯同源页（见双廊条目）,换路成功
+27,搜狐2026-06-01蝴蝶会,GET 手机/桌面页,https://www.sohu.com/a/1031885796_267106,200但图片data-src加密token,0,0,无法取公开原图→止,未用视频/未绕
+28,美篇2026-11-01苍洱为证,GET 公开页与JSON（约60 HEIC）,https://www.meipian.cn/5qo5358t,200公开可读；无登录,60,0,正文新娘红裙/新郎西装现代装，非白族传统服饰主体→范围排除,未批量下载HEIC；仅登记路线/文本
+29,宾川融媒2025-11-20流水席,GET 正文与22图位,http://www.bcrmtzx.com/folder50/folder57/2025-11-20/MJGduj0mhulyRf15.html,200；无登录,22,0,宴席/备菜/菜品/现代礼服肖像→无白族传统服饰主体,0净新
+30,剑川县政府2026-03-10何毅梅布扎,GET 正文与7图,http://www.jianchuan.gov.cn/jcxrmzf/c102087/pc/content/2031917703688654848/content_2031917703688654848.html,200；无登录,7,0,布扎香包/手工艺非服饰穿戴主体→范围排除,0净新
+31,新华网2025-10-28喜洲村,GET 正文与配图14图位,https://www.news.cn/20251028/250c16b8e60b428f84e40f434678e1ba/c.html,200；无登录,14,0,建筑/美食/甲马/扎染体验无白族服饰穿戴主体,喜洲村本村0净新
+32,新华网2026-10-07杨芝雄,GET 正文与2图,http://yn.xinhuanet.com/20261007/2c85e5f9d34c4be08cf41d1907f57453/c.html,200；无登录,2,0,2图与round4/6新华网同画面（旧库）→0,旧图不重复计
+33,大理州人大赵念来,GET；配图嵌mmbiz,https://dlzrd.gov.cn/index.php?c=show&id=7934,200正文；配图140×140占位,40,0,mmbiz占位→0图；仅文本,止点
+34,文旅新闻大博展讯,GET,https://www.wenlvnews.com/p/752521.html,curl连接失败,0,0,未读取→止,博物馆巡展非本轮重点
+35,微信/学习强国/小红书/史志库/CNKI止点,检索与公开页测试,mp.weixin.qq.com; xuexi.cn; xiaohongshu.com; shizhiku.com; mall.cnki.net,验证页/JS壳/登录墙/付费,0,0,均按规则停止未绕；龙珠尖尖帽/三河喜鹊装/辛屯围裙/拉玛服饰图鉴/邓川少女头饰仅目录或摘要,邓川/六合中江/阿石寨/黑布帕仍0净新
+36,邓川/六合中江/阿石寨/黑布帕/喜洲本村专项检索,web_search多轮：邓川镇白族服饰、六合白族服饰（排除白依人）、中江白族、阿石寨白族、黑布帕、喜洲村白族服饰,多引擎公开检索结果,仅旧图/文本/目录/微信验证页,0,0,无公开无登录净新图；邓川龙王会/绕三灵仅小红书登录页；喜洲村仅新华网建筑/扎染体验稿,按任务记止点换路线，不重复同法
