@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-20",
+  "files": {
+    "matrix.tsv": {
+      "bytes": 1959285,
+      "sha256": "ac37ffb8aa703b1ef30bda60a6ccd25905856d394e2831f6a8dde1f56cb6fa74"
+    },
+    "sources-index.csv": {
+      "bytes": 169453,
+      "sha256": "4c601a9ab98e69b42d84f450e468da189303dd2a6e0ea538dd6d9098e3f540cc"
+    },
+    "summary.json": {
+      "bytes": 139733,
+      "sha256": "45b136eda12218c386d8c729e06f19ce7d5e305a3a0d0742fbe3eb8b670f701d"
+    },
+    "readiness.md": {
+      "bytes": 61600,
+      "sha256": "886674b0d6f532dd3e5ad09267b3e6dc5a55e9abb3c4c2fc606a026de6c3177d"
+    },
+    "offline-report.html": {
+      "bytes": 2085804,
+      "sha256": "4b51a29ff032b423868e013e741c6a09018d1133b56c45ebb7d9ad4ae7363dcf"
+    }
+  },
+  "counts": {
+    "matrix_rows": 1142,
+    "evidence_cells": 1131,
+    "form_study_rows": 11,
+    "sources": 224,
+    "tiers": {
+      "A": 36,
+      "C": 403,
+      "B": 703
+    },
+    "tiers_evidence": {
+      "C": 403,
+      "B": 703,
+      "A": 25
+    },
+    "pilots": 12,
+    "priorities": 15,
+    "findings": 10
+  }
+}

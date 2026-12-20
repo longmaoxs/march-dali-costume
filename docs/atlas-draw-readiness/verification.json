@@ -1,0 +1,512 @@
+{
+  "generated_at": "2026-12-20",
+  "pass": true,
+  "errors": [],
+  "checks": [
+    {
+      "check": "matrix.tsv 表头39列",
+      "pass": true,
+      "detail": "['row_id', 'row_kind', 'branch_id', 'branch_name', 'branch_level', 'attribution_scope', 'age_group', 'occasion', 'part', 'part_label', 'tier', 'tier_scope', 'tier_reason', 'research_images', 'strict_images', 'publishable_images', 'candidate_images', 'front_clean', 'side_count', 'back_count', 'multi_view_count', 'oblique_count', 'detail_count', 'top_count', 'group_count', 'view_summary', 'same_person_same_suit', 'form_study_basis', 'dimension_ratio_basis', 'literature_sources', 'pending_items', 'source_layers', 'source_ids', 'basis_paths', 'form_items', 'form_images', 'form_observations', 'form_boxes', 'notes']"
+    },
+    {
+      "check": "sources-index.csv 表头16列",
+      "pass": true,
+      "detail": "['source_id', 'source_class', 'title', 'author_or_issuer', 'year', 'branch_scope', 'evidence_tier', 'relation', 'locator_type', 'locator_or_path', 'url', 'usable_for', 'caveats', 'used_in', 'parts', 'entry_ref']"
+    },
+    {
+      "check": "matrix 1142行",
+      "pass": true,
+      "detail": "1142"
+    },
+    {
+      "check": "证据格1131 + 形制格11",
+      "pass": true,
+      "detail": "1131/11"
+    },
+    {
+      "check": "sources 224行",
+      "pass": true,
+      "detail": "224"
+    },
+    {
+      "check": "row_id 唯一",
+      "pass": true,
+      "detail": "1142"
+    },
+    {
+      "check": "source_id 唯一",
+      "pass": true,
+      "detail": "224"
+    },
+    {
+      "check": "tier枚举合法",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "row_kind枚举合法",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "attribution_scope枚举合法",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "tier_scope枚举合法",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "matrix 所有 source_ids 存在于 sources-index",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "sources 每条有 used_in",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "sources 每条有 title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "summary matrix_rows 1142",
+      "pass": true,
+      "detail": "1142"
+    },
+    {
+      "check": "summary 研究唯一 1132",
+      "pass": true,
+      "detail": "1132"
+    },
+    {
+      "check": "summary 严格唯一 18",
+      "pass": true,
+      "detail": "18"
+    },
+    {
+      "check": "summary 可发布唯一 0",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "check": "summary 候选唯一 567",
+      "pass": true,
+      "detail": "567"
+    },
+    {
+      "check": "matrix 可发布全0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "证据格 tiers 25/703/403",
+      "pass": true,
+      "detail": "Counter({'B': 703, 'C': 403, 'A': 25})"
+    },
+    {
+      "check": "全表 tiers 36/703/403",
+      "pass": true,
+      "detail": "Counter({'B': 703, 'C': 403, 'A': 36})"
+    },
+    {
+      "check": "形制格全A且框>0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "形制总件数128/208/989/1890",
+      "pass": true,
+      "detail": "{'items': 128, 'images': 208, 'observations': 989, 'boxes': 1890, 'multi_view_items': 127, 'with_card_dims': 128, 'branches_with_claim': 0}"
+    },
+    {
+      "check": "形制格合计 128/208/989/1890",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "支系汇总36档",
+      "pass": true,
+      "detail": "36"
+    },
+    {
+      "check": "支系汇总研究合计1132/严格18/候选567",
+      "pass": true,
+      "detail": "1132/18/567"
+    },
+    {
+      "check": "sources classes 计数",
+      "pass": true,
+      "detail": "{'ledger_or_analysis': 25, 'form_study': 8, 'literature_history': 95, 'literature_history_p0': 74, 'literature_history_texts': 17, 'historical_plate': 5}"
+    },
+    {
+      "check": "A格DR-0414 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 18+0"
+    },
+    {
+      "check": "A格DR-0414 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0415 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 13+0"
+    },
+    {
+      "check": "A格DR-0415 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0416 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 13+0"
+    },
+    {
+      "check": "A格DR-0416 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0417 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 9+0"
+    },
+    {
+      "check": "A格DR-0417 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0418 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 8+0"
+    },
+    {
+      "check": "A格DR-0418 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0419 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 6+0"
+    },
+    {
+      "check": "A格DR-0419 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0420 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 5+0"
+    },
+    {
+      "check": "A格DR-0420 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0421 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 4+0"
+    },
+    {
+      "check": "A格DR-0421 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0422 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 3+0"
+    },
+    {
+      "check": "A格DR-0422 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0423 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 3+0"
+    },
+    {
+      "check": "A格DR-0423 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0424 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 2+0"
+    },
+    {
+      "check": "A格DR-0424 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0425 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 2+0"
+    },
+    {
+      "check": "A格DR-0425 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0426 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 2+0"
+    },
+    {
+      "check": "A格DR-0426 非州域/未归",
+      "pass": true,
+      "detail": "dali-zhoucheng"
+    },
+    {
+      "check": "A格DR-0552 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 16+0"
+    },
+    {
+      "check": "A格DR-0552 非州域/未归",
+      "pass": true,
+      "detail": "eryuan-fengyu"
+    },
+    {
+      "check": "A格DR-0553 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 14+0"
+    },
+    {
+      "check": "A格DR-0553 非州域/未归",
+      "pass": true,
+      "detail": "eryuan-fengyu"
+    },
+    {
+      "check": "A格DR-0554 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 14+0"
+    },
+    {
+      "check": "A格DR-0554 非州域/未归",
+      "pass": true,
+      "detail": "eryuan-fengyu"
+    },
+    {
+      "check": "A格DR-0555 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 6+0"
+    },
+    {
+      "check": "A格DR-0555 非州域/未归",
+      "pass": true,
+      "detail": "eryuan-fengyu"
+    },
+    {
+      "check": "A格DR-0556 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 3+0"
+    },
+    {
+      "check": "A格DR-0556 非州域/未归",
+      "pass": true,
+      "detail": "eryuan-fengyu"
+    },
+    {
+      "check": "A格DR-0699 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 29+0"
+    },
+    {
+      "check": "A格DR-0699 非州域/未归",
+      "pass": true,
+      "detail": "heqing-diannan"
+    },
+    {
+      "check": "A格DR-0700 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 3+0"
+    },
+    {
+      "check": "A格DR-0700 非州域/未归",
+      "pass": true,
+      "detail": "heqing-diannan"
+    },
+    {
+      "check": "A格DR-0819 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 0+4"
+    },
+    {
+      "check": "A格DR-0819 非州域/未归",
+      "pass": true,
+      "detail": "jianchuan-jinhua"
+    },
+    {
+      "check": "A格DR-0820 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 0+4"
+    },
+    {
+      "check": "A格DR-0820 非州域/未归",
+      "pass": true,
+      "detail": "jianchuan-jinhua"
+    },
+    {
+      "check": "A格DR-0821 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 0+4"
+    },
+    {
+      "check": "A格DR-0821 非州域/未归",
+      "pass": true,
+      "detail": "jianchuan-jinhua"
+    },
+    {
+      "check": "A格DR-0822 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 0+3"
+    },
+    {
+      "check": "A格DR-0822 非州域/未归",
+      "pass": true,
+      "detail": "jianchuan-jinhua"
+    },
+    {
+      "check": "A格DR-0823 分支为L3且次数>=2",
+      "pass": true,
+      "detail": "L3 0+2"
+    },
+    {
+      "check": "A格DR-0823 非州域/未归",
+      "pass": true,
+      "detail": "jianchuan-jinhua"
+    },
+    {
+      "check": "只读输入文件未被改动（哈希与构建时一致）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "只读输入哈希条数>=30",
+      "pass": true,
+      "detail": "33"
+    },
+    {
+      "check": "交付目录仅安全文本（无图片/二进制）",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "报告无外部 href",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "报告无 src 属性",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "报告无 img/link/iframe",
+      "pass": true,
+      "detail": "img=0,link=0,iframe=0"
+    },
+    {
+      "check": "报告无 @import/fetch/XMLHttpRequest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "报告无 data:image",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "报告无 http:// 或 https:// 的 href/src",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "报告含全部 row_id",
+      "pass": true,
+      "detail": "row ids"
+    },
+    {
+      "check": "报告含全部 source_id",
+      "pass": true,
+      "detail": "source ids"
+    },
+    {
+      "check": "报告含全部 A 档 row_id",
+      "pass": true,
+      "detail": "A row ids"
+    },
+    {
+      "check": "报告含 10 条 findings",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "check": "报告含 12 张 pilot 卡",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "check": "报告含 1142 个 matrix-row",
+      "pass": true,
+      "detail": "1142"
+    },
+    {
+      "check": "报告含 36 行支系汇总",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "报告含 128 件形制清单",
+      "pass": true,
+      "detail": "form items"
+    },
+    {
+      "check": "报告含筛选控件",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "readiness.md 存在且含结论/排序/待决",
+      "pass": true,
+      "detail": "37778"
+    },
+    {
+      "check": "build-manifest.json 哈希与产物一致",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "stats": {
+    "matrix_rows": 1142,
+    "evidence_cells": 1131,
+    "form_rows": 11,
+    "sources": 224,
+    "tiers": {
+      "A": 36,
+      "C": 403,
+      "B": 703
+    },
+    "report_bytes": 2085804,
+    "report_sha256": "4b51a29ff032b423868e013e741c6a09018d1133b56c45ebb7d9ad4ae7363dcf",
+    "matrix_sha256": "ac37ffb8aa703b1ef30bda60a6ccd25905856d394e2831f6a8dde1f56cb6fa74",
+    "sources_sha256": "4c601a9ab98e69b42d84f450e468da189303dd2a6e0ea538dd6d9098e3f540cc"
+  }
+}
