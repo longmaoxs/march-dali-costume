@@ -1,0 +1,25 @@
+{
+  "task": "图谱续核离线验收 offline-fmAgAz",
+  "checks": [
+    {
+      "onLine": false,
+      "images": 27,
+      "embedded": 27,
+      "decoded": 27,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "width": 1280
+    },
+    {
+      "onLine": false,
+      "images": 27,
+      "embedded": 27,
+      "decoded": 27,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "width": 390
+    }
+  ]
+}
