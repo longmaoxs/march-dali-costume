@@ -1,0 +1,252 @@
+{
+  "baseline": "2bbfd4e",
+  "baseline_head": "7c31ab4",
+  "baseline_shape_after": {
+    "associations": 1437,
+    "counts": {
+      "candidate": 526,
+      "counterevidence": 17,
+      "excluded": 71,
+      "publishable": 0,
+      "research": 706,
+      "strict": 18
+    },
+    "gap_cells": 3110,
+    "independent_picture_keys": 1166,
+    "independent_units": 1338,
+    "matrix_cells": 5730,
+    "records": 1642,
+    "unique_assets": 1362
+  },
+  "baseline_shape_before": {
+    "associations": 1023,
+    "counts": {
+      "candidate": 526,
+      "counterevidence": 17,
+      "excluded": 71,
+      "publishable": 0,
+      "research": 292,
+      "strict": 18
+    },
+    "gap_cells": 3110,
+    "independent_picture_keys": 752,
+    "independent_units": 924,
+    "matrix_cells": 5429,
+    "records": 1228,
+    "unique_assets": 948
+  },
+  "form_r3": {
+    "boundary_cells": 18,
+    "boxes": 280,
+    "boxes_checked": 280,
+    "branch_claims_nonempty": 0,
+    "evidence_tsv_rows": 158,
+    "formal_delta": {
+      "absolute_size_estimates": 0,
+      "age_marital_inferences": 0,
+      "branch_attributions": 0,
+      "formal_matrix_cells": 0,
+      "publishable": 0,
+      "strict_admission": 0
+    },
+    "internal_cells": 150,
+    "items": 10,
+    "observations": 82,
+    "originals": 31,
+    "structure_cells": 132
+  },
+  "gates": {
+    "baseline_publishable": 0,
+    "baseline_strict": 18,
+    "publishable_checklist_rows": 5,
+    "publishable_delta": 0,
+    "strict_checklist_rows": 7,
+    "strict_delta": 0,
+    "updated_publishable": 0,
+    "updated_strict": 18
+  },
+  "image_ledger": {
+    "dhash_hint_le6": 1,
+    "old_exact_sha_hits": 0,
+    "report_embedded_match": {
+      "round3": 322,
+      "round4": 92
+    },
+    "round3": 322,
+    "round3_image_delta_blank": {
+      "dhash": 322,
+      "height": 322,
+      "width": 322
+    },
+    "round3_review_join_fallback": 35,
+    "round4": 92,
+    "round4_image_delta_blank": {
+      "dhash": 0,
+      "height": 0,
+      "width": 0
+    },
+    "round4_review_join_fallback": 0,
+    "total": 414,
+    "unique_dhash64": 414,
+    "unique_sha": 414
+  },
+  "literature": {
+    "new_url_vs_baseline": 38,
+    "round3": 15,
+    "round4": 30,
+    "round4_misaligned_columns": 30,
+    "rows": 45
+  },
+  "matrix": {
+    "changed_cells": 575,
+    "claims": {
+      "baseline_empty_verified": 110,
+      "by_round_direct": {
+        "round3": 23,
+        "round4": 63
+      },
+      "canonical": 78,
+      "direct_field_supported": 86,
+      "noncanonical": 32,
+      "not_direct": 24,
+      "round3": 24,
+      "round4": 86,
+      "support_categories": {
+        "compound_view_not_split": 7,
+        "direct_field": 86,
+        "explicit_text_field": 4,
+        "group_age_ambiguous": 1,
+        "group_context_text": 3,
+        "parts_from_role_not_field": 2,
+        "role_or_group_unattested": 6,
+        "unattested_inference": 1
+      },
+      "total": 110
+    },
+    "claims_with_updated_research": 86,
+    "matrix_key_delta": 301,
+    "new_research_by_axis": {
+      "age": 8,
+      "age_band": 1,
+      "age_band×view": 67,
+      "cohort": 1,
+      "cohort×view": 64,
+      "era": 29,
+      "gender": 10,
+      "marital_status": 4,
+      "occasion": 30,
+      "parts": 64,
+      "role": 44,
+      "view": 61
+    },
+    "new_research_cells": 383,
+    "publishable_cells_after": 0,
+    "publishable_cells_before": 0,
+    "research_cells_after": 1271,
+    "research_cells_before": 888,
+    "strict_cells_after": 53,
+    "strict_cells_before": 53
+  },
+  "report": {
+    "embedded_images": 445,
+    "form_images": 31,
+    "ledger_images": 414,
+    "path": "build/atlas-rounds-r3r4/report.html"
+  },
+  "revisions": {
+    "form_r3": "25f19b76524fc55389ee6a3eefc5d97f816cc12a",
+    "round3": "d0790e5d0348d26463cf20bee04b11c789f700eb",
+    "round4": "c29304c1bf6f1825f46ae0aa14ca21f18e186e43"
+  },
+  "sources": {
+    "round3": 16,
+    "round4": 29,
+    "rows": 45,
+    "with_net_new": 32,
+    "zero_image_routes": 13
+  },
+  "top_evidence_priorities": [
+    {
+      "branch": "eryuan-fengyu",
+      "rank": 1,
+      "target": "凤羽支系公开页与凤凰帽原刊"
+    },
+    {
+      "branch": "heqing-diannan",
+      "rank": 2,
+      "target": "彩龙社区甸南真实婚礼全流程（婚礼双方/婚后回门新妇装）"
+    },
+    {
+      "branch": "binchuan",
+      "rank": 3,
+      "target": "玄金花《萂村》画册页原摄影与同人同套正/侧/背"
+    },
+    {
+      "branch": "eryuan-dengchuan",
+      "rank": 4,
+      "target": "邓川/右所支系（洱源）"
+    },
+    {
+      "branch": "dali-shangguan",
+      "rank": 5,
+      "target": "王秉秀（双廊）同人同套正/侧/背与原刊图"
+    },
+    {
+      "branch": "heqing-liuhe",
+      "rank": 6,
+      "target": "鹤庆六合/中江（待考）"
+    },
+    {
+      "branch": "heqing-diannan",
+      "rank": 7,
+      "target": "杨芝雄（甸南）全套新娘装与同人侧背"
+    },
+    {
+      "branch": "baoshan-ashizhai",
+      "rank": 8,
+      "target": "保山阿石寨支系"
+    },
+    {
+      "branch": "dali-xizhou",
+      "rank": 9,
+      "target": "喜洲本村与芸作银绣坊归属"
+    },
+    {
+      "branch": "dali-yinqiao",
+      "rank": 10,
+      "target": "银桥茶厂少男少女8图逐人身份与龙下登仪式儿童3图"
+    }
+  ],
+  "top_form_priorities": [
+    {
+      "accession": "0011270000",
+      "rank": 1,
+      "score": 17,
+      "short_label": "周城型围腰 001127"
+    },
+    {
+      "accession": "0011220000",
+      "rank": 2,
+      "score": 16,
+      "short_label": "沙坪型围腰 001122"
+    },
+    {
+      "accession": "0011200000",
+      "rank": 3,
+      "score": 13,
+      "short_label": "沙坪型长衫 001120"
+    },
+    {
+      "accession": "0011210000",
+      "rank": 4,
+      "score": 11,
+      "short_label": "沙坪型背心 001121"
+    },
+    {
+      "accession": "0011300000",
+      "rank": 5,
+      "score": 11,
+      "short_label": "男背心 001130"
+    }
+  ]
+}

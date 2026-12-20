@@ -1,0 +1,20 @@
+metric,baseline,round3_delta,round4_delta,combined,note
+observations,1228,322,92,1642,基线观察记录+两轮图像研究记录（文献台账另列）
+"associations(asset_id,branch)",1023,322,92,1437,每个新素材键一条关联；空支系保留
+unique_assets,948,322,92,1362,SHA-256唯一；旧库同SHA命中0
+independent_units(view_id),924,414,0,1338,两轮无同画面合并；414新asset各自独立
+independent_picture_keys,752,322,92,1166,按基线kind映射纳入IMAGE_KINDS；原kind见台账
+research_records,292,322,92,706,按素材去重口径
+candidate_records,526,0,0,526,未增候选
+strict_records,18,0,0,18,仍仅金华18
+publishable_records,0,0,0,0,可发布0
+counterevidence_records,17,0,0,17,未变
+excluded_records,71,0,0,71,未变
+matrix_cells,5429,—,—,5730,键数+301；研究>0格888→1271
+new_research_cells,0,—,—,383,基线研究=0或键不存在→更新后研究>0（含86确认申报格+297展开格）
+strict_cells,53,0,0,53,严格格不变
+publishable_cells,0,0,0,0,可发布格不变
+gap_cells,3110,0,0,3110,补缺队列不变
+source_families_with_images,114,9,23,146,轮3/4图像来源族全部为基线新家族
+literature_rows_reported,276,15,30,321,文献台账另列；轮4 literature.csv存在列错位，未并入矩阵
+form_internal_research_cells,0,0,0,0,形制内部格150只记在形制目录，正式矩阵+0
