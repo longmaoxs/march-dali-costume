@@ -1,0 +1,25 @@
+{
+  "task": "书刊图版采集离线验收 offline-frhgjP",
+  "checks": [
+    {
+      "onLine": false,
+      "images": 52,
+      "embedded": 52,
+      "decoded": 52,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "width": 1280
+    },
+    {
+      "onLine": false,
+      "images": 52,
+      "embedded": 52,
+      "decoded": 52,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "width": 390
+    }
+  ]
+}
