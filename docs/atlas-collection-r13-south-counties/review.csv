@@ -1,0 +1,619 @@
+record_id,family_id,county,include,review_verdict,caption,caption_basis,village_basis,attest_level,ethnicity_basis,strict_delta,publishable_delta,review_method,exclusion_reason,note
+AC13-SC-001,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,沙址村委会白族妇女手工缝制的虎头鞋、绣花童鞋（原文未注图注，依正文“手工缝制了各式各样带有白族特色的绣花鞋”）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,B,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,绣品对象图，无人物；不入形制
+AC13-SC-002,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,白草龙村万莲在院中纳鞋垫（原文未注图注，依正文“一早，记者来到沙址村委会白草龙村万莲家……她正拿着针线在院子里纳鞋垫”）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,B,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,工艺过程；人物身着日常便装+白族头巾
+AC13-SC-003,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,万莲手绣的白族特色绣花鞋（依正文“万莲还手工缝制了各式各样带有白族特色的绣花鞋”）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,B,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-004,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,万莲（左）与家人在院中（原文未注图注；正文述其刺绣已四五十年）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,A,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-005,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,寺前村李泽芬在自家庭院整理荷包与绣品（依正文“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋、凉鞋”）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,A,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-006,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,李泽芬制作的荷包（依正文“这个荷包是每家生了小孩后就要缝一个荷包”）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,B,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-007,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,院中铺展的白族绣花鞋与童鞋（原文未注图注）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,B,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-008,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,戴白族绣花童帽的幼儿与母亲（原文未注图注；正文述“小孩出生后，穿的鞋子要绣上一朵花”）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,A,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-009,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,沙址村白族刺绣妇女在自家门前（原文未注图注；正文述“现在大家不常穿白族衣裳，但穿的时候还是要佩戴整齐”）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,A,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-010,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,绣花童鞋与虎头鞋成对摆放（原文未注图注）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,B,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-011,BCRM-SHAZHI-CIXIU-2021,binchuan,1,include-research-frame,身着白族服饰的女孩手拿绣花鞋（原文未注图注；正文述白族刺绣传承面临断层）,body,“在鸡足山镇沙址村委会，生活着这样一群身怀刺绣技艺的妇女同胞”“家住寺前村的李泽芬还擅长缝制荷包、绣花鞋”,A,标题与正文明确“鸡足山镇白族刺绣”“白族刺绣技艺通过她们的巧手得以传承”，受访者万莲（白草龙村）、李泽芬（寺前村）、乔素珍均为沙址村委会白族刺绣妇女,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-012,DDGX-SHAZHI-JIEBENZHU-2019,binchuan,1,include-research-frame,沙址村白族群众“接本主”队伍穿过村巷（通讯员 王俞 摄）,page-caption,“2019年3月13日，云南省大理白族自治州宾川县鸡足山镇沙址村的白族群众举行了独具特色的传统民俗‘接本主’活动”,A,图注逐条写明“宾川县鸡足山镇沙址村的白族群众”“白族妇女跳起了欢乐的舞蹈‘霸王鞭’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-013,DDGX-SHAZHI-JIEBENZHU-2019,binchuan,1,include-research-frame,沙址村白族群众在广场表演传统节目“绕山灵”（通讯员 王俞 摄）,page-caption,“2019年3月13日，云南省大理白族自治州宾川县鸡足山镇沙址村的白族群众举行了独具特色的传统民俗‘接本主’活动”,A,图注逐条写明“宾川县鸡足山镇沙址村的白族群众”“白族妇女跳起了欢乐的舞蹈‘霸王鞭’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-014,DDGX-SHAZHI-JIEBENZHU-2019,binchuan,1,include-research-frame,沙址村白族群众在广场上舞龙庆祝节日（通讯员 王俞 摄）,page-caption,“2019年3月13日，云南省大理白族自治州宾川县鸡足山镇沙址村的白族群众举行了独具特色的传统民俗‘接本主’活动”,A,图注逐条写明“宾川县鸡足山镇沙址村的白族群众”“白族妇女跳起了欢乐的舞蹈‘霸王鞭’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-015,DDGX-SHAZHI-JIEBENZHU-2019,binchuan,1,include-research-frame,接本主现场的白族群众与龙灯（通讯员 王俞 摄）,page-caption,“2019年3月13日，云南省大理白族自治州宾川县鸡足山镇沙址村的白族群众举行了独具特色的传统民俗‘接本主’活动”,A,图注逐条写明“宾川县鸡足山镇沙址村的白族群众”“白族妇女跳起了欢乐的舞蹈‘霸王鞭’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-016,DDGX-SHAZHI-JIEBENZHU-2019,binchuan,1,include-research-frame,沙址村广场“绕山灵”全景（通讯员 王俞 摄）,page-caption,“2019年3月13日，云南省大理白族自治州宾川县鸡足山镇沙址村的白族群众举行了独具特色的传统民俗‘接本主’活动”,A,图注逐条写明“宾川县鸡足山镇沙址村的白族群众”“白族妇女跳起了欢乐的舞蹈‘霸王鞭’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-017,DDGX-SHAZHI-JIEBENZHU-2019,binchuan,1,include-research-frame,沙址村白族妇女跳“霸王鞭”（通讯员 王俞 摄）,page-caption,“2019年3月13日，云南省大理白族自治州宾川县鸡足山镇沙址村的白族群众举行了独具特色的传统民俗‘接本主’活动”,A,图注逐条写明“宾川县鸡足山镇沙址村的白族群众”“白族妇女跳起了欢乐的舞蹈‘霸王鞭’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-018,DDGX-SHAZHI-JIEBENZHU-2019,binchuan,1,include-research-frame,沙址村白族妇女持霸王鞭起舞近景（通讯员 王俞 摄）,page-caption,“2019年3月13日，云南省大理白族自治州宾川县鸡足山镇沙址村的白族群众举行了独具特色的传统民俗‘接本主’活动”,A,图注逐条写明“宾川县鸡足山镇沙址村的白族群众”“白族妇女跳起了欢乐的舞蹈‘霸王鞭’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-019,YLWH-YANGYIHUA-2026,binchuan,1,include-research-frame,杨艺华在织机前（原文未注图注；正文述其为萂村白族刺绣传承人）,body,“萂村白族刺绣：一针一线绣乡情（宾川县大营镇萂村邑尾村）”，正文述其传习场所与邑尾村,A,标题“萂村白族刺绣：一针一线绣乡情”；正文述杨艺华在萂村传习白族刺绣,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-020,YLWH-YANGYIHUA-2026,binchuan,1,include-research-frame,杨艺华与孙辈在院中绣花（原文未注图注）,body,“萂村白族刺绣：一针一线绣乡情（宾川县大营镇萂村邑尾村）”，正文述其传习场所与邑尾村,A,标题“萂村白族刺绣：一针一线绣乡情”；正文述杨艺华在萂村传习白族刺绣,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-021,YLWH-YANGYIHUA-2026,binchuan,1,include-research-frame,萂村白族妇女围坐刺绣（原文未注图注）,body,“萂村白族刺绣：一针一线绣乡情（宾川县大营镇萂村邑尾村）”，正文述其传习场所与邑尾村,A,标题“萂村白族刺绣：一针一线绣乡情”；正文述杨艺华在萂村传习白族刺绣,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-022,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,1,include-research-frame,朝山节期间沿山道上行的香客（原文未注图注）,body,“每年农历正月初一到十五……朝山信徒数以万计”“老香会街 李玉清/摄”,B,正文述朝山节为宾川民间盛节，附图人物族属未点名；宾川为白族聚居县，仅作场合记录,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-023,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,1,include-research-frame,朝山节庙前台阶上的香客群（原文未注图注）,body,“每年农历正月初一到十五……朝山信徒数以万计”“老香会街 李玉清/摄”,B,正文述朝山节为宾川民间盛节，附图人物族属未点名；宾川为白族聚居县，仅作场合记录,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-024,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,1,include-research-frame,朝山途中身着白衣红褂的妇女（原文未注图注）,body,“每年农历正月初一到十五……朝山信徒数以万计”“老香会街 李玉清/摄”,B,正文述朝山节为宾川民间盛节，附图人物族属未点名；宾川为白族聚居县，仅作场合记录,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-025,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,1,include-research-frame,朝山调 温昌盛/摄,page-caption,“每年农历正月初一到十五……朝山信徒数以万计”“老香会街 李玉清/摄”,B,正文述朝山节为宾川民间盛节，附图人物族属未点名；宾川为白族聚居县，仅作场合记录,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-026,YN-XIANGYUN-HEDIAN-WANG-2021,xiangyun,1,include-research-frame,3月4日，王翠松在家中展示自己的部分刺绣（杨家振 段红梅 摄）,page-caption,“3月3日下午，祥云县禾甸镇检村，65岁的王翠松如往常一般，拿起针线，开始绣花”,B,正文“祥云县禾甸镇检村，65岁的王翠松……”“禾甸白族群众成长中一份淡淡的却不可磨灭的记忆”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-027,YN-XIANGYUN-HEDIAN-WANG-2021,xiangyun,1,include-research-frame,王翠松在刺绣，丈夫刘士贵在看电视（摄）,page-caption,“3月3日下午，祥云县禾甸镇检村，65岁的王翠松如往常一般，拿起针线，开始绣花”,B,正文“祥云县禾甸镇检村，65岁的王翠松……”“禾甸白族群众成长中一份淡淡的却不可磨灭的记忆”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-028,YN-XIANGYUN-HEDIAN-WANG-2021,xiangyun,1,include-research-frame,王翠松展示自己12岁时绣的绣球（摄）,page-caption,“3月3日下午，祥云县禾甸镇检村，65岁的王翠松如往常一般，拿起针线，开始绣花”,B,正文“祥云县禾甸镇检村，65岁的王翠松……”“禾甸白族群众成长中一份淡淡的却不可磨灭的记忆”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-029,YN-XIANGYUN-HEDIAN-WANG-2021,xiangyun,1,include-research-frame,刺绣的三个流程：描花、剪花、绣花（摄）,page-caption,“3月3日下午，祥云县禾甸镇检村，65岁的王翠松如往常一般，拿起针线，开始绣花”,B,正文“祥云县禾甸镇检村，65岁的王翠松……”“禾甸白族群众成长中一份淡淡的却不可磨灭的记忆”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-030,YN-XIANGYUN-HEDIAN-WANG-2021,xiangyun,1,include-research-frame,3月4日，王翠松正在绣花（摄）,page-caption,“3月3日下午，祥云县禾甸镇检村，65岁的王翠松如往常一般，拿起针线，开始绣花”,B,正文“祥云县禾甸镇检村，65岁的王翠松……”“禾甸白族群众成长中一份淡淡的却不可磨灭的记忆”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-031,YN-XIANGYUN-DAYING-2022,xiangyun,1,include-research-frame,大营社区妇女围坐刺绣（原文未注图注）,body,“地处祥云县禾甸镇东部的大营社区是国家级传统村落”“大营村民族工艺品种类繁多”,B,正文“有汉、白、彝、苗、傈僳五个世居民族共735户3115人”，未逐图注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-032,YN-XIANGYUN-DAYING-2022,xiangyun,1,include-research-frame,大营社区身着民族服饰的妇女队伍（原文未注图注）,body,“地处祥云县禾甸镇东部的大营社区是国家级传统村落”“大营村民族工艺品种类繁多”,B,正文“有汉、白、彝、苗、傈僳五个世居民族共735户3115人”，未逐图注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-033,WLL-XIANGYUN-CIXIU-2021,xiangyun,1,include-research-frame,大营村刺绣现场陈列的绣花鞋、绣花枕头（原文未注图注）,body,“祥云县禾甸镇大营村，绣花鞋、绣花枕头、绣花围腰布满现场”“大营村成立了集刺绣技术培训、生产、销售为一体的祥云县盛营商贸有限公司”,B,正文“在祥云禾甸、米甸、普淜、东山等地，都有擅长刺绣的白族、彝族、汉族等民族的妇女”，未逐图注明,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-034,WLL-XIANGYUN-CIXIU-2021,xiangyun,1,include-research-frame,2021年祥云县非遗“出彩工程”传承人技能培训启动仪式合影（原文未注图注）,body,“祥云县禾甸镇大营村，绣花鞋、绣花枕头、绣花围腰布满现场”“大营村成立了集刺绣技术培训、生产、销售为一体的祥云县盛营商贸有限公司”,B,正文“在祥云禾甸、米甸、普淜、东山等地，都有擅长刺绣的白族、彝族、汉族等民族的妇女”，未逐图注明,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-035,WLL-XIANGYUN-CIXIU-2021,xiangyun,1,include-research-frame,非遗“出彩工程”培训现场（原文未注图注）,body,“祥云县禾甸镇大营村，绣花鞋、绣花枕头、绣花围腰布满现场”“大营村成立了集刺绣技术培训、生产、销售为一体的祥云县盛营商贸有限公司”,B,正文“在祥云禾甸、米甸、普淜、东山等地，都有擅长刺绣的白族、彝族、汉族等民族的妇女”，未逐图注明,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-036,WLL-XIANGYUN-CIXIU-2021,xiangyun,1,include-research-frame,大营村绣娘指导刺绣针法（原文未注图注）,body,“祥云县禾甸镇大营村，绣花鞋、绣花枕头、绣花围腰布满现场”“大营村成立了集刺绣技术培训、生产、销售为一体的祥云县盛营商贸有限公司”,B,正文“在祥云禾甸、米甸、普淜、东山等地，都有擅长刺绣的白族、彝族、汉族等民族的妇女”，未逐图注明,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-037,WLL-XIANGYUN-CIXIU-2021,xiangyun,1,include-research-frame,两位绣娘在绣架前交流（原文未注图注）,body,“祥云县禾甸镇大营村，绣花鞋、绣花枕头、绣花围腰布满现场”“大营村成立了集刺绣技术培训、生产、销售为一体的祥云县盛营商贸有限公司”,B,正文“在祥云禾甸、米甸、普淜、东山等地，都有擅长刺绣的白族、彝族、汉族等民族的妇女”，未逐图注明,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-038,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,1,include-research-frame,小吃节开幕式文艺展演队列（原文未注图注）,body,“2026‘东亚文化之都·中国大理活动年’巍山系列活动启动（第十三届巍山小吃节）”，地点南诏文化广场与南诏古街,B,正文述巍山小吃节系列活动与文艺展演，未逐图注明表演者族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-039,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,1,include-research-frame,南诏古街上巡演的盛装队伍（原文未注图注）,body,“2026‘东亚文化之都·中国大理活动年’巍山系列活动启动（第十三届巍山小吃节）”，地点南诏文化广场与南诏古街,B,正文述巍山小吃节系列活动与文艺展演，未逐图注明表演者族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-040,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,1,include-research-frame,古城长街宴上的白族盛装妇女与宾客（原文未注图注）,body,“2026‘东亚文化之都·中国大理活动年’巍山系列活动启动（第十三届巍山小吃节）”，地点南诏文化广场与南诏古街,B,正文述巍山小吃节系列活动与文艺展演，未逐图注明表演者族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-041,DLZRM-XIUCHANGER-2026,weishan,1,include-research-frame,“绣苍洱”特展演职人员合影（原文未注图注）,body,“风从大理来，绣往上海滩——‘绣苍洱’民族服饰特展亮相2026上海时尚周”，主办方为巍山县相关单位,B,标题与正文述“绣苍洱”民族服饰特展含白族篇章、24套彝白传统服饰；单幅未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-042,DLZRM-XIUCHANGER-2026,weishan,1,include-research-frame,上海时尚周秀场上的“绣苍洱”服饰队列（原文未注图注）,body,“风从大理来，绣往上海滩——‘绣苍洱’民族服饰特展亮相2026上海时尚周”，主办方为巍山县相关单位,B,标题与正文述“绣苍洱”民族服饰特展含白族篇章、24套彝白传统服饰；单幅未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-043,DLZRM-XIUCHANGER-2026,weishan,1,include-research-frame,“绣苍洱”特展模特前排合影（原文未注图注）,body,“风从大理来，绣往上海滩——‘绣苍洱’民族服饰特展亮相2026上海时尚周”，主办方为巍山县相关单位,B,标题与正文述“绣苍洱”民族服饰特展含白族篇章、24套彝白传统服饰；单幅未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-044,DLZRM-XIUCHANGER-2026,weishan,1,include-research-frame,秀场谢幕队列（原文未注图注）,body,“风从大理来，绣往上海滩——‘绣苍洱’民族服饰特展亮相2026上海时尚周”，主办方为巍山县相关单位,B,标题与正文述“绣苍洱”民族服饰特展含白族篇章、24套彝白传统服饰；单幅未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-045,DLZRM-XIUCHANGER-2026,weishan,1,include-research-frame,两位白族装扮模特近景（原文未注图注）,body,“风从大理来，绣往上海滩——‘绣苍洱’民族服饰特展亮相2026上海时尚周”，主办方为巍山县相关单位,B,标题与正文述“绣苍洱”民族服饰特展含白族篇章、24套彝白传统服饰；单幅未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-046,DLZRM-XIUCHANGER-2026,weishan,1,include-research-frame,外滩滨江的两位盛装模特（原文未注图注）,body,“风从大理来，绣往上海滩——‘绣苍洱’民族服饰特展亮相2026上海时尚周”，主办方为巍山县相关单位,B,标题与正文述“绣苍洱”民族服饰特展含白族篇章、24套彝白传统服饰；单幅未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-047,DLZRM-XIUCHANGER-2026,weishan,1,include-research-frame,舞台上的“绣苍洱”服饰展示（原文未注图注）,body,“风从大理来，绣往上海滩——‘绣苍洱’民族服饰特展亮相2026上海时尚周”，主办方为巍山县相关单位,B,标题与正文述“绣苍洱”民族服饰特展含白族篇章、24套彝白传统服饰；单幅未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-048,DLZRM-XIUCHANGER-2026,weishan,1,include-research-frame,户外草坪上的展演队伍（原文未注图注）,body,“风从大理来，绣往上海滩——‘绣苍洱’民族服饰特展亮相2026上海时尚周”，主办方为巍山县相关单位,B,标题与正文述“绣苍洱”民族服饰特展含白族篇章、24套彝白传统服饰；单幅未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-049,CNEWS-MIZHI-2026,midu,1,include-research-frame,密祉元宵灯会灯班集结现场（原文未注图注）,body,正文“每支灯班都扛着自己扎的龙灯、醒狮、旱船……密祉元宵灯会”，图注“密祉元宵灯会现场”,B,图注“密祉元宵灯会现场”，正文未注明演员族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-050,CNEWS-MIZHI-2026,midu,1,include-research-frame,3月3日，密祉元宵灯会现场（中新网记者 刘冉阳 摄）,page-caption,正文“每支灯班都扛着自己扎的龙灯、醒狮、旱船……密祉元宵灯会”，图注“密祉元宵灯会现场”,B,图注“密祉元宵灯会现场”，正文未注明演员族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-051,YNDALI-MIDU-HUADENG-2026,midu,1,include-research-frame,灯班上会途中（弥渡县融媒体中心 供图）,page-caption,“密祉镇文盛街村的龙狮队与全镇十余个村的花灯队汇集在这里表演”“文盛街灯班小演员张浩然”,B,图注多为“弥渡县融媒体中心 供图”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-052,YNDALI-MIDU-HUADENG-2026,midu,1,include-research-frame,白马踏春（弥渡县融媒体中心 供图）,page-caption,“密祉镇文盛街村的龙狮队与全镇十余个村的花灯队汇集在这里表演”“文盛街灯班小演员张浩然”,B,图注多为“弥渡县融媒体中心 供图”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-053,YNDALI-MIDU-HUADENG-2026,midu,1,include-research-frame,小狮子（弥渡县融媒体中心 供图）,page-caption,“密祉镇文盛街村的龙狮队与全镇十余个村的花灯队汇集在这里表演”“文盛街灯班小演员张浩然”,B,图注多为“弥渡县融媒体中心 供图”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-054,YNDALI-MIDU-HUADENG-2026,midu,1,include-research-frame,男扮女装的“大脚婆”（弥渡县融媒体中心 供图）,page-caption,“密祉镇文盛街村的龙狮队与全镇十余个村的花灯队汇集在这里表演”“文盛街灯班小演员张浩然”,B,图注多为“弥渡县融媒体中心 供图”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-055,YNDALI-MIDU-HUADENG-2026,midu,1,include-research-frame,文盛街灯班的少儿演员（弥渡县融媒体中心 供图）,body,“密祉镇文盛街村的龙狮队与全镇十余个村的花灯队汇集在这里表演”“文盛街灯班小演员张浩然”,B,图注多为“弥渡县融媒体中心 供图”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-056,CNEWS-MIZHI-2017,midu,1,include-research-frame,村民盛装打扮闹元宵唱花灯（骆忠华 摄）,page-caption,“密祉镇也迎来了一年中最隆重的节日……文盛街村的龙狮队与全镇十余个村的花灯队汇集在这里表演”,B,图注“村民盛装打扮闹元宵唱花灯”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-057,CNEWS-MIZHI-2017,midu,1,include-research-frame,热闹的花灯节现场（骆忠华 摄）,page-caption,“密祉镇也迎来了一年中最隆重的节日……文盛街村的龙狮队与全镇十余个村的花灯队汇集在这里表演”,B,图注“村民盛装打扮闹元宵唱花灯”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-058,CNEWS-MIZHI-2017,midu,1,include-research-frame,村民盛装打扮闹元宵唱花灯（骆忠华 摄）,page-caption,“密祉镇也迎来了一年中最隆重的节日……文盛街村的龙狮队与全镇十余个村的花灯队汇集在这里表演”,B,图注“村民盛装打扮闹元宵唱花灯”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-059,PEOPLE-MIDU-2026,midu,1,include-research-frame,元宵灯会盛况（弥渡县融媒体中心供图）,page-caption,“来自全镇各村的灯班队伍身着盛装汇聚而来”，地点密祉镇文盛街,B,图注“弥渡县融媒体中心供图”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-060,PEOPLE-MIDU-2026,midu,1,include-research-frame,白马踏春（弥渡县融媒体中心供图）,page-caption,“来自全镇各村的灯班队伍身着盛装汇聚而来”，地点密祉镇文盛街,B,图注“弥渡县融媒体中心供图”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-061,PEOPLE-MIDU-2026,midu,1,include-research-frame,大脚婆（弥渡县融媒体中心供图）,page-caption,“来自全镇各村的灯班队伍身着盛装汇聚而来”，地点密祉镇文盛街,B,图注“弥渡县融媒体中心供图”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-062,SOHU-GMRB-MIZHI-2024,midu,1,include-research-frame,小狮子跳灯表演（宝治 摄）,page-caption,“走进弥渡县密祉镇莲峰村委会巡捕村，几个花灯老艺人正在熟练地制作传统花灯”,B,图注署“宝治 摄”“李琼珠 摄”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-063,YANGBI-MACHANG-WENYI-2026,yangbi,1,include-research-frame,马厂村百姓群众“唱戏”（原文图注），舞蹈队身着白族服饰起舞,page-caption,“【乡土文化能人】苍山西镇这场‘乡土味’演出，真攒劲！”正文点明苍山西镇马厂村,A,正文“身着精美白族服饰的舞蹈队”“苍山西镇马厂村”，图注“百姓群众‘唱戏’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-064,YANGBI-MACHANG-WENYI-2026,yangbi,1,include-research-frame,“乡土文化能人助村”文明实践演出合影（原文未注图注）,body,“【乡土文化能人】苍山西镇这场‘乡土味’演出，真攒劲！”正文点明苍山西镇马厂村,A,正文“身着精美白族服饰的舞蹈队”“苍山西镇马厂村”，图注“百姓群众‘唱戏’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-065,YANGBI-MACHANG-WENYI-2026,yangbi,1,include-research-frame,身着白族服饰的舞蹈队登台（依正文“身着精美白族服饰的舞蹈队”）,body,“【乡土文化能人】苍山西镇这场‘乡土味’演出，真攒劲！”正文点明苍山西镇马厂村,A,正文“身着精美白族服饰的舞蹈队”“苍山西镇马厂村”，图注“百姓群众‘唱戏’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-066,YANGBI-MACHANG-WENYI-2026,yangbi,1,include-research-frame,演出队合影近景（原文未注图注）,body,“【乡土文化能人】苍山西镇这场‘乡土味’演出，真攒劲！”正文点明苍山西镇马厂村,A,正文“身着精美白族服饰的舞蹈队”“苍山西镇马厂村”，图注“百姓群众‘唱戏’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-067,YANGBI-MACHANG-WENYI-2026,yangbi,1,include-research-frame,舞蹈队谢幕（原文未注图注）,body,“【乡土文化能人】苍山西镇这场‘乡土味’演出，真攒劲！”正文点明苍山西镇马厂村,A,正文“身着精美白族服饰的舞蹈队”“苍山西镇马厂村”，图注“百姓群众‘唱戏’”,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,证据A：族属与村籍均有原文同证（见 ethnicity_basis / village_basis）；著作权授权：无书面授权出处、无可核身份凭据，故 strict_delta=0、publishable_delta=0
+AC13-SC-068,YNDALI-YANGBI-PINGPO-2019,yangbi,1,include-research-frame,平坡完小身着民族服饰的学生列队（原文未注图注）,body,“漾濞县平坡镇：谱写民族团结进步歌”，配图为平坡完小活动,B,正文述平坡镇民族团结进步，未注明学生服饰族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-069,YNSWTZB-YONGPING-2026,yongping,1,include-research-frame,博南文化节开幕式《七彩霓裳》民族服饰展演（原文未注图注）,body,“2026云南大理永平第十一届博南文化节……开幕式文艺演出上，《七彩霓裳》尽显永平各民族服饰之美”,B,正文“《七彩霓裳》尽显永平各民族服饰之美”，未注明白族单幅；永平白族7125人分布于博南、北斗、龙门,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-070,YNSWTZB-YONGPING-2026,yongping,1,include-research-frame,博南文化节夜间展演队列（原文未注图注）,body,“2026云南大理永平第十一届博南文化节……开幕式文艺演出上，《七彩霓裳》尽显永平各民族服饰之美”,B,正文“《七彩霓裳》尽显永平各民族服饰之美”，未注明白族单幅；永平白族7125人分布于博南、北斗、龙门,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-071,CHINAORG-MIZHI-2026,midu,1,include-research-frame,大脚婆与花扇队（弥渡县融媒体中心供图）,page-caption,“来自全镇各村的10支灯班队伍身着盛装汇聚而来”，地点密祉镇花灯广场与文盛街,B,图注“弥渡县融媒体中心供图”，未注明演员族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-072,CHINAORG-MIZHI-2026,midu,1,include-research-frame,文盛街巷口出灯的灯班（弥渡县融媒体中心供图）,body,“来自全镇各村的10支灯班队伍身着盛装汇聚而来”，地点密祉镇花灯广场与文盛街,B,图注“弥渡县融媒体中心供图”，未注明演员族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-073,CHINAORG-MIZHI-2026,midu,1,include-research-frame,狮灯队与锣鼓队（弥渡县融媒体中心供图）,body,“来自全镇各村的10支灯班队伍身着盛装汇聚而来”，地点密祉镇花灯广场与文盛街,B,图注“弥渡县融媒体中心供图”，未注明演员族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-074,CNEWS-MIZHI-B-2026,midu,1,include-research-frame,3月3日，巡捕村的灯班进入主会场（中新社记者 刘冉阳 摄）,page-caption,“巡捕村的灯班进入主会场”，正文述十支灯班自各村汇聚密祉花灯广场,B,图注“巡捕村的灯班进入主会场”，未注明族属,0,0,逐图看原图 + 对照页面正文/图注 + 村籍/族属原文摘句,,
+AC13-SC-X0001,BCRM-SHAZHI-CIXIU-2021,binchuan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-SHAZHI-CIXIU-2021,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1920x700
+AC13-SC-X0001,BCRM-SHAZHI-CIXIU-2021,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,7952x4472
+AC13-SC-X0001,YLWH-YANGYIHUA-2026,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1233x327
+AC13-SC-X0001,YLWH-YANGYIHUA-2026,binchuan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YLWH-YANGYIHUA-2026,binchuan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YN-YN-XIANGYUN-CIXIU-2024,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YN-YN-XIANGYUN-CIXIU-2024,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 580x100
+AC13-SC-X0001,YN-YN-XIANGYUN-CIXIU-2024,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1000x667
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 1018x254
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 256x256
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 200x200
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x810
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x608
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1024x580
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x619
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x601
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x652
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x810
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 258x258
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,800x450
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,800x450
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,800x533
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1440x810
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1920x1080
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1000x668
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1705x1279
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1003x564
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1919x1280
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1000x562
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,800x534
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,800x450
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1920x1080
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,608x1080
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 20x20
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 360x81
+AC13-SC-X0001,WLL-XIANGYUN-CIXIU-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 227x227
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 880x172
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,700x392
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x388
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,499x348
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x340
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x340
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x340
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x321
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,700x466
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 880x172
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 372x245
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 261x63
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2500x1406
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2500x1406
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2500x1666
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2500x1403
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2500x1406
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2500x1406
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2500x1406
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2500x1406
+AC13-SC-X0001,YNDALI-MIDU-HUADENG-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2500x1406
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 200x200
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 210x80
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 54x54
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,PEOPLE-MIDU-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 500x213
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-MIZHI-2025,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x335
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x545
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x853
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 500x99
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,598x800
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,983x737
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x853
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x720
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2376x1584
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x853
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1882x1280
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x848
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x853
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x960
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 400x300
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,800x533
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1620x1080
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x853
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x853
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x853
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1620x1080
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x848
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,2272x1704
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x960
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1920x1080
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,800x362
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,750x594
+AC13-SC-X0001,BCRM-JIZUSHAN-CHAOSHAN-2023,binchuan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1280x960
+AC13-SC-X0001,YANGBI-MACHANG-WENYI-2026,yangbi,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YANGBI-MACHANG-WENYI-2026,yangbi,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YANGBI-MACHANG-WENYI-2026,yangbi,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YANGBI-MACHANG-WENYI-2026,yangbi,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YANGBI-MACHANG-WENYI-2026,yangbi,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 662x232
+AC13-SC-X0001,YANGBI-MACHANG-WENYI-2026,yangbi,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 443x191
+AC13-SC-X0001,YANGBI-MACHANG-WENYI-2026,yangbi,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 197x203
+AC13-SC-X0001,YNDALI-YANGBI-PINGPO-2019,yangbi,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 261x63
+AC13-SC-X0001,YNDALI-YANGBI-PINGPO-2019,yangbi,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x334
+AC13-SC-X0001,YNDALI-YANGBI-PINGPO-2019,yangbi,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x375
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 256x256
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 200x200
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 238x46
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DALIWENLV-WEISHAN-XIAOCHI-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 440x104
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 453x66
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 296x296
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 366x365
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 256x256
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x514
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 331x296
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 331x296
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,828x466
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,829x599
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,828x466
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,829x467
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 331x296
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,830x467
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 331x296
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,718x479
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,640x960
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,584x405
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,830x554
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DLZRM-XIUCHANGER-2026,weishan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1233x327
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,830x554
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,830x554
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,828x466
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,829x599
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,828x466
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,830x553
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,829x467
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,830x554
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,830x467
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,718x479
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,640x960
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,640x960
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,830x554
+AC13-SC-X0001,YLWH-XIUCHANGER-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,640x362
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,640x640
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BAIZU-2017,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x304
+AC13-SC-X0001,CNEWS-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 372x245
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 330x330
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x400
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x400
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x900
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x400
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x400
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x400
+AC13-SC-X0001,QQ-XIANGYUN-CIXIU-2024,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x399
+AC13-SC-X0001,YN-XIANGYUN-HEDIAN-WANG-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YN-XIANGYUN-HEDIAN-WANG-2021,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 580x100
+AC13-SC-X0001,YN-XIANGYUN-DAYING-2022,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YN-XIANGYUN-DAYING-2022,xiangyun,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 580x100
+AC13-SC-X0001,YN-XIANGYUN-DAYING-2022,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x450
+AC13-SC-X0001,YN-XIANGYUN-DAYING-2022,xiangyun,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x450
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 580x100
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x810
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x608
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x679
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1024x579
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x608
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1024x580
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x619
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x601
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x608
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x652
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x608
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x645
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x616
+AC13-SC-X0001,YN-XIANGYUN-CIXIUCHUSHAN-2021,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x810
+AC13-SC-X0001,CNEWS-MIZHI-2017,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-2017,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-2017,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-2017,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-2017,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,540x360
+AC13-SC-X0001,CNEWS-MIZHI-2017,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,540x360
+AC13-SC-X0001,CNEWS-MIZHI-2017,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-2017,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-GMRB-MIZHI-2024,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-GMRB-MIZHI-2024,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-GMRB-MIZHI-2024,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-GMRB-MIZHI-2024,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-GMRB-MIZHI-2024,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-GMRB-MIZHI-2024,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-GMRB-MIZHI-2024,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1051x389
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x380
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x429
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 412x756
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x810
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 1080x215
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x311
+AC13-SC-X0001,BCRM-ZHOUCHENG-WENYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,900x500
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,800x310
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x920
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x920
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x920
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x920
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x920
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x920
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x920
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x920
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x720
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x1033
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x1033
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x1033
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x1033
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x1033
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x1033
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 1080x215
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,1080x311
+AC13-SC-X0001,BCRM-BAIJUTUAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,900x500
+AC13-SC-X0001,SOHU-YONGPING-BONAN-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x331
+AC13-SC-X0001,SOHU-YONGPING-BONAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BONAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BONAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BONAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BONAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BONAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BONAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-YONGPING-BONAN-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YNSWTZB-YONGPING-2026,yongping,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 960x197
+AC13-SC-X0001,YNSWTZB-YONGPING-2026,yongping,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,558x420
+AC13-SC-X0001,YNSWTZB-YONGPING-2026,yongping,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x361
+AC13-SC-X0001,YNSWTZB-YONGPING-2026,yongping,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YNSWTZB-YONGPING-2026,yongping,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,YNSWTZB-YONGPING-2026,yongping,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 271x271
+AC13-SC-X0001,BCCWH-NIANWEI-BINCHUAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCCWH-NIANWEI-BINCHUAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCCWH-NIANWEI-BINCHUAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCCWH-NIANWEI-BINCHUAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCCWH-NIANWEI-BINCHUAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 20x20
+AC13-SC-X0001,BCCWH-NIANWEI-BINCHUAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCCWH-NIANWEI-BINCHUAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,BCCWH-NIANWEI-BINCHUAN-2021,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,DDGX-SHAZHI-JIEBENZHU-2019,binchuan,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CHINAORG-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CHINAORG-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CHINAORG-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CHINAORG-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CHINAORG-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CHINAORG-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CHINAORG-MIZHI-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CHINAORG-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x338
+AC13-SC-X0001,CHINAORG-MIZHI-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,600x400
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 248x82
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 227x227
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 880x172
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,700x392
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x388
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,499x348
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,700x466
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x340
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x340
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x340
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x321
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,510x304
+AC13-SC-X0001,CNEWS-MIZHI-B-2026,midu,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 372x245
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,500x333
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,SOHU-CNS-MIZHI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 150x178
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-scope,,,,,,0,0,联系表粗筛 + 原图复核,非白族服饰主题/场景、广告位、推荐位或与本轮范围无关,660x440
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 240x150
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 300x150
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 300x150
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 300x150
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 200x150
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 240x150
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,small 281x150
+AC13-SC-X0001,163-MIDU-FEIYI-2026,,0,excluded-invalid,,,,,,0,0,联系表粗筛 + 原图复核,excluded-small-or-fetch-failed,fetch-failed

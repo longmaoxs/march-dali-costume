@@ -1,0 +1,30 @@
+seq,route,query,pages,candidates,net_new,outcome
+S01,general_search,宾川县 白族服饰 鸡足山 朝山会 刺绣 图文,1,13,3,命中看宾川沙址刺绣稿，纳入11幅、净新3（余与旧账同画面）
+S02,general_search,祥云县 白族服饰 云南驿 禾甸 米甸 刺绣,2,8,0,多为征文与彝族刺绣，转站内/媒体定向
+S03,general_search,弥渡县 密祉 元宵灯会 白族服饰 花灯,2,10,0,命中中新网/云南网/人民网密祉稿
+S04,general_search,巍山 白族服饰 图文 site:dlweishan.gov.cn,0,0,0,政府站无图文条目，换州媒与文旅号
+S05,general_search,祥云 白族服饰 云南驿 图文 site:xiangyun.gov.cn,0,0,0,仅文字条目，换云南网
+S06,general_search,弥渡 白族服饰 密祉 红岩 图文 site:midu.gov.cn,0,0,0,无可用图集
+S07,general_search,永平 白族服饰 杉阳 博南 图文 site:yongping.gov.cn,0,0,0,无白族服饰图
+S08,general_search,白族服饰 巍山 site:mp.weixin.qq.com,0,0,0,微信未被检索引擎索引，止点
+S09,general_search,白族服饰 祥云 site:mp.weixin.qq.com,0,0,0,同上，止点
+S10,general_search,巍山 庙街镇 白族 服饰 刺绣 村,1,2,0,仅活动通告，无村级服饰图
+S11,general_search,弥渡 寅街镇 白族 服饰 刺绣,0,0,0,无结果，止点
+S12,general_search,漾濞 白族 服饰 苍山西镇 苍山西坡 村,1,5,6,命中县政府马厂村稿，净新5
+S13,general_search,永平 白族 服饰 龙街 北斗 博南镇,2,3,0,仅节庆群像与非遗名单，族属未注
+S14,general_search,宾川 鸡足山 朝山会 白族 服饰 图片,1,30,4,命中看宾川朝山节长文，净新4
+S15,general_search,巍山小吃节 白族 服饰 巡演 图文,2,11,3,命中大理文旅小吃节稿
+S16,general_search,祥云 禾甸镇 白族 服饰 刺绣 绣娘 图片,3,15,12,命中云南网检村/大营稿
+S17,general_search,宾川 州城镇 白族 服饰 文艺队 演出 图片,2,12,0,均为彝族舞/广场舞与广告位，排除
+S18,general_search,永平 博南文化节 民族服饰 展演 图片,3,4,2,统战部稿《七彩霓裳》2幅，族属未注
+S19,general_search,弥渡 密祉 文盛街 白族 服饰 花灯 演员 图片,3,8,18,中国网/中新网/光明日报稿净新6
+S20,direct-page,看宾川 沙址/朝山节/州城/白剧团四稿,4,82,0,沙址多为旧账同画面；州城/白剧团为彝族/广告，排除
+S21,direct-page,当代广西网 沙址接本主,1,7,6,净新6，白族服饰直接可证
+S22,direct-page,云南网 祥云检村/大营/刺绣出山,3,23,0,净新12，族属部分未注
+S23,direct-page,中新网/云南网/人民网/中国网 密祉灯会 五稿,5,30,0,净新14，均为灯班演出装
+S24,direct-page,巍山 小吃节 + 绣苍洱特展（州融媒/乡土能人）,3,45,8,净新11，展演与走秀语境
+S25,direct-page,漾濞 马厂村 + 平坡镇,2,8,0,净新6
+S26,direct-page,永平 博南文化节两稿,2,5,0,净新2，族属未注
+S27,failed-route,宾川文化馆“年味宾川”摄影展（超星门户）,1,8,0,图片需门户登录/JS，不绕墙，止点
+S28,failed-route,搜狐 永平白族段/密祉稿/博南稿,3,3,0,图片经 JS 分发或反盗链，仅取到封面/海报
+S29,failed-route,今日头条 大理发布春节民俗、永平融媒、开屏密祉,3,0,0,页面返回无图或需 App 端渲染
