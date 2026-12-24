@@ -1,0 +1,1550 @@
+{
+  "generated_at": "2026-12-24",
+  "baseline": {
+    "fixed_index": "2bbfd4e/7c31ab4",
+    "prior_v2": "docs/atlas-index-v2@bbbc529",
+    "prior_merge": "7c31ab4 docs/atlas-rounds-r3r4",
+    "prior_readiness": "atlas-draw-readiness"
+  },
+  "scope": "增量承接 docs/atlas-index-v2@bbbc529：重放校验全部v2旧批次并固定索引口径，仅新增 v2 快照后交付的三批 round11（290）、texts-r8b（4图版）、atlas-tier-a-supplement（21）；旧账不改、不推送图片、不联系机构；不含其他新目录/批次",
+  "batches": [
+    {
+      "name": "round3",
+      "repo_name": "atlas-collection",
+      "commit": "d0790e5",
+      "folder": "atlas-collection-round3",
+      "unique_sha": 322,
+      "unique_dhash64": 322,
+      "dhash_collisions": {},
+      "join_exact": 287,
+      "join_fallback": 35,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 322,
+        "image_delta": 322,
+        "report_map": 322,
+        "review": 414,
+        "dedup": 414,
+        "literature": 15,
+        "sources": 16,
+        "expected_images": 322,
+        "expected_cells": 24
+      }
+    },
+    {
+      "name": "round4",
+      "repo_name": "atlas-collection",
+      "commit": "c29304c",
+      "folder": "atlas-collection-round4",
+      "unique_sha": 92,
+      "unique_dhash64": 92,
+      "dhash_collisions": {},
+      "join_exact": 92,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 92,
+        "image_delta": 92,
+        "report_map": 92,
+        "review": 251,
+        "dedup": 251,
+        "literature": 30,
+        "sources": 29,
+        "expected_images": 92,
+        "expected_cells": 86
+      }
+    },
+    {
+      "name": "round5",
+      "repo_name": "atlas-collection",
+      "commit": "632fad5",
+      "folder": "atlas-collection-round5",
+      "unique_sha": 17,
+      "unique_dhash64": 17,
+      "dhash_collisions": {},
+      "join_exact": 17,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 17,
+        "image_delta": 17,
+        "report_map": 17,
+        "review": 94,
+        "dedup": 94,
+        "literature": 16,
+        "sources": 18,
+        "expected_images": 17,
+        "expected_cells": null
+      }
+    },
+    {
+      "name": "round6",
+      "repo_name": "atlas-collection",
+      "commit": "65a8234",
+      "folder": "atlas-collection-round6",
+      "unique_sha": 27,
+      "unique_dhash64": 27,
+      "dhash_collisions": {},
+      "join_exact": 27,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 3,
+      "declared_counts": {
+        "evidence": 27,
+        "image_delta": 27,
+        "report_map": 27,
+        "review": 68,
+        "dedup": 68,
+        "literature": 18,
+        "sources": 23,
+        "expected_images": 27,
+        "expected_cells": null
+      }
+    },
+    {
+      "name": "round7",
+      "repo_name": "atlas-collection-r7",
+      "commit": "014cbb3",
+      "folder": "atlas-collection-round7",
+      "unique_sha": 34,
+      "unique_dhash64": 34,
+      "dhash_collisions": {},
+      "join_exact": 14,
+      "join_fallback": 20,
+      "branch_annotation_diffs": 34,
+      "declared_counts": {
+        "evidence": 34,
+        "image_delta": 34,
+        "report_map": 34,
+        "review": 82,
+        "dedup": 82,
+        "literature": 22,
+        "sources": 17,
+        "expected_images": 34,
+        "expected_cells": null
+      }
+    },
+    {
+      "name": "round8",
+      "repo_name": "atlas-collection",
+      "commit": "10e8d17",
+      "folder": "atlas-collection-round8",
+      "unique_sha": 94,
+      "unique_dhash64": 94,
+      "dhash_collisions": {},
+      "join_exact": 94,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 94,
+        "image_delta": 94,
+        "report_map": 94,
+        "review": 306,
+        "dedup": 306,
+        "literature": 29,
+        "sources": 29,
+        "expected_images": 94,
+        "expected_cells": null
+      }
+    },
+    {
+      "name": "round9",
+      "repo_name": "atlas-collection",
+      "commit": "b819d1d",
+      "folder": "atlas-collection-round9",
+      "unique_sha": 84,
+      "unique_dhash64": 83,
+      "dhash_collisions": {
+        "b2b2b2b2b2b2b2b2": 2
+      },
+      "join_exact": 84,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 84,
+        "image_delta": 84,
+        "report_map": 84,
+        "review": 282,
+        "dedup": 282,
+        "literature": 34,
+        "sources": 34,
+        "expected_images": 84,
+        "expected_cells": null
+      }
+    },
+    {
+      "name": "round10",
+      "repo_name": "atlas-collection",
+      "commit": "f63e3d5",
+      "folder": "atlas-collection-round10",
+      "unique_sha": 49,
+      "unique_dhash64": 49,
+      "dhash_collisions": {},
+      "join_exact": 49,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 49,
+        "image_delta": 49,
+        "report_map": 49,
+        "review": 219,
+        "dedup": 219,
+        "literature": 44,
+        "sources": 33,
+        "expected_images": 49,
+        "expected_cells": null
+      }
+    },
+    {
+      "name": "archive-r8",
+      "repo_name": "atlas-archive-r8",
+      "commit": "24da994",
+      "folder": "atlas-collection-archive",
+      "unique_sha": 24,
+      "unique_dhash64": 24,
+      "dhash_collisions": {},
+      "join_exact": 24,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 24,
+        "image_delta": 24,
+        "report_map": 24,
+        "review": 37,
+        "dedup": 37,
+        "literature": 11,
+        "sources": 11,
+        "expected_images": 24,
+        "expected_cells": null
+      }
+    },
+    {
+      "name": "texts-r8",
+      "repo_name": "atlas-texts-r8",
+      "commit": "9ba1a0e",
+      "folder": "atlas-texts-r8",
+      "unique_sha": 5,
+      "unique_dhash64": 5,
+      "dhash_collisions": {},
+      "join_exact": 0,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 0,
+        "image_delta": 0,
+        "report_map": 5,
+        "review": 12,
+        "dedup": 0,
+        "literature": 17,
+        "sources": 14,
+        "expected_images": 5
+      }
+    },
+    {
+      "name": "supplements-diannan-zhoucheng",
+      "repo_name": "atlas-form-pilot",
+      "commit": "5a9ed91",
+      "folder": "atlas-diannan-zhoucheng",
+      "unique_sha": 23,
+      "unique_dhash64": 23,
+      "dhash_collisions": {},
+      "join_exact": 0,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 0,
+        "image_delta": 59,
+        "report_map": 0,
+        "review": 0,
+        "dedup": 0,
+        "literature": 0,
+        "sources": 0,
+        "expected_images": 23
+      }
+    },
+    {
+      "name": "supplements-binchuan-wase",
+      "repo_name": "atlas-collection",
+      "commit": "f63e3d5",
+      "folder": "atlas-binchuan-wase",
+      "unique_sha": 40,
+      "unique_dhash64": 40,
+      "dhash_collisions": {},
+      "join_exact": 0,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 0,
+        "image_delta": 42,
+        "report_map": 0,
+        "review": 0,
+        "dedup": 0,
+        "literature": 0,
+        "sources": 0,
+        "expected_images": 40
+      }
+    },
+    {
+      "name": "overseas-r8",
+      "repo_name": "atlas-overseas-r8",
+      "commit": "963c491",
+      "folder": "atlas-overseas-r8",
+      "unique_sha": 92,
+      "unique_dhash64": 92,
+      "dhash_collisions": {},
+      "join_exact": 92,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 92,
+        "image_delta": 92,
+        "report_map": 92,
+        "review": 105,
+        "dedup": 105,
+        "literature": 34,
+        "sources": 17,
+        "expected_images": 92,
+        "declared_publishable_delta": 80
+      }
+    },
+    {
+      "name": "round11",
+      "repo_name": "atlas-collection",
+      "commit": "40b921f",
+      "folder": "atlas-collection-round11",
+      "unique_sha": 290,
+      "unique_dhash64": 290,
+      "dhash_collisions": {},
+      "join_exact": 290,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 290,
+        "image_delta": 290,
+        "report_map": 290,
+        "review": 499,
+        "dedup": 499,
+        "literature": 24,
+        "sources": 24,
+        "branch_scope": 36,
+        "search_log": 25,
+        "people": 9,
+        "expected_images": 290
+      }
+    },
+    {
+      "name": "texts-r8b",
+      "repo_name": "atlas-texts-r8",
+      "commit": "bd2f599",
+      "folder": "atlas-texts-r8b",
+      "unique_sha": 4,
+      "unique_dhash64": 4,
+      "dhash_collisions": {},
+      "join_exact": 4,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 0,
+        "image_delta": 0,
+        "report_map": 4,
+        "review": 14,
+        "dedup": 0,
+        "literature": 13,
+        "sources": 14,
+        "expected_images": 4
+      },
+      "license_classes": {
+        "public-domain": 3,
+        "pd-original/cc-by-nc-4.0-surrogate": 1
+      },
+      "branch_scopes": {
+        "dali-yunnan（景東等府白人／白人婦；跨府官修分類，非支系）": 2,
+        "dali-yunnan（Ta-ly 附近 Min-kia；19世紀外來分類）": 1,
+        "yunnan/dali（白人；題記稱雲南府及大理府；非支系）": 1
+      }
+    },
+    {
+      "name": "tier-a-supplement",
+      "repo_name": "atlas-collection-r7",
+      "commit": "9c28c84",
+      "folder": "atlas-tier-a-supplement",
+      "unique_sha": 21,
+      "unique_dhash64": 21,
+      "dhash_collisions": {},
+      "join_exact": 0,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "declared_counts": {
+        "evidence": 21,
+        "image_delta": 0,
+        "report_map": 21,
+        "review": 14,
+        "dedup": 109,
+        "literature": 20,
+        "sources": 22,
+        "captions": 29,
+        "search_log": 22,
+        "expected_images": 21
+      },
+      "category_counts": {
+        "themes": {
+          "T1": 2,
+          "T2": 1,
+          "T3": 17,
+          "T4": 1
+        },
+        "branches": {
+          "dali-zhoucheng": 2,
+          "unattributed": 1,
+          "jianchuan-jinhua": 13,
+          "jianchuan-baqiu": 1,
+          "jianchuan-sanhe": 3,
+          "heqing-diannan": 1
+        }
+      },
+      "dhash_checks": {
+        "declared_match_fixed": 3,
+        "declared_match_source_rgb": 21,
+        "fixed_algorithm_diffs": 18
+      },
+      "caption_counts": {
+        "new": 21,
+        "old_english_supplement": 8
+      },
+      "dedup_decisions": {
+        "new": 21,
+        "excluded-out-of-scope": 40,
+        "old-duplicate": 7,
+        "old-near": 34,
+        "excluded-scope": 1,
+        "excluded-ambiguous": 5,
+        "excluded-video-frame": 1
+      }
+    }
+  ],
+  "batch_counts": {
+    "round3": {
+      "images": 322,
+      "unique_sha": 322,
+      "unique_dhash64": 322,
+      "dhash_collisions": 0,
+      "join_exact": 287,
+      "join_fallback": 35,
+      "branch_annotation_diffs": 0,
+      "literature": 15,
+      "sources": 16
+    },
+    "round4": {
+      "images": 92,
+      "unique_sha": 92,
+      "unique_dhash64": 92,
+      "dhash_collisions": 0,
+      "join_exact": 92,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 30,
+      "sources": 29
+    },
+    "round5": {
+      "images": 17,
+      "unique_sha": 17,
+      "unique_dhash64": 17,
+      "dhash_collisions": 0,
+      "join_exact": 17,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 16,
+      "sources": 18
+    },
+    "round6": {
+      "images": 27,
+      "unique_sha": 27,
+      "unique_dhash64": 27,
+      "dhash_collisions": 0,
+      "join_exact": 27,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 3,
+      "literature": 18,
+      "sources": 23
+    },
+    "round7": {
+      "images": 34,
+      "unique_sha": 34,
+      "unique_dhash64": 34,
+      "dhash_collisions": 0,
+      "join_exact": 14,
+      "join_fallback": 20,
+      "branch_annotation_diffs": 34,
+      "literature": 22,
+      "sources": 17
+    },
+    "round8": {
+      "images": 94,
+      "unique_sha": 94,
+      "unique_dhash64": 94,
+      "dhash_collisions": 0,
+      "join_exact": 94,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 29,
+      "sources": 29
+    },
+    "round9": {
+      "images": 84,
+      "unique_sha": 84,
+      "unique_dhash64": 83,
+      "dhash_collisions": 1,
+      "join_exact": 84,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 34,
+      "sources": 34
+    },
+    "round10": {
+      "images": 49,
+      "unique_sha": 49,
+      "unique_dhash64": 49,
+      "dhash_collisions": 0,
+      "join_exact": 49,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 44,
+      "sources": 33
+    },
+    "archive-r8": {
+      "images": 24,
+      "unique_sha": 24,
+      "unique_dhash64": 24,
+      "dhash_collisions": 0,
+      "join_exact": 24,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 11,
+      "sources": 11
+    },
+    "texts-r8": {
+      "images": 5,
+      "unique_sha": 5,
+      "unique_dhash64": 5,
+      "dhash_collisions": 0,
+      "join_exact": 0,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 17,
+      "sources": 14
+    },
+    "supplements-diannan-zhoucheng": {
+      "images": 23,
+      "unique_sha": 23,
+      "unique_dhash64": 23,
+      "dhash_collisions": 0,
+      "join_exact": 0,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 0,
+      "sources": 0
+    },
+    "supplements-binchuan-wase": {
+      "images": 40,
+      "unique_sha": 40,
+      "unique_dhash64": 40,
+      "dhash_collisions": 0,
+      "join_exact": 0,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 0,
+      "sources": 0
+    },
+    "overseas-r8": {
+      "images": 92,
+      "unique_sha": 92,
+      "unique_dhash64": 92,
+      "dhash_collisions": 0,
+      "join_exact": 92,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 34,
+      "sources": 17
+    },
+    "round11": {
+      "images": 290,
+      "unique_sha": 290,
+      "unique_dhash64": 290,
+      "dhash_collisions": 0,
+      "join_exact": 290,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 24,
+      "sources": 24
+    },
+    "texts-r8b": {
+      "images": 4,
+      "unique_sha": 4,
+      "unique_dhash64": 4,
+      "dhash_collisions": 0,
+      "join_exact": 4,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 13,
+      "sources": 14
+    },
+    "tier-a-supplement": {
+      "images": 21,
+      "unique_sha": 21,
+      "unique_dhash64": 21,
+      "dhash_collisions": 0,
+      "join_exact": 0,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "literature": 20,
+      "sources": 22
+    }
+  },
+  "new_batches": {
+    "round11": {
+      "declared_counts": {
+        "evidence": 290,
+        "image_delta": 290,
+        "report_map": 290,
+        "review": 499,
+        "dedup": 499,
+        "literature": 24,
+        "sources": 24,
+        "branch_scope": 36,
+        "search_log": 25,
+        "people": 9,
+        "expected_images": 290
+      },
+      "unique_sha": 290,
+      "unique_dhash64": 290,
+      "dhash_collisions": 0,
+      "join_exact": 290,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "branch_distribution": {
+        "jianchuan": 67,
+        "heqing": 72,
+        "dali-yunnan": 100,
+        "yunlong": 5,
+        "lanping": 1,
+        "eryuan": 14,
+        "binchuan": 7,
+        "(未归支系)": 24
+      },
+      "kind_distribution": {
+        "photo": 290
+      },
+      "dedup_decisions": {
+        "excluded-scope": 137,
+        "new-research": 290,
+        "excluded-dup-candidate": 5,
+        "excluded-dup-old": 67
+      },
+      "review_include": {
+        "no": 209,
+        "yes": 290
+      },
+      "report_embedded": 290
+    },
+    "texts-r8b": {
+      "declared_counts": {
+        "evidence": 0,
+        "image_delta": 0,
+        "report_map": 4,
+        "review": 14,
+        "dedup": 0,
+        "literature": 13,
+        "sources": 14,
+        "expected_images": 4
+      },
+      "unique_sha": 4,
+      "unique_dhash64": 4,
+      "dhash_collisions": 0,
+      "join_exact": 4,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "license_classes": {
+        "public-domain": 3,
+        "pd-original/cc-by-nc-4.0-surrogate": 1
+      },
+      "branch_scopes": {
+        "dali-yunnan（景東等府白人／白人婦；跨府官修分類，非支系）": 2,
+        "dali-yunnan（Ta-ly 附近 Min-kia；19世紀外來分類）": 1,
+        "yunnan/dali（白人；題記稱雲南府及大理府；非支系）": 1
+      },
+      "review_decisions": {
+        "included-plate": 4,
+        "excluded-stop-point": 4,
+        "included-text-only": 3,
+        "included-text-page": 1,
+        "excluded-other-album-type": 1,
+        "excluded-wrong-group": 1
+      },
+      "report_embedded": 4
+    },
+    "tier-a-supplement": {
+      "declared_counts": {
+        "evidence": 21,
+        "image_delta": 0,
+        "report_map": 21,
+        "review": 14,
+        "dedup": 109,
+        "literature": 20,
+        "sources": 22,
+        "captions": 29,
+        "search_log": 22,
+        "expected_images": 21
+      },
+      "unique_sha": 21,
+      "unique_dhash64": 21,
+      "dhash_collisions": 0,
+      "join_exact": 0,
+      "join_fallback": 0,
+      "branch_annotation_diffs": 0,
+      "category_counts": {
+        "themes": {
+          "T1": 2,
+          "T2": 1,
+          "T3": 17,
+          "T4": 1
+        },
+        "branches": {
+          "dali-zhoucheng": 2,
+          "unattributed": 1,
+          "jianchuan-jinhua": 13,
+          "jianchuan-baqiu": 1,
+          "jianchuan-sanhe": 3,
+          "heqing-diannan": 1
+        }
+      },
+      "dhash_checks": {
+        "declared_match_fixed": 3,
+        "declared_match_source_rgb": 21,
+        "fixed_algorithm_diffs": 18
+      },
+      "caption_counts": {
+        "new": 21,
+        "old_english_supplement": 8
+      },
+      "dedup_decisions": {
+        "new": 21,
+        "excluded-out-of-scope": 40,
+        "old-duplicate": 7,
+        "old-near": 34,
+        "excluded-scope": 1,
+        "excluded-ambiguous": 5,
+        "excluded-video-frame": 1
+      },
+      "report_embedded": 21
+    }
+  },
+  "image_ledger": {
+    "rows_total": 1256,
+    "formal_images": 1218,
+    "formal_unique_sha": 1218,
+    "formal_unique_dhash64": 1217,
+    "dhash_collisions_formal": {
+      "b2b2b2b2b2b2b2b2": 2
+    },
+    "old_baseline_exact_sha_hits": 0,
+    "new_batches_images": 315,
+    "new_batches_unique_sha": 315,
+    "new_batches_unique_dhash": 315,
+    "new_batches_old_baseline_sha_hits": 0,
+    "new_batches_v2_sha_hits": 0,
+    "new_batches_v2_dhash_hits": [],
+    "review_join_fallback": {
+      "round3": 35,
+      "round7": 20
+    },
+    "branch_annotation_diffs": {
+      "round6": 3,
+      "round7": 34
+    },
+    "tier_a_dhash_checks": {
+      "declared_match_fixed": 3,
+      "declared_match_source_rgb": 21,
+      "fixed_algorithm_diffs": 18
+    },
+    "auction_note": "all 1218 formal images SHA-256 and dHash recomputed from originals; v2 replay matches docs/atlas-index-v2 summary exactly; 315 new images unique SHA/dHash with 0 old-baseline and 0 v2 SHA hits; tier-a declared dHash used source RGB/9×8 algorithm, 18/21 differ from fixed-index L/LANCZOS dHash (fixed-index values recomputed and recorded; source algorithm reproduced 21/21); round9 1 dHash collision reproduced; overseas 80 publishable-candidate claims not granted as publishable",
+    "zhoucheng_wedding_aux": {
+      "files_checked": 38,
+      "errors": [],
+      "status_counts": {
+        "旧": 6,
+        "排除": 54,
+        "研究": 21,
+        "语境": 1,
+        "旁支": 1,
+        "候选": 9
+      },
+      "net_frames": 31,
+      "target_research": 21,
+      "strict_sum": 0,
+      "publishable_sum": 0
+    }
+  },
+  "fixed_index": {
+    "observations": 2446,
+    "associations": 2241,
+    "unique_assets": 2166,
+    "independent_units": 2142,
+    "independent_picture_keys": 1970,
+    "counts": {
+      "strict": 18,
+      "candidate": 526,
+      "research": 1510,
+      "publishable": 0,
+      "counterevidence": 17,
+      "excluded": 71
+    },
+    "matrix_cells": 7372,
+    "matrix_key_delta": 1943,
+    "research_cells_before": 888,
+    "research_cells_after": 2981,
+    "strict_cells_before": 53,
+    "strict_cells_after": 53,
+    "publishable_cells_before": 0,
+    "publishable_cells_after": 0,
+    "gap_cells": 3110,
+    "new_research_cell_count": 2093,
+    "changed_cell_count": 2412,
+    "new_research_by_axis": {
+      "age": 41,
+      "age_band×view": 339,
+      "cohort×view": 333,
+      "era": 151,
+      "gender": 79,
+      "marital_status": 18,
+      "occasion": 187,
+      "parts": 444,
+      "role": 168,
+      "view": 327,
+      "age_band": 3,
+      "cohort": 3
+    },
+    "new_research_by_branch": {
+      "binchuan": 317,
+      "dali-haidong": 30,
+      "dali-shangguan": 153,
+      "dali-wase": 40,
+      "dali-xizhou": 6,
+      "dali-yinqiao": 64,
+      "dali-yunnan": 190,
+      "dali-zhoucheng": 188,
+      "dalishi": 29,
+      "eryuan": 23,
+      "eryuan-dengchuan": 54,
+      "eryuan-fengyu": 163,
+      "eryuan-laping": 12,
+      "eryuan-xishan-qiaohou": 25,
+      "heqing": 74,
+      "heqing-dianbei": 13,
+      "heqing-diannan": 329,
+      "jianchuan": 38,
+      "jianchuan-jinhua": 26,
+      "jianchuan-sanhe": 18,
+      "jianchuan-shaxi": 57,
+      "lanping": 58,
+      "lijiang-jiuhe": 20,
+      "weishan": 17,
+      "yunlong": 52,
+      "yunlong-baishi": 29,
+      "yunlong-guanping": 68
+    },
+    "source_families_total": 267,
+    "new_source_families": 153,
+    "unique_new_sha": 1218,
+    "unique_new_dhash": 1217,
+    "prior_v2": {
+      "counts": {
+        "strict": 18,
+        "candidate": 526,
+        "research": 1195,
+        "publishable": 0,
+        "counterevidence": 17,
+        "excluded": 71
+      },
+      "observations": 2131,
+      "associations": 1926,
+      "unique_assets": 1851,
+      "independent_units": 1827,
+      "independent_picture_keys": 1655,
+      "matrix_cells": 7241,
+      "research_cells_after": 2849,
+      "strict_cells_after": 53,
+      "publishable_cells_after": 0,
+      "gap_cells": 3110,
+      "new_research_cell_count": 1961,
+      "changed_cell_count": 2267,
+      "unique_new_sha": 903,
+      "unique_new_dhash": 902,
+      "source_families_total": 246,
+      "new_source_families": 132
+    },
+    "matrix_cells_delta_vs_v2": 131,
+    "matrix_key_delta_vs_v2": 131,
+    "research_cells_delta_vs_v2": 132,
+    "strict_cells_delta_vs_v2": 0,
+    "publishable_cells_delta_vs_v2": 0,
+    "new_research_cell_count_vs_v2": 132,
+    "changed_cell_count_vs_v2": 196,
+    "new_research_by_axis_vs_v2": {
+      "age_band×view": 18,
+      "cohort×view": 18,
+      "era": 12,
+      "occasion": 18,
+      "parts": 29,
+      "role": 8,
+      "view": 18,
+      "age": 4,
+      "gender": 6,
+      "marital_status": 1
+    },
+    "new_research_by_branch_vs_v2": {
+      "binchuan": 7,
+      "dali-yunnan": 16,
+      "dali-zhoucheng": 13,
+      "eryuan": 7,
+      "heqing": 8,
+      "heqing-diannan": 7,
+      "jianchuan": 16,
+      "jianchuan-jinhua": 26,
+      "jianchuan-sanhe": 18,
+      "lanping": 7,
+      "yunlong": 7
+    },
+    "new_batches_images": 315,
+    "source_families_delta_vs_v2": 21
+  },
+  "readiness": {
+    "matrix_rows": 1264,
+    "evidence_cell_rows": 1253,
+    "form_study_rows": 11,
+    "tiers_evidence": {
+      "C": 467,
+      "B": 761,
+      "A": 25
+    },
+    "unique_research_images_in_matrix": 1496,
+    "unique_strict_images_in_matrix": 18,
+    "unique_publishable_images_in_matrix": 0,
+    "unique_candidate_images_in_cells": 567,
+    "records_loaded": {
+      "research": 1509,
+      "strict": 18,
+      "candidate": 567,
+      "by_layer": {
+        "baseline": 367,
+        "r3": 322,
+        "r4": 92,
+        "r5": 17,
+        "r6": 27,
+        "r7": 34,
+        "r8": 94,
+        "r9": 84,
+        "r10": 49,
+        "r8arch": 24,
+        "round11": 290,
+        "texts-r8": 5,
+        "texts-r8b": 4,
+        "tier-a-supplement": 21,
+        "supplements-diannan-zhoucheng": 23,
+        "supplements-binchuan-wase": 40,
+        "zhoucheng-wedding": 34
+      }
+    },
+    "form_total": {
+      "items": 180,
+      "images": 260,
+      "observations": 1458,
+      "boxes": 2441
+    },
+    "corrections": [
+      "C26 苍洱湾桥镇语境在 atlas-draw-readiness 中被并入 dali-yinqiao；本版改记 dali-yunnan L1 语境并保留 town_context_attributed，待独立支系档证据",
+      "本版承接 v2b 快照：仅追加 v2 之后交付的 round11 290、texts-r8b 4、atlas-tier-a-supplement 21；旧账不改",
+      "round11 的 24 幅未归支系在 readiness 记 unattributed；tier-a TAS-17 原 branch_id=jianchuan-baqiu（未注乡镇）按县级语境记 jianchuan，不入金华 A 格",
+      "texts-r8b 4幅与 texts-r8 5幅同属跨府历史图版，readiness 仅记 dali-yunnan/历史图版/文献语境，不计现代支系严格/可发布",
+      "atlas-overseas-r8 92图仍仅并入固定索引，未并入 readiness 矩阵；其80条 publishable-candidate 不改变 publishable=0"
+    ],
+    "stage_inputs": {
+      "round_counts": {
+        "baseline": 367,
+        "r3": 322,
+        "r4": 92,
+        "r5": 17,
+        "r6": 27,
+        "r7": 34,
+        "r8": 94,
+        "r9": 84,
+        "r10": 49,
+        "round11": 290,
+        "r8arch": 24,
+        "texts-r8": 5,
+        "texts-r8b": 4,
+        "tier-a-supplement": 21,
+        "supplements-diannan-zhoucheng": 23,
+        "supplements-binchuan-wase": 40,
+        "zhoucheng-wedding": 34
+      },
+      "texts_plates": 9,
+      "texts_r8_plates": 5,
+      "texts_r8b_plates": 4,
+      "form_layers": [
+        "r3",
+        "r3b",
+        "r3c",
+        "r3d",
+        "r3e",
+        "r3f",
+        "r3g",
+        "r3h",
+        "garment"
+      ]
+    }
+  },
+  "readiness_prior_v2": {
+    "matrix_rows": 1201,
+    "evidence_cell_rows": 1190,
+    "tiers_evidence": {
+      "C": 417,
+      "B": 748,
+      "A": 25
+    },
+    "unique_research_images_in_matrix": 1181,
+    "unique_strict_images_in_matrix": 18,
+    "unique_publishable_images_in_matrix": 0
+  },
+  "gates": {
+    "strict_total": 18,
+    "publishable_total": 0,
+    "strict_delta_new_batches": 0,
+    "publishable_delta_applied": 0,
+    "declared_publishable_delta": 80,
+    "overseas_license_candidates": 80,
+    "overseas_redistributable": 81,
+    "new_batches_redistributable": 0,
+    "checklist_rows": 12,
+    "strict_rows": 7,
+    "publishable_rows": 5,
+    "baseline_state": "严格18（仅剑川金华）；可发布0；技术/专业配额FAIL；完整包未达标",
+    "note": "overseas-r8 80条publishable-candidate仅记录为许可候选，缺publishable=yes/review_ref/admission且29幅现代人像肖像待核，不改变publishable=0；round11 290与tier-a 21全部internal-only/无肖像同意；texts-r8b P01-P03公有领域、P04原著PD但数字影像CC BY-NC 4.0，声明publishable=0、仅内部研究，均不计publishable"
+  },
+  "form_verification": {
+    "total": {
+      "items": 180,
+      "images": 260,
+      "observations": 1458,
+      "boxes": 2441,
+      "cells": 823,
+      "sha_ok": 260,
+      "unique_sha": 260,
+      "unique_dhash64": 254
+    },
+    "layers": [
+      {
+        "layer": "r3",
+        "dirname": "atlas-furen-form-r3",
+        "items": 10,
+        "images": 31,
+        "observations": 82,
+        "boxes": 280,
+        "cells": 150,
+        "sha_ok": 31,
+        "unique_sha": 31,
+        "unique_dhash64": 31,
+        "in_round3_originals": 31,
+        "evidence_tsv_rows": 158,
+        "evidence_tsv_cols": 22,
+        "box_ok": 280,
+        "branch_claims_nonempty": 0,
+        "declarations_note": "10 items/31 originals/82 observations/280 boxes verified"
+      },
+      {
+        "layer": "r3b",
+        "dirname": "atlas-furen-form-r3b",
+        "items": 12,
+        "images": 26,
+        "observations": 96,
+        "boxes": 283,
+        "cells": 141,
+        "sha_ok": 26,
+        "unique_sha": 26,
+        "unique_dhash64": 26,
+        "in_round3_originals": 26,
+        "evidence_tsv_rows": 186,
+        "evidence_tsv_cols": 22,
+        "box_ok": 283,
+        "branch_claims_nonempty": 0,
+        "declarations_note": "12 items/26 originals/96 observations/283 boxes verified"
+      },
+      {
+        "layer": "r3c",
+        "dirname": "atlas-furen-form-r3c",
+        "items": 14,
+        "images": 24,
+        "observations": 115,
+        "boxes": 330,
+        "cells": 68,
+        "sha_ok": 24,
+        "unique_sha": 24,
+        "unique_dhash64": 24,
+        "in_round3_originals": 24,
+        "evidence_tsv_rows": 219,
+        "evidence_tsv_cols": 22,
+        "box_ok": 330,
+        "branch_claims_nonempty": 0,
+        "declarations_note": "14 items/24 originals/115 observations/330 boxes verified"
+      },
+      {
+        "layer": "r3d",
+        "dirname": "atlas-furen-form-r3d",
+        "items": 15,
+        "images": 25,
+        "observations": 132,
+        "boxes": 275,
+        "cells": 126,
+        "sha_ok": 25,
+        "unique_sha": 25,
+        "unique_dhash64": 25,
+        "in_round3_originals": 25,
+        "evidence_tsv_rows": 243,
+        "evidence_tsv_cols": 22,
+        "box_ok": 275,
+        "branch_claims_nonempty": 0,
+        "declarations_note": "15 items/25 originals/132 observations/275 boxes verified"
+      },
+      {
+        "layer": "r3e",
+        "dirname": "atlas-furen-form-r3e",
+        "items": 20,
+        "images": 26,
+        "observations": 135,
+        "boxes": 210,
+        "cells": 90,
+        "sha_ok": 26,
+        "unique_sha": 26,
+        "unique_dhash64": 26,
+        "in_round3_originals": 26,
+        "evidence_tsv_rows": 281,
+        "evidence_tsv_cols": 22,
+        "box_ok": 210,
+        "branch_claims_nonempty": 0,
+        "declarations_note": "20 items/26 originals/135 observations/210 boxes verified"
+      },
+      {
+        "layer": "r3f",
+        "dirname": "atlas-furen-form-r3f",
+        "items": 24,
+        "images": 40,
+        "observations": 175,
+        "boxes": 230,
+        "cells": 65,
+        "sha_ok": 40,
+        "unique_sha": 40,
+        "unique_dhash64": 40,
+        "in_round3_originals": 40,
+        "evidence_tsv_rows": 349,
+        "evidence_tsv_cols": 22,
+        "box_ok": 230,
+        "branch_claims_nonempty": 0,
+        "declarations_note": "24 items/40 originals/175 observations/230 boxes verified"
+      },
+      {
+        "layer": "r3g",
+        "dirname": "atlas-furen-form-r3g",
+        "items": 30,
+        "images": 30,
+        "observations": 236,
+        "boxes": 246,
+        "cells": 41,
+        "sha_ok": 30,
+        "unique_sha": 30,
+        "unique_dhash64": 30,
+        "in_round3_originals": 30,
+        "evidence_tsv_rows": 452,
+        "evidence_tsv_cols": 22,
+        "box_ok": 246,
+        "branch_claims_nonempty": 0,
+        "declarations_note": "30 items/30 originals/236 observations/246 boxes verified"
+      },
+      {
+        "layer": "r3h",
+        "dirname": "atlas-furen-form-r3h",
+        "items": 52,
+        "images": 52,
+        "observations": 469,
+        "boxes": 551,
+        "cells": 142,
+        "sha_ok": 52,
+        "unique_sha": 52,
+        "unique_dhash64": 52,
+        "in_round3_originals": 52,
+        "evidence_tsv_rows": 839,
+        "evidence_tsv_cols": 22,
+        "box_ok": 551,
+        "branch_claims_nonempty": 0,
+        "declarations_note": "52 items/52 originals/469 observations/551 boxes verified"
+      },
+      {
+        "layer": "garment",
+        "dirname": "atlas-garment-study",
+        "items": 3,
+        "images": 6,
+        "observations": 18,
+        "boxes": 36,
+        "cells": 0,
+        "sha_ok": 6,
+        "unique_sha": 6,
+        "unique_dhash64": 6,
+        "in_round3_originals": 0,
+        "evidence_tsv_rows": 56,
+        "evidence_tsv_cols": 15,
+        "box_ok": 36,
+        "branch_claims_nonempty": 0,
+        "declarations_note": "3 items/6 originals/18 observation rows/36 boxes"
+      }
+    ],
+    "errors": [],
+    "branch_claims_nonempty": 0,
+    "note": "180件/260原照/1458观察/2441像素框不变；本批三批未新增形制研究层"
+  },
+  "literature": {
+    "branch_history_entries": 95,
+    "branch_history_rows": 344,
+    "branch_history_direct": 149,
+    "branch_history_context": 195,
+    "p0_entries": 74,
+    "p0_review_rows": 35,
+    "texts_literature": 17,
+    "texts_r8_literature": 17,
+    "texts_r8b_literature": 13,
+    "round11_literature": 24,
+    "tier_a_literature": 20,
+    "texts_plates": 5,
+    "texts_r8b_plates": 4,
+    "rounds_literature": 327,
+    "geography_items": 50,
+    "geography_review": 50,
+    "attr_corrections": 110,
+    "attr_evidence": 42,
+    "attr_review": 17,
+    "p1_entries": 40,
+    "p1_review_rows": 17,
+    "round11_branch_scope": 36,
+    "round11_search_log": 25,
+    "round11_review": 499,
+    "round11_dedup": 499,
+    "texts_r8b_sources": 14,
+    "texts_r8b_review": 14,
+    "tier_a_sources": 22,
+    "tier_a_review": 14,
+    "tier_a_captions": 29,
+    "tier_a_dedup": 109,
+    "tier_a_search_log": 22
+  },
+  "geo_attribution": {
+    "geography_items": 50,
+    "attribution_corrections": 110,
+    "attribution_evidence": 42,
+    "note": "geography/attribution为只读口径与标注对照；本版不改旧账支系归属；唯一矩阵口径修正沿用 v2：C26 苍洱湾桥镇语境由 dali-yinqiao 改记 dali-yunnan L1 语境"
+  },
+  "skipped": [
+    {
+      "batch": "round11",
+      "status": "delivered_committed_and_counted",
+      "counted": "yes_research_only_strict0_publishable0",
+      "reason": "atlas-collection@40b921f docs/atlas-collection-round11 已提交交付并纳入290图逐图核验；全部internal-only/无开放可分发许可/无肖像同意，严格净增0、可发布净增0；24幅未归支系保留观察不入正式支系矩阵",
+      "evidence": "git -C atlas-collection log -1; image-ledger.csv round11 rows",
+      "file_counts": {
+        "evidence": 290,
+        "image_delta": 290,
+        "report_map": 290,
+        "review": 499,
+        "dedup": 499,
+        "literature": 24,
+        "sources": 24,
+        "branch_scope": 36,
+        "search_log": 25,
+        "people": 9,
+        "expected_images": 290
+      }
+    },
+    {
+      "batch": "texts-r8b",
+      "status": "delivered_committed_and_counted",
+      "counted": "yes_research_only_publishable_0",
+      "reason": "atlas-texts-r8@bd2f599 docs/atlas-texts-r8b 已提交交付并纳入4图版逐图核验；P01-P03公有领域、P04原著PD但Bodleian数字影像CC BY-NC 4.0；均仅内部研究、缺publishable=yes+review_ref+admission，跨府历史图版不入现代支系严格/矩阵，严格净增0、可发布净增0",
+      "evidence": "git -C atlas-texts-r8 log -1; image-ledger.csv texts-r8b rows",
+      "file_counts": {
+        "evidence": 0,
+        "image_delta": 0,
+        "report_map": 4,
+        "review": 14,
+        "dedup": 0,
+        "literature": 13,
+        "sources": 14,
+        "expected_images": 4
+      }
+    },
+    {
+      "batch": "overseas-r8",
+      "status": "committed_delivered_and_counted",
+      "counted": "yes_images_but_publishable_claims_not_granted",
+      "reason": "docs/atlas-overseas-r8 已提交交付（HEAD 963c491）并纳入92图逐图核验；其 evidence 声明 80 条 publishable-candidate/publishable_delta=1，按固定索引口径缺 publishable=yes+review_ref+admission，且29幅现代可辨识人像/肖像待核，故仅作为许可候选记录，不计为publishable",
+      "evidence": "git -C atlas-overseas-r8 log -1; image-ledger.csv overseas-r8 rows",
+      "file_counts": {
+        "evidence": 92,
+        "image_delta": 92,
+        "review": 105,
+        "publishable_candidates": 80,
+        "publishable_delta_claims": 80,
+        "statuses": {
+          "publishable-candidate": 80,
+          "research": 12
+        }
+      }
+    },
+    {
+      "batch": "branch-history-p1",
+      "status": "delivered_committed",
+      "counted": "no",
+      "reason": "已提交交付，文献类无影像（40条文献/17复核）；不计影像矩阵，不改变严格/可发布",
+      "evidence": "git -C atlas-evidence-index ls-files -- docs/atlas-branch-history-p1; ls docs/atlas-branch-history-p1",
+      "file_counts": {
+        "literature_rows": 40,
+        "review_rows": 17,
+        "readme_bytes": 14908
+      }
+    },
+    {
+      "batch": "atlas-tier-a-supplement",
+      "status": "delivered_committed_and_counted",
+      "counted": "yes_research_only_supplement_strict0_publishable0",
+      "reason": "atlas-collection-r7@9c28c84 docs/atlas-tier-a-supplement 已提交交付并纳入21图逐图核验；含2视频封面/海报、1书版器物图、1拼图与17新闻/工艺/群像图；严格净增0、可发布净增0；21幅声明dHash按源RGB/9×8默认重采样算得，与固定索引L/LANCZOS重算一致3/21，18幅按固定索引重算值并入并标注差异；TAS-17原branch_id=jianchuan-baqiu按县级语境记jianchuan",
+      "evidence": "git -C atlas-collection-r7 log -1; image-ledger.csv tier-a-supplement rows",
+      "file_counts": {
+        "evidence": 21,
+        "image_delta": 0,
+        "report_map": 21,
+        "review": 14,
+        "dedup": 109,
+        "literature": 20,
+        "sources": 22,
+        "captions": 29,
+        "search_log": 22,
+        "expected_images": 21
+      }
+    },
+    {
+      "batch": "round11-in-batch-excluded",
+      "status": "delivered_in_batch_skipped",
+      "counted": "no",
+      "reason": "round11 dedup 499候选：纳入290；旧库同图/同字节/旧索引67；候选内部重复5；范围/失效/占位排除137（观远占位/范围、乔崎9、赵渝7旧SHA、色影无忌8、林添福、搜狐59旧、新浪鹤庆婚礼62 GIF占位等）；排除候选均不重计、不混入净新或发布计数",
+      "evidence": "atlas-collection/docs/atlas-collection-round11/dedup.csv",
+      "file_counts": {
+        "dedup_decisions": {
+          "excluded-scope": 137,
+          "new-research": 290,
+          "excluded-dup-candidate": 5,
+          "excluded-dup-old": 67
+        }
+      }
+    },
+    {
+      "batch": "texts-r8b-stop-points",
+      "status": "delivered_with_stop_points",
+      "counted": "no",
+      "reason": "texts-r8b review 14行：4图版纳入；文字/文字页4；排除/止点6。未交付止点：NLC武英殿本《皇清職貢圖》阅读器未登录、《天啟滇志》未逐册定位白人条、哈佛燕京伯麟图说API 403、HathiTrust 403/超时、Fitzgerald 1941版权未过、苗蛮图/百苗图负向排查；均未计图版，不改变严格/可发布",
+      "evidence": "atlas-texts-r8/docs/atlas-texts-r8b/review.csv",
+      "file_counts": {
+        "review_decisions": {
+          "included-plate": 4,
+          "excluded-stop-point": 4,
+          "included-text-only": 3,
+          "included-text-page": 1,
+          "excluded-other-album-type": 1,
+          "excluded-wrong-group": 1
+        }
+      }
+    },
+    {
+      "batch": "tier-a-in-batch-excluded",
+      "status": "delivered_in_batch_skipped",
+      "counted": "no",
+      "reason": "tier-a dedup 109候选：new 21；old-near 34/old-duplicate 7旧图不重计；排除47（范围外40/图注图序歧义5/栏目海报1/视频快照1）；T1同场四视图/周城型采集地、T2凤凰帽原刊、T3金华严格四视图、T4头饰局部高清均未得；排除/旧图均不计净增或发布",
+      "evidence": "atlas-collection-r7/docs/atlas-tier-a-supplement/dedup.csv",
+      "file_counts": {
+        "dedup_decisions": {
+          "new": 21,
+          "excluded-out-of-scope": 40,
+          "old-duplicate": 7,
+          "old-near": 34,
+          "excluded-scope": 1,
+          "excluded-ambiguous": 5,
+          "excluded-video-frame": 1
+        }
+      }
+    }
+  ],
+  "top_evidence_priorities": [
+    {
+      "rank": 1,
+      "target": "周城实婚新娘/新郎同人同套正/侧/背全身 + AF-120/121/122 原征集卡/尺标/开襟内面",
+      "branch_id": "dali-zhoucheng",
+      "basis_paths": "atlas-form-pilot/docs/atlas-zhoucheng-wedding/README.md;atlas-form-pilot/docs/atlas-garment-study/README.md;atlas-collection-r7/docs/atlas-draw-readiness/readiness.md;atlas-collection/docs/atlas-collection-round11/README.md;atlas-collection-r7/docs/atlas-tier-a-supplement/README.md"
+    },
+    {
+      "rank": 2,
+      "target": "甸南新娘/杨文焕/赵焕珍/杨芝雄全套同人正/侧/背 + 陈萍征集套藏品号/原刊/尺标",
+      "branch_id": "heqing-diannan",
+      "basis_paths": "atlas-collection/docs/atlas-collection-round10/README.md;atlas-collection/docs/atlas-collection-round8/README.md;atlas-collection-r7/docs/atlas-tier-a-supplement/README.md;atlas-collection-r7/docs/atlas-geography-check/README.md;atlas-evidence-index/docs/atlas-branch-history-p1/README.md"
+    },
+    {
+      "rank": 3,
+      "target": "剑川金华严格18张授权/肖像同意 + 非鞋部件背面 + 省博藏品号/高清图",
+      "branch_id": "jianchuan-jinhua",
+      "basis_paths": "atlas-evidence-index/docs/atlas-evidence-index.md;atlas-index-r2/docs/atlas-index-v2b/gate-checklist.csv;atlas-collection-r7/docs/atlas-tier-a-supplement/README.md;atlas-collection-r7/docs/atlas-draw-readiness/readiness.md"
+    },
+    {
+      "rank": 4,
+      "target": "凤羽老年同人侧/背/实名原注/肖像同意 + 凤凰帽/鱼尾帽原刊与公开镜像",
+      "branch_id": "eryuan-fengyu",
+      "basis_paths": "atlas-collection/docs/atlas-collection-round8/README.md;atlas-collection/docs/atlas-collection-round9/README.md;atlas-collection-r7/docs/atlas-tier-a-supplement/README.md;atlas-evidence-index/docs/atlas-branch-history-p0/README.md"
+    },
+    {
+      "rank": 5,
+      "target": "宾川萂村画册原摄影/ISBN/授权 + 白底多视合成逐图题注/套别/身份 + 童帽同件正背",
+      "branch_id": "binchuan",
+      "basis_paths": "atlas-collection/docs/atlas-collection-round5/README.md;atlas-collection/docs/atlas-collection-round9/README.md;atlas-collection/docs/atlas-collection-round10/README.md;atlas-collection/docs/atlas-collection-round11/README.md;atlas-collection/docs/atlas-binchuan-wase/README.md"
+    },
+    {
+      "rank": 6,
+      "target": "云龙关坪/甸南高建辉 m6203 原图/展签 + 字勤飞9图逐图题注/同人侧背 + 云龙山地形制",
+      "branch_id": "yunlong-guanping",
+      "basis_paths": "atlas-collection/docs/atlas-collection-round8/README.md;atlas-collection/docs/atlas-collection-round10/README.md;atlas-collection/docs/atlas-collection-round11/README.md;atlas-evidence-index/docs/atlas-supplements/README.md"
+    },
+    {
+      "rank": 7,
+      "target": "海东/上关/双廊：省博2020藏品号与图录 + 上关镇/村原展签 + 王秉秀/赵新莲/刘茂菲同人侧背 + 鱼尾帽/7米包头实物",
+      "branch_id": "dali-shangguan",
+      "basis_paths": "atlas-collection-r7/docs/atlas-attribution-fix/README.md;atlas-archive-r8/docs/atlas-collection-archive/README.md;atlas-collection/docs/atlas-collection-round9/README.md;atlas-collection/docs/atlas-collection-round10/README.md;atlas-collection-r7/docs/atlas-draw-readiness/readiness.md"
+    },
+    {
+      "rank": 8,
+      "target": "邓川/右所：邓川镇本镇日常单图 + 《洱源县民族宗教志》1960s头饰内页 + 右所城西/阿吉慧异体",
+      "branch_id": "eryuan-dengchuan",
+      "basis_paths": "atlas-collection-r7/docs/atlas-attribution-fix/README.md;atlas-collection-r7/docs/atlas-geography-check/README.md;atlas-collection/docs/atlas-collection-round9/README.md;atlas-evidence-index/docs/atlas-branch-history-p0/README.md"
+    },
+    {
+      "rank": 9,
+      "target": "云龙黑布帕：撤回/核证“二丈四尺/未婚不露顶/银双尖簪” + 云龙县志/旧州/盐井志 + 文化馆实物",
+      "branch_id": "yunlong-heibupa",
+      "basis_paths": "atlas-evidence-index/docs/atlas-branch-history-p0/README.md;atlas-evidence-index/docs/atlas-branch-history-p0/gaps-update.md;atlas-collection-r7/docs/atlas-attribution-fix/README.md;atlas-collection/docs/atlas-collection-round11/README.md"
+    },
+    {
+      "rank": 10,
+      "target": "兰坪拉玛人：第二村/年龄段实物 + 和春武《白族拉玛人服饰图鉴》 + 民博4104征集卡/分类依据",
+      "branch_id": "lanping",
+      "basis_paths": "atlas-evidence-index/docs/atlas-branch-history-p0/README.md;atlas-collection-r7/docs/atlas-attribution-fix/README.md;atlas-collection/docs/atlas-collection-round11/README.md;atlas-collection/docs/atlas-collection-round10/README.md"
+    }
+  ],
+  "top_form_priorities": [
+    {
+      "rank": 24,
+      "target": "0011240000 立領右衽黑絨布背心 (AF-121)",
+      "score": 37,
+      "basis_paths": "atlas-form-pilot/docs/atlas-garment-study/observations.json;atlas-form-pilot/docs/atlas-diannan-zhoucheng/image-delta.csv"
+    },
+    {
+      "rank": 25,
+      "target": "0011260000 立領右衽長衫 (AF-122)",
+      "score": 37,
+      "basis_paths": "atlas-form-pilot/docs/atlas-garment-study/observations.json;atlas-form-pilot/docs/atlas-diannan-zhoucheng/image-delta.csv"
+    },
+    {
+      "rank": 26,
+      "target": "0061250000 上衣 (AF-120)",
+      "score": 37,
+      "basis_paths": "atlas-form-pilot/docs/atlas-garment-study/observations.json;atlas-form-pilot/docs/atlas-diannan-zhoucheng/image-delta.csv"
+    },
+    {
+      "rank": 27,
+      "target": "0011270000 周城型围腰 001127",
+      "score": 35,
+      "basis_paths": "atlas-form-pilot/docs/atlas-furen-form-r3/observations.json"
+    },
+    {
+      "rank": 28,
+      "target": "0011220000 沙坪型围腰 001122",
+      "score": 33,
+      "basis_paths": "atlas-form-pilot/docs/atlas-furen-form-r3/observations.json"
+    },
+    {
+      "rank": 29,
+      "target": "0012840000 附銀童帽 0012",
+      "score": 30,
+      "basis_paths": "atlas-form-pilot/docs/atlas-furen-form-r3h/observations.json"
+    },
+    {
+      "rank": 30,
+      "target": "0013280000 童帽 0013",
+      "score": 30,
+      "basis_paths": "atlas-form-pilot/docs/atlas-furen-form-r3h/observations.json"
+    },
+    {
+      "rank": 31,
+      "target": "0011090000 圍腰 001109",
+      "score": 28,
+      "basis_paths": "atlas-form-pilot/docs/atlas-furen-form-r3e/observations.json"
+    },
+    {
+      "rank": 32,
+      "target": "0011170000 腰帶 0011",
+      "score": 28,
+      "basis_paths": "atlas-form-pilot/docs/atlas-furen-form-r3h/observations.json"
+    },
+    {
+      "rank": 33,
+      "target": "0011800000 藍底白花繡花頭帕 001180",
+      "score": 28,
+      "basis_paths": "atlas-form-pilot/docs/atlas-furen-form-r3d/observations.json"
+    }
+  ],
+  "report": {
+    "path": "build/atlas-index-v2b/report.html",
+    "bytes": 27966810,
+    "sha256": "82dbe822fcc051f036bad6fef8572e16ad5297dcc127c9cb41999c7e81b4bbaa",
+    "embedded_images": 1256,
+    "ledger_rows": 1256,
+    "thumbnail": "max 360px JPEG q68, data:image/jpeg base64"
+  },
+  "offline_qa": {
+    "task": "图谱索引第二版增补离线验收 offline-aODED0",
+    "checks": [
+      {
+        "onLine": false,
+        "images": 1256,
+        "embedded": 1256,
+        "decoded": 1256,
+        "externalLinks": 0,
+        "externalResources": 0,
+        "scripts": 0,
+        "links": 0,
+        "viewport": 1280,
+        "width": 1280
+      },
+      {
+        "onLine": false,
+        "images": 1256,
+        "embedded": 1256,
+        "decoded": 1256,
+        "externalLinks": 0,
+        "externalResources": 0,
+        "scripts": 0,
+        "links": 0,
+        "viewport": 390,
+        "width": 390
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "task": "图谱索引第二版增补离线验收 offline-aODED0",
+  "checks": [
+    {
+      "onLine": false,
+      "images": 1256,
+      "embedded": 1256,
+      "decoded": 1256,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "scripts": 0,
+      "links": 0,
+      "viewport": 1280,
+      "width": 1280
+    },
+    {
+      "onLine": false,
+      "images": 1256,
+      "embedded": 1256,
+      "decoded": 1256,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "scripts": 0,
+      "links": 0,
+      "viewport": 390,
+      "width": 390
+    }
+  ]
+}
