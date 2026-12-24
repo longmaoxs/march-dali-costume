@@ -1,0 +1,29 @@
+{
+  "task": "图谱索引第二版离线验收 offline-PcoSZ5",
+  "checks": [
+    {
+      "onLine": false,
+      "images": 941,
+      "embedded": 941,
+      "decoded": 941,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "scripts": 0,
+      "links": 0,
+      "viewport": 1280,
+      "width": 1280
+    },
+    {
+      "onLine": false,
+      "images": 941,
+      "embedded": 941,
+      "decoded": 941,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "scripts": 0,
+      "links": 0,
+      "viewport": 390,
+      "width": 390
+    }
+  ]
+}

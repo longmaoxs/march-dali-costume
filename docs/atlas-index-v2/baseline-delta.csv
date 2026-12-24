@@ -1,0 +1,60 @@
+metric,fixed_baseline_2bbfd4e,prior_r3r4_7c31ab4,updated_v2,delta_vs_baseline,delta_vs_r3r4,note
+observations,1228,1642,2131,903,489,固定索引观察记录；基线1228，r3r4并入后1642
+"associations(asset_id,branch)",1023,1437,1926,903,489,每新素材一条关联（含空支系与历史图版）
+unique_assets,948,1362,1851,903,489,SHA-256唯一素材键；新图811+海外92=903零旧库同SHA命中
+independent_units(view_id),924,1338,1827,903,489,新图逐张独立，无同画面合并
+independent_picture_keys,752,1166,1655,903,489,按可比kind映射且kind在IMAGE_KINDS
+research_records,292,706,1195,903,489,固定索引count_material按view_id归并；updated=1195
+candidate_records,526,526,526,0,0,固定索引count_material按view_id归并；updated=526
+strict_records,18,18,18,0,0,固定索引count_material按view_id归并；updated=18
+publishable_records,0,0,0,0,0,固定索引count_material按view_id归并；updated=0
+counterevidence_records,17,17,17,0,0,固定索引count_material按view_id归并；updated=17
+excluded_records,71,71,71,0,0,固定索引count_material按view_id归并；updated=71
+matrix_cells,5429,5730,7241,1812,1511,全轴矩阵格（gender/age/age_band/cohort/marital/role/occasion/parts/view/era/交叉）
+matrix_key_delta_vs_baseline,0,301,1812,1812,1511,相对固定基线2bbfd4e新增矩阵键
+research_cells,888,1271,2849,1961,1578,research>0的矩阵格；基线888
+new_research_cells,0,383,1961,1961,1578,相对固定基线研究>0且基线为0/键不存在
+changed_cells,0,575,2267,2267,1692,任计数变化格
+strict_cells,53,53,53,0,0,严格格不变
+publishable_cells,0,0,0,0,0,可发布格保持0
+gap_cells,3110,3110,3110,0,0,L3补缺队列不变
+source_families_total,114,146,246,132,100,固定索引source_family并集；本次新增家族132
+round_literature_rows,276,321,546,270,225,基线观察文献行276+r3–r10/存档/texts literature行；另branch-history/p0/p1单列
+branch_history_entries,0,0,95,95,95,docs/atlas-branch-history 95条/344行；不进入影像矩阵
+branch_history_p0_entries,0,0,74,74,74,docs/atlas-branch-history-p0 74条/35复核；旧志对校14/纠错9
+branch_history_p1_entries,0,0,40,40,40,p1安全文本已提交，文献类无影像；40条文献/17复核；状态=delivered_committed
+branch_history_p1_review_rows,0,0,17,17,17,p1复核/缺口行17；不改变影像矩阵/严格/可发布
+form_items,0,10,180,180,170,辅仁177件+AF-120/121/122 3件=180件；r3r4仅10件
+form_originals,0,31,260,260,229,260原照；全部SHA-256逐图重算通过
+form_observations,0,82,1458,1458,1376,逐项观察行；r3h新增469
+form_pixel_boxes,0,280,2441,2441,2161,像素框全部落在原图内；r3h新增551
+form_research_cells,0,150,823,823,673,内部形制研究格（辅仁823+garment rows18）；不进入正式支系矩阵
+readiness_matrix_rows,0,1142,1201,1201,59,readiness矩阵（支系×年龄×场合×部件+部件级形制行）
+readiness_evidence_cells,0,1131,1190,1190,59,readiness证据格；较prior +59
+readiness_tier_A,0,25,25,25,0,A=局部形制研究/试点；B=可试画缺关键项；C=不可画
+readiness_tier_B,0,703,748,748,45,A=局部形制研究/试点；B=可试画缺关键项；C=不可画
+readiness_tier_C,0,403,417,417,14,A=局部形制研究/试点；B=可试画缺关键项；C=不可画
+readiness_unique_research_images,0,1132,1181,1181,49,readiness按记录uid去重=1181（prior 1132 + round10 49；未并入overseas 92，含baseline行去重差57与zhoucheng-wedding研究21）；固定索引view_id口径research=1195，两口径不混用
+readiness_unique_strict_images,18,18,18,0,0,仍仅金华18
+readiness_unique_publishable_images,0,0,0,0,0,可发布0
+strict_delta_new_batches,0,0,0,0,0,全部新批严格净增0
+publishable_delta_applied_new_batches,0,0,0,0,0,固定索引口径可发布净增0
+overseas_publishable_candidate_claims,0,0,80,80,80,atlas-overseas-r8声明80条publishable-candidate/publishable_delta=1；缺publishable=yes+review_ref+admission且29幅现代人像肖像待核，不计publishable
+batch_round3_images,0,322,322,322,0,atlas-collection@d0790e5 docs/atlas-collection-round3; SHA唯一322; dHash唯一322; review fallback 35
+batch_round4_images,0,92,92,92,0,atlas-collection@c29304c docs/atlas-collection-round4; SHA唯一92; dHash唯一92; review fallback 0
+batch_round5_images,0,0,17,17,17,atlas-collection@632fad5 docs/atlas-collection-round5; SHA唯一17; dHash唯一17; review fallback 0
+batch_round6_images,0,0,27,27,27,atlas-collection@65a8234 docs/atlas-collection-round6; SHA唯一27; dHash唯一27; review fallback 0
+batch_round7_images,0,0,34,34,34,atlas-collection-r7@014cbb3 docs/atlas-collection-round7; SHA唯一34; dHash唯一34; review fallback 20
+batch_round8_images,0,0,94,94,94,atlas-collection@10e8d17 docs/atlas-collection-round8; SHA唯一94; dHash唯一94; review fallback 0
+batch_round9_images,0,0,84,84,84,atlas-collection@b819d1d docs/atlas-collection-round9; SHA唯一84; dHash唯一83; review fallback 0
+batch_round10_images,0,0,49,49,49,atlas-collection@f63e3d5 docs/atlas-collection-round10; SHA唯一49; dHash唯一49; review fallback 0
+batch_archive-r8_images,0,0,24,24,24,atlas-archive-r8@24da994 docs/atlas-collection-archive; SHA唯一24; dHash唯一24; review fallback 0
+batch_texts-r8_images,0,0,5,5,5,atlas-texts-r8@9ba1a0e docs/atlas-texts-r8; SHA唯一5; dHash唯一5; review fallback 0
+batch_supplements-diannan-zhoucheng_images,0,0,23,23,23,atlas-form-pilot@5a9ed91 docs/atlas-diannan-zhoucheng; SHA唯一23; dHash唯一23; review fallback 0
+batch_supplements-binchuan-wase_images,0,0,40,40,40,atlas-collection@f63e3d5 docs/atlas-binchuan-wase; SHA唯一40; dHash唯一40; review fallback 0
+batch_overseas-r8_images,0,0,92,92,92,atlas-overseas-r8@963c491 docs/atlas-overseas-r8; SHA唯一92; dHash唯一92; review fallback 0
+skipped_round11,0,0,0,0,0,status=not_delivered; counted=no; atlas-collection/docs/atlas-collection-round11 尚不存在，按未交付跳过并注明
+skipped_texts-r8b,0,0,0,0,0,status=not_delivered; counted=no; atlas-texts-r8/docs 下仅 atlas-texts-r8，无 r8b 交付目录
+skipped_overseas-r8,0,0,0,0,0,status=committed_delivered_and_counted; counted=yes_images_but_publishable_claims_not_granted; docs/atlas-overseas-r8 已提交交付（HEAD 963c491）并纳入92图逐图核验；其 evidence 声明 80 条 publishable-candidate/publishable_delta=1，按固定索引口径缺 publishable=yes+review_ref+admission，且29幅现代可辨识人像/肖像待核，故仅作为许可候选记录，不计为publishable
+skipped_branch-history-p1,0,0,0,0,0,status=delivered_committed; counted=no; 已提交交付，文献类无影像
+skipped_atlas-tier-a-supplement,0,0,0,0,0,"status=not_delivered; counted=no; 只存在空壳 build/atlas-tier-a-supplement/{originals,pages,qa,report}，无 docs/atlas-tier-a-supplement 安全文本，按未交付跳过并注明"
