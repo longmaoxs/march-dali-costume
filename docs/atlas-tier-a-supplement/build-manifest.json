@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-20",
+  "report_path": "build/atlas-tier-a-supplement/report/offline-report.html",
+  "report_bytes": 3534914,
+  "report_sha256": "ba995e7bc6f21f336b60850ee44d5e3298c1bc90f56904d2ab4e341caff14f6e",
+  "counts": {
+    "evidence": 21,
+    "captions": 29,
+    "dedup": 109,
+    "review": 14,
+    "sources": 22,
+    "literature": 20,
+    "search_log": 22,
+    "findings": 11,
+    "embedded_images": 21,
+    "strict_delta": 0,
+    "publishable_delta": 0,
+    "dedup_decisions": {
+      "new": 21,
+      "excluded-out-of-scope": 40,
+      "old-duplicate": 7,
+      "old-near": 34,
+      "excluded-scope": 1,
+      "excluded-ambiguous": 5,
+      "excluded-video-frame": 1
+    }
+  },
+  "outputs": {
+    "evidence.csv": {
+      "bytes": 41900,
+      "sha256": "42b16a4c89d17c5f8f93b83426e425737adc48cc33f8b4e0c24123aa319da4a7"
+    },
+    "captions.csv": {
+      "bytes": 19743,
+      "sha256": "1c9ec6fdab6dc1e59657344fc7ad2801d9c97bb3235fa98bd3a9884b4a88d879"
+    },
+    "dedup.csv": {
+      "bytes": 50450,
+      "sha256": "4356afeb50b2873b45500307b740a7868dc95696de39ae2140b48ff971199e0a"
+    },
+    "review.csv": {
+      "bytes": 14444,
+      "sha256": "1595aecc6c158872400fee987d4c72347d72ab1a0609afe6875dfec13d71d334"
+    },
+    "sources.csv": {
+      "bytes": 16587,
+      "sha256": "56516be07d743dedab11cdd7c4bf2ba9db872a145921bb5192e5088f1cf5a8aa"
+    },
+    "literature.csv": {
+      "bytes": 16961,
+      "sha256": "e32ffee03f64c9cc0041ab573b01667e2ef82e8f9de51dfa679702b8dfe7d21c"
+    },
+    "search-log.csv": {
+      "bytes": 9636,
+      "sha256": "6d6c2c9ac4f0a2ebaca717668d9bbaded7f39b17e8c26213ca5bb8102bb8ee8f"
+    },
+    "report-image-map.csv": {
+      "bytes": 4723,
+      "sha256": "3503fcad4e0571c6d2bda2064a81c0e817f779b4d3dc9e9a043113bf611db19c"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "generated_at": "2026-12-20",
+  "pass": true,
+  "total": 33,
+  "passed": 33,
+  "checks": [
+    {
+      "check": "row counts",
+      "pass": true,
+      "detail": "ev=21 cap=29 dd=109 rev=14 src=22 lit=20 sl=22"
+    },
+    {
+      "check": "evidence unique ids",
+      "pass": true,
+      "detail": "21 ids"
+    },
+    {
+      "check": "captions unique ids",
+      "pass": true,
+      "detail": "29 ids"
+    },
+    {
+      "check": "dedup unique ids",
+      "pass": true,
+      "detail": "109 ids"
+    },
+    {
+      "check": "review unique ids",
+      "pass": true,
+      "detail": "14 ids"
+    },
+    {
+      "check": "sources unique ids",
+      "pass": true,
+      "detail": "22 ids"
+    },
+    {
+      "check": "literature unique ids",
+      "pass": true,
+      "detail": "20 ids"
+    },
+    {
+      "check": "search-log unique ids",
+      "pass": true,
+      "detail": "22 ids"
+    },
+    {
+      "check": "evidence strict/publishable zero",
+      "pass": true,
+      "detail": "all 0"
+    },
+    {
+      "check": "evidence themes T1-T4",
+      "pass": true,
+      "detail": "Counter({'T3': 17, 'T1': 2, 'T2': 1, 'T4': 1})"
+    },
+    {
+      "check": "evidence caption/source/basis/auth nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence source_id in sources",
+      "pass": true,
+      "detail": "['S01', 'S02', 'S03', 'S07', 'S08', 'S09', 'S10']"
+    },
+    {
+      "check": "captions source_id in sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "all sources referenced somewhere",
+      "pass": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "dedup decisions",
+      "pass": true,
+      "detail": "{'new': 21, 'excluded-out-of-scope': 40, 'old-duplicate': 7, 'old-near': 34, 'excluded-scope': 1, 'excluded-ambiguous': 5, 'excluded-video-frame': 1}"
+    },
+    {
+      "check": "dedup new evidence ids match evidence",
+      "pass": true,
+      "detail": "21"
+    },
+    {
+      "check": "dedup hashes formatted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "captions cover all evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "captions include 8 old English supplements",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "review themes cover T1-T4",
+      "pass": true,
+      "detail": "Counter({'T1': 3, 'T2': 3, 'T3': 3, '跨主题': 3, 'T4': 2})"
+    },
+    {
+      "check": "review deltas zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report-image-map rows=21",
+      "pass": true,
+      "detail": "21"
+    },
+    {
+      "check": "report-image-map hashes match evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "selected originals exist in ignored dir",
+      "pass": true,
+      "detail": "21"
+    },
+    {
+      "check": "no image bytes under docs dir",
+      "pass": true,
+      "detail": "safe text only"
+    },
+    {
+      "check": "report in ignored dir",
+      "pass": true,
+      "detail": "build/atlas-tier-a-supplement/report/offline-report.html"
+    },
+    {
+      "check": "report has no external href",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report has no external src",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report has no external script",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "report images are data URIs",
+      "pass": true,
+      "detail": "21"
+    },
+    {
+      "check": "report has no image file refs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "offline-qa 1280/390 pass",
+      "pass": true,
+      "detail": "[(1280, 21, 0, 0), (390, 21, 0, 0)]"
+    },
+    {
+      "check": "read-only old dirs unmodified (git)",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "counts": {
+    "evidence": 21,
+    "captions": 29,
+    "dedup": 109,
+    "review": 14,
+    "sources": 22,
+    "literature": 20,
+    "search_log": 22,
+    "strict_delta": 0,
+    "publishable_delta": 0
+  },
+  "dedup_decisions": {
+    "new": 21,
+    "excluded-out-of-scope": 40,
+    "old-duplicate": 7,
+    "old-near": 34,
+    "excluded-scope": 1,
+    "excluded-ambiguous": 5,
+    "excluded-video-frame": 1
+  }
+}
