@@ -1,0 +1,25 @@
+{
+  "task": "图谱续核离线验收 offline-FxDQ0T",
+  "checks": [
+    {
+      "onLine": false,
+      "images": 92,
+      "embedded": 92,
+      "decoded": 92,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "width": 1280
+    },
+    {
+      "onLine": false,
+      "images": 92,
+      "embedded": 92,
+      "decoded": 92,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "width": 390
+    }
+  ]
+}
