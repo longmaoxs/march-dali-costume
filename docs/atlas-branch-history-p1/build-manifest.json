@@ -1,0 +1,53 @@
+{
+  "built_for": "P1 定向补缺：旧志原书、馆藏号、凤凰帽、邓川、沙溪与三河—九河对比",
+  "files": [
+    {
+      "bytes": 60673,
+      "file": "literature.tsv",
+      "sha256": "b9c3f4068231f2a131ffd0d43b43c8a35c633a63286429e29630874bec5f3522"
+    },
+    {
+      "bytes": 17180,
+      "file": "review.csv",
+      "sha256": "9e7f8b4b681f72b4c27c2a8684cbc2fe8acf1f33e914ddfaa89a7bf759ebef0c"
+    },
+    {
+      "bytes": 33783,
+      "file": "gaps-update.md",
+      "sha256": "ae1ddee628d579c76bad05ec0acabfad0e1fa0757f8f9af97bd6e21753fa07e8"
+    },
+    {
+      "bytes": 2690310,
+      "file": "offline-report.html",
+      "sha256": "515d639ed26c552ce83b9f5fd0a3801e4d375dfade151951f2657613a5903018"
+    }
+  ],
+  "note": "offline-report.html 内嵌压缩可核截图（data URI），不新增独立图片文件；build-manifest.json 不列入自身哈希。",
+  "project": "docs/atlas-branch-history-p1",
+  "stats": {
+    "branches_covered": 27,
+    "branches_total": 35,
+    "entries": 40,
+    "gazetteer_rows": 6,
+    "missing_shots": [],
+    "priority_rows": 9,
+    "recheck_rows": 2,
+    "relations": {
+      "context": 26,
+      "direct": 11,
+      "negative": 3
+    },
+    "review_rows": 17,
+    "shots_embedded": 29,
+    "tiers": {
+      "史料": 1,
+      "学术": 1,
+      "当代记录": 7,
+      "志书": 9,
+      "志书目录": 2,
+      "检索线索": 7,
+      "民间说法": 1,
+      "馆藏": 12
+    }
+  }
+}

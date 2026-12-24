@@ -1,0 +1,82 @@
+{
+  "checked_on": "2026-12-20",
+  "checks": [
+    {
+      "check": "literature.tsv",
+      "detail": "40 rows x 22 cols",
+      "status": "PASS"
+    },
+    {
+      "check": "literature.tsv required fields/branches/tiers/urls",
+      "detail": "40 rows checked",
+      "status": "PASS"
+    },
+    {
+      "check": "review.csv",
+      "detail": "17 rows",
+      "status": "PASS"
+    },
+    {
+      "check": "review.csv priority rows",
+      "detail": "9（P0 3 / P1 6）",
+      "status": "PASS"
+    },
+    {
+      "check": "review.csv gazetteer rows",
+      "detail": "6",
+      "status": "PASS"
+    },
+    {
+      "check": "review.csv recheck rows",
+      "detail": "2",
+      "status": "PASS"
+    },
+    {
+      "check": "gaps-update.md",
+      "detail": "contains all review IDs, branches and comparison tokens",
+      "status": "PASS"
+    },
+    {
+      "check": "offline-report.html entry cards",
+      "detail": "40",
+      "status": "PASS"
+    },
+    {
+      "check": "offline-report.html embedded JSON",
+      "detail": "entries=40",
+      "status": "PASS"
+    },
+    {
+      "check": "offline-report.html embedded shots",
+      "detail": "29 data:image/jpeg",
+      "status": "PASS"
+    },
+    {
+      "check": "build-manifest.json",
+      "detail": "hashes/bytes/stats match",
+      "status": "PASS"
+    },
+    {
+      "check": "README.md",
+      "detail": "exists and contains key stats/sections",
+      "status": "PASS"
+    },
+    {
+      "check": "scope",
+      "detail": "old dir exists=True, p0 dir exists=True; this build only writes atlas-branch-history-p1/",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "ok": true,
+  "stats": {
+    "branches": 35,
+    "entries": 40,
+    "gazetteer_rows": 6,
+    "old_ledger_untouched_by_build": true,
+    "priority_rows": 9,
+    "recheck_rows": 2,
+    "review_rows": 17,
+    "shots_embedded": 29
+  }
+}
