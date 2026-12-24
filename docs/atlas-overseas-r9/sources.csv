@@ -1,0 +1,15 @@
+entry,endpoint,method,status,http,items,limits,notes
+Wikimedia Commons MediaWiki API（分类树）,https://commons.wikimedia.org/w/api.php,categorymembers 逐层展开 + imageinfo 批量元数据,可用,200,分类 62 个、文件元数据 2211 条,高频请求触发 429，需 2–3 秒间隔；分类搜索 API 偶发 cirrussearch-too-busy,含子分类展开；旧版文件以 imageinfo 的 timestamp/user 字段留痕，未另取历史修订
+Wikimedia Commons 原件（upload.wikimedia.org）,https://upload.wikimedia.org/wikipedia/commons/,curl 直取原图,部分受限（429）,429 → 200（标准缩略）,原图 11 幅成功；其余 89 幅改用 1920px 标准缩略,官方 429 页面明确要求改用标准尺寸缩略图；原图未取到，已在 evidence 逐条记 variant,不绕行、不使用镜像，按官方提示降级为标准缩略
+Smithsonian Open Access,https://api.si.edu/openaccess/api/v1.0/search ；https://www.si.edu/openaccess,REST 检索,不可用,403,0,需申请 api_key；匿名请求 403,ids.si.edu 图像投递端点可达（返回 404 而非阻断），但无检索入口无法定位藏品，本轮未取件
+Flickr Commons,https://www.flickr.com/ ；https://api.flickr.com/services/feeds/,页面检索 / 公共 feed,不可用,连接超时,0,flickr.com 与 api.flickr.com 均 TLS 连接超时；live.staticflickr.com 可达，但无检索入口无法取 ID,未取得可用相片 ID，本轮不产出来源 Flickr 的净新
+Europeana Search API,https://api.europeana.eu/record/v2/search.json,关键词检索 + qf 过滤 + 记录详情,可用（api2demo 公共 key）,200,19 组关键词，去重后 500+ 条记录,rows 上限与 profile=rich 组合偶发 400；api2demo 有速率限制,主要产出 SMVK CC0 器物与 Shoes or no shoes 白族绣鞋（InC）
+Europeana → SMVK 镜像 IIIF/图像,https://collections.smvk.se/carlotta-em/web/image/zoom/,edmIsShownBy 直取,可用,200,31 幅,图幅约 490–590px（馆方 zoom 端点上限）,carlotta 记录页为 JS 渲染，字段以 Europeana 记录为准
+IIIF manifest 公开端点（Wellcome）,https://iiif.wellcomecollection.org/presentation/v2/{work},presentation + image info.json + full/full,部分可用,200 / 404,info.json 扫描 101 页，命中 96 页；图册页 L0031311/1313/1315/1317/1319 仍 404,work 级 presentation 清单对 catalogue id 返回 404，页列表须靠 info.json 逐号探测,IIIF 2 版清单对 b 号 manuscript 有效，对 Miao-Man 图册 work id 无效
+Wellcome Collection Catalogue API,https://api.wellcomecollection.org/catalogue/v2/images,关键词检索 + 逐页标题核验,可用,200,yunnan 20、Miao 31、Tali 42 等,检索索引只覆盖部分数字化页，页码需逐号 info.json 核对,新见 L0020855/0856（17 世纪 Miaozi 图册）、L0020900/0902（Miao-tzu 图册）
+Internet Archive（含 OpenLibrary）,https://archive.org/advancedsearch.php ；https://openlibrary.org,公开 JSON 检索,不可用,连接超时,0,archive.org / openlibrary.org 均超时,未绕过，无镜像替代；本轮无 IA 净新
+Gallica（BnF）,https://gallica.bnf.fr/SRU ；https://gallica.bnf.fr/iiif/,SRU 检索 / IIIF,不可用,403,0,gallica.bnf.fr 全域 403（含缩略端点）,Europeana 中的 BnF 记录（38 条）仅有元数据，图像端点在 Gallica 侧不可达
+Library of Congress,https://www.loc.gov/search/?fo=json ；https://tile.loc.gov/,JSON 检索 / IIIF,不可用,403,0,loc.gov 与 tile.loc.gov 均 403,无公开可用替代端点，本轮无 LoC 净新
+Europeana → Ministère de la Culture（Joconde/Mémoire）,http://www.culture.gouv.fr/Wave/image/joconde/,edmIsShownBy（301 跳转）,可达但权利受限,301/200,38 条元数据（云南玻璃片）,InC 1.0,主题为风景/路线，非服饰；本轮不计入净新
+Europeana → Weltmuseum Wien / National Anthropology,Europeana 记录,记录详情,可达但权利受限,200,11 条,CC BY-NC / InC,彝文标注器物，仅记录，不作可发布
+其他已试端点,Cleveland OA API / Art Institute / Harvard IIIF / dp.la / HathiTrust / BDH / Met,试探性 GET,不可用或空结果,403 / 超时,0,403 或 TLS 超时,均为本轮探测记录，未产出净新

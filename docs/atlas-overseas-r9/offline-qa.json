@@ -1,0 +1,44 @@
+{
+  "task": "atlas-overseas-r9 offline single-file report QA",
+  "report": "evidence/cache/atlas-overseas-r9/report/atlas-r9-offline.html",
+  "report_bytes": 5338931,
+  "method": "Chrome headless (159.0.8154.113) + CDP: Emulation.setDeviceMetricsOverride + Network.emulateNetworkConditions(offline=true) + Network.setBlockedURLs(http/https/ws/wss) + Runtime.evaluate",
+  "network_policy": "offline emulation on; all http(s)/ws(s) requests blocked; only file:// and data: URIs served",
+  "checks": [
+    {
+      "onLine": false,
+      "viewport": "1280x900",
+      "width": 1280,
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "images": 56,
+      "embedded": 56,
+      "decoded": 56,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "overflowElements": 0,
+      "horizontalOverflow": false,
+      "status": "pass"
+    },
+    {
+      "onLine": false,
+      "viewport": "390x844",
+      "width": 390,
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "images": 56,
+      "embedded": 56,
+      "decoded": 56,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "overflowElements": 0,
+      "horizontalOverflow": false,
+      "status": "pass"
+    }
+  ],
+  "notes": [
+    "decoded 全部 56 表示 56/56 图片经 img.decode() 强制解码成功，naturalWidth>0。",
+    "首轮测量出现 decoded=0，原因是 setBlockedURLs(['*']) 连 data: URI 一并拦截；改为只拦 http/https/ws/wss 并开启 offline emulation 后恢复正常，非报告缺陷。",
+    "scrollWidth==innerWidth 两档均成立，且逐元素核对无右边界越界（overflowElements=0）。"
+  ]
+}
