@@ -1,0 +1,31 @@
+seq,route,method,url,public_status,candidates_or_pages,net_new,stop_or_switch,notes
+1,A,检索,剑川 甸南 白族服饰 火把节 图片,公开可读,page,0,—,命中 多为 鹤庆甸南（金墩乡）与 剑川 甸南镇 混排；凡 鹤庆 甸南 一律 不计 剑川
+2,A,检索,剑川县 马登镇 白族 服饰 传统 照片,公开可读,page,1,切 凤凰镜像,命中 新华社 通稿，6192×4128 原图
+3,A,检索,剑川 羊岑 白族 服饰 节庆,公开可读,page,0,切 兴文村 游记,羊岑 相关 命中 多 为 彝族（大佛殿村），非 白族 服饰，弃用
+4,A,检索,剑川 弥沙 象图 白族 服饰 民俗 图片,公开可读,page,6,—,弥井 四月八、象图 织布 两组 命中
+5,B,检索,剑川 石宝山歌会 白族 盛装 图片 2025,公开可读,page,7,—,人民网 2025 组图（旧库仅有 云新闻 图集 9 幅，非同图）
+6,B,检索,剑川 金华镇 庆华村 文华村 白族 服饰,公开可读,page,1,切 村游 游记,庆华村 命中 仅 农事／木雕 图，服饰 主体 0
+7,B,检索,剑川 沙溪 火把节 白族 妇女 服饰 照片,公开可读,page,0,止,仅 得 观远 博客（新浪）图链 需 特定 host，实测 403；放弃
+8,B,检索,剑川 白族服饰 非遗 传承人 布扎 刺绣 图,公开可读,page,2,—,布扎 传承人 多 组；工艺品 为主
+9,C,检索,剑川 白族服饰 田野调查 论文 图 剑川型,公开可读,page,0,止,论文 页（shturl 镜像）正文 以“<此处有图>”占位，无 可 取 图；仅 入 literature 说明
+10,C,检索,剑川 村史馆 白族服饰 展陈 老照片,公开可读,page,3,—,命中 县民族博物馆 展陈 页（11 幅），全部 与 旧库 EXACT
+11,C,检索,剑川 金华镇 三河村 白族 服饰 村 妇女,公开可读,page,4,—,三河 图 见 新浪博客 组图（F07）
+12,C,检索,剑川 庆华村 白族 服饰 洞经 古乐 妇女,公开可读,page,0,止,无 服饰 相关 命中
+13,C,检索,剑川 文华村 白族 服饰 传统村落 摄影,公开可读,page,2,—,文华村 无 直接 服饰 图；仅 得 沙溪 影像志（千龙网）页
+14,C,检索,剑川县甸南镇 白族 服饰 村 火把节 迎本主,公开可读,page,0,止,剑川 甸南镇 无 可 取 服饰 图文；青姑娘节 仅 文字 记载（甸南／羊岑）
+15,C,检索,剑川 象图乡 白族 妇女 织布 服饰 照片,公开可读,page,1,—,云南网 2025 组图，织布 1 幅
+16,D,直抓,https://www.163.com/dy/article/K9T8V1J40530QRMB.html,公开可读,page,9,—,静态 HTML 暴露 dingyue 直链 850px
+17,D,直抓,http://yn.people.com.cn/n2/2025/0920/c372453-41357982-{1..5}.html,公开可读,page,4,分页,每 页 1 图；-1 页 302 空 壳
+18,D,直抓,https://www.dali.gov.cn/…/content_1968886854429282304.html,公开可读,page,15,分小节,按图位 31–45 取 剑川 段
+19,D,直抓,http://m.wenlvnews.com/p/542345.html,公开可读,page,0,—,同组 图 再 压缩 版，未 落盘（与 州政府 版 同源）
+20,D,直抓,https://news.ifeng.com/c/8qoybr57qMu,公开可读,page,1,—,原图 直链 x0.ifengimg.com
+21,D,直抓,https://fzxy.zstu.edu.cn/info/1046/1363.htm,公开可读,page,8,—,相对 路径 /__local/，需 补 host 后 才 可 下
+22,D,直抓,http://blog.sina.com.cn/s/blog_998426d50102wiwh.html,公开可读,page,22,—,ww1/ww2 需 补 .sinaimg.cn；带 Referer 后 可 下 500px
+23,D,直抓,http://www.rmhb.com.cn/yszg/yssy/202012/t20201228_800231174.html,公开可读,page,19,—,图 直链 需 W020 全名；DSC_*.jpg 为 404 别名
+24,D,直抓,http://m.daliwenlv.com/p/4017.html,公开可读,page,10,—,img.wenlvnews.com jpeg 原图
+25,D,直抓,https://m.thepaper.cn/newsDetail_forward_20159002,公开不可取,page,0,止,组图 直链 返回 548B 占位（防盗链），未 绕
+26,D,直抓,https://www.sohu.com/a/141320584_115118（弥井 纪实）,公开不可取,page,0,止,搜狐 正文 图 为 加密 data-src，未 解密、未 绕
+27,D,直抓,https://www.sohu.com/a/778257983_115118（兴文村 60 瞬间）,公开不可取,page,0,止,同上；羊岑 兴文村 因此 无 净新
+28,D,直抓,https://china.qianlong.com/2025/0429/8478726.shtml,公开可读,page,0,止,图为 前端 JS 注入，静态 HTML 无 图链；未 绕 JS
+29,D,直抓,http://www.jianchuan.gov.cn/…/2064606064328888320（博物馆 展陈）,公开可读,page,0,—,11 幅 全部 与 旧库 EXACT
+30,E,核验,"dedup.py SHA+dHash 对 旧库 基线（13,316 SHA／4,445 URL／9,074 dHash）",—,baseline,0,—,旧库 基线 由 evidence 全量 重建（含 round1–12 与 其它 分支 批次）
