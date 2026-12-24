@@ -1,0 +1,42 @@
+{
+  "task": "A档25格绘图任务书离线验收 spec-offline-jesVZi",
+  "expectedImages": 0,
+  "checks": [
+    {
+      "viewportRequested": 1280,
+      "onLine": false,
+      "images": 0,
+      "embedded": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "scripts": 0,
+      "links": 0,
+      "iframes": 0,
+      "imgs": 0,
+      "h1": 1,
+      "cards": 25,
+      "viewport": 1280,
+      "width": 1280,
+      "title": "大理白族服饰图鉴 · A 档 25 格绘图任务书与留空清单"
+    },
+    {
+      "viewportRequested": 390,
+      "onLine": false,
+      "images": 0,
+      "embedded": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "scripts": 0,
+      "links": 0,
+      "iframes": 0,
+      "imgs": 0,
+      "h1": 1,
+      "cards": 25,
+      "viewport": 390,
+      "width": 390,
+      "title": "大理白族服饰图鉴 · A 档 25 格绘图任务书与留空清单"
+    }
+  ]
+}
