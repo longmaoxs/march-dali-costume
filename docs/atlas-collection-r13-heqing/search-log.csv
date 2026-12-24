@@ -1,0 +1,34 @@
+seq,run_at,tool,query_or_url,docs_returned,docs_used,decision,note
+1,2026-12-24 16:47,general_search,鹤庆 松桂 白族 服饰 刺绣,10,0,仅得镇情/火腿/路线类文本；无松桂服饰图,松桂按下文改用 Goodman 文本 + 美篇龙珠文本
+2,2026-12-24 16:47,general_search,鹤庆 六合彝族乡 服饰 刺绣 节庆,10,3,命中人民网/云南网/云南日报白依人火草衣；云南省非遗保护中心五星村,8图下载后经 dHash 全部=0 与 round6 同图，改判 excluded-scope
+3,2026-12-24 16:52,general_search,鹤庆 中江 白族 服饰 刺绣 传统,10,0,仅得剑川/洱源/大理市郊形制类文本；中江无服饰图,中江记为 0
+4,2026-12-24 16:52,general_search,鹤庆 朵美 白族 服饰 节庆 傈僳族,10,0,多为金沙江风光与傈僳族泛文本；未获朵美服饰图,朵美记为 0
+5,2026-12-24 16:56,general_search,鹤庆 新华村 银器 寸氏 银匠 白族 服饰,10,4,命中鹤庆融媒/新浪、大理日报、风花雪月网、云南网月亮街,取 CNR/DLZRM/YUNNAN 三族图源
+6,2026-12-24 16:56,general_search,鹤庆 草海湿地 节庆 白族 歌舞 活动,10,2,命中新浪转载鹤庆融媒耍海节、云南网月亮街,耍海节图组判定无服饰主体
+7,2026-12-24 17:00,general_search,鹤庆 马耳山 杜鹃 花海 彝族 白族 采花节,10,0,风景/登山/花期为主，人物为远景；县政府页无图,马耳山记为 0（仅地点性来源）
+8,2026-12-24 17:00,general_search,鹤庆 辛屯 黄坪 中江 白族 服饰 刺绣 村,10,1,命中新华网杨桃应（辛屯）→ 旧台账已有,辛屯改判“旧账已有 5 条”，不重复计
+9,2026-12-24 17:05,general_search,鹤庆 朵美 中江 傈僳族 服饰 节庆 金沙江,10,0,仍为泛文本与风光,—
+10,2026-12-24 17:05,general_search,鹤庆 松桂 火把节 白族 歌舞 长头 传统村落,10,1,命中 destinationlijiang（Goodman）页,取 jg 图组 12 幅
+11,2026-12-24 17:08,general_search,"""松桂"" 鹤庆 白族 妇女 头饰 照片 古镇",10,2,命中美篇龙珠尖尖帽（SPA 无图）、彝族人网/大众网形制文本,松桂仅得文本，无图
+12,2026-12-24 17:08,general_search,鹤庆 新华村 银饰秀 非遗 服饰 走秀 新华银器小镇,10,2,命中风花雪月网（20+图）、今日头条日程页,取 sw 图组 32 幅（含海报）
+13,2026-12-24 17:12,general_search,鹤庆 松桂 龙珠村 尖尖帽 白族服饰 非遗文化节 图,10,1,同美篇；另有大理州政府形制页、浙江理工采风展（剑川，排除）,补 literature LIT13-09/11
+14,2026-12-24 17:12,general_search,鹤庆 中江镇 朵美乡 白族 传统村落 服饰 图集,10,1,命中昆明信息港精品展（甸南条目配图错位）、今日头条马雯摄拼贴,km-01 判 dup+误配；tw-01 入账 strict-only
+15,2026-12-24 16:49,direct_fetch,https://www.destinationlijiang.com/en/blog/item/4300/unexplored-lijiang-heqing,1 页,1,取 12 幅正文图 + 逐段文本,图注为段落式，无逐图题注
+16,2026-12-24 16:52,direct_fetch,http://www.yndaily.com/html/2026/yunxinwen_1104/146071.html,1 页,1,取 8 幅（img-cdn.yndaily.com）,与 round6 同图
+17,2026-12-24 16:54,direct_fetch,https://finance.sina.com.cn/wm/2026-07-17/doc-iniickaz8280517.shtml,1 页,1,取 14 幅（n.sinaimg.cn）,荷塘/市集/海报
+18,2026-12-24 16:55,direct_fetch,https://m.yunnan.cn/system/2026/11/02/034187216.shtml,1 页,1,取 8 幅,演出图 5 幅入账
+19,2026-12-24 16:55,direct_fetch,http://m.daliwenlv.com/p/4914.html,1 页,1,取 9 幅,甸南刺绣
+20,2026-12-24 16:56,direct_fetch,http://news.cnr.cn/local/dftj/20251031/t20251031_527415213.shtml,1 页,1,取 4 幅（mediabluk.cnr.cn）,GB18030 页面；图注四处署名
+21,2026-12-24 16:57,direct_fetch,https://dalidaily.dlzrm.cn/pad/202508/14/content_72922.html,1 页,1,取 1 幅,报纸单图
+22,2026-12-24 16:58,direct_fetch,http://m.daliwenlv.com/p/4905.html,1 页,1,取 20 幅,仅 1 幅（造纸）与 1 幅（绣品，重复）相关
+23,2026-12-24 17:02,direct_fetch,https://www.sohu.com/a/290659817_706533,1 页,0,101 个 img 全为懒加载加密 src，原图不可直取,改用检索索引代理副本 5 幅
+24,2026-12-24 17:04,direct_fetch,https://www.dlzrm.cn/daliwenl/2025/0807/53003.html,1 页,1,取 33 幅（upload.dlzrm.cn）,32 幅可读，1 幅过小
+25,2026-12-24 17:06,direct_fetch,https://www.meipian.cn/4wo5o1vg,1 页,0,SPA 渲染，IMG=0；正文可读,仅作文献（松桂龙珠尖尖帽）
+26,2026-12-24 17:08,direct_fetch,http://www.heqing.gov.cn/hqxrmzf/c102086/...（马耳山）,1 页,0,县政府页正文无图（仅站点装饰图）,纯文本来源
+27,2026-12-24 17:09,direct_fetch,http://www.heqing.gov.cn/hqxrmzf/c106530/...（文化艺术周）,1 页,0,同上,—
+28,2026-12-24 17:10,direct_fetch,http://wl.km.gov.cn/c/2020-06-09/3572659.shtml,1 页,1,取 1 幅（实为宾川新娘服）,判 dup+误配，不入账
+29,2026-12-24 17:11,direct_fetch,http://m.toutiao.com/group/7664991209533833737/,1 页,1,取 2 幅代理图,1 幅拼贴入账 strict-only
+30,2026-12-24 17:15,direct_fetch,https://www.dali.gov.cn/...（白族服饰）,1 页,0,纯文字，无图,入 literature LIT13-09
+31,2026-12-24 17:15,direct_fetch,https://www.dali.gov.cn/...（穿在身上的风花雪月）,1 页,0,图为大理周城/剑川等，非鹤庆,入 literature LIT13-11
+32,2026-12-24 17:20,local_scan,"同级工作区 7,513 个图像文件建 SHA-256 + dHash 基线","7,513",—,exact/近似命中用于去重,见 build/atlas-collection-r13-heqing/baseline-image-index.tsv
+33,2026-12-24 17:25,local_check,"v2b-image-ledger 1,256 行按 镇村 关键词复核","1,256",—,确认 松桂/中江/朵美/黄坪/六合/草海 = 0 条；新华 10、金墩 1、辛屯 5（未标镇名）,“朵美”关键词含“好一朵美丽”假命中，已剔除

@@ -1,0 +1,14 @@
+family_id,family_name,channel,source_urls,date_or_access,net_new_images,dedup_old_or_alias,literature_rows,strict,publishable,notes
+JIMGOODMAN-HEQING,destinationlijiang.com｜Unexplored Lijiang: Heqing（Jim Goodman）,英文旅行网站·作者署名图集,https://www.destinationlijiang.com/en/blog/item/4300/unexplored-lijiang-heqing,2020-04-17（访问2026-12-24）,4,,,yes,0（授权未获）,作者署名（All uncredited images: Jim Goodman）；首见“松桂黑色圆贝雷帽+左檐宝石星饰”与“六合白依人蓝衣/彩腰带/黑垂颈头巾”文字；同页仅1幅白族人物全身（jg-01）与2幅县城着装（jg-06/jg-08）
+YNDAILY-FIREGRASS-2026,云南日报｜六合彝族乡白依人火草衣,州/省党报,http://www.yndaily.com/html/2026/yunxinwen_1104/146071.html,2026-11-04（访问2026-12-24）,0,,,no,0（授权未获）,8图与 atlas-collection-round6/originals/baiyi-*.jpg 逐一 dHash=0 同图；round6 已判 excluded-scope（彝族支系，非白族）
+HEQINGRONGMEI-SHUAHAI-2026,鹤庆融媒（经新浪财经转载）｜草海耍海节,县融媒（转载）,https://finance.sina.com.cn/wm/2026-07-17/doc-iniickaz8280517.shtml,2026-07-17（访问2026-12-24）,0,,,no,0（授权未获）,14图逐一看图：荷塘、市集、饮食、公益海报为主，无可读服饰主体；不因“节庆”名义凑数
+YUNNAN-MOONSTREET-2026,云南网｜2026大理情歌会月亮街田野音乐会（鹤庆专场）,省级党媒网站,https://m.yunnan.cn/system/2026/11/02/034187216.shtml,2026-11-02（访问2026-12-24）,5,,,yes,0（授权未获）,草海镇新华村银匠村古戏台演出；5幅演出装可取，3幅（三弦墙饰/观众席/场地）无服饰主体
+DALIWENLV-CIXIU-2022,大理文旅｜鹤庆印象丨刺绣风采（甸南刺绣）,州文旅官方号,http://m.daliwenlv.com/p/4914.html,2022-08-01（访问2026-12-24）,7,,,yes,0（授权未获）,甸南（金墩乡）童帽五类+绣花鞋+新娘装；9图中7幅净新，2幅与旧库同图
+CNR-CAOHAI-2025,央广网｜【你好，小镇】云南草海：小锤叮铛,央媒地方频道,http://news.cnr.cn/local/dftj/20251031/t20251031_527415213.shtml,2025-10-31（访问2026-12-24）,3,,,yes,0（授权未获）,新华村银匠劳作与银器陈列（逐图署名：魏文青/鹤庆融媒/陈涛/李光明）；3幅劳作+器物，1幅全景排除；正文提供“耍海节/荷花会”民俗句
+PEOPLE-FIREGRASS-2026,人民网云南频道｜鹤庆火草衣,央媒地方频道,http://yn.people.com.cn/n2/2026/1103/c372456-41739969.html,2026-11-03（访问2026-12-24）,0,,,no,0（授权未获）,1图与云南日报 fg-01 SHA 完全相同；同属白依人彝族火草衣，排除
+DALIRIBAO-MOONSTREET-2025,大理日报｜月亮街田野音乐会鹤庆专场浪漫开唱,州党报,https://dalidaily.dlzrm.cn/pad/202508/14/content_72922.html,2025-08-14（访问2026-12-24）,1,,,yes,0（授权未获）,报纸单图（王静/杨淑香 摄）；同年同地另一场次，与云南网2026专场不重复
+DLZRM-SILVERWEEK-2025,风花雪月网（大理州融媒体）｜银都鹤庆文化艺术周日程,州融媒网站,https://www.dlzrm.cn/daliwenl/2025/0807/53003.html,2025-08-07（访问2026-12-24）,2,,,yes,0（授权未获）,32图：荷花写真/汉服旗袍模特/海报/马拉松占多数；仅2幅入账（荷田白族装、群众文艺群舞），3幅海报与旧库同图
+DALIWENLV-P4905-2022,大理文旅｜旅游列车去高原水乡（新华村/手工造纸）,州文旅官方号,http://m.daliwenlv.com/p/4905.html,2022-07-31（访问2026-12-24）,1,,,yes,0（授权未获）,20图：牌坊/银壶/瓦猫/菜色/车票为主；1幅手工造纸匠人（未注村名）入账，1幅绣品与旧库同图
+SOHU-KUAEE-2019,搜狐｜绞雄心 2018 年 99 张鹤庆图片（夸萼/白依人）,自媒体图集（个人摄影）,https://www.sohu.com/a/290659817_706533,2019-01-21（访问2026-12-24）,0,,,no,0（授权未获）,原图懒加载加密地址不可直取，仅取索引代理副本5幅；人物均为六合白依人（彝族），按既有口径排除；其“火草衣作嫁妆/迎亲/敬献火草衣”文字入 literature 作邻族对照
+KMSJ-DIANNAN-BRIDE-2020,昆明信息港｜白族服饰精品展（鹤庆甸南新娘服条目）,市级媒体·公开临展报道,http://wl.km.gov.cn/c/2020-06-09/3572659.shtml,2020-06-09（访问2026-12-24）,0,,,no,0（授权未获）,页面图序错位：甸南条目下的配图实为宾川新娘服，且与旧库 binchuan/p01-bride-full.jpg 同一图（dHash=1）→ 不入账；其文字“鹤庆甸南白族新娘服”全套结构入 literature
+TT-MAWEN-2026,今日头条（九派观天下）｜把风花雪月戴在头上,聚合号转载,http://m.toutiao.com/group/7664991209533833737/,2026-07-21（访问2026-12-24）,1,,,yes,0（授权未获）,"“甸南白族新娘装 马雯 摄”为拼贴图，入账1幅（strict only, 不可发布）；人台陈列图无村籍，排除"
