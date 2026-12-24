@@ -1,0 +1,130 @@
+{
+  "task": "白族服饰局部形制研究 R11 离线验收（空目录副本）",
+  "date": "2026-12-24",
+  "reportPath": "build/atlas-form-round11/research-page.html",
+  "reportBytes": 20575895,
+  "reportSha256": "cd77db9c38d90de1cc4a1db1b49f5095c0df94d7b61c73dd6976951e00bc7b5e",
+  "copiedIntoEmptyDir": "空目录副本（位于 build/atlas-form-round11/offline-*；验收后清理）",
+  "offlineMode": {
+    "networkOffline": true,
+    "cacheDisabled": true
+  },
+  "expected": {
+    "images": 290,
+    "items": 290,
+    "stages": 290,
+    "boxes": 507,
+    "observations": 2030,
+    "rows": 2030
+  },
+  "checks": [
+    {
+      "onLine": false,
+      "images": 290,
+      "embedded": 290,
+      "decoded": 290,
+      "externalLinks": 0,
+      "anchors": 0,
+      "nonDataSrc": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "width": 1280,
+      "height": 360674,
+      "items": 290,
+      "stages": 290,
+      "boxes": 507,
+      "boxChecks": {
+        "total": 507,
+        "inStage": 507,
+        "failures": []
+      },
+      "chips": 2030,
+      "obsRows": 2030,
+      "evidenceRows": 2030,
+      "firstItemBoxes": 18,
+      "firstItemChips": 7,
+      "toggle": {
+        "afterChip": {
+          "hidden": 2,
+          "expectHidden": 2,
+          "active": 1,
+          "expectActive": 1,
+          "pressed": "true",
+          "dimRows": 1,
+          "expectDimRows": 1
+        },
+        "afterUntoggle": {
+          "hidden": 0,
+          "active": 0,
+          "pressed": "false"
+        },
+        "afterOff": {
+          "hidden": 18,
+          "expectHidden": 18,
+          "active": 7,
+          "expectActive": 7
+        },
+        "afterOn": {
+          "hidden": 0,
+          "active": 0,
+          "dimRows": 0
+        }
+      }
+    },
+    {
+      "onLine": false,
+      "images": 290,
+      "embedded": 290,
+      "decoded": 290,
+      "externalLinks": 0,
+      "anchors": 0,
+      "nonDataSrc": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "width": 390,
+      "height": 409637,
+      "items": 290,
+      "stages": 290,
+      "boxes": 507,
+      "boxChecks": {
+        "total": 507,
+        "inStage": 507,
+        "failures": []
+      },
+      "chips": 2030,
+      "obsRows": 2030,
+      "evidenceRows": 2030,
+      "firstItemBoxes": 18,
+      "firstItemChips": 7,
+      "toggle": {
+        "afterChip": {
+          "hidden": 2,
+          "expectHidden": 2,
+          "active": 1,
+          "expectActive": 1,
+          "pressed": "true",
+          "dimRows": 1,
+          "expectDimRows": 1
+        },
+        "afterUntoggle": {
+          "hidden": 0,
+          "active": 0,
+          "pressed": "false"
+        },
+        "afterOff": {
+          "hidden": 18,
+          "expectHidden": 18,
+          "active": 7,
+          "expectActive": 7
+        },
+        "afterOn": {
+          "hidden": 0,
+          "active": 0,
+          "dimRows": 0
+        }
+      }
+    }
+  ],
+  "passed": true,
+  "failedReasons": []
+}
