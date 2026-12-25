@@ -58,7 +58,7 @@
 - 24 图全部 `data:` URI 内嵌，`broken=0`；无任何外链 `link`／`script`，断网可读。
 - 两视口 `h_overflow=0px`；390 下卡片单列、表格进 `.tscroll` 横向滚动。
 - `[offline-probe] FAIL Failed to fetch` 为预期：断网策略生效，证明页面不依赖网络。
-- 截图存证：`evidence/cache/atlas-collection-r17-lanping-yunlong/qa/viewport/report-w390.png`（sha256 前 12 位 `8d86e1447b17`）、`report-w1280.png`（`1736f0e1dc17`）（目录 git 忽略）。
+- 截图存证：`evidence/cache/atlas-collection-r17-lanping-yunlong/qa/viewport/report-w390.png`（sha256 前 12 位 `7f14d8b7fcca`）、`report-w1280.png`（`527062533e62`）（目录 git 忽略）。
 
 ## 5. 报告构建
 

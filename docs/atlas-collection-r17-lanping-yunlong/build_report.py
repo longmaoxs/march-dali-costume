@@ -192,11 +192,11 @@ parts.append('<h2>4. 黑布帕台账（旧账未清，本轮只加证不加图�
 parts.append(f'<p class="lead">库内 errata 已建议撤回 7 条，本轮据此把黑布帕当"先证原文再入册"的硬门。'
              f'结果：<b>相关图 {len(BLACK) + len(BLACK_DUP)} 条</b>，其中<b>有原文可证形制的 0 条</b>，'
              f'故净新入册 0 幅。</p>')
-parts.append('<div class="tscroll"><table><tr><th>cid</th><th>门</th><th>性质</th><th>处置</th></table>')
+parts.append('<div class="tscroll"><table><tr><th>图（cid）</th><th>性质</th><th>处置</th></tr>')
 for r in BLACK:
-    parts.append(f'<tr><td>{esc(r["cid"])}</td><td>{esc(r["family"])}</td><td>新遇深色／黑色头帕，露顶与否无原文对应</td>'
-                 '<td>不入册（review.csv 记疑）</td></tr>')
-parts.append(f'<tr><td>F09 组 11 帧</td><td>F09</td><td>与库内完全相同（EXACT）</td><td>不计净新</td></tr></table></div>')
+    parts.append(f'<tr><td>{esc(r["cid"])}（门 {esc(r["family"])}）</td>'
+                 '<td>新遇深色／黑色头帕，露顶与否无原文对应</td><td>不入册（review.csv 记疑）</td></tr>')
+parts.append('<tr><td>F09 组 11 帧</td><td>与库内完全相同（EXACT）</td><td>不计净新</td></tr></table></div>')
 parts.append('<p class="lead">唯一形制原文是 T31–T34（徐东海文，转载）：未婚不露顶、已婚露顶，红绳分两半、黑网布套、'
              '双尖簪横插、钗下挂彩珠，过门时婆婆改装；头巾 2.4 丈×1 尺、两端 3–5 个网状图案、留 2 尺长须、折 2 寸宽；'
              '并明记"可用头巾背东西"。此后任何黑布帕图，须能对上"露顶／不露顶"与"网状图案"其一，方可入册。</p>')
