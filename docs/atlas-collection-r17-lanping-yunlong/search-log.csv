@@ -1,0 +1,25 @@
+seq,route,method,url,public_status,candidates_or_pages,net_new,stop_or_switch,notes
+1,r17-A,general_search,兰坪 拉玛人 白族 支系 服饰 头饰 论文,公开,12 页,—,继续,立得 L01/L02/L03 三条形制文献
+2,r17-A,general_search,那马人 兰坪 白族支系 服饰 习俗,公开,10 页,—,继续,立得 L04/L05 那马全套描述
+3,r17-A,general_search,兰坪 石登 拉玛人 服饰 麻布 围腰 绑腿 site:lanping.gov.cn,公开,8 页,—,改站点直取,政府站检索命中少，改按页面直取 F01–F08
+4,r17-A,general_search,"兰坪 白族 ""拉情人"" 情人节 民俗",公开,9 页,—,停,『情人节』在公开源中实为『拉情人』民俗活动与二月八杯日往，无独立影像，转 L06/L22
+5,r17-A,general_search,兰坪 中排 石登 拉玛人 服饰 节日 报道 2025,公开,11 页,—,继续,立得 F04/F05/G05 中排开秧门组图
+6,r17-A,general_search,拉玛人 服饰 兰坪 石登 图片 网易 搜狐 公众号,公开,9 页,—,继续,立得 G01 石登三角河民歌大赛、G03 杯日往傩戏
+7,r17-A,direct_fetch,lanping.gov.cn/2025/0108/1656.html,公开,8 图,3,停（本门饱和）,腊八节 8 帧中 3 帧入册，余为同场景
+8,r17-A,direct_fetch,nujiang.cn/2025/0108/176964.html,公开,9 图,2,停,同事件另一角度，补队列正面与红裙帧
+9,r17-A,direct_fetch,lanping.gov.cn/xxgk/727282918/info/2025-264817.html / 264829.html,公开,25 图,4,停,中排开秧门舞台与集市；集市帧多为便装，仅 1 帧男装可读
+10,r17-A,direct_fetch,lanping.gov.cn/xxgk/577250565/info/2024-248837.html（非遗页）,公开,11 图,0,停（族属不可证）,白族／普米混排，无逐图标注，7 帧存疑留档
+11,r17-A,direct_fetch,m.yunnan.cn 2019/08/15/030356099（石登三角河）,公开,5 图,2,停,男装群像为全库男装缺口的关键补充
+12,r17-A,direct_fetch,dct.yn.gov.cn 杯日往傩戏,公开,8 图,2,停,傩戏两帧与 L06 逐字对应
+13,r17-B,general_search,云龙 白族 羊皮褂 长新 白石 山区 服饰,公开,10 页,—,继续,立得 L17/L18 云顶羊皮衣、L15 少女服
+14,r17-B,general_search,云龙 诺邓 宝丰 漕涧 白族 服饰 头帕 背篓 赶街,公开,11 页,—,继续,立得 L13 徐东海黑布帕原文、L23 诺邓村情
+15,r17-B,general_search,云龙 黑布帕 白族 头巾 露顶 双尖簪 图片 宝丰,公开,9 页,—,停（无原文可证图）,黑布帕形制仅 L13 有原文；所遇深色头帕图无一可判露顶，按铁律不入册
+16,r17-B,general_search,云龙 漕涧 白族 服饰 头帕 赶集 山区 生活,公开,8 页,—,停（无可用影像）,漕涧／宝丰无公开可下载的人物服饰图，仅得文字
+17,r17-B,general_search,云龙 长新 白族 刺绣 服饰 传承人 报道,公开,10 页,—,继续,立得 L19 长新完小、L20 关坪杨明祥、L21 杨加爱
+18,r17-B,direct_fetch,dali.yunnan.cn 2026/01/30/033850749（云龙山地服饰）,公开,19 图,0,停（重图）,11 帧 EXACT、13 帧与州政府稿重图，判定平坝图文饱和
+19,r17-B,direct_fetch,dali.gov.cn 白族服饰（两篇）,公开,15 图,0,停（重图）,与库内完全相同或 dHash0
+20,r17-B,direct_fetch,m.kunming.cn 2017-12-10（云顶羊皮衣）,公开,5 图,2,停,3 帧 NEAR 已在库，补背视三女与摩托出行两帧
+21,r17-B,direct_fetch,isenlin.cn 诺邓 / thepaper 诺邓 / ynxc 诺邓,公开,54 图,0,停（非服饰主体）,诺邓以建筑、驮马、盐井为主，人物多为便装
+22,r17-B,direct_fetch,edehong.com 杨加爱（云龙融媒）,公开,16 图,2,停,取围腰与绣片器物两帧；5 帧涉黑布帕存疑
+23,r17-B,direct_fetch,m.sohu.com 云顶 219323737（JS 页）,公开,8 图,0,停（同图高清版）,1000×666 高清版与库内 720×480 同场景，不入册只记账
+24,r17-B,direct_fetch,daliwenlv.com/p/5401（关坪杨明祥）,不可达,0,0,停,curl code 7，域名无法连接；仅留文字证据
