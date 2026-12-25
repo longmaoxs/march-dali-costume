@@ -1,0 +1,6 @@
+lit_id,kind,title,source_url,media,published,locality,branch,rights,use_in_round,recorded_note
+LIT19-01,非遗名录,栽秧会（云南非物质文化遗产保护网）,http://www.ynich.cn/item/2722.html,云南省非物质文化遗产保护中心,,大理州（弥渡等县流传）,background,开秧门、秧官、秧旗为本轮“栽秧会”格的定义依据；未含弥渡红岩/寅街村籍图像,用于格定义，未据此入册图像,
+LIT19-02,政府页,“栽秧会”和“田家乐”,https://www.dali.gov.cn/dlzrmzf/c101707/pc/content/1968886691279245312/content_1968886691279245312.html,大理白族自治州人民政府,2020-11-20,洱海北部及洱源、剑川,background,说明栽秧会主要流传区不含弥渡，为本轮弥渡栽秧会格“零”提供边界解释,格边界依据,
+LIT19-03,论文,“非遗”传承与社区公共文化研究（密祉花灯）,https://www.gwyoo.com/lunwen/whztlw/ggwhlw/201909/706032.html,公务员之家（转载）,2022-09-11,弥渡县密祉镇,background,梳理选灯头、扎灯、接灯、玩灯、谢灯五段与灯彩品类，为本轮灯会格的“环节”命名依据,构件/环节命名依据,
+LIT19-04,报纸,云南弥渡：欢腾花灯乡土情（光明日报）,https://epaper.gmw.cn/gmrb/html/2024-02/25/nw.D110000gmrb_20240225_1-10.htm,光明日报,2024-02-25,弥渡县密祉镇巡捕村,blocked,页面 curl 返回失败（站点拒绝直连），仅据检索摘要记录，未入册图像,抓取失败留痕,
+LIT19-05,媒体,米甸镇火把节报道（中新网）,http://www.chinanews.com.cn/txy/2026/08-10/10675017.shtml,中国新闻网,2026-08-10,祥云县米甸镇,dedup,两张图 dHash 距基线 3 bits，属 r18 已收同图，本轮计 0,判重依据,
