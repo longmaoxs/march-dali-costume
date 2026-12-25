@@ -1,0 +1,31 @@
+seq,log_date,county,township,query,channel,url,status,net_new,families,note
+1,2026-12-25,漾濞县,苍山西镇,漾濞县 苍山西坡 白族 群众 活动 图片 报道,通用检索,http://www.yangbi.gov.cn/ybxrmzf/c102199/pc/content/2089873958256037888/content_2089873958256037888.html,no-net-new,0,YB-CXS-01,马厂村白族演出队 5 幅与既有账目同 sha 同 URL，判重不入
+2,2026-12-25,漾濞县,平坡镇,漾濞县 平坡镇 白族 火把节,通用检索,http://dangjian.people.com.cn/n/2015/0226/c117092-26600726.html,no-net-new,0,—,平坡街白族聚居与霸王鞭、二月初八本主庙会的文字口径，无图
+3,2026-12-25,漾濞县,鸡街乡,漾濞县 鸡街乡 白族 刺绣 服饰 报道,通用检索,http://www.yangbi.gov.cn/ybxrmzf/c106100/pc/content/2127565633639964672/content_2127565633639964672.html,excluded-ethnicity,0,YB-JJ-01,鸡街乡为彝族刺绣、大刀舞，族属明确为彝族
+4,2026-12-25,漾濞县,瓦厂乡,漾濞县 瓦厂乡 文艺汇演 民族服饰,通用检索,—,no-result,0,—,仅有活动预告，无图
+5,2026-12-25,漾濞县,顺濞镇,漾濞县 顺濞镇 白族 群众 活动 图,通用检索,—,no-result,0,—,无可用图页
+6,2026-12-25,漾濞县,平坡镇,漾濞 白塔箐 白族 特色村寨 刺绣 图片,通用检索,https://m.yunnan.cn/system/2018/09/09/030065612.shtml,ok,4,YB-BTQ-01,白塔箐村白族服饰合影、核桃采收、刺绣工艺品
+7,2026-12-25,漾濞县,太平乡,漾濞县 太平乡 白族 村寨 活动,通用检索,https://www.xsdmzw.com/NewsDetail.aspx?ID=2314,blocked,0,YB-XDM-01,页面无可取大图
+8,2026-12-25,永平县,杉阳镇,杉阳镇 白族 村子 活动 永平 图片,通用检索,http://www.ypx.gov.cn/ypxrmzf/c102570/pc/content/2094969567237423104/content_2094969567237423104.html,no-net-new,0,YP-SY-02,杉阳镇文艺联欢为歌舞、花灯，无民族服饰主体
+9,2026-12-25,永平县,厂街乡,永平县 厂街乡 龙门乡 水泄乡 北斗乡 白族 火把节,通用检索,http://yn.people.com.cn/n2/2026/0808/c372453-41662757.html,included-undetermined,0,YP-CJ-01,厂街乡火把节夜景 1 幅，族属不可证，记民族未定
+10,2026-12-25,永平县,水泄乡,永平县 龙门乡 水泄乡 白族 村 节日 活动,通用检索,http://www.ypx.gov.cn/ypxrmzf/c102570/pc/content/2026135344821342208/content_2026135344821342208.html,excluded-ethnicity,0,YP-SX-01,正文明确彝族、苗族、傈僳族打歌
+11,2026-12-25,永平县,博南镇,永平县 白族 服饰 打歌 龙街 杉阳 火把节 图文,通用检索,http://finance.sina.cn/2026-10-24/detail-iniwiqmh7941439.d.html,no-net-new,0,YP-BN-01,博南文化节商贸展，摊位与食品为主
+12,2026-12-25,隆阳区,杨柳乡,保山 隆阳 杨柳白族彝族乡 白族 服饰 节庆 图片,通用检索,https://www.longyang.gov.cn/info/4168/13843059.htm,no-net-new,0,LY-YL-01,乡情文字，无配图
+13,2026-12-25,隆阳区,杨柳乡,隆阳区 杨柳乡 白族 三月街 火把节 活动 图片 报道,通用检索,https://www.ccwb.cn/content/202603/27/c863396.html,included-undetermined,0,LY-YL-05,山街子 1 幅围腰妇女，族属不可证，记民族未定
+14,2026-12-25,隆阳区,杨柳乡,保山 隆阳 杨柳乡 火把节 羊肉,通用检索,http://news.qq.com/rain/a/20260807A0F1ZP00,no-net-new,0,LY-YL-04,集市与羊肉汤锅，无色衣可辨
+15,2026-12-25,隆阳区,保山市区,保山 白族服饰展 博物馆,通用检索,https://www.baoshan.gov.cn/info/4889/10117184.htm,excluded-scope,0,LY-BS-01,展品原属地多为鹤庆／洱源／贵州，非本片村落
+16,2026-12-25,施甸县,摆榔乡,施甸 摆榔 布朗族 白族 服饰 节庆 图片,通用检索,http://yn.people.com.cn/BIG5/n2/2026/0805/c378439-41659442.html,excluded-ethnicity,0,SD-BL-02,摆榔绣坊为布朗族服饰（李枝清）
+17,2026-12-25,施甸县,木老元乡,施甸县 木老元乡 布朗族 服饰,通用检索,https://www.shidian.gov.cn/info/1111/3791803.htm,excluded-ethnicity,0,SD-MLY-01,布朗族服饰专篇，族属明确
+18,2026-12-25,云龙县,关坪乡,云龙县长新乡 白族 服饰 活动 报道,通用检索,https://m.yunnan.cn/system/2025/10/08/033675931.shtml,ok,8,YL-CX-01,大达古戏台吹吹腔
+19,2026-12-25,云龙县,关坪乡,云龙县 关坪乡 白石镇 白族 刺绣 赶街,通用检索,https://m.kunming.cn/news/c/2019-02-13/12576470.shtml,excluded-duplicate,0,YL-GP-01,字勤飞图集与既有账目 dHash 距离 1–4，按近重不计
+20,2026-12-25,云龙县,关坪乡,云龙县 白族 服饰 刺绣 培训班 妇女 长新 白石 民建,通用检索,https://m.yunnan.cn/system/2021/10/19/031720336.shtml,ok,3,YL-GP-06,关坪乡山地白族刺绣培训
+21,2026-12-25,云龙县,—,云龙 万亩梨园 民族服装秀 山地白族,通用检索,http://www.isenlin.cn/sf_C787C0AE2F9D47E4BC34E1EF588EF370_209_A952252C215.html,ok,1,YL-GP-03,关坪山地白族新娘装头饰
+22,2026-12-25,云龙县,白石镇,云龙 白石 街子天,通用检索,https://m.yunnan.cn/system/2021/12/14/031819105.shtml,included-undetermined,0,YL-BS-01,白石街子天 2 幅，族属不可证，记民族未定
+23,2026-12-25,云龙县,检槽乡,云龙 检槽 耳子歌 遗产日,通用检索,http://www.isenlin.cn/sf_5565772B960A4CACB0DBC79FED85C9B6_209_A952252C215.html,ok,8,YL-JC-02,检槽乡耳子歌艺术节
+24,2026-12-25,云龙县,检槽乡,云龙耳子歌 白族傩文化,通用检索,https://www.dalitravel.cn/content/read/283.html,ok,1,YL-JC-03,耳子歌三人扮相
+25,2026-12-25,云龙县,长新乡,云龙 大达 吹吹腔 新春,通用检索,https://www.ccwb.cn/content/202602/24/c852786.html,ok,3,YL-CX-03,包罗村春节舞龙舞狮与戏台
+26,2026-12-25,云龙县,民建乡,云龙县 民建乡 检槽乡 白族 节日 活动 图,通用检索,—,no-result,0,—,未获可用图页，本轮民建乡为 0
+27,2026-12-25,云龙县,宝丰乡,云龙 非遗展演 唢呐 好戏,通用检索,http://m.toutiao.com/group/7651516150920102406/,blocked,0,YL-NF-02,今日头条图文接口未返回图片
+28,2026-12-25,漾濞县,—,漾濞县 白族 火把节 婚礼 村子 图片,通用检索,https://dalidaily.dlzrm.cn/202507/21/content_72006.html,excluded-unattributable,0,YB-FH-02,州级拼版，单幅县份不可考
+29,2026-12-25,漾濞县,—,漾濞 彝家婚礼,通用检索,http://www.yangbi.gov.cn/ybxrmzf/c102196/pc/content/1988170895091404800/content_1988170895091404800.html,excluded-ethnicity,0,YB-JZ-02,族属明确为彝族
+30,2026-12-25,漾濞县,—,漾濞县 民族团结 学校 民族服饰,通用检索,http://m.toutiao.com/group/7047458471662486029/,blocked,0,YB-MZ-01,今日头条图文接口未返回图片
