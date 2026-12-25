@@ -1,0 +1,15 @@
+family_id,county,locality,channel,title,date,url,included,net_new,status,note
+ERYUAN-FENGXIANG-BENZHU-2025,eryuan,凤羽镇/未注（原文仅到凤羽镇；同段提及起凤村）,风花雪月网（dlzrm.cn）,凤•羽百位白族女性肖像展｜每个人，都是一本行走的生命之书,2025-04-08,https://www.dlzrm.cn/daliwenl/2025/0408/45138.html,3,1,net-new,村籍仅到凤羽镇，按规则记未注、不入村
+ERYUAN-XIHU-BENZHUJIE-MINWANG,eryuan,右所镇/西湖沿湖六村（原文“西湖六岛七村”）,中国民族文化资源库（minwang.com.cn）,西湖本主节,未标注（页面自述资料来源为洱源县人民政府网）,http://www.minwang.com.cn/mzwhzyk/674771/682393/682396/810626/index.html,6,6,net-new,村籍到西湖沿湖六村（村组级）
+ERYUAN-XIHU-BAIJIE-CHINANEWS-2010,eryuan,右所镇/银后村,中国新闻网,云南大理白族妇女共同祭祀柏节圣妃(组图),2010-08-10,https://www.chinanews.com.cn/cul/2010/08-10/2459141.shtml,2,2,net-new,点名右所镇银后村
+JIANCHUAN-SHILONG-BENZHUHUIRMB,jianchuan,沙溪镇/石龙村,人民画报社,剑川白族民间歌舞乐之乡——石龙,2020-12-28,http://www.rmhb.com.cn/yszg/yssy/202012/t20201228_800231174.html,6,0,dedup-only,图片 URL 全部已在旧账（r13-jianchuan 同页已采），净新 0
+JIANCHUAN-TAIZIHUI-CHINADAILY,jianchuan,金华镇/剑川古城（金华坝）,中国日报网·天下专栏,李映青：云南剑川依托旅游促发展 兴文化,2019-03-27,https://column.chinadaily.com.cn/a/201903/27/WS5c9b32afa310e7f8b157316b.html,4,4,net-new,太子会：太子迎入行宫/本主庙，非本主出巡
+YUNLONG-BAOFENG-JIEBENZHU-DALIWENLV,yunlong,宝丰乡/宝丰古镇,大理文旅（daliwenlv.com）,【大理非遗陪你过大年（四）】白族本主节,2021-04-29,http://www.daliwenlv.com/p/212.html,2,2,net-new,宝丰古镇接三崇本主；该页周城段另计一组
+YUNLONG-NUODENG-JIEBENZHU-QQ,yunlong,诺邓镇/诺邓村,腾讯新闻（诺邓村白族传统文化保护区专稿）,诺邓村白族传统文化保护区,2020-03-10,http://news.qq.com/rain/a/20200310A0IZB000,1,0,dedup-only,图未逐图注，与旧账近图距离 2，判重
+HEQING-LIUHE-MIXIHUI-YIZUREN,heqing,六合彝族乡/未注（乡级，原文未到自然村）,彝族人网,彝族白依人传统节日密息会——白依本主庙祭祀活动,2020-05-13,http://www.yizuren.com/tradition/yzxyjjshd/40093.html,2,2,net-new,彝族白依支系，非白族
+MIDU-YINJIE-DAWANGMIAO-2026,midu,寅街镇/大庄村委会大庄营村,弥渡县人民政府网,大王庙“二月八”庙会热闹开集，逛庙会祈安康,2026-03-27,http://www.midu.gov.cn/mdxrmzf/c102521/pc/content/2037353010122780672/content_2037353010122780672.html,3,3,net-new,族属原文未注
+DALI-RAOSANLING-YNICH,dali,未注/未注,云南省非物质文化遗产保护中心,云南省2020年“文化和自然遗产日”国家级非遗代表性传承人记录成果展播｜赵丕鼎,2020-09-25,http://www.ynich.cn/special/days/2916.html,1,1,net-new,村籍未注（只到点位）
+DALI-ZHOUCHENG-BENZHUJIE-2021,dali,喜洲镇/周城村,大理文旅（daliwenlv.com）,【大理非遗陪你过大年（四）】白族本主节,2021-04-29,http://www.daliwenlv.com/p/212.html,1,1,net-new,同一页的周城段落图，单列一组
+BINCHUAN-HECUN-YIWEI-YUNNAN-2025,binchuan,大营镇/萂村邑尾村,云南网,【新春走基层】龙腾狮舞兴盛世 大理宾川县大营镇萂村乡风乡韵年味浓,2025-02-02,https://m.yunnan.cn/system/2025/02/02/033382427.shtml,4,4,net-new,族属本篇未注（中青网 2016 同村稿有，未据以升档）
+YANGBI-PINGPO-SHIPING-BENZHUMIAO-NEWTON,yangbi,平坡镇/石坪村,中文百科全書（newton.com.tw）,本主廟,未标注,https://www.newton.com.tw/wiki/%E6%9C%AC%E4%B8%BB%E5%BB%9F,1,1,net-new,庙宇建筑外观，非庙会现场
+WEISHAN-TIANMOYASI-SANGONGZHU-YIZUREN,weishan,未注（龙于图山天摩牙寺）/未注（遗址/寺级）,彝族人网,寻访南诏古国遗迹：巍山龙于图山城遗址，天摩牙寺和蒙舍城遗址,2024-10-31,http://www.yizuren.com/yistudy/tygzykc/47709.html,2,1,net-new,寺/遗址级，村籍未注；三公主殿图与旧账近图距离 4，判重
