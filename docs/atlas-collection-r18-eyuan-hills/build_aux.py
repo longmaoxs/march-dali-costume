@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""R18 辅助表：sources / literature / search-log / coverage / gap-fill-report。"""
+import csv
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+
+def dump(name, rows, cols):
+    with open(HERE / name, "w", newline="", encoding="utf-8-sig") as fh:
+        wr = csv.DictWriter(fh, fieldnames=cols)
+        wr.writeheader()
+        for r in rows:
+            wr.writerow({k: r.get(k, "") for k in cols})
+    print(name, len(rows))
+
+
+SOURCES = [
+    dict(family_id="F18-01", name="昆明信息港《在文化里逛洱源》民间艺术之旅（西山乡）",
+         url="https://news.qingdaonews.com/wap/2023-11/15/content_23510105.htm",
+         publisher="昆明信息港（青岛新闻网转载）",
+         media="图文", author="昆明信息港记者（赵振磊 周拓 杨盈川 谢星宸 摄）",
+         published="2023-11-15", shoot="2023-11-07",
+         capture_method="公开网页正文 img（青岛新闻网转载页）", admitted_count=6,
+         status_note="已入账 6 幅；图注仅到西山乡，未及行政村；逐图署名合并登记"),
+    dict(family_id="F18-02", name="昆明信息港《在文化里逛洱源》盐马文化之旅（乔后镇）",
+         url="https://news.qingdaonews.com/wap/2023-11/15/content_23510102.htm",
+         publisher="昆明信息港（青岛新闻网转载）",
+         media="图文", author="昆明信息港记者 赵振磊 等 摄",
+         published="2023-11-15", shoot="2023-11-07",
+         capture_method="公开网页正文 img", admitted_count=5,
+         status_note="已入账 5 幅，均为盐矿／古道／饮食场景，无人物服饰；记 C 级"),
+    dict(family_id="F18-03", name="风花雪月网《洱源这对“犟”夫妻，一针一线把白族盛装缝成了“抢手货”》",
+         url="https://www.dlzrm.cn/daliwenl/2026/0810/81301.html",
+         publisher="大理州融媒体中心 风花雪月网",
+         media="图文", author="洱源融媒 赵丽娟 马果清",
+         published="2026-08-10", shoot="",
+         capture_method="公开网页正文 img", admitted_count=0,
+         status_note="组图 9 幅经 dHash 比对全部为旧账 atlas-collection round9 同图，本轮 0 净新；村籍“牛街乡太平村”见正文首段"),
+    dict(family_id="F18-04", name="昆明信息港《大理洱源牛街乡：温泉氤氲处 乡村焕新颜》",
+         url="https://m.kunming.cn/news/c/2026-11-16/14086894.shtml",
+         publisher="昆明信息港", media="图文", author="记者 周姝雅",
+         published="2026-11-16", shoot="",
+         capture_method="公开网页正文 img", admitted_count=2,
+         status_note="已入账 2 幅，均只到乡级；赶集／巡游场合"),
+    dict(family_id="F18-05", name="风花雪月网《杨昆河与他的乡村博物馆：让乡土文化永不褪色》",
+         url="https://www.dlzrm.cn/daliwenl/2025/0312/43485.html",
+         publisher="大理州融媒体中心 风花雪月网", media="图文",
+         author="风花雪月网（原文未署摄影）",
+         published="2025-03-12", shoot="",
+         capture_method="公开网页正文 img", admitted_count=6,
+         status_note="组图 7 幅，田家乐展演 1 幅与旧账近重（dHash 距离 1）剔出，入账 6 幅；村籍“凤羽镇源胜村”见正文首段"),
+    dict(family_id="F18-06", name="洱源县人民政府《洱源凤羽举办白族传统栽秧节》",
+         url="http://www.eryuan.gov.cn/eyxrmzf/c102746/pc/content/2060269288554549248/content_2060269288554549248.html",
+         publisher="洱源县人民政府网（来源：洱源发布）", media="图文",
+         author="洱源发布（原文未署摄影）",
+         published="", shoot="2026-05-25",
+         capture_method="公开网页正文 img（政府站 .png，另存为 .jpg）", admitted_count=0,
+         status_note="组图 8 幅中 6 幅与旧账 round9 同图（dHash 0—1）全部剔出，本轮 0 净新；页面未标发布时间，正文记 5 月 25 日栽秧节"),
+    dict(family_id="F18-07", name="风花雪月网《凤•羽百位白族女性肖像展｜每个人，都是一本行走的生命之书》",
+         url="https://www.dlzrm.cn/daliwenl/2025/0408/45138.html",
+         publisher="大理州融媒体中心 风花雪月网", media="图文",
+         author="“凤·羽”百位白族女性肖像展项目组",
+         published="2025-04-08", shoot="",
+         capture_method="公开网页正文 img", admitted_count=7,
+         status_note="入账 7 幅；正文“我们来到了洱源县的起凤村”，本主节两幅未记村，记未注"),
+    dict(family_id="F18-08", name="洱源县人民政府【图说洱源】凤凰帽（摄影师 凌峰）",
+         url="http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/1988831137840074752/content_1988831137840074752.html",
+         publisher="洱源县人民政府网", media="图文", author="摄影师 凌峰",
+         published="", shoot="",
+         capture_method="公开网页正文 img", admitted_count=0,
+         status_note="3 幅全部为旧账已有同图（dHash 0），本轮 0 净新；页面未标发布时间；正文只到“凤羽”"),
+    dict(family_id="F18-X1", name="云南网《独具特色的凤羽白族服饰》（图源 404，未入账）",
+         url="https://m.yunnan.cn/system/2024/10/10/033260639.shtml",
+         publisher="云南网（来源：大理广播电视台）", media="图文", author="大理广播电视台",
+         published="2024-10-10", shoot="",
+         capture_method="尝试下载 img-issue.yunnan.cn 原图", admitted_count=0,
+         status_note="13 张正文图（凤凰帽、白兔帽、施文清裁缝等）HTTP 404，无法取图；仅作线索，不入账"),
+]
+
+LIT = [
+    dict(lit_id="L18-01", kind="政府网站长文", title="白族服饰（大理白族自治州人民政府）",
+         source_url="https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html",
+         media="大理州人民政府网", published="2026-04-07",
+         claim_verbatim="山区白族服饰以云龙县、剑川县、洱源县山区白族服饰为主要代表。色彩以红、蓝、绿为主色调……以大块面的单色显出古朴大方。",
+         locality="洱源县|—|—", branch="dali-ba", rights="公开网页引文",
+         use_in_round="形制参考：山区白族服饰配色与结构", recorded_note="仅文本＋他县图，无洱源村籍图",
+         excluded_from_count="yes", reason="文本/他县图，不计净新"),
+    dict(lit_id="L18-02", kind="州媒报道", title="洱源炼铁山区白族火把节（大理日报）",
+         source_url="https://dalidaily.dlzrm.cn/pad/202507/21/content_72010.html",
+         media="大理日报", published="2025-07-21",
+         claim_verbatim="炼铁乡坐落在大山峡谷里……白族文艺队载歌载舞……小姑娘们的一段精彩的霸王鞭舞蹈",
+         locality="洱源县|炼铁乡|未注", branch="dali-ba", rights="公开网页引文",
+         use_in_round="炼铁乡火把节场合文本依据", recorded_note="页面无正文配图（images=0），无图可采",
+         excluded_from_count="yes", reason="纯文本，无图"),
+    dict(lit_id="L18-03", kind="县级融媒", title="碧云村：保护和发展并重 留住乡愁（洱源宣传）",
+         source_url="http://m.toutiao.com/group/6779503443338854923/",
+         media="今日头条（洱源宣传）", published="2020-01-08",
+         claim_verbatim="每天下午两点开始，五充街就开始赶晚街……火把节、本主节、茈碧湖海灯会等传统手工艺和民俗，以及白族民居都在碧云村得到很好地传承和保护",
+         locality="洱源县|茈碧湖镇|碧云村", branch="dali-ba", rights="公开网页引文",
+         use_in_round="茈碧湖镇碧云村赶晚街／本主节线索", recorded_note="配图为村落与马，无白族服饰",
+         excluded_from_count="yes", reason="图无服饰，不计净新"),
+    dict(lit_id="L18-04", kind="民俗志摘录", title="洱源白族的婚礼（豆丁网）",
+         source_url="https://www.docin.com/touch_new/preview_new.do?id=370764492",
+         media="豆丁网", published="2012-03-26",
+         claim_verbatim="男方家要准备两匹大红喜马……一匹是供新娘骑乘，叫新娘马；另一匹是只驮喜神牌位的马",
+         locality="洱源县|—|—", branch="dali-ba", rights="公开网页引文",
+         use_in_round="婚礼场合与喜马、辞娘布等物项参考", recorded_note="无图；不落村",
+         excluded_from_count="yes", reason="纯文本"),
+    dict(lit_id="L18-05", kind="地方文史", title="关于凤翔村白族本主的回忆（张锡鹏）",
+         source_url="https://blog.sina.cn/dpool/blog/s/blog_c2c9c7db0101hi9c.html",
+         media="新浪博客", published="2014-05-26",
+         claim_verbatim="从农历二月初八开始，凤翔村白族人本主巡游盛会开始……二月十二日，将李文锦本主安放在凤羽街的市场内新搭建的台上",
+         locality="洱源县|凤羽镇|凤翔村", branch="dali-ba", rights="公开网页引文",
+         use_in_round="本主节日程与巡游路线校核", recorded_note="已覆盖村，仅文本",
+         excluded_from_count="yes", reason="文本；凤翔村已有账"),
+    dict(lit_id="L18-06", kind="民俗日历", title="Benzhu Worship（YunnanExplorer 本主节表）",
+         source_url="https://62.138.26.235/festivals/benzhu/",
+         media="YunnanExplorer", published="",
+         claim_verbatim="Benzhu Worship 本主节 | 洱源县炼铁长邑村 | Tue, 16. March",
+         locality="洱源县|炼铁乡|长邑村", branch="dali-ba", rights="公开网页引文",
+         use_in_round="炼铁长邑本主节日期线索（外文站，未获中文原始出处）",
+         recorded_note="二手英文表，未采信为唯一依据，仅记待核", excluded_from_count="yes",
+         reason="二手线索，无图"),
+    dict(lit_id="L18-07", kind="摄影博客", title="白族人像60幅（上）（墨雨清风 转载）",
+         source_url="https://blog.sina.cn/dpool/blog/s/blog_4a07414701030ayg.html",
+         media="新浪博客", published="2026-09-01",
+         claim_verbatim="我将多年来在日常生活中收集到的白族人像作品，分别按不同地区整理成大理、洱源、宾川、剑川、鹤庆、云龙和兰坪等几个部分",
+         locality="洱源县|—|—", branch="dali-ba", rights="转载博客，原作者未明",
+         use_in_round="洱源人像线索；仅到县级", recorded_note="无村籍、无作者授权链，不采图",
+         excluded_from_count="yes", reason="村籍不可落、授权链不清"),
+]
+
+SEARCH = [
+    ("S01", "2026-12-25 15:40", "general_search", "洱源县 西山乡 白族 服饰 团结村 立坪村", "命中昆明信息港“民间艺术之旅”稿；团结村实为右所镇，未混用", "200", "1", "村籍陷阱：西山乡团结村与右所镇团结村同名"),
+    ("S02", "2026-12-25 15:40", "general_search", "洱源县 炼铁乡 白族 彝族 服饰 节庆 图片", "命中彝族（诺苏／腊龙）摄影稿，非白族服饰；另得炼铁赶年街航拍", "200", "3", "族属不符，未采"),
+    ("S03", "2026-12-25 15:40", "general_search", "洱源 乔后镇 盐矿 盐马古道 骡马帮 老照片", "命中盐马文化之旅稿与美篇《古道记忆》", "200", "3", "美篇为个人游记，村籍不清，未采"),
+    ("S04", "2026-12-25 15:41", "general_search", "洱源县 牛街乡 温泉 街子 赶街 白族", "命中温泉集市、温泉文化周两稿", "200", "3", "均只到乡级"),
+    ("S05", "2026-12-25 15:42", "general_search", "洱源 凤羽 庄上村 白族 服饰", "仅村落介绍与苹果种植稿", "200", "2", "无服饰图，庄上村仍为零"),
+    ("S06", "2026-12-25 15:42", "general_search", "洱源 凤羽 源胜村 上寺村 白米村 图片", "命中源胜村乡村博物馆两稿", "200", "2", "上寺／白米无服饰图"),
+    ("S07", "2026-12-25 15:43", "general_search", "洱源 西山乡 立坪村 白族 火把节", "命中西山打歌／里格高稿（同一组）", "200", "2", "立坪村未落"),
+    ("S08", "2026-12-25 15:43", "general_search", "洱源 凤羽 火把节 本主节 开秧门 图片 报道", "命中百位女性肖像展、起凤村栽秧节稿", "200", "4", "开秧门＝栽秧节，采信"),
+    ("S09", "2026-12-25 15:45", "general_search", "洱源 乔后 白族 服饰 婚俗 图片 报道", "命中乔后盐马与火烤饼稿", "200", "3", "无服饰人物图"),
+    ("S10", "2026-12-25 15:45", "general_search", "洱源 炼铁乡 长邑 街子 赶街 图片", "仅赶年街航拍等", "200", "2", "无服饰细节"),
+    ("S11", "2026-12-25 15:46", "general_search", "洱源 茈碧湖镇 碧云村 海口村 白族 服饰 节庆", "命中碧云村传统村落稿、白族服饰通论", "200", "3", "碧云村图为村落／马，无服饰"),
+    ("S12", "2026-12-25 15:47", "general_search", "洱源 山区 白族妇女 背篓 背柴 劳作 摄影", "命中关注森林／新华网霸王鞭稿（右所幸福村）", "200", "2", "已覆盖村，未重复入账"),
+    ("S13", "2026-12-25 15:47", "general_search", "洱源 西山 白族 本主节 打歌 图片", "命中西山打歌、火把节航拍", "200", "3", "取西山打歌组图"),
+    ("S14", "2026-12-25 15:52", "general_search", "洱源 炼铁乡 白族 服饰 街子 火把节 报道 图片", "命中大理日报《洱源炼铁山区白族火把节》", "200", "1", "正文无配图"),
+    ("S15", "2026-12-25 15:53", "general_search", "洱源 白族 婚礼 山区 背新娘 图片 报道", "命中 500px 年耀红婚礼梳妆、美篇婚礼", "200", "3", "未落村，未采图"),
+    ("S16", "2026-12-25 15:54", "general_search", "洱源 乔后镇 白族 霸王鞭 文艺队 演出 图片", "命中霸王鞭稿，均在右所／凤翔", "200", "3", "非目标村，未采"),
+    ("S17", "2026-12-25 15:59", "fetch_page", "http://www.eryuan.gov.cn/.../2060269288554549248/...", "起凤村栽秧节正文 8 图，下载 8、入账 6", "200", "8", ""),
+    ("S18", "2026-12-25 15:58", "fetch_page", "https://m.yunnan.cn/system/2024/10/10/033260639.shtml", "凤羽白族服饰 13 图，原图域 404", "404", "0", "img-issue.yunnan.cn 原图 404，仅存线索"),
+]
+
+COVERAGE = [
+    dict(county="洱源县", township="西山乡", village="未注", records="6", occasions="西山打歌、里格高、白族唢呐", villages_covered="—", note="图注只到乡级，团结／立坪未落"),
+    dict(county="洱源县", township="乔后镇", village="未注", records="5", occasions="盐矿遗址、老街、火烤饼（盐马古道）", villages_covered="—", note="无人物服饰，全 C"),
+    dict(county="洱源县", township="牛街乡", village="太平村", records="0", occasions="（旧账已有）白族盛装制作、童装、试装", villages_covered="—", note="9 幅全为旧账 round9 同图，本轮 0 净新"),
+    dict(county="洱源县", township="牛街乡", village="未注", records="2", occasions="温泉集市巡游、赶街", villages_covered="—", note="只到乡级"),
+    dict(county="洱源县", township="凤羽镇", village="源胜村", records="6", occasions="村史馆陈列、古道", villages_covered="源胜村", note="田家乐 1 幅与旧账近重剔出；其余 6 幅净新"),
+    dict(county="洱源县", township="凤羽镇", village="起凤村", records="5", occasions="本主节、背运、日常与老年装", villages_covered="起凤村", note="栽秧节 6 幅全为旧账同图剔出；入账 5 幅肖像展图"),
+    dict(county="洱源县", township="凤羽镇", village="未注", records="2", occasions="本主节舞龙与巡游", villages_covered="—", note="凤凰帽 3 幅全为旧账同图剔出；本主节 2 幅只到镇级"),
+]
+
+GAP = [
+    ("1", "P1", "p1_zero", "洱源县", "西山乡", "团结村", "本主节/打歌", "0", "no", "0", "", "still_zero",
+     "检索仅得右所镇团结村（已覆盖），西山乡团结村无公开服饰图"),
+    ("2", "P1", "p1_zero", "洱源县", "西山乡", "立坪村", "火把节/劳作", "0", "no", "0", "", "still_zero",
+     "无可落村的公开图；西山乡级 6 幅已入账但村籍未注"),
+    ("3", "P1", "p1_zero", "洱源县", "炼铁乡", "未注", "火把节/耍龙/赶街", "0", "no", "0", "", "still_zero",
+     "大理日报稿仅文本，正文无配图；彝族稿族属不符未采"),
+    ("4", "P2", "p2_thin", "洱源县", "乔后镇", "乔后村等", "盐马古道/婚礼", "0", "no", "0", "", "still_zero",
+     "仅得盐矿／古道场景 C 级 5 幅，无人物服饰"),
+    ("5", "P2", "p2_thin", "洱源县", "牛街乡", "牛街村", "赶街/温泉", "0", "no", "0", "", "still_zero",
+     "集市两幅只到乡级，未落牛街村"),
+    ("10", "P2", "sustained", "洱源县", "牛街乡", "太平村", "白族盛装制作", "9", "no", "0", "", "already_covered_no_net_new",
+     "旧账 round9 已收该组 9 图，本轮同组全判重；不再计增"),
+    ("6", "P1", "p1_zero", "洱源县", "凤羽镇", "庄上村", "本主节/日常", "0", "no", "0", "", "still_zero",
+     "仅村落介绍，无服饰图"),
+    ("7", "P1", "p1_zero", "洱源县", "凤羽镇", "上寺村", "火把节/苹果季劳作", "0", "no", "0", "", "still_zero",
+     "仅产业稿，无服饰图"),
+    ("8", "P1", "p1_zero", "洱源县", "凤羽镇", "白米村", "日常/开秧门", "0", "no", "0", "", "still_zero",
+     "无公开图"),
+    ("9", "P2", "p2_thin", "洱源县", "茈碧湖镇", "碧云村等外围村", "赶晚街/本主节/海灯会", "0", "no", "0", "", "still_zero",
+     "碧云村稿配图为村落与马，无服饰；海灯会无图"),
+]
+
+if __name__ == "__main__":
+    dump("sources.csv", SOURCES, ["family_id", "name", "url", "publisher", "media", "author",
+                                  "published", "shoot", "capture_method", "admitted_count", "status_note"])
+    dump("literature.csv", LIT, ["lit_id", "kind", "title", "source_url", "media", "published",
+                                 "claim_verbatim", "locality", "branch", "rights", "use_in_round",
+                                 "recorded_note", "excluded_from_count", "reason"])
+    dump("search-log.csv", [dict(seq=a, ts=b, action=c, query_or_url=d, result=e, http_status=f,
+                                 items_found=g, notes=h, blocked_by="") for a, b, c, d, e, f, g, h in SEARCH],
+         ["seq", "ts", "action", "query_or_url", "result", "http_status", "items_found", "notes", "blocked_by"])
+    dump("coverage.csv", COVERAGE, ["county", "township", "village", "records", "occasions",
+                                    "villages_covered", "note"])
+    dump("gap-fill-report.csv", [dict(gap_rank=a, priority_tier=b, cell_kind=c, county=d, town=e,
+                                      village=f, occasion=g, before_net_new=h, filled_now=i,
+                                      net_new_added=j, record_ids=k, status=l, reason=m)
+                                 for a, b, c, d, e, f, g, h, i, j, k, l, m in GAP],
+         ["gap_rank", "priority_tier", "cell_kind", "county", "town", "village", "occasion",
+          "before_net_new", "filled_now", "net_new_added", "record_ids", "status", "reason"])
