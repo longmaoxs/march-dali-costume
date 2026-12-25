@@ -1,0 +1,385 @@
+record_id,family_id,county,branch,dedup_decision,net_new,strict_delta,publishable_delta,old_exact_sha_match,old_dhash64_nearest_distance,note
+,YB-CXS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,1,0,与既有账目同 sha 或 dHash≤6
+,YB-CXS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,1,0,与既有账目同 sha 或 dHash≤6
+,YB-CXS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,1,0,与既有账目同 sha 或 dHash≤6
+,YB-CXS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,1,0,与既有账目同 sha 或 dHash≤6
+,YB-CXS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,1,0,与既有账目同 sha 或 dHash≤6
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,18,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,18,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,13,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,13,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,18,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,13,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,夜场演出远景，无服饰可辨
+,YB-PP-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,14,夜场演出远景，无服饰可辨
+,YB-PP-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,14,宣讲会场面
+,YB-PP-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,14,宣讲会场面
+,YB-PP-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,宣讲会场面
+,YB-JJ-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,18,鸡街乡彝族刺绣与打歌
+,YB-JJ-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,15,鸡街乡彝族刺绣与打歌
+,YB-JJ-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,鸡街乡彝族刺绣与打歌
+,YB-JJ-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,13,鸡街乡彝族刺绣与打歌
+,YB-JJ-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,鸡街乡彝族刺绣与打歌
+,YB-JJ-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,18,鸡街乡彝族刺绣与打歌
+,YB-JJ-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,18,鸡街乡彝族刺绣与打歌
+,YB-JJ-03,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,鸡街乡彝族刺绣
+,YB-JJ-03,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,13,鸡街乡彝族刺绣
+,YB-MD-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,学校体艺活动，族属未注且无法从画面确认
+,YB-MD-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,学校体艺活动，族属未注且无法从画面确认
+,YB-MD-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,学校体艺活动，族属未注且无法从画面确认
+,YB-MD-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,学校体艺活动，族属未注且无法从画面确认
+,YB-MD-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,学校体艺活动，族属未注且无法从画面确认
+,YB-MD-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,学校体艺活动，族属未注且无法从画面确认
+,YB-MD-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,学校体艺活动，族属未注且无法从画面确认
+,YB-MD-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,学校体艺活动，族属未注且无法从画面确认
+,YB-MD-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,学校体艺活动，族属未注且无法从画面确认
+,YB-ZQ-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,13,展陈与产品，无服饰主体
+,YB-ZQ-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,展陈与产品，无服饰主体
+,YB-ZQ-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,19,展陈与产品，无服饰主体
+,YB-ZQ-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,展陈与产品，无服饰主体
+,YB-ZQ-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,19,展陈与产品，无服饰主体
+,YB-ZQ-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,14,展陈与产品，无服饰主体
+,YB-ZQ-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,18,展陈与产品，无服饰主体
+,YB-ZQ-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,展陈与产品，无服饰主体
+,YB-ZQ-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,12,展陈与产品，无服饰主体
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,5,与既有账目同 sha 或 dHash≤6
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,5,与既有账目同 sha 或 dHash≤6
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,12,舞台远景
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,14,舞台远景
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,舞台远景
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,舞台远景
+,YB-GG-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,12,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,11,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,12,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,11,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,8,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,12,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,19,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,12,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,18,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,0,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,0,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,7,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,11,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,州级组图按县分区，单幅无法对应县份/村，不予归属
+,YP-SY-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,17,500x333 尺寸不足
+,YP-CJ-01,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,13,族属不可证，单列民族未定
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,18,商贸展，海报与食品
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-batch-dup,0,0,0,0,18,本轮内部重复
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,商贸展，海报与食品
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,19,商贸展，海报与食品
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,商贸展，海报与食品
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,商贸展，海报与食品
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,18,商贸展，海报与食品
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,商贸展，海报与食品
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,商贸展，海报与食品
+,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,商贸展，海报与食品
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,15,489x738 尺寸不足
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,16,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,13,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,17,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,15,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,15,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,14,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,18,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,17,442x637 尺寸不足
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,16,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,17,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,14,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,17,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,15,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,16,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-scope,0,0,0,0,14,保山市博物馆《中国白族服饰展》展陈，展品原属地多为鹤庆/洱源/贵州，非本片村落
+,LY-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,LY-DY-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,SD-MLY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,明确为布朗族服饰
+,SD-BL-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,明确为布朗族
+,SD-BL-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,14,明确为布朗族（李枝清绣坊）
+,SD-BL-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,14,明确为布朗族（李枝清绣坊）
+,SD-BL-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,明确为布朗族（李枝清绣坊）
+,SD-BL-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,14,明确为布朗族（李枝清绣坊）
+,SD-MLY-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,明确为布朗族
+,SD-MLY-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,13,明确为布朗族
+,SD-MLY-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,12,明确为布朗族
+,SD-MLY-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,15,明确为布朗族
+,SD-MLY-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,明确为布朗族
+,SD-MLY-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,明确为布朗族
+,SD-MLY-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,14,明确为布朗族
+,SD-MLY-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,14,明确为布朗族
+,YL-GP-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YL-GP-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,9,未入选
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,7,560x315 尺寸不足
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,5,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,5,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,8,560x315 尺寸不足
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,5,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,5,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,5,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,0,与既有账目同 sha 或 dHash≤6
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,13,未入选
+,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,7,未入选
+,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,12,未入选
+,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
+,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,13,未入选
+,YL-CX-04,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
+,YL-BS-01,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,15,族属不可证，单列民族未定
+,YL-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,15,558x742 尺寸不足
+,YL-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,14,558x557 尺寸不足
+,YL-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,17,558x558 尺寸不足
+,YL-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,14,558x558 尺寸不足
+,YL-BS-01,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,17,族属不可证，单列民族未定
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,11,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+,YL-JC-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,全州非遗体验指南页，单幅对应县份不可逐一确认
+,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,全州非遗体验指南页，单幅对应县份不可逐一确认
+,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,全州非遗体验指南页，单幅对应县份不可逐一确认
+,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,全州非遗体验指南页，单幅对应县份不可逐一确认
+,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,全州非遗体验指南页，单幅对应县份不可逐一确认
+,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,全州非遗体验指南页，单幅对应县份不可逐一确认
+,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,全州非遗体验指南页，单幅对应县份不可逐一确认
+,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,全州非遗体验指南页，单幅对应县份不可逐一确认
+,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,18,全州非遗体验指南页，单幅对应县份不可逐一确认
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,12,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,12,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,11,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,《大理日报》火把节拼版，单幅县份不可考
+,YB-FH-02,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,《大理日报》火把节拼版，单幅县份不可考
+,YB-JZ-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,18,彝家婚礼
+,YB-JZ-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,彝家婚礼
+,YB-JZ-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,彝家婚礼
+,YB-JZ-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,13,彝家婚礼
+,YB-JZ-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,18,彝家婚礼
+,YB-JZ-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,15,彝家婚礼
+,YB-JZ-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,彝家婚礼
+,YB-JZ-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,彝家婚礼
+,YP-BN-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,14,古道门楼与村景
+,YP-BN-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,古道门楼与村景
+,YP-BN-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,古道门楼与村景
+,YP-BN-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,古道门楼与村景
+,YP-BN-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,古道门楼与村景
+,YP-BN-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,12,古道门楼与村景
+,YP-BN-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,古道门楼与村景
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,13,未入选
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,19,未入选
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,17,555x594 尺寸不足
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,18,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,13,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,19,455x586 尺寸不足
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,15,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,18,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
+,YB-AM-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,13,画面为彝族服饰
+,YB-AM-02,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,画面为彝族服饰
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,18,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,14,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,14,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,2,与既有账目同 sha 或 dHash≤6
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,15,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,重阳敬老活动，广场舞统一服
+,YB-CS-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,17,重阳敬老活动，广场舞统一服
+,LY-YL-04,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,火把节集市与羊肉汤锅，无色衣可辨
+,LY-YL-04,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,14,火把节集市与羊肉汤锅，无色衣可辨
+,LY-YL-04,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,12,火把节集市与羊肉汤锅，无色衣可辨
+,LY-YL-04,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,火把节集市与羊肉汤锅，无色衣可辨
+,LY-YL-04,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,18,火把节集市与羊肉汤锅，无色衣可辨
+,YL-CX-05,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,5,与既有账目同 sha 或 dHash≤6
+,YL-CX-05,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-CX-05,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,0,与既有账目同 sha 或 dHash≤6
+,YL-CX-05,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
+,YL-CX-05,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,1,与既有账目同 sha 或 dHash≤6
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,18,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,15,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,13,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,17,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,12,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,13,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,18,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
+,YP-SX-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,13,写福字场面
+,YL-GP-06,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+,YL-GP-06,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,YL-GP-06,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+,LY-YL-05,,yangbi-yongping-baoshan-shanqu,excluded-batch-dup,0,0,0,0,13,本轮内部重复
+,LY-YL-05,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
+,LY-YL-05,,yangbi-yongping-baoshan-shanqu,excluded-batch-dup,0,0,0,0,7,本轮内部重复
+,LY-YL-05,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,16,族属不可证，单列民族未定
+,LY-YL-05,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,14,族属不可证，单列民族未定
+,LY-YL-05,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,18,族属不可证，单列民族未定
