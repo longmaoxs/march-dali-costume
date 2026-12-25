@@ -8,3 +8,6 @@ assets/raw/
 .venv-atlas/
 __pycache__/
 *.py[cod]
+docs/*/report/
+docs/atlas-collection-r18-dali-south-east/baseline.csv
+docs/atlas-collection-r18-dali-south-east/baseline.json
