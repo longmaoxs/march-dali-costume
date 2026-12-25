@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8>
+<style>html,body{margin:0}iframe{width:390px;height:844px;border:0}</style>
+<iframe id="f" src="report.html"></iframe>
+<script>
+document.getElementById('f').addEventListener('load',function(){
+  setTimeout(function(){
+    var d=this.contentDocument;
+    var div=document.createElement('div');div.id='qa';
+    div.textContent=d.documentElement.scrollWidth+'|'+d.documentElement.clientWidth+'|'+d.defaultView.innerWidth;
+    document.body.appendChild(div);
+  }.bind(this),600);
+});
+</script>
