@@ -151,7 +151,7 @@ parts.append(f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <div><b>0</b><span>可发布净增（需授权＋肖像同意）</span></div>
 <div><b>{len(ded)}</b><span>候选总图（dedup.csv 全量）</span></div>
 </div>
-<p class="lead">净新 ≠ 可发布，也 ≠ 形制可定。49 幅全部为「内部研究级」；strict_delta／publishable_delta 一律为 0，不是漏填。
+<p class="lead">净新 ≠ 可发布，也 ≠ 形制可定。{len(ev)} 幅全部为「内部研究级」；strict_delta／publishable_delta 一律为 0，不是漏填。
 证据强弱只用 evidence_grade（B {len(BG)} 幅／C {len(CG)} 幅）：B＝原文直接给出主体与场合且画面清晰；C＝主体或年龄需借助图位／器物推定。</p>''')
 
 parts.append('<h2>1. 年龄 × 场合矩阵（age-coverage.csv）</h2><div class="tscroll"><table><tr><th>年龄段</th>')
