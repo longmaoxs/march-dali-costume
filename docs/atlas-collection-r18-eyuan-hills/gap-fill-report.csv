@@ -1,0 +1,11 @@
+﻿gap_rank,priority_tier,cell_kind,county,town,village,occasion,before_net_new,filled_now,net_new_added,record_ids,status,reason
+1,P1,p1_zero,洱源县,西山乡,团结村,本主节/打歌,0,no,0,,still_zero,检索仅得右所镇团结村（已覆盖），西山乡团结村无公开服饰图
+2,P1,p1_zero,洱源县,西山乡,立坪村,火把节/劳作,0,no,0,,still_zero,无可落村的公开图；西山乡级 6 幅已入账但村籍未注
+3,P1,p1_zero,洱源县,炼铁乡,未注,火把节/耍龙/赶街,0,no,0,,still_zero,大理日报稿仅文本，正文无配图；彝族稿族属不符未采
+4,P2,p2_thin,洱源县,乔后镇,乔后村等,盐马古道/婚礼,0,no,0,,still_zero,仅得盐矿／古道场景 C 级 5 幅，无人物服饰
+5,P2,p2_thin,洱源县,牛街乡,牛街村,赶街/温泉,0,no,0,,still_zero,集市两幅只到乡级，未落牛街村
+10,P2,sustained,洱源县,牛街乡,太平村,白族盛装制作,9,no,0,,already_covered_no_net_new,旧账 round9 已收该组 9 图，本轮同组全判重；不再计增
+6,P1,p1_zero,洱源县,凤羽镇,庄上村,本主节/日常,0,no,0,,still_zero,仅村落介绍，无服饰图
+7,P1,p1_zero,洱源县,凤羽镇,上寺村,火把节/苹果季劳作,0,no,0,,still_zero,仅产业稿，无服饰图
+8,P1,p1_zero,洱源县,凤羽镇,白米村,日常/开秧门,0,no,0,,still_zero,无公开图
+9,P2,p2_thin,洱源县,茈碧湖镇,碧云村等外围村,赶晚街/本主节/海灯会,0,no,0,,still_zero,碧云村稿配图为村落与马，无服饰；海灯会无图
