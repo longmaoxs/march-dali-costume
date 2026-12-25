@@ -1,0 +1,15 @@
+gap_rank,priority_tier,cell_kind,county,town,village,occasion,before_net_new,filled_now,net_new_added,record_ids,status,reason
+1,P1,gap_cell,洱源县,未注,松鹤村,羊皮褂（男性）,0,yes,1,R19-022；R19-023,filled,已补：唢呐班羊皮褂 1 幅（A）
+2,P1,gap_cell,洱源县,未注,松鹤村,白包头（男性）,0,yes,1,R19-022；R19-023,filled,已补：唢呐队演出装 1 幅（C，演出装）
+3,P1,gap_cell,大理市,未注,未注,老年男性帽与对襟,0,yes,1,R19-003,filled,已补：三月街杨七雨 1 幅（A）
+4,P1,gap_cell,云龙县,长新乡,大达村,工匠／仪式男装,0,yes,1,R19-024,filled,已补：吹吹腔乐手黑领褂 1 幅（B）
+5,P2,gap_cell,漾濞县,—,—,男性日常与节庆,0,no,0,,still_zero,round12／r17 已收漾濞彝族与白族稿均为女性或全景，本轮无新增
+6,P2,gap_cell,祥云县,—,—,男性日常与节庆,0,no,0,,still_zero,检索仅得白族服饰通论与禾甸文字稿，无男性服饰图
+7,P2,gap_cell,弥渡县,—,—,男性日常与节庆,0,no,0,,still_zero,仅花灯／民歌报道，无男性白族服饰图
+8,P2,gap_cell,南涧县,—,—,男性日常与节庆,0,no,0,,still_zero,以彝族报道为主，白族男性服饰图未见
+9,P2,gap_cell,巍山县,—,—,男性日常与节庆,0,no,0,,still_zero,彝族打歌图多，白族男性服饰图未见
+10,P2,gap_cell,永平县,—,—,男性日常与节庆,0,no,0,,still_zero,仅有博南古道／核桃产业稿，无服饰人物
+11,P2,gap_cell,宾川县,—,—,丧礼男性孝服,0,no,0,,still_zero,萂村丧葬图组与 r3r4／round4／r15 全撞（距离 0—2）
+12,P2,gap_cell,剑川县,—,—,火把节男性盛装,0,no,0,,still_zero,州政府火把节稿剑川 15 幅与 r13-jianchuan 全撞
+13,P2,gap_cell,大理市,喜洲镇,城北村,丧礼孝服,0,no,0,,still_zero,新浪博客出殡 15 幅与 round12 F04 全撞
+14,P2,gap_cell,云龙县,白石镇,云顶村,羊皮衣／老年男性,0,no,0,,still_zero,昆明信息港云顶村 5 幅与 r17-lanping-yunlong 全撞
