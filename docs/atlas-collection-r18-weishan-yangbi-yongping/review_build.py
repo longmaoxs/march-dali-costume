@@ -163,7 +163,7 @@ head = ['cid', 'source_id', 'family_id', 'township', 'source_page', 'local_file'
         'media', 'date', 'village', 'village_basis', 'ethnic_basis', 'occasion', 'ensemble',
         'age_sex', 'subject_scope', 'rights', 'evidence_grade', 'evidence_value', 'xref']
 with (HERE / 'review.csv').open('w', encoding='utf-8', newline='') as f:
-    w = csv.DictWriter(f, fieldnames=head)
+    w = csv.DictWriter(f, fieldnames=head, lineterminator='\n')
     w.writeheader()
     for r in rows:
         w.writerow({k: r.get(k, '') for k in head})
@@ -194,7 +194,7 @@ for r in rows:
         'width': m['width'], 'height': m['height'], 'bytes': m['bytes'], 'xref': r['xref'],
     })
 with (HERE / 'evidence.csv').open('w', encoding='utf-8', newline='') as f:
-    w = csv.DictWriter(f, fieldnames=ev_head)
+    w = csv.DictWriter(f, fieldnames=ev_head, lineterminator='\n')
     w.writeheader()
     w.writerows(ev)
 
@@ -206,7 +206,7 @@ for r in rows:
     a['total'] += 1
     a[r['evidence_grade'].lower()] += 1
 with (HERE / 'image-delta.csv').open('w', encoding='utf-8', newline='') as f:
-    w = csv.writer(f)
+    w = csv.writer(f, lineterminator='\n')
     w.writerow(['county', 'township', 'candidates', 'a_new', 'b_unset', 'c_excluded', 'd_duplicates'])
     for (county, township), a in sorted(agg.items()):
         w.writerow([county, township, a['total'], a['a'], a['b'], a['c'], a['d']])
