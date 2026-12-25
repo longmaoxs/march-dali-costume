@@ -103,7 +103,7 @@ record_id,family_id,county,branch,dedup_decision,net_new,strict_delta,publishabl
 ,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,17,州级组图按县分区，单幅无法对应县份/村，不予归属
 ,YB-FH-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,州级组图按县分区，单幅无法对应县份/村，不予归属
 ,YP-SY-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,17,500x333 尺寸不足
-,YP-CJ-01,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,13,族属不可证，单列民族未定
+R19-YP-U01,YP-CJ-01,永平县,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,13,民族未定，单列不入主账
 ,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,18,商贸展，海报与食品
 ,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-batch-dup,0,0,0,0,18,本轮内部重复
 ,YP-BN-01,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,商贸展，海报与食品
@@ -174,7 +174,7 @@ record_id,family_id,county,branch,dedup_decision,net_new,strict_delta,publishabl
 ,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
 ,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
 ,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
-,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,9,未入选
+R19-YL-04,YL-GP-03,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,9,受访者称此装「最接近关坪山地白族新娘装」；仅头饰入画
 ,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
 ,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
 ,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
@@ -205,56 +205,56 @@ record_id,family_id,county,branch,dedup_decision,net_new,strict_delta,publishabl
 ,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
 ,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,4,与既有账目同 sha 或 dHash≤6
 ,YL-GP-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,0,与既有账目同 sha 或 dHash≤6
-,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
-,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
-,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
-,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+R19-YL-05,YL-CX-01,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,大达古戏台全景，人物小，服饰细节弱
+R19-YL-06,YL-CX-01,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,14,戏装与日常装并存，服饰结构清楚
+R19-YL-07,YL-CX-01,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,15,以场面为主，服饰不可细辨
+R19-YL-08,YL-CX-01,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,后台扮装，戏装形制可辨但属演出服
 ,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
 ,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
 ,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
 ,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
-,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+R19-YL-09,YL-CX-01,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,17,白族老年观众日常着装，非盛装
 ,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
-,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
-,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
-,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+R19-YL-10,YL-CX-01,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,14,吹吹腔行当扮相完整，色彩与纹样清楚
+R19-YL-11,YL-CX-01,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,15,日常装，仅头部包巾可辨
+R19-YL-12,YL-CX-01,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,横幅标明「云龙县濒危剧种白族吹吹腔专场演出」
 ,YL-CX-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
 ,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,13,未入选
 ,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
 ,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,7,未入选
-,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,12,未入选
-,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+R19-YL-13,YL-CX-03,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,12,年节场合，服饰以演出服为主
+R19-YL-14,YL-CX-03,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,同上
 ,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
 ,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
-,YL-CX-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,13,未入选
+R19-YL-15,YL-CX-03,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,13,场面记录
 ,YL-CX-04,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,6,与既有账目同 sha 或 dHash≤6
-,YL-BS-01,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,15,族属不可证，单列民族未定
-,YL-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,15,558x742 尺寸不足
+,YL-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,同族未入选帧（该族入选帧已单列民族未定）
+R19-YL-U01,YL-BS-01,云龙县,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,15,民族未定，单列不入主账
 ,YL-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,14,558x557 尺寸不足
 ,YL-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,17,558x558 尺寸不足
 ,YL-BS-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,14,558x558 尺寸不足
-,YL-BS-01,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,17,族属不可证，单列民族未定
+R19-YL-U02,YL-BS-01,云龙县,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,17,民族未定，单列不入主账
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
-,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+R19-YL-16,YL-JC-02,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,18,耳子歌「耳子」扮相，属白族傩仪演出装
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
-,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
+R19-YL-17,YL-JC-02,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,18,同上，队形完整
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,11,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
-,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+R19-YL-18,YL-JC-02,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,舞台光下服饰结构清楚，可辨领褂与围腰
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
-,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+R19-YL-19,YL-JC-02,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,15,同台多族，逐人不可归属
+,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
+R19-YL-20,YL-JC-02,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,舞台合影，服饰层次可辨
+R19-YL-21,YL-JC-02,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,18,服饰主体突出，纹样与配色清楚
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
-,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
-,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
-,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
-,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
-,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+R19-YL-22,YL-JC-02,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,17,户外自然光，动作中服饰展开
+R19-YL-23,YL-JC-02,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,人群密集，个体服饰不可细辨
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
@@ -266,7 +266,7 @@ record_id,family_id,county,branch,dedup_decision,net_new,strict_delta,publishabl
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,17,未入选
 ,YL-JC-02,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,未入选
-,YL-JC-03,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+R19-YL-24,YL-JC-03,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,白族傩仪「耳子歌」典型扮相与道具
 ,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,全州非遗体验指南页，单幅对应县份不可逐一确认
 ,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,全州非遗体验指南页，单幅对应县份不可逐一确认
 ,YL-JC-04,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,16,全州非遗体验指南页，单幅对应县份不可逐一确认
@@ -309,14 +309,14 @@ record_id,family_id,county,branch,dedup_decision,net_new,strict_delta,publishabl
 ,YP-BN-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,12,古道门楼与村景
 ,YP-BN-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,16,古道门楼与村景
 ,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
-,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
+R19-YB-01,YB-BTQ-01,漾濞县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,14,白塔箐自然村白族群众合影，服饰完整可辨；户外自然光
 ,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,13,未入选
 ,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
 ,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
 ,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,19,未入选
-,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-invalid,0,0,0,0,17,555x594 尺寸不足
-,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
-,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
+R19-YB-02,YB-BTQ-01,漾濞县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,17,苍山西坡核桃采收场面，劳作姿态与围腰、包头可辨
+R19-YB-03,YB-BTQ-01,漾濞县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,15,正文称村中妇女「几乎人人都会刺绣」，工艺品用于服饰、头饰、裹背、针线包
+R19-YB-04,YB-BTQ-01,漾濞县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,同上，展示刺绣商品化陈列
 ,YB-BTQ-01,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,14,未入选
 ,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,14,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
 ,YB-AM-01,,yangbi-yongping-baoshan-shanqu,excluded-unattributable,0,0,0,0,18,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定
@@ -374,12 +374,12 @@ record_id,family_id,county,branch,dedup_decision,net_new,strict_delta,publishabl
 ,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,18,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
 ,YL-ZY-01,,yangbi-yongping-baoshan-shanqu,excluded-ethnicity,0,0,0,0,16,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族
 ,YP-SX-02,,yangbi-yongping-baoshan-shanqu,excluded-no-costume,0,0,0,0,13,写福字场面
-,YL-GP-06,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,未入选
-,YL-GP-06,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
-,YL-GP-06,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,15,未入选
+R19-YL-03,YL-GP-06,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,16,绣花围腰细部，纹样与配色可作断代比对
+R19-YL-02,YL-GP-06,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,15,三位白族妇女院中刺绣，坐姿与围腰层次可辨
+R19-YL-01,YL-GP-06,云龙县,yangbi-yongping-baoshan-shanqu,included-net-new,1,0,0,0,15,省级非遗传承人字勤飞，60岁；姿态与围腰纹样清晰
 ,LY-YL-05,,yangbi-yongping-baoshan-shanqu,excluded-batch-dup,0,0,0,0,13,本轮内部重复
 ,LY-YL-05,,yangbi-yongping-baoshan-shanqu,excluded-duplicate,0,0,0,0,3,与既有账目同 sha 或 dHash≤6
 ,LY-YL-05,,yangbi-yongping-baoshan-shanqu,excluded-batch-dup,0,0,0,0,7,本轮内部重复
-,LY-YL-05,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,16,族属不可证，单列民族未定
-,LY-YL-05,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,14,族属不可证，单列民族未定
-,LY-YL-05,,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,18,族属不可证，单列民族未定
+,LY-YL-05,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,16,同族未入选帧（该族入选帧已单列民族未定）
+R19-LY-U01,LY-YL-05,隆阳区,yangbi-yongping-baoshan-shanqu,included-undetermined,0,0,0,0,14,民族未定，单列不入主账
+,LY-YL-05,,yangbi-yongping-baoshan-shanqu,excluded-other,0,0,0,0,18,同族未入选帧（该族入选帧已单列民族未定）

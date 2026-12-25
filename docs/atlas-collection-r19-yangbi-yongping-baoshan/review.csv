@@ -103,7 +103,7 @@ R19-CAND-0101,YB-FH-01,,0,excluded-unattributable,,,,0,0,contact-sheet 6列拼�
 R19-CAND-0102,YB-FH-01,,0,excluded-unattributable,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,州级组图按县分区，单幅无法对应县份/村，不予归属,
 R19-CAND-0103,YB-FH-01,,0,excluded-unattributable,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,州级组图按县分区，单幅无法对应县份/村，不予归属,
 R19-CAND-0104,YP-SY-01,,0,excluded-invalid,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,500x333 尺寸不足,
-R19-CAND-0105,YP-CJ-01,,0,included-undetermined,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,族属不可证，单列民族未定,
+R19-CAND-0105,YP-CJ-01,永平县,1,included-undetermined,无独立图注（正文配图）,图注「大理州永平县厂街乡火把节活动现场」,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,正文述多民族参与，画面无法逐人归属；按口径单列，不计净新
 R19-CAND-0106,YP-BN-01,,0,excluded-no-costume,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,商贸展，海报与食品,
 R19-CAND-0107,YP-BN-01,,0,excluded-batch-dup,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,本轮内部重复,
 R19-CAND-0108,YP-BN-01,,0,excluded-no-costume,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,商贸展，海报与食品,
@@ -174,7 +174,7 @@ R19-CAND-0172,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初�
 R19-CAND-0173,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
 R19-CAND-0174,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
 R19-CAND-0175,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
-R19-CAND-0176,YL-GP-03,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0176,YL-GP-03,云龙县,1,included-net-new,无独立图注（正文配图）,正文仅注「关坪乡」，村名未注,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,受访者称此装「最接近关坪山地白族新娘装」；仅头饰入画
 R19-CAND-0177,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
 R19-CAND-0178,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
 R19-CAND-0179,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
@@ -205,56 +205,56 @@ R19-CAND-0203,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初�
 R19-CAND-0204,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
 R19-CAND-0205,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
 R19-CAND-0206,YL-GP-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
-R19-CAND-0207,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0208,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0209,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0210,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0207,YL-CX-01,云龙县,1,included-net-new,无独立图注（正文配图）,正文「云龙县长新乡大达村」「大达古戏台」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,大达古戏台全景，人物小，服饰细节弱
+R19-CAND-0208,YL-CX-01,云龙县,1,included-net-new,无独立图注（正文配图）,正文「云龙县长新乡大达村」「大达古戏台」,A,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,戏装与日常装并存，服饰结构清楚
+R19-CAND-0209,YL-CX-01,云龙县,1,included-net-new,无独立图注（正文配图）,正文「云龙县长新乡大达村」「大达古戏台」,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,以场面为主，服饰不可细辨
+R19-CAND-0210,YL-CX-01,云龙县,1,included-net-new,无独立图注（正文配图）,正文「云龙县长新乡大达村」「大达古戏台」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,后台扮装，戏装形制可辨但属演出服
 R19-CAND-0211,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0212,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0213,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0214,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0215,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0215,YL-CX-01,云龙县,1,included-net-new,无独立图注（正文配图）,正文「云龙县长新乡大达村」「大达古戏台」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,白族老年观众日常着装，非盛装
 R19-CAND-0216,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0217,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0218,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0219,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0217,YL-CX-01,云龙县,1,included-net-new,无独立图注（正文配图）,正文「云龙县长新乡大达村」「大达古戏台」,A,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,吹吹腔行当扮相完整，色彩与纹样清楚
+R19-CAND-0218,YL-CX-01,云龙县,1,included-net-new,无独立图注（正文配图）,正文「云龙县长新乡大达村」「大达古戏台」,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,日常装，仅头部包巾可辨
+R19-CAND-0219,YL-CX-01,云龙县,1,included-net-new,无独立图注（正文配图）,正文「云龙县长新乡大达村」「大达古戏台」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,横幅标明「云龙县濒危剧种白族吹吹腔专场演出」
 R19-CAND-0220,YL-CX-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0221,YL-CX-03,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0222,YL-CX-03,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
 R19-CAND-0223,YL-CX-03,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0224,YL-CX-03,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0225,YL-CX-03,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0224,YL-CX-03,云龙县,1,included-net-new,无独立图注（正文配图）,正文「长新乡包罗村」「大达白族吹吹腔剧团」,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,年节场合，服饰以演出服为主
+R19-CAND-0225,YL-CX-03,云龙县,1,included-net-new,无独立图注（正文配图）,正文「长新乡包罗村」「大达白族吹吹腔剧团」,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,同上
 R19-CAND-0226,YL-CX-03,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0227,YL-CX-03,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0228,YL-CX-03,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0228,YL-CX-03,云龙县,1,included-net-new,无独立图注（正文配图）,正文「长新乡包罗村」「大达白族吹吹腔剧团」,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,场面记录
 R19-CAND-0229,YL-CX-04,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
-R19-CAND-0230,YL-BS-01,,0,included-undetermined,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,族属不可证，单列民族未定,
-R19-CAND-0231,YL-BS-01,,0,excluded-invalid,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,558x742 尺寸不足,
+R19-CAND-0230,YL-BS-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,同族未入选帧（该族入选帧已单列民族未定）,
+R19-CAND-0231,YL-BS-01,云龙县,1,included-undetermined,无独立图注（正文配图）,正文「白石街子天」位于云龙县白石镇,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,赶街背运场面；正文未指明该人物族属；按口径单列，不计净新
 R19-CAND-0232,YL-BS-01,,0,excluded-invalid,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,558x557 尺寸不足,
 R19-CAND-0233,YL-BS-01,,0,excluded-invalid,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,558x558 尺寸不足,
 R19-CAND-0234,YL-BS-01,,0,excluded-invalid,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,558x558 尺寸不足,
-R19-CAND-0235,YL-BS-01,,0,included-undetermined,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,族属不可证，单列民族未定,
+R19-CAND-0235,YL-BS-01,云龙县,1,included-undetermined,无独立图注（正文配图）,正文「白石街子天」位于云龙县白石镇,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,街市场面，服饰不可辨；按口径单列，不计净新
 R19-CAND-0236,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0237,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0237,YL-JC-02,云龙县,1,included-net-new,无独立图注（正文配图）,正文「2023年6月15日，云龙县在检槽乡……开展‘云龙县2023年文化和自然遗产日暨耳子歌艺术节’活动」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,耳子歌「耳子」扮相，属白族傩仪演出装
 R19-CAND-0238,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0239,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0240,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0240,YL-JC-02,云龙县,1,included-net-new,无独立图注（正文配图）,正文「2023年6月15日，云龙县在检槽乡……开展‘云龙县2023年文化和自然遗产日暨耳子歌艺术节’活动」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,同上，队形完整
 R19-CAND-0241,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0242,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0243,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0244,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0244,YL-JC-02,云龙县,1,included-net-new,无独立图注（正文配图）,正文「2023年6月15日，云龙县在检槽乡……开展‘云龙县2023年文化和自然遗产日暨耳子歌艺术节’活动」,A,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,舞台光下服饰结构清楚，可辨领褂与围腰
 R19-CAND-0245,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0246,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0247,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0248,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0248,YL-JC-02,云龙县,1,included-net-new,无独立图注（正文配图）,正文「2023年6月15日，云龙县在检槽乡……开展‘云龙县2023年文化和自然遗产日暨耳子歌艺术节’活动」,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,同台多族，逐人不可归属
 R19-CAND-0249,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0250,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0251,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0250,YL-JC-02,云龙县,1,included-net-new,无独立图注（正文配图）,正文「2023年6月15日，云龙县在检槽乡……开展‘云龙县2023年文化和自然遗产日暨耳子歌艺术节’活动」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,舞台合影，服饰层次可辨
+R19-CAND-0251,YL-JC-02,云龙县,1,included-net-new,无独立图注（正文配图）,正文「2023年6月15日，云龙县在检槽乡……开展‘云龙县2023年文化和自然遗产日暨耳子歌艺术节’活动」,A,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,服饰主体突出，纹样与配色清楚
 R19-CAND-0252,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0253,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0254,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0255,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0256,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0255,YL-JC-02,云龙县,1,included-net-new,无独立图注（正文配图）,正文「2023年6月15日，云龙县在检槽乡……开展‘云龙县2023年文化和自然遗产日暨耳子歌艺术节’活动」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,户外自然光，动作中服饰展开
+R19-CAND-0256,YL-JC-02,云龙县,1,included-net-new,无独立图注（正文配图）,正文「2023年6月15日，云龙县在检槽乡……开展‘云龙县2023年文化和自然遗产日暨耳子歌艺术节’活动」,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,人群密集，个体服饰不可细辨
 R19-CAND-0257,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0258,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0259,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
@@ -266,7 +266,7 @@ R19-CAND-0264,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 +
 R19-CAND-0265,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0266,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0267,YL-JC-02,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0268,YL-JC-03,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0268,YL-JC-03,云龙县,1,included-net-new,正文描述「表演分三节……一人胯下挂猪尿泡……一人臀悬牛铃铛，拿杵；一人拿连枷」,正文「2023年6月15日，云龙县在检槽乡……开展‘云龙县2023年文化和自然遗产日暨耳子歌艺术节’活动」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,白族傩仪「耳子歌」典型扮相与道具
 R19-CAND-0269,YL-JC-04,,0,excluded-unattributable,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,全州非遗体验指南页，单幅对应县份不可逐一确认,
 R19-CAND-0270,YL-JC-04,,0,excluded-unattributable,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,全州非遗体验指南页，单幅对应县份不可逐一确认,
 R19-CAND-0271,YL-JC-04,,0,excluded-unattributable,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,全州非遗体验指南页，单幅对应县份不可逐一确认,
@@ -309,14 +309,14 @@ R19-CAND-0307,YP-BN-02,,0,excluded-no-costume,,,,0,0,contact-sheet 6列拼版初
 R19-CAND-0308,YP-BN-02,,0,excluded-no-costume,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,古道门楼与村景,
 R19-CAND-0309,YP-BN-02,,0,excluded-no-costume,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,古道门楼与村景,
 R19-CAND-0310,YB-BTQ-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0311,YB-BTQ-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0311,YB-BTQ-01,漾濞县,1,included-net-new,无独立图注（正文配图）,正文「白塔箐自然村属于……漾濞彝族自治县平坡镇平坡村委会」，2017年被国家民委命名为中国少数民族特色村寨,A,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,白塔箐自然村白族群众合影，服饰完整可辨；户外自然光
 R19-CAND-0312,YB-BTQ-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0313,YB-BTQ-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0314,YB-BTQ-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0315,YB-BTQ-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0316,YB-BTQ-01,,0,excluded-invalid,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,555x594 尺寸不足,
-R19-CAND-0317,YB-BTQ-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0318,YB-BTQ-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0316,YB-BTQ-01,漾濞县,1,included-net-new,无独立图注（正文配图）,正文「白塔箐自然村属于……漾濞彝族自治县平坡镇平坡村委会」，2017年被国家民委命名为中国少数民族特色村寨,A,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,苍山西坡核桃采收场面，劳作姿态与围腰、包头可辨
+R19-CAND-0317,YB-BTQ-01,漾濞县,1,included-net-new,无独立图注（正文配图）,正文「白塔箐自然村属于……漾濞彝族自治县平坡镇平坡村委会」，2017年被国家民委命名为中国少数民族特色村寨,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,正文称村中妇女「几乎人人都会刺绣」，工艺品用于服饰、头饰、裹背、针线包
+R19-CAND-0318,YB-BTQ-01,漾濞县,1,included-net-new,无独立图注（正文配图）,正文「白塔箐自然村属于……漾濞彝族自治县平坡镇平坡村委会」，2017年被国家民委命名为中国少数民族特色村寨,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,同上，展示刺绣商品化陈列
 R19-CAND-0319,YB-BTQ-01,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
 R19-CAND-0320,YB-AM-01,,0,excluded-unattributable,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定,
 R19-CAND-0321,YB-AM-01,,0,excluded-unattributable,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,阿尼么村歌汇，演出队来自州内各县，族属不可逐幅认定,
@@ -374,12 +374,12 @@ R19-CAND-0372,YL-ZY-01,,0,excluded-ethnicity,,,,0,0,contact-sheet 6列拼版初�
 R19-CAND-0373,YL-ZY-01,,0,excluded-ethnicity,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族,
 R19-CAND-0374,YL-ZY-01,,0,excluded-ethnicity,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,明确为彝族（漾濞鸡街乡彝族刺绣），非本片白族,
 R19-CAND-0375,YP-SX-02,,0,excluded-no-costume,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,写福字场面,
-R19-CAND-0376,YL-GP-06,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0377,YL-GP-06,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
-R19-CAND-0378,YL-GP-06,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,未入选,
+R19-CAND-0376,YL-GP-06,云龙县,1,included-net-new,无独立图注（正文配图）,正文「土生土长的关坪乡新荣村人」,B,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,绣花围腰细部，纹样与配色可作断代比对
+R19-CAND-0377,YL-GP-06,云龙县,1,included-net-new,无独立图注（正文配图）,正文「土生土长的关坪乡新荣村人」,A,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,三位白族妇女院中刺绣，坐姿与围腰层次可辨
+R19-CAND-0378,YL-GP-06,云龙县,1,included-net-new,无独立图注（正文配图）,正文「土生土长的关坪乡新荣村人」,A,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,省级非遗传承人字勤飞，60岁；姿态与围腰纹样清晰
 R19-CAND-0379,LY-YL-05,,0,excluded-batch-dup,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,本轮内部重复,
 R19-CAND-0380,LY-YL-05,,0,excluded-duplicate,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,与既有账目同 sha 或 dHash≤6,
 R19-CAND-0381,LY-YL-05,,0,excluded-batch-dup,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,本轮内部重复,
-R19-CAND-0382,LY-YL-05,,0,included-undetermined,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,族属不可证，单列民族未定,
-R19-CAND-0383,LY-YL-05,,0,included-undetermined,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,族属不可证，单列民族未定,
-R19-CAND-0384,LY-YL-05,,0,included-undetermined,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,族属不可证，单列民族未定,
+R19-CAND-0382,LY-YL-05,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,同族未入选帧（该族入选帧已单列民族未定）,
+R19-CAND-0383,LY-YL-05,隆阳区,1,included-undetermined,无独立图注（正文配图）,正文「保山市隆阳区杨柳白族彝族乡山野间的春日集市」,C,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,,形态近白族，但正文未指明族属，按规则记民族未定；按口径单列，不计净新
+R19-CAND-0384,LY-YL-05,,0,excluded-other,,,,0,0,contact-sheet 6列拼版初筛 + 单图复核（文件名逐幅对读）,同族未入选帧（该族入选帧已单列民族未定）,
