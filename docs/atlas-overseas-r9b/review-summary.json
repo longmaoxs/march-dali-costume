@@ -1,0 +1,49 @@
+{
+ "scope": 61,
+ "by_confidence": {
+  "原文直指": 45,
+  "无依据": 16
+ },
+ "by_verdict_group": {
+  "非白族": 42,
+  "白族": 2,
+  "未标": 17
+ },
+ "by_institution": {
+  "云南民族博物馆|原文直指": 23,
+  "云南民族博物馆|无依据": 9,
+  "瑞典民族博物馆 Etnografiska museet|原文直指": 19,
+  "瑞典民族博物馆 Etnografiska museet|无依据": 7,
+  "Wellcome Collection|原文直指": 3
+ },
+ "is_bai_after_all_112": {
+  "否": 87,
+  "是": 8,
+  "待核": 17
+ },
+ "bai_records": [
+  "R9-C-037",
+  "R9-C-041"
+ ],
+ "unresolved": [
+  "R9-C-048",
+  "R9-C-049",
+  "R9-C-050",
+  "R9-C-051",
+  "R9-C-052",
+  "R9-C-053",
+  "R9-C-054",
+  "R9-C-055",
+  "R9-C-080",
+  "R9-S-095",
+  "R9-S-096",
+  "R9-S-099",
+  "R9-S-103",
+  "R9-S-104",
+  "R9-S-116",
+  "R9-S-117",
+  "R9-S-120"
+ ],
+ "geo_inferred": [],
+ "appearance_only": []
+}

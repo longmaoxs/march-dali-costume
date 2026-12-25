@@ -1,0 +1,39 @@
+{
+  "task": "atlas-overseas-r9b offline single-file report QA",
+  "report": "evidence/cache/atlas-overseas-r9b/report/atlas-r9b-offline.html",
+  "report_bytes": 76583,
+  "method": "Chrome headless (159.0.8154.113) + CDP: Emulation.setDeviceMetricsOverride + Network.emulateNetworkConditions(offline=true) + Network.setBlockedURLs(http/https/ws/wss) + Runtime.evaluate",
+  "network_policy": "offline emulation on; all http(s)/ws(s) requests blocked; only file:// and data: URIs served",
+  "checks": [
+    {
+      "onLine": false,
+      "viewport": "1280x900",
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "images": 0,
+      "externalLinks": 68,
+      "externalResources": 0,
+      "overflowElements": 0,
+      "horizontalOverflow": false,
+      "status": "pass"
+    },
+    {
+      "onLine": false,
+      "viewport": "390x844",
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "images": 0,
+      "externalLinks": 68,
+      "externalResources": 0,
+      "overflowElements": 0,
+      "horizontalOverflow": false,
+      "status": "pass"
+    }
+  ],
+  "notes": [
+    "本轮报告不含任何图片（判定只用文字原文），故 images=0、decoded=0；直方图为文字矩阵而非位图。",
+    "externalLinks=68 是「依据 URL」引文锚点，不计入渲染资源；externalResources=0 表示断网下不拉取任何远端资源。",
+    "scrollWidth==innerWidth 两档均成立，且逐元素核对无右边界越界（overflowElements=0）。",
+    "整页截图：1280 宽 10825 px 高、390 宽 36362 px 高，存于 report/display/（两宽度均已目视检查）。"
+  ]
+}
