@@ -1,0 +1,23 @@
+ts,engine,query,results_seen,src_or_note
+2026-12-25 17:17,general_search,桑植白族 仗鼓舞 服饰 白族乡 非遗,7,"S-01,S-02,S-06,S-07,S-40"
+2026-12-25 17:20,general_search,昆明西山区 观音山 白族村 服饰 本主 三月三,6,"S-09,S-21,S-22,S-08"
+2026-12-25 17:30,general_search,丽江 九河白族乡 白族 服饰 本主 节庆,7,"S-03,S-04,S-05,S-13,S-14,S-29"
+2026-12-25 17:30,general_search,丽江 金山白族乡 拉市 白族 服饰 民俗,5,"S-05,S-14,S-20"
+2026-12-25 17:30,general_search,盐边县 白族 服饰 支系 本主 节庆 攀枝花,6,"S-18,S-19,S-31,S-32"
+2026-12-25 17:30,general_search,贵州 毕节 六盘水 白族 乡 服饰 人口分布,6,"S-33,S-34,S-35,S-38,S-39"
+2026-12-25 17:31,general_search,安宁 白族 聚居 村 服饰 玉溪 白族 人口,5,"S-10,S-25,S-26"
+2026-12-25 17:31,general_search,保山 白族 分布 服饰 本主 隆阳,5,"S-17,S-20"
+2026-12-25 17:31,general_search,玉溪 白族 分布 元江 新平 峨山 白族村 服饰,6,"S-11,S-27,S-28"
+2026-12-25 17:31,general_search,昆明 团结街道 白族 龙潭 朵亩 白族服饰 本主,5,"S-23,S-24"
+2026-12-25 17:31,general_search,凉山 会理 德昌 白族 服饰 节庆 本主,4,S-31
+2026-12-25 17:31,general_search,桑植白族 服饰 刺绣 图片 芙蓉桥 马合口 白族乡,5,"S-01,S-07"
+2026-12-25 17:31,general_search,元江 因远 白族 三月会 服饰 图片,5,"S-12,S-28"
+2026-12-25 17:33,general_search,凉山州 白族 会理 会东 德昌 白族人口 民族乡,4,（无可用县级白族分布数据，仅得州级区划与普查公报）
+2026-12-25 17:34,general_search,桑植白族 本主 庙 游神 婚俗 丧俗 民家人,6,"S-41,S-42,S-43"
+2026-12-25 17:34,general_search,贵州 白族 服饰 特点 南龙人 七姓民 威宁,5,"S-33,S-36,S-37"
+2026-12-25 17:34,general_search,保山 芒宽 白族 服饰 尚黑 支系 图片,4,S-17（未获部件级描述与图）
+2026-12-25 17:34,general_search,丽江 金山 东山庙会 白族 三月三 金江白族乡,6,"S-15,S-16,S-30"
+2026-12-25 17:44,general_search,会理 白族 村 云南移民 服饰 习俗,5,S-31（会理仅得多元文化概述，未得白族村具体信息）
+2026-12-25 17:44,general_search,桑植白族 婚俗 哭嫁 丧葬 绕棺 习俗,5,"S-07,S-42,S-43"
+2026-12-25 17:16,Wikimedia Commons API,categorymembers: Bai clothing / Bai people / Culture of Bai people / Benzhuism / Luobenzhuo Bai Ethnic Township / Yunnan Nationalities Museum,555,commons_meta.json（555 文件元数据）
+2026-12-25 17:16,Wikimedia Commons API,search(ns=6): 白族 / Bai costume / Sangzhi / Bai minority Yunnan / Dali Bai,555,同上（与分类结果合并去重）
