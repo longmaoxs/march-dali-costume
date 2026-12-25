@@ -8,3 +8,4 @@ assets/raw/
 .venv-atlas/
 __pycache__/
 *.py[cod]
+docs/atlas-collection-r19-festival-season/report/
