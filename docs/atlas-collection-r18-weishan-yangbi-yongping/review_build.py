@@ -12,6 +12,11 @@ ROOT = HERE.parents[1]
 CACHE = ROOT / 'evidence/cache/atlas-collection-r18-weishan-yangbi-yongping'
 RUN = 'atlas-collection-r18-weishan-yangbi-yongping'
 
+def county_of(s):
+    b = (s.get('branch_scope') or '').split('（')[0].strip()
+    return b or '（未定位）'
+
+
 src = {}
 with (HERE / 'sources.csv').open(encoding='utf-8', newline='') as f:
     for r in csv.DictReader(f):
@@ -142,7 +147,7 @@ with (CACHE / 'dedup-raw.csv').open(encoding='utf-8', newline='') as f:
         elif cid in B:
             b = B[cid]
             rec.update(tier='B', review_include='yes', exclusion_reason='',
-                       county=s.get('branch_scope', ''), village=s.get('township', ''),
+                       county=county_of(s), village=s.get('township', ''),
                        occasion=b['occasion'], caption_review=b['caption'], ensemble='',
                        age_sex='', subject_scope='服饰／场合主体',
                        ethnic_basis=('原文可判为' + b['ethnic'] if b['ethnic'] != '民族未定'
@@ -153,7 +158,7 @@ with (CACHE / 'dedup-raw.csv').open(encoding='utf-8', newline='') as f:
                        xref='')
         else:
             rec.update(tier='C', review_include='no', exclusion_reason='无可辨识服饰主体／版面图标／景物产品',
-                       county=s.get('branch_scope', ''), village='', occasion='', caption_review='',
+                       county=county_of(s), village='', occasion='', caption_review='',
                        ensemble='', age_sex='', subject_scope='', ethnic_basis='',
                        village_basis='', evidence_grade='C', evidence_value='', xref='')
         rows.append(rec)
