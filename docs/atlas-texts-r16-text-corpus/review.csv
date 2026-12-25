@@ -1,0 +1,43 @@
+review_id,passage_id,source_id,decision,checks,grade_in,grade_out,net_new,strict,publishable,issue,action
+R01,TX16-01,SRC-YNZL-YUAN,included,逐字回查／页码或叶码／族属／净新,B,B,1,0,0,—,保留
+R02,TX16-02,SRC-YNTZG-30,included,逐字回查／页码或叶码／族属／净新,B,B,1,0,0,—,保留
+R03,TX16-03,SRC-GJTSJC-1499,included,逐字回查／页码或叶码／族属／净新,B,B,1,0,0,—,保留
+R04,TX16-04,SRC-GJTSJC-1499,included,逐字回查／页码或叶码／族属／净新,B,B,1,0,0,—,保留
+R05,TX16-05,SRC-GJTSJC-1499,included,逐字回查／页码或叶码／族属／净新,B,B,1,0,0,—,保留
+R06,TX16-06,SRC-XUYNTZG-160,included,逐字回查／页码或叶码／族属／净新,B,B,1,0,0,—,保留
+R07,TX16-07,SRC-WL-YNTZ,included,逐字回查／页码或叶码／族属／净新,D,D,1,0,0,二次转引/现代综述,保留但降级，不发布
+R08,TX16-08,SRC-KD-DLFZ,included,逐字回查／页码或叶码／族属／净新,D,D,1,0,0,二次转引/现代综述,保留但降级，不发布
+R09,TX16-09,SRC-SF-YJY,included,逐字回查／页码或叶码／族属／净新,D,D,1,0,0,二次转引/现代综述,保留但降级，不发布
+R10,TX16-10,SRC-HSU-1948,included,逐字回查／页码或叶码／族属／净新,C,C,1,0,0,二次转引/现代综述,保留但降级，不发布
+R11,TX16-11,SRC-YN-MZT-1934,included,逐字回查／页码或叶码／族属／净新,C,C,1,0,0,二次转引/现代综述,保留但降级，不发布
+R12,TX16-12,SRC-GARNIER-WS,included,逐字回查／页码或叶码／族属／净新,A,A,0,0,0,—,保留
+R13,TX16-13,SRC-GARNIER-WS,included,逐字回查／页码或叶码／族属／净新,A,A,1,0,0,—,保留
+R14,TX16-14,SRC-GARNIER-WS,included,逐字回查／页码或叶码／族属／净新,A,A,1,0,0,—,保留
+R15,TX16-15,SRC-GARNIER-WS,included,逐字回查／页码或叶码／族属／净新,A,A,1,0,0,—,保留
+R16,TX16-16,SRC-BONIN-WS,included,逐字回查／页码或叶码／族属／净新,B,B,0,0,0,—,保留
+R17,TX16-17,SRC-CATH-WS,included,逐字回查／页码或叶码／族属／净新,C,C,0,0,0,二次转引/现代综述,保留但降级，不发布
+R18,TX16-18,SRC-MORRISON-PG,included,逐字回查／页码或叶码／族属／净新,C,C,0,0,0,二次转引/现代综述,保留但降级，不发布
+R19,TX16-19,SRC-ANDERSON-PG,included,逐字回查／页码或叶码／族属／净新,B,B,0,0,0,—,保留
+R20,TX16-20,SRC-AJG-03,included,逐字回查／页码或叶码／族属／净新,A,A,0,0,0,—,保留
+R21,TX16-21,SRC-AJG-03,included,逐字回查／页码或叶码／族属／净新,A,A,0,0,0,—,保留
+R22,TX16-22,SRC-HQZGT-1761,included,逐字回查／页码或叶码／族属／净新,B,B,0,0,0,—,保留
+R23,TX16-23,SRC-DLZF-BAIFU,included,逐字回查／页码或叶码／族属／净新,C,C,1,0,0,二次转引/现代综述,保留但降级，不发布
+R24,TX16-24,SRC-DLZF-BAIFU,included,逐字回查／页码或叶码／族属／净新,C,C,1,0,0,二次转引/现代综述,保留但降级，不发布
+R25,TX16-25,SRC-DLZF-BAIFU,included,逐字回查／页码或叶码／族属／净新,C,C,1,0,0,二次转引/现代综述,保留但降级，不发布
+R26,TX16-26,SRC-DL-NEWS-2026,included,逐字回查／页码或叶码／族属／净新,D,D,1,0,0,二次转引/现代综述,保留但降级，不发布
+R27,TX16-27,SRC-EY-FZ,included,逐字回查／页码或叶码／族属／净新,D,D,1,0,0,二次转引/现代综述,保留但降级，不发布
+R28,TX16-28,SRC-DLZF-BAIFU,included,逐字回查／页码或叶码／族属／净新,C,C,1,0,0,二次转引/现代综述,保留但降级，不发布
+R29,TX16-29,SRC-DLZF-BAIFU,included,逐字回查／页码或叶码／族属／净新,C,C,1,0,0,二次转引/现代综述,保留但降级，不发布
+R30,TX16-05,SRC-GJTSJC-1499,excluded-branch,族属,B,B,0,0,0,猓猡（罗罗）非白族,仅作反证留存，不计支系
+R31,TX16-14,SRC-GARNIER-WS,excluded-branch,族属,A,A,0,0,0,Y-kia 白罗罗非白族,反证：双辫＋小头巾＋赤脚属罗罗
+R32,TX16-15,SRC-GARNIER-WS,excluded-branch,族属,A,A,0,0,0,Man-tse 非白族,反证：顶髻布裹属么些/纳西系
+R33,TX16-21,SRC-AJG-03,excluded-branch,族属,A,A,0,0,0,猓々非白族,反证：头巾属猓々女
+R34,TX16-25,SRC-DLZF-BAIFU,included,逐字／来源层级,C,C,1,0,0,太邑属大理市西郊山区，与 27 支系表对不齐,记入 matrix 为「G1/G5 泛称」，不硬派支系
+R35,,SRC-GJTSJC-1468,negative-evidence,全篇检索,,,0,0,0,大理府风俗考无服饰描写,记为负数证据；大理府各县不产出段落
+R36,,SRC-BONIN-WS,negative-evidence,全篇检索 clothing/costume/dress/head-dress,B,B,0,0,0,全篇无服饰语汇,保留为负数证据，不作段落
+R37,,SRC-CATH-WS,negative-evidence,全篇检索,C,C,0,0,0,无服饰语汇,仅族称并列
+R38,,SRC-KD-DLFZ,stopped,版本获取,,,0,0,0,康熙《大理府志》原刊未见公开无登录影像,止点：仅存转引一句，叶码未核
+R39,,SRC-WL-YNTZ,stopped,版本获取,,,0,0,0,万历《云南通志》原刊未见公开无登录影像,止点：仅存转引一句
+R40,,,blocked,文献可达性,,,0,0,0,《白族社会历史调查》（1950s 五辑）、《喜洲志》、《剑川/洱源/云龙县志》民族志章节均无公开无登录全文,止点登记；不绕墙、不登录、不联系机构
+R41,,,blocked,文献可达性,,,0,0,0,民国期刊（《旅行杂志》《边政公论》等）与民国游记数据库需订阅／登录,止点登记；本轮未取得可核原文
+R42,,SRC-HSU-1948,included-with-caveat,来源层级,C,C,1,0,0,PDF 下载超时，仅得检索片段；中译引文,保留，标注「仅片段、未核原著」
