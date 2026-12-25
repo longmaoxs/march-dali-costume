@@ -1,0 +1,167 @@
+row_kind,v3_location_key,v4_location_key,v3_fallback_level,v4_fallback_level,occasion,age_band,angle,moved_images,v3_location_images,v4_location_images,kept_images,relocated_images,new_round_images,dominant_rule,v3_cells_evidenced,v4_cells_evidenced
+location_pair,大理州（县级未落）|||,大理州（县级未落）|||,county_only,county,,,,228,229,235,228,0,0,R6,14,14
+location_pair,宾川县|||,宾川县|||,county_only,county,,,,121,121,121,121,0,0,R6,20,20
+location_pair,鹤庆县|金墩乡||,鹤庆县|金墩乡||,town_only,town,,,,94,94,94,94,0,0,R5,20,20
+location_pair,剑川县|||,剑川县|||,county_only,county,,,,89,89,89,89,0,0,R6,8,8
+location_pair,鹤庆县|||,鹤庆县|||,county_only,county,,,,83,84,83,83,0,0,R6,9,8
+location_pair,大理市|喜洲镇|周城村|,大理市|喜洲镇|周城村|,village,village,,,,77,77,93,77,0,0,R2,20,21
+location_pair,大理市|||,大理市|||,county_only,county,,,,56,57,56,56,0,0,R6,19,19
+location_pair,兰坪县|金顶街道||,兰坪县|金顶街道||,town_only,town,,,,55,55,55,55,0,0,R5,2,2
+location_pair,洱源县|凤羽镇||,洱源县|凤羽镇||,town_only,town,,,,52,52,53,52,0,0,R5,16,16
+location_pair,洱源县|||,洱源县|||,county_only,county,,,,33,33,33,33,0,0,R6,11,11
+location_pair,云龙县|||,云龙县|||,county_only,county,,,,32,32,32,32,0,0,R6,9,9
+location_pair,云龙县|关坪乡||,云龙县|关坪乡||,town_only,town,,,,27,27,27,27,0,0,R5,9,9
+location_pair,大理市|喜洲镇|喜洲村|,大理市|喜洲镇|喜洲村|,village,village,,,,24,24,32,24,0,0,R1,6,8
+location_pair,剑川县|沙溪镇||,剑川县|沙溪镇||,town_only,town,,,,23,23,23,23,0,0,R5,6,6
+location_pair,海外馆藏（州外）|||,海外馆藏（州外）|||,overseas,county,,,,19,19,19,19,0,0,R6,1,1
+location_pair,宾川县|大营镇|萂村|,宾川县|大营镇|萂村|,village,village,,,,17,17,17,17,0,0,R1,3,3
+new_round_location,(R16 净新增),大理市|喜洲镇|周城村|,,village,,,,16,0,93,0,16,16,R1,0,21
+location_pair,弥渡县|密祉镇|文盛街（大寺街）|,弥渡县|密祉镇|文盛街（大寺街）|,village,village,,,,16,16,16,16,0,0,R1,1,1
+location_pair,剑川县|金华镇||,剑川县|金华镇||,town_only,town,,,,15,15,15,15,0,0,R5,1,1
+location_pair,洱源县|凤羽镇|佛堂村|,洱源县|凤羽镇|佛堂村|,village,village,,,,15,15,15,15,0,0,R1,1,1
+location_pair,大理市|下关街道||,大理市|下关街道||,town_only,town,,,,13,13,13,13,0,0,R5,1,1
+location_pair,洱源县|右所镇||,洱源县|右所镇||,town_only,town,,,,13,13,13,13,0,0,R5,1,1
+location_pair,未注|||,大理市|大理镇||三月街会场（大理古城西侧苍山脚下）,unattributed,site,,,,12,377,15,0,12,0,R4,27,2
+location_pair,洱源县|茈碧湖镇|松鹤村|,洱源县|茈碧湖镇|松鹤村|,village,village,,,,12,12,12,12,0,0,R1,3,3
+location_pair,兰坪县|||,兰坪县|||,county_only,county,,,,11,11,11,11,0,0,R6,8,8
+location_pair,剑川县|沙溪镇|石龙村|,剑川县|沙溪镇|石龙村|,village,village,,,,11,11,11,11,0,0,R1,1,1
+location_pair,剑川县|沙溪镇|米子坪村|,剑川县|沙溪镇|米子坪村|,village,village,,,,11,11,11,11,0,0,R1,1,1
+location_pair,大理市|挖色镇||,大理市|挖色镇||,town_only,town,,,,11,11,11,11,0,0,R5,7,7
+location_pair,大理市|双廊镇|大建旁村|,大理市|双廊镇|大建旁村|,village,village,,,,10,10,10,10,0,0,R1,2,2
+location_pair,大理市|湾桥镇||,大理市|湾桥镇||,town_only,town,,,,10,10,10,10,0,0,R5,2,2
+location_pair,巍山县|||,巍山县|||,county_only,county,,,,10,10,10,10,0,0,R6,3,3
+location_pair,鹤庆县|草海镇|新华村|,鹤庆县|草海镇|新华村|,village,village,,,,10,10,10,10,0,0,R1,5,5
+location_pair,宾川县|鸡足山镇|沙址村（白草龙/寺前）|,宾川县|鸡足山镇|沙址村（白草龙/寺前）|,village,village,,,,9,9,9,9,0,0,R1,2,2
+new_round_location,(R16 净新增),大理市|喜洲镇|喜洲村|,,village,,,,8,0,32,0,8,8,R1,0,8
+location_pair,剑川县|沙溪镇|华龙村|,剑川县|沙溪镇|华龙村|,village,village,,,,8,8,8,8,0,0,R1,1,1
+location_pair,洱源县|凤羽镇|起凤村|,洱源县|凤羽镇|起凤村|,village,village,,,,8,8,8,8,0,0,R1,2,2
+location_pair,鹤庆县|金墩乡|化龙村|,鹤庆县|金墩乡|化龙村|,village,village,,,,8,8,8,8,0,0,R1,3,3
+location_pair,未注|||,大理州（县级未落）|||,unattributed,county,,,,7,377,235,0,7,0,R6,27,14
+location_pair,祥云县|禾甸镇|大营村（七宣）|,祥云县|禾甸镇|大营村（七宣）|,village,village,,,,7,7,7,7,0,0,R1,1,1
+new_round_location,(R16 净新增),剑川县|金华镇|三河村|,,village,,,,6,0,9,0,6,6,R1,0,5
+new_round_location,(R16 净新增),大理市|双廊镇|青山村|,,village,,,,6,0,6,0,6,6,R1,0,2
+location_pair,兰坪县|营盘镇|黄梅村|,兰坪县|营盘镇|黄梅村|,village,village,,,,6,6,6,6,0,0,R1,2,2
+location_pair,大理市|喜洲镇|城北村|,大理市|喜洲镇|城北村|,village,village,,,,6,6,7,6,0,0,R1,2,3
+location_pair,大理市|海东镇||,大理市|海东镇||,town_only,town,,,,6,7,6,6,0,0,R5,5,4
+location_pair,洱源县|右所镇|幸福村（西河埂）|,洱源县|右所镇|幸福村（西河埂）|,village,village,,,,6,6,6,6,0,0,R1,2,2
+location_pair,剑川县|弥沙乡|弥井村|,剑川县|弥沙乡|弥井村|,village,village,,,,5,5,5,5,0,0,R1,1,1
+location_pair,大理市|双廊镇||,大理市|双廊镇||,town_only,town,,,,5,5,5,5,0,0,R5,3,3
+location_pair,漾濞县|苍山西镇|马厂村|,漾濞县|苍山西镇|马厂村|,village,village,,,,5,5,5,5,0,0,R1,1,1
+location_pair,祥云县|禾甸镇|检村|,祥云县|禾甸镇|检村|,village,village,,,,5,5,5,5,0,0,R1,1,1
+new_round_location,(R16 净新增),大理市|上关镇|上关村（江尾街）|,,village,,,,4,0,7,0,4,4,R1,0,1
+new_round_location,(R16 净新增),大理市|双廊镇|长育村|,,village,,,,4,0,6,0,4,4,R1,0,4
+location_pair,兰坪县|中排乡||,兰坪县|中排乡||,town_only,town,,,,4,4,4,4,0,0,R5,2,2
+location_pair,兰坪县|石登乡|三角河村|,兰坪县|石登乡|三角河村|,village,village,,,,4,4,4,4,0,0,R1,2,2
+location_pair,兰坪县|金顶街道|文兴社区|,兰坪县|金顶街道|文兴社区|,village,village,,,,4,4,4,4,0,0,R1,2,2
+location_pair,大理市|大理镇|马久邑村|,大理市|大理镇|马久邑村|,village,village,,,,4,4,5,4,0,0,R1,1,2
+location_pair,宾川县|鸡足山镇||,宾川县|鸡足山镇||,town_only,town,,,,4,4,4,4,0,0,R5,1,1
+location_pair,玉龙县（州外）|九河白族乡||,玉龙县（州外）|九河白族乡||,out_prov,town,,,,4,4,4,4,0,0,R5,3,3
+location_pair,云龙县|诺邓镇|天池村|,云龙县|诺邓镇|天池村|,village,village,,,,3,3,3,3,0,0,R1,2,2
+location_pair,云龙县|长新乡|大达村|,云龙县|长新乡|大达村|,village,village,,,,3,3,3,3,0,0,R1,1,1
+location_pair,剑川县||三河村|,剑川县|金华镇|三河村|,village,village,,,,3,3,9,0,3,0,R2,3,5
+location_pair,大理市|上关镇|上关村（江尾街）|,大理市|上关镇|上关村（江尾街）|,village,village,,,,3,3,7,3,0,0,R1,1,1
+location_pair,大理市|上关镇|沙坪村|,大理市|上关镇|沙坪村|,village,village,,,,3,3,3,3,0,0,R1,1,1
+location_pair,巍山县|南诏镇||,巍山县|南诏镇||,town_only,town,,,,3,3,3,3,0,0,R5,1,1
+location_pair,洱源县|凤羽镇|凤翔村|,洱源县|凤羽镇|凤翔村|,village,village,,,,3,3,3,3,0,0,R1,1,1
+location_pair,洱源县|右所镇|团结村（城西组）|,洱源县|右所镇|团结村（城西组）|,village,village,,,,3,3,3,3,0,0,R1,1,1
+location_pair,鹤庆县|云鹤镇||,鹤庆县|云鹤镇||,town_only,town,,,,3,3,3,3,0,0,R5,3,3
+location_pair,鹤庆县|草海镇||,鹤庆县|草海镇||,town_only,town,,,,3,3,3,3,0,0,R5,3,3
+new_round_location,(R16 净新增),大理市|挖色镇|挖色村|,,village,,,,2,0,3,0,2,2,R1,0,3
+location_pair,云龙县|宝丰乡||,云龙县|宝丰乡||,town_only,town,,,,2,2,2,2,0,0,R5,1,1
+location_pair,大理市|双廊镇|长育村|,大理市|双廊镇|长育村|,village,village,,,,2,2,6,2,0,0,R1,2,4
+location_pair,大理市|挖色镇|光邑村|,大理市|挖色镇|光邑村|,village,village,,,,2,2,2,2,0,0,R1,1,1
+location_pair,大理市|挖色镇|大城村|,大理市|挖色镇|大城村|,village,village,,,,2,2,2,2,0,0,R1,1,1
+location_pair,大理市|湾桥镇|古生村|,大理市|湾桥镇|古生村|,village,village,,,,2,2,3,2,0,0,R1,2,3
+location_pair,弥渡县|密祉镇|巡捕村|,弥渡县|密祉镇|巡捕村|,village,village,,,,2,2,2,2,0,0,R1,1,1
+location_pair,永平县|博南镇||,永平县|博南镇||,town_only,town,,,,2,2,2,2,0,0,R5,1,1
+location_pair,洱源县|炼铁乡||,洱源县|炼铁乡||,town_only,town,,,,2,2,2,2,0,0,R5,1,1
+new_round_location,(R16 净新增),大理市|上关镇|河尾村|,,village,,,,1,0,1,0,1,1,R1,0,1
+new_round_location,(R16 净新增),大理市|喜洲镇|城北村|,,village,,,,1,0,7,0,1,1,R1,0,3
+new_round_location,(R16 净新增),大理市|湾桥镇|古生村|,,village,,,,1,0,3,0,1,1,R1,0,3
+location_pair,云龙县|诺邓镇|诺邓村|,云龙县|诺邓镇|诺邓村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,云龙县|长新乡||,云龙县|长新乡||,town_only,town,,,,1,1,1,1,0,0,R5,1,1
+location_pair,兰坪县|河西乡|共兴村|,兰坪县|河西乡|共兴村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,兰坪县|石登乡||,兰坪县|石登乡||,town_only,town,,,,1,1,1,1,0,0,R5,1,1
+location_pair,剑川县|象图乡||,剑川县|象图乡||,town_only,town,,,,1,1,1,1,0,0,R5,1,1
+location_pair,剑川县|金华镇|桑岭村|,剑川县|金华镇|桑岭村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,剑川县|马登镇||,剑川县|马登镇||,town_only,town,,,,1,1,1,1,0,0,R5,1,1
+location_pair,大理州（县级未落）|||,大理市|大理镇||三月街会场（大理古城西侧苍山脚下）,county_only,site,,,,1,229,15,0,1,0,R4,14,2
+location_pair,大理市|||,大理市|大理镇|马久邑村|,county_only,village,,,,1,57,5,0,1,0,R1,19,2
+location_pair,大理市||上鸡邑村|,大理市||上鸡邑村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,大理市||下鸡邑村|,大理市||下鸡邑村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,大理市||中乡小衣庄村|,大理市||中乡小衣庄村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,大理市||白塔邑村|,大理市||白塔邑村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,大理市|喜洲镇||,大理市|喜洲镇||,town_only,town,,,,1,1,1,1,0,0,R5,1,1
+location_pair,大理市|喜洲镇|仁里邑村|,大理市|喜洲镇|仁里邑村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,大理市|挖色镇|挖色村|,大理市|挖色镇|挖色村|,village,village,,,,1,1,3,1,0,0,R1,1,3
+location_pair,大理市|挖色镇|海印村|,大理市|挖色镇|海印村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,大理市|海东镇||,大理市|大理镇||三月街会场（大理古城西侧苍山脚下）,town_only,site,,,,1,7,15,0,1,0,R4,5,2
+location_pair,大理市|银桥镇|西城尾村|,大理市|银桥镇|西城尾村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,宾川县|大营镇|萂村（黑家邑）|,宾川县|大营镇|萂村（黑家邑）|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,未注|||,洱源县|凤羽镇||,unattributed,town,,,,1,377,53,0,1,0,R5,27,16
+location_pair,洱源县|炼铁乡|茄叶村|,洱源县|炼铁乡|茄叶村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,洱源县|西山乡|腊坪村|,洱源县|西山乡|腊坪村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,洱源县|邓川镇||,洱源县|邓川镇||,town_only,town,,,,1,1,1,1,0,0,R5,1,1
+location_pair,洱源县|邓川镇|中和村|,洱源县|邓川镇|中和村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,洱源县|邓川镇|沙坝街（集市）|,洱源县|邓川镇|沙坝街（集市）|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,漾濞县|平坡镇|平坡村|,漾濞县|平坡镇|平坡村|,village,village,,,,1,1,1,1,0,0,R1,1,1
+location_pair,鹤庆县|||,大理市|大理镇||三月街会场（大理古城西侧苍山脚下）,county_only,site,,,,1,84,15,0,1,0,R4,9,2
+to_unattributed,未注|||,未注(单列，不进矩阵),,unattributed,,,,357,377,0,0,0,0,R7,,0
+to_unattributed,(R16 净新增),未注(单列，不进矩阵),,unattributed,,,,6,0,0,0,0,0,R7,,0
+cell_move,(R16 净新增),(未注，不进矩阵),,,火把节,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),(未注，不进矩阵),,,绕三灵,未标,未注,3,,,,,,,,
+cell_move,(R16 净新增),(未注，不进矩阵),,,表演/舞台,未标,未注,2,,,,,,,,
+cell_move,(R16 净新增),剑川县|金华镇|三河村|,,village,其他明注,未标,未注,5,,,,,,,,
+cell_move,(R16 净新增),剑川县|金华镇|三河村|,,village,日常,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|上关镇|上关村（江尾街）|,,village,赶街/集市,未标,未注,4,,,,,,,,
+cell_move,(R16 净新增),大理市|上关镇|河尾村|,,village,其他节庆,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|双廊镇|长育村|,,village,日常,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|双廊镇|长育村|,,village,本主节/接本主,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|双廊镇|长育村|,,village,表演/舞台,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|双廊镇|长育村|,,village,赶街/集市,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|双廊镇|青山村|,,village,本主节/接本主,未标,未注,3,,,,,,,,
+cell_move,(R16 净新增),大理市|双廊镇|青山村|,,village,祭仪/供物,未标,未注,3,,,,,,,,
+cell_move,(R16 净新增),大理市|喜洲镇|周城村|,,village,劳作/工艺,未标,未注,13,,,,,,,,
+cell_move,(R16 净新增),大理市|喜洲镇|周城村|,,village,婚礼/回门,未标,未注,2,,,,,,,,
+cell_move,(R16 净新增),大理市|喜洲镇|周城村|,,village,表演/舞台,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|喜洲镇|喜洲村|,,village,其他节庆,未标,未注,6,,,,,,,,
+cell_move,(R16 净新增),大理市|喜洲镇|喜洲村|,,village,表演/舞台,未标,未注,2,,,,,,,,
+cell_move,(R16 净新增),大理市|喜洲镇|城北村|,,village,日常,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|挖色镇|挖色村|,,village,本主节/接本主,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|挖色镇|挖色村|,,village,表演/舞台,未标,未注,1,,,,,,,,
+cell_move,(R16 净新增),大理市|湾桥镇|古生村|,,village,劳作/工艺,未标,未注,1,,,,,,,,
+cell_move,剑川县||三河村|,剑川县|金华镇|三河村|,,village,未注,未标,侧面,1,,,,,,,,
+cell_move,剑川县||三河村|,剑川县|金华镇|三河村|,,village,未注,未标,未注,1,,,,,,,,
+cell_move,剑川县||三河村|,剑川县|金华镇|三河村|,,village,未注,未标,背面,1,,,,,,,,
+cell_move,大理州（县级未落）|||,大理市|大理镇||三月街会场（大理古城西侧苍山脚下）,,site,三月街,0–3,未注,1,,,,,,,,
+cell_move,大理市|||,大理市|大理镇|马久邑村|,,village,展览/陈列,未标,未注,1,,,,,,,,
+cell_move,大理市|海东镇||,大理市|大理镇||三月街会场（大理古城西侧苍山脚下）,,site,三月街,未标,未注,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,其他节庆,未标,未注,11,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,其他节庆,未标,正面,6,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,劳作/工艺,未标,侧面,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,劳作/工艺,未标,未注,3,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,劳作/工艺,未标,正面,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,展览/陈列,未标,侧面,2,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,展览/陈列,未标,未注,31,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,展览/陈列,未标,正面,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,日常,未标,未注,9,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,日常,未标,正面,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,未注,4–6,未注,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,未注,未标,侧面,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,未注,未标,未注,139,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,未注,未标,正面,124,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,本主节/接本主,未标,未注,4,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,本主节/接本主,未标,正面,3,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,本主节/接本主,未标,背面,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,栽秧会/开秧门,未标,未注,5,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,祭仪/供物,13–17,背面,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,祭仪/供物,未标,侧面,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,绕三灵,未标,侧面,1,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,绕三灵,未标,未注,3,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,绕三灵,未标,正面,4,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,表演/舞台,未标,未注,2,,,,,,,,
+cell_move,未注|||,(未注，不进矩阵),,,赶街/集市,未标,未注,1,,,,,,,,
+cell_move,未注|||,大理州（县级未落）|||,,county,婚礼/回门,未标,未注,7,,,,,,,,
+cell_move,未注|||,大理市|大理镇||三月街会场（大理古城西侧苍山脚下）,,site,三月街,未标,未注,12,,,,,,,,
+cell_move,未注|||,洱源县|凤羽镇||,,town,未注,未标,未注,1,,,,,,,,
+cell_move,鹤庆县|||,大理市|大理镇||三月街会场（大理古城西侧苍山脚下）,,site,三月街,未标,未注,1,,,,,,,,

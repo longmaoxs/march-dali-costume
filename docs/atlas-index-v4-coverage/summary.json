@@ -1,0 +1,500 @@
+{
+  "built_from": {
+    "v3_records": "atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv",
+    "v3_head": "97274a3",
+    "r16_xz": "atlas-collection-r7/docs/atlas-collection-r16-xizhou-gaps",
+    "r16_xz_head": "7884e51",
+    "r16_lj": "atlas-evidence-index/docs/atlas-collection-r16-lake-jianchuan-gaps",
+    "r16_lj_head": "8319b37",
+    "lit": "atlas-evidence-index/docs/atlas-branch-history/literature-by-branch.tsv"
+  },
+  "records_total": 1916,
+  "records_counted": 1811,
+  "records_not_counted": 105,
+  "dup_hits": 0,
+  "unique_sha": 1811,
+  "locations": 106,
+  "cells_total": 57664,
+  "cells_evidence": 312,
+  "cells_zero": 57352,
+  "fallback_distribution": {
+    "county": 689,
+    "village": 386,
+    "unattributed": 363,
+    "town": 358,
+    "site": 15
+  },
+  "fallback_by_grade": {
+    "county": {
+      "C": 650,
+      "D": 23,
+      "B": 15,
+      "A": 1
+    },
+    "village": {
+      "C": 49,
+      "B": 160,
+      "A": 171,
+      "D": 6
+    },
+    "unattributed": {
+      "D": 343,
+      "B": 10,
+      "A": 7,
+      "C": 3
+    },
+    "town": {
+      "C": 307,
+      "D": 7,
+      "B": 39,
+      "A": 5
+    },
+    "site": {
+      "C": 3,
+      "D": 12
+    }
+  },
+  "placement_rule_distribution": {
+    "R6": 689,
+    "R2": 49,
+    "R7": 363,
+    "R5": 358,
+    "R1": 337,
+    "R4": 15
+  },
+  "unattributed_counted": 363,
+  "unreachable_by_category": {
+    "caption_no_village": 49,
+    "site_not_in_village": 25,
+    "visitor_only": 3,
+    "no_such_occasion": 6
+  },
+  "unreachable_total": 83,
+  "gaps_actionable": 594,
+  "gaps_unreachable": 58,
+  "gaps_tier": {
+    "P1": 6,
+    "P2": 355,
+    "P3": 75,
+    "P4": 158
+  },
+  "top20": [
+    {
+      "priority_rank": 1,
+      "county": "洱源县",
+      "town": "茈碧湖镇",
+      "village": "梨园村",
+      "site": "",
+      "occasion": "栽秧会/开秧门",
+      "priority_score": 60,
+      "priority_tier": "P1",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 2,
+      "county": "洱源县",
+      "town": "茈碧湖镇",
+      "village": "梨园村",
+      "site": "",
+      "occasion": "火把节",
+      "priority_score": 60,
+      "priority_tier": "P1",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 3,
+      "county": "大理市",
+      "town": "喜洲镇",
+      "village": "",
+      "site": "庆洞（神都）",
+      "occasion": "绕三灵",
+      "priority_score": 60,
+      "priority_tier": "P1",
+      "core": "no",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 4,
+      "county": "大理市",
+      "town": "大理镇",
+      "village": "",
+      "site": "河矣城（洱海神祠）",
+      "occasion": "绕三灵",
+      "priority_score": 60,
+      "priority_tier": "P1",
+      "core": "no",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 5,
+      "county": "大理市",
+      "town": "大理镇",
+      "village": "",
+      "site": "马久邑（绕三灵站点）",
+      "occasion": "绕三灵",
+      "priority_score": 60,
+      "priority_tier": "P1",
+      "core": "no",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 6,
+      "county": "大理市",
+      "town": "喜洲镇",
+      "village": "",
+      "site": "喜洲（绕三灵站点）",
+      "occasion": "绕三灵",
+      "priority_score": 60,
+      "priority_tier": "P1",
+      "core": "no",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 7,
+      "county": "大理市",
+      "town": "银桥镇",
+      "village": "西城尾村",
+      "site": "",
+      "occasion": "其他节庆",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 7,
+      "village_images_total": 1
+    },
+    {
+      "priority_rank": 8,
+      "county": "大理市",
+      "town": "银桥镇",
+      "village": "西城尾村",
+      "site": "",
+      "occasion": "表演/舞台",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 7,
+      "village_images_total": 1
+    },
+    {
+      "priority_rank": 9,
+      "county": "大理市",
+      "town": "湾桥镇",
+      "village": "古生村",
+      "site": "",
+      "occasion": "其他节庆",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 7,
+      "village_images_total": 3
+    },
+    {
+      "priority_rank": 10,
+      "county": "大理市",
+      "town": "挖色镇",
+      "village": "康廊村",
+      "site": "",
+      "occasion": "日常",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 11,
+      "county": "大理市",
+      "town": "挖色镇",
+      "village": "康廊村",
+      "site": "",
+      "occasion": "赶街/集市",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 12,
+      "county": "大理市",
+      "town": "大理镇",
+      "village": "才村",
+      "site": "",
+      "occasion": "日常",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 13,
+      "county": "大理市",
+      "town": "大理镇",
+      "village": "才村",
+      "site": "",
+      "occasion": "赶街/集市",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 14,
+      "county": "大理市",
+      "town": "喜洲镇",
+      "village": "桃源村",
+      "site": "",
+      "occasion": "日常",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 15,
+      "county": "大理市",
+      "town": "喜洲镇",
+      "village": "桃源村",
+      "site": "",
+      "occasion": "赶街/集市",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 16,
+      "county": "大理市",
+      "town": "大理镇",
+      "village": "龙龛村",
+      "site": "",
+      "occasion": "日常",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 17,
+      "county": "大理市",
+      "town": "大理镇",
+      "village": "龙龛村",
+      "site": "",
+      "occasion": "赶街/集市",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 18,
+      "county": "洱源县",
+      "town": "茈碧湖镇",
+      "village": "梨园村",
+      "site": "",
+      "occasion": "日常",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 19,
+      "county": "洱源县",
+      "town": "茈碧湖镇",
+      "village": "梨园村",
+      "site": "",
+      "occasion": "赶街/集市",
+      "priority_score": 59,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 0,
+      "village_images_total": 0
+    },
+    {
+      "priority_rank": 20,
+      "county": "大理市",
+      "town": "喜洲镇",
+      "village": "城北村",
+      "site": "",
+      "occasion": "祭仪/供物",
+      "priority_score": 58,
+      "priority_tier": "P2",
+      "core": "yes",
+      "lit_count": 26,
+      "village_images_total": 7
+    }
+  ],
+  "county_rank": [
+    {
+      "county": "大理市",
+      "rankable": "yes",
+      "images_counted": 304,
+      "village_points": 25,
+      "town_points": 6,
+      "county_points": 1,
+      "site_points": 5,
+      "locations_total": 37
+    },
+    {
+      "county": "大理州（县级未落）",
+      "rankable": "no",
+      "images_counted": 235,
+      "village_points": 0,
+      "town_points": 0,
+      "county_points": 1,
+      "site_points": 0,
+      "locations_total": 1
+    },
+    {
+      "county": "鹤庆县",
+      "rankable": "yes",
+      "images_counted": 201,
+      "village_points": 2,
+      "town_points": 4,
+      "county_points": 1,
+      "site_points": 0,
+      "locations_total": 7
+    },
+    {
+      "county": "剑川县",
+      "rankable": "yes",
+      "images_counted": 174,
+      "village_points": 6,
+      "town_points": 4,
+      "county_points": 1,
+      "site_points": 0,
+      "locations_total": 11
+    },
+    {
+      "county": "洱源县",
+      "rankable": "yes",
+      "images_counted": 153,
+      "village_points": 11,
+      "town_points": 6,
+      "county_points": 1,
+      "site_points": 0,
+      "locations_total": 18
+    },
+    {
+      "county": "宾川县",
+      "rankable": "yes",
+      "images_counted": 152,
+      "village_points": 3,
+      "town_points": 1,
+      "county_points": 1,
+      "site_points": 0,
+      "locations_total": 5
+    },
+    {
+      "county": "兰坪县",
+      "rankable": "yes",
+      "images_counted": 86,
+      "village_points": 4,
+      "town_points": 3,
+      "county_points": 1,
+      "site_points": 0,
+      "locations_total": 8
+    },
+    {
+      "county": "云龙县",
+      "rankable": "yes",
+      "images_counted": 69,
+      "village_points": 3,
+      "town_points": 4,
+      "county_points": 1,
+      "site_points": 0,
+      "locations_total": 8
+    },
+    {
+      "county": "海外馆藏（州外）",
+      "rankable": "no",
+      "images_counted": 19,
+      "village_points": 0,
+      "town_points": 0,
+      "county_points": 1,
+      "site_points": 0,
+      "locations_total": 1
+    },
+    {
+      "county": "弥渡县",
+      "rankable": "yes",
+      "images_counted": 18,
+      "village_points": 2,
+      "town_points": 0,
+      "county_points": 0,
+      "site_points": 0,
+      "locations_total": 2
+    },
+    {
+      "county": "巍山县",
+      "rankable": "yes",
+      "images_counted": 13,
+      "village_points": 0,
+      "town_points": 1,
+      "county_points": 1,
+      "site_points": 0,
+      "locations_total": 2
+    },
+    {
+      "county": "祥云县",
+      "rankable": "yes",
+      "images_counted": 12,
+      "village_points": 2,
+      "town_points": 0,
+      "county_points": 0,
+      "site_points": 0,
+      "locations_total": 2
+    },
+    {
+      "county": "漾濞县",
+      "rankable": "yes",
+      "images_counted": 6,
+      "village_points": 2,
+      "town_points": 0,
+      "county_points": 0,
+      "site_points": 0,
+      "locations_total": 2
+    },
+    {
+      "county": "玉龙县（州外）",
+      "rankable": "yes",
+      "images_counted": 4,
+      "village_points": 0,
+      "town_points": 1,
+      "county_points": 0,
+      "site_points": 0,
+      "locations_total": 1
+    },
+    {
+      "county": "永平县",
+      "rankable": "yes",
+      "images_counted": 2,
+      "village_points": 0,
+      "town_points": 1,
+      "county_points": 0,
+      "site_points": 0,
+      "locations_total": 1
+    }
+  ],
+  "v3_reference": {
+    "cells_total": 55488,
+    "cells_evidence": 324,
+    "records_counted": 1756
+  }
+}
