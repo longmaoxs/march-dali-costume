@@ -1,0 +1,588 @@
+record_id,family_id,county,branch,dedup_decision,net_new,strict_delta,publishable_delta,old_exact_sha_match,old_dhash64_nearest_distance,note
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,9,尺寸/比例不适（896x300）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,10,尺寸/比例不适（641x362）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-01
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,18,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,14,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,15,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,14,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,14,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,18,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,19,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,18,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,15,尺寸/比例不适（641x361）或页面装饰图
+,BC-JZS-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,13,旧账无同图；纳入 R18-BC-02
+,BC-JZS-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,5,旧台账最近 dHash 距离 5
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-03
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-04
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,BC-JZS-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-05
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,14,尺寸/比例不适（800x362）或页面装饰图
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,11,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JNZ-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JNZ-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JNZ-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JNZ-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JNZ-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JNZ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,13,旧账无同图；纳入 R18-BC-07
+,BC-JNZ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-08
+,BC-JNZ-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JNZ-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JNZ-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JNZ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-BC-09
+,BC-DY-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-10
+,BC-DY-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-11
+,BC-DY-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,18,旧账无同图；纳入 R18-BC-12
+,BC-DY-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-13
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,3,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,8,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,0,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,4,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,4,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,1,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,5,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,2,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,3,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,3,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,3,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,3,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,3,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,1,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,4,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,1,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,1,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,2,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,3,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,2,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,1,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,4,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,4,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,7,旧账无同图；纳入 R18-BC-14
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,5,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,1,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,2,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,4,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,5,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,1,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,2,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,4,图源 URL 已见旧台账
+,BC-DY-02,,binchuan-xiangyun-midu,old-url,0,0,0,0,4,图源 URL 已见旧台账
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,8,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,11,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-15
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（960x371）或页面装饰图
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-16
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-17
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,9,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-BC-18
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-19
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-20
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-21
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,18,旧账无同图；纳入 R18-BC-22
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-23
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,18,旧账无同图；纳入 R18-BC-24
+,BC-DY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-25
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（500x401）或页面装饰图
+,BC-CX-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-CX-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-26
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-27
+,BC-CX-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,13,旧账无同图；纳入 R18-BC-28
+,BC-CX-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-29
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,9,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-30
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-03,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-CX-03,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-CX-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-BC-31
+,BC-CX-03,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,5,旧台账最近 dHash 距离 5
+,BC-CX-03,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-CX-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-32
+,BC-CX-03,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,13,本批内重复：BC-CX-02/BC-CX-02-18.jpg
+,BC-CX-03,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,10,本批内重复：BC-CX-02/BC-CX-02-17.jpg
+,BC-CX-03,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,18,本批内重复：BC-CX-02/BC-CX-02-14.jpg
+,BC-CX-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-CX-04,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-33
+,BC-CX-04,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-CX-04,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-CX-04,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-CX-04,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-CX-04,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,16,本批内重复：BC-CX-02/BC-CX-02-19.jpg
+,BC-CX-04,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-CX-04,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,17,本批内重复：BC-CX-02/BC-CX-02-09.jpg
+,BC-CX-04,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,5,旧台账最近 dHash 距离 5
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,5,旧台账最近 dHash 距离 5
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,BC-BLOG-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,7,尺寸/比例不适（440x582）或页面装饰图
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,7,尺寸/比例不适（440x585）或页面装饰图
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,XY-HD-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,XY-HD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-HD-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,XY-HD-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,XY-HD-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,XY-HD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,11,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-HD-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-XY-62
+,XY-HD-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,12,旧账无同图；纳入 R18-XY-63
+,XY-HD-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,XY-HD-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,12,旧账无同图；纳入 R18-XY-64
+,XY-HD-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-XY-65
+,XY-HD-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,XY-HD-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-XY-66
+,XY-HD-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,13,旧账无同图；纳入 R18-XY-67
+,XY-HD-02,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,16,画面族属为彝族（七宣村哑巴节），非白族服饰，另册处理
+,XY-HD-02,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,15,画面族属为彝族（七宣村哑巴节），非白族服饰，另册处理
+,XY-HD-02,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,17,画面族属为彝族（七宣村哑巴节），非白族服饰，另册处理
+,XY-HD-02,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,16,画面族属为彝族（七宣村哑巴节），非白族服饰，另册处理
+,XY-HD-02,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,17,画面族属为彝族（七宣村哑巴节），非白族服饰，另册处理
+,XY-HD-02,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,18,画面族属为彝族（七宣村哑巴节），非白族服饰，另册处理
+,XY-HD-03,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（475x437）或页面装饰图
+,XY-HD-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-HD-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-HD-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-HD-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-HD-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-HD-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-MD-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,18,旧账无同图；纳入 R18-XY-68
+,XY-MD-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-XY-69
+,XY-MD-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-XY-70
+,XY-YNY-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-YNY-01,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,15,本批内重复：XY-YNY-01/XY-YNY-01-00.jpg
+,XY-YNY-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-YNY-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-YNY-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-YNY-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,20,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-YNY-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-YNY-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-YNY-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-XY-73
+,XY-SL-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-XY-71
+,XY-SL-01,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,16,本批内重复：XY-SL-01/XY-SL-01-00.jpg
+,XY-SL-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,12,旧账无同图；纳入 R18-XY-72
+,XY-SL-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-SL-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-CNR-01,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,15,画面族属为彝族（天峰山歌会），非白族服饰，另册处理
+,XY-CNR-01,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,12,画面族属为彝族（天峰山歌会），非白族服饰，另册处理
+,XY-CNR-01,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,20,画面族属为彝族（天峰山歌会），非白族服饰，另册处理
+,XY-CNR-01,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,17,画面族属为彝族（天峰山歌会），非白族服饰，另册处理
+,XY-CNR-01,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,17,画面族属为彝族（天峰山歌会），非白族服饰，另册处理
+,XY-CNR-01,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,12,画面族属为彝族（天峰山歌会），非白族服饰，另册处理
+,XY-CNR-01,,binchuan-xiangyun-midu,excluded-scope-ethnicity,0,0,0,0,14,画面族属为彝族（天峰山歌会），非白族服饰，另册处理
+,MD-MZ-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,MD-MZ-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,MD-MZ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-MD-78
+,MD-MZ-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,MD-MZ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-MD-79
+,MD-MZ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-MD-80
+,MD-MZ-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,MD-MZ-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-MD-81
+,MD-MZ-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,MD-MZ-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,MD-MZ-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,MD-MZ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-MD-82
+,MD-MZ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-MD-83
+,MD-MZ-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,MD-MZ-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,MD-MZ-02,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,18,尺寸/比例不适（540x360）或页面装饰图
+,MD-MZ-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,MD-MZ-02,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,15,尺寸/比例不适（540x360）或页面装饰图
+,MD-MZ-03,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,MD-MZ-03,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,15,尺寸/比例不适（600x330）或页面装饰图
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,10,尺寸/比例不适（600x336）或页面装饰图
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,14,尺寸/比例不适（600x337）或页面装饰图
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（450x600）或页面装饰图
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,15,尺寸/比例不适（600x337）或页面装饰图
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（600x333）或页面装饰图
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MZ-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-YJ-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-MD-84
+,MD-HY-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,GEN-ZY-01,,binchuan-xiangyun-midu,old-url,0,0,0,0,2,图源 URL 已见旧台账
+,GEN-ZY-01,,binchuan-xiangyun-midu,old-url,0,0,0,0,3,图源 URL 已见旧台账
+,GEN-ZY-01,,binchuan-xiangyun-midu,old-url,0,0,0,0,5,图源 URL 已见旧台账
+,GEN-ZY-01,,binchuan-xiangyun-midu,old-url,0,0,0,0,2,图源 URL 已见旧台账
+,GEN-ZY-01,,binchuan-xiangyun-midu,old-url,0,0,0,0,2,图源 URL 已见旧台账
+,GEN-ZY-01,,binchuan-xiangyun-midu,net-new,1,0,0,0,7,旧账无同图；纳入 R18-ZY-121
+,GEN-ZY-01,,binchuan-xiangyun-midu,old-url,0,0,0,0,3,图源 URL 已见旧台账
+,GEN-ZY-02,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（1080x410）或页面装饰图
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,BC-BLOG-02,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,7,尺寸/比例不适（440x590）或页面装饰图
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,5,旧台账最近 dHash 距离 5
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,5,旧台账最近 dHash 距离 5
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,5,旧台账最近 dHash 距离 5
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-BLOG-02,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,7,尺寸/比例不适（440x583）或页面装饰图
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,5,旧台账最近 dHash 距离 5
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,BC-BLOG-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,1,旧台账最近 dHash 距离 1
+,BC-DY-06,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-DY-06,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,8,本批内重复：BC-DY-02/BC-DY-02-03.jpg
+,BC-DY-06,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-DY-06,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-DY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-96
+,BC-DY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-BC-97
+,BC-DY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-98
+,BC-DY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,19,旧账无同图；纳入 R18-BC-99
+,BC-DY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-100
+,BC-DY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-101
+,BC-DY-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-DY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-102
+,BC-DY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-103
+,BC-DY-06,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-DY-06,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,4,旧台账最近 dHash 距离 4
+,BC-JZS-05,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-JZS-05,,binchuan-xiangyun-midu,net-new,1,0,0,0,13,旧账无同图；纳入 R18-BC-104
+,BC-JZS-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-05,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-105
+,BC-JZS-05,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-106
+,BC-JZS-05,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-BC-107
+,BC-JZS-05,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-108
+,BC-JZS-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,7,尺寸/比例不适（1080x393）或页面装饰图
+,BC-JZS-05,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,5,旧台账最近 dHash 距离 5
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,19,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,18,旧账无同图；纳入 R18-BC-109
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-110
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-111
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,12,旧账无同图；纳入 R18-BC-112
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-BC-113
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-114
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,11,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-115
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,11,旧账无同图；纳入 R18-BC-116
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,11,旧账无同图；纳入 R18-BC-117
+,BC-JZS-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,13,旧账无同图；纳入 R18-BC-118
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-06,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-JZS-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,11,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,19,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,net-new,1,0,0,0,12,旧账无同图；纳入 R18-BC-119
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,19,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-BC-120
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,11,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-JZS-07,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,15,尺寸/比例不适（500x333）或页面装饰图
+,GEN-ZY-04,,binchuan-xiangyun-midu,old-url,0,0,0,0,7,图源 URL 已见旧台账
+,XY-XY-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,XY-XY-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,XY-XY-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,XY-XY-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,XY-XY-02,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,XY-XY-04,,binchuan-xiangyun-midu,net-new,1,0,0,0,11,旧账无同图；纳入 R18-XY-74
+,XY-XY-04,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,15,尺寸/比例不适（660x371）或页面装饰图
+,MD-MD-01,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,0,旧台账最近 dHash 距离 0
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,8,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（520x520）或页面装饰图
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,17,本批内重复：MD-MZ-07/MD-MZ-07-18.jpg
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-MD-01,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,17,本批内重复：MD-MD-01/MD-MD-01-23.jpg
+,BC-PC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-41
+,BC-PC-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-02,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（641x361）或页面装饰图
+,BC-PC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-42
+,BC-PC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-43
+,BC-PC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-44
+,BC-PC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-45
+,BC-PC-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-03,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-PC-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,7,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-03,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,14,尺寸/比例不适（2846x807）或页面装饰图
+,BC-PC-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-46
+,BC-PC-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-47
+,BC-PC-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-48
+,BC-PC-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-BC-49
+,BC-PC-03,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,16,本批内重复：BC-PC-02/BC-PC-02-08.jpg
+,BC-PC-03,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,15,本批内重复：BC-PC-02/BC-PC-02-12.jpg
+,BC-PC-03,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,17,本批内重复：BC-PC-02/BC-PC-02-04.jpg
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,14,尺寸/比例不适（750x320）或页面装饰图
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,19,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-50
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,19,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-PC-05,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-ZC-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,2,旧台账最近 dHash 距离 2
+,BC-ZC-02,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,6,旧台账最近 dHash 距离 6
+,BC-ZC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,18,旧账无同图；纳入 R18-BC-51
+,BC-ZC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-52
+,BC-ZC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,9,旧账无同图；纳入 R18-BC-53
+,BC-ZC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,12,旧账无同图；纳入 R18-BC-54
+,BC-ZC-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-ZC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-55
+,BC-ZC-02,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-ZC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,13,旧账无同图；纳入 R18-BC-56
+,BC-ZC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-BC-57
+,BC-ZC-02,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-58
+,BC-ZC-03,,binchuan-xiangyun-midu,old-near-dhash,0,0,0,0,3,旧台账最近 dHash 距离 3
+,BC-ZC-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,13,旧账无同图；纳入 R18-BC-59
+,BC-ZC-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,12,旧账无同图；纳入 R18-BC-60
+,BC-ZC-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-ZC-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-BC-61
+,BC-ZC-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（552x736）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,15,尺寸/比例不适（553x311）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,14,尺寸/比例不适（552x369）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,9,尺寸/比例不适（553x370）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,15,尺寸/比例不适（553x830）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,18,尺寸/比例不适（553x369）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,12,尺寸/比例不适（553x369）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,13,尺寸/比例不适（550x367）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（553x737）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（553x369）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（551x413）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（554x369）或页面装饰图
+,XY-XY-05,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,16,尺寸/比例不适（553x369）或页面装饰图
+,XY-XY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-XY-75
+,XY-XY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-XY-76
+,XY-XY-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-XY-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-XY-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-XY-06,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,XY-XY-06,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-XY-77
+,MD-MD-02,,binchuan-xiangyun-midu,excluded-invalid,0,0,0,0,17,尺寸/比例不适（1000x380）或页面装饰图
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-MD-91
+,MD-HY-03,,binchuan-xiangyun-midu,batch-duplicate,0,0,0,0,17,本批内重复：MD-HY-03/MD-HY-03-00.jpg
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,18,旧账无同图；纳入 R18-MD-92
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-MD-93
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,18,旧账无同图；纳入 R18-MD-94
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,15,旧账无同图；纳入 R18-MD-95
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,12,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,18,旧账无同图；纳入 R18-MD-85
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-MD-86
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,16,旧账无同图；纳入 R18-MD-87
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,14,旧账无同图；纳入 R18-MD-88
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,13,旧账无同图；纳入 R18-MD-89
+,MD-HY-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-MD-90
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,13,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,19,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,15,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,17,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,18,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,19,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-HY-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,16,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,0,SHA-256 与旧台账完全相同
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,2,SHA-256 与旧台账完全相同
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,3,SHA-256 与旧台账完全相同
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,2,SHA-256 与旧台账完全相同
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,4,SHA-256 与旧台账完全相同
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,2,SHA-256 与旧台账完全相同
+,BC-BLOG-01,,binchuan-xiangyun-midu,old-exact-sha,0,0,0,1,4,SHA-256 与旧台账完全相同
+,MD-JL-03,,binchuan-xiangyun-midu,excluded-no-costume,0,0,0,0,14,审图未见可辨白族服饰构件（风景／食物／器物／海报／人物过小）
+,MD-JL-03,,binchuan-xiangyun-midu,net-new,1,0,0,0,17,旧账无同图；纳入 R18-MD-06
