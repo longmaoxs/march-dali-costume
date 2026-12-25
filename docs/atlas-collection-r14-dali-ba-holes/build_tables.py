@@ -37,7 +37,7 @@ GRADE = {
 
 def w(name, header, rows):
     with open(os.path.join(HERE, name), 'w', newline='', encoding='utf-8') as f:
-        wr = csv.writer(f)
+        wr = csv.writer(f, lineterminator='\n')
         wr.writerow(header)
         wr.writerows(rows)
     print('%-16s %d rows' % (name, len(rows)))
