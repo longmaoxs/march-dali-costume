@@ -1,0 +1,78 @@
+seq,log_date,county,township,query,channel,url,status,net_new,families,note
+1,2026-12-25,宾川县,平川镇,宾川 平川 文化惠民 非遗展示,宾川县文化馆（超星门户）,"https://binchuan-szwhg.chaoxing.com/portal/category/read/?id=895&nid=43,147",no-net-new,0,BC-PC-01,平川狮灯、剪纸、刺绣、篾编等县级非遗展演
+2,2026-12-25,宾川县,州城镇,州城镇 文艺汇演 元宵 宾川,宾川县融媒体中心（看宾川）,http://www.bcrmtzx.com/folder120/folder121/folder132/2023-02-06/gIGMXU9MfbCJFBld.html,no-net-new,0,BC-ZC-01,州城镇9支村文艺队元宵汇演
+3,2026-12-25,宾川县,鸡足山镇,鸡足山 朝山调 非遗进景区 宾川,腾讯新闻·今日宾川,https://news.qq.com/rain/a/20230221A09K2C00,kept,2,BC-JZS-01,沙址寺前村朝山调传承人张丽英，朝山节洗心桥
+4,2026-12-25,宾川县,鸡足山镇,徐霞客 朝山节 宾川 鸡足山,宾川县融媒体中心（看宾川）,http://www.bcrmtzx.com/folder50/folder57/2023-11-21/JXkzJtWkceId6llJ.html,kept,3,BC-JZS-02,朝山节、饮光法会图文
+5,2026-12-25,宾川县,鸡足山镇,朝山调 鸡足山 保护区,关注森林网,http://www.isenlin.cn/sf_14C2B4CC45584647AA16D2ECD4BF2704_209_A952252C215.html,no-net-new,0,BC-JZS-03,朝山调、朝山队伍
+6,2026-12-25,宾川县,鸡足山镇,鸡足山朝山会 云南省文化和旅游厅,云南省文化和旅游厅,https://dct.yn.gov.cn/ggfw/jqhd/201912/t20191217_1796883.html,no-net-new,0,BC-JZS-04,朝山会民俗总述
+7,2026-12-25,宾川县,金牛镇,金牛镇 非遗进社区 宾川,宾川县融媒体中心（看宾川）,http://www.bcrmtzx.com/folder50/folder57/2023-12-07/Zos8OKTEMqYMJPIN.html,kept,3,BC-JNZ-01,李相社区、牛井社区文艺队白族霸王鞭
+8,2026-12-25,宾川县,大营镇,萂村 天子节 龙腾狮舞 宾川 千年古邑,网易·大理,https://www.163.com/dy/article/JNE4NA1V0514TQ48.html,kept,4,BC-DY-01,萂村邑尾村接本主（正月初四）
+9,2026-12-25,宾川县,大营镇,萂村 黑家邑 接本主 非遗宾川,宾川县融媒体中心（看宾川）,http://www.bcrmtzx.com/folder120/folder121/folder138/2026-02-10/YZebCwsjPTNCEOnr.html,kept,1,BC-DY-02,黑家邑接本主、莲池会、圣谕坛
+10,2026-12-25,宾川县,大营镇,萂中 本主庙 萂村 白族,腾讯新闻·今日宾川,https://news.qq.com/rain/a/20250711A08DIX00,kept,11,BC-DY-03,萂中村本主节（正月十二）、霸王鞭
+11,2026-12-25,宾川县,大营镇,宾川萂村本主节 大理日报,大理日报,https://dalidaily.dlzrm.cn/pad/202508/13/content_72800.html,no-net-new,0,BC-DY-04,萂尾村、萂中村迎送本主
+12,2026-12-25,宾川县,大营镇,萂村 天子节 白族古邑,手机搜狐网,https://m.sohu.com/a/858684182_121106902/,no-net-new,0,BC-DY-05,萂村天子节（正月十五）
+13,2026-12-25,宾川县,大营镇,宾川 绣郎 张鸿林 白族刺绣,云南网,https://m.yunnan.cn/system/2025/06/16/033514626.shtml,no-net-new,0,BC-CX-01,萂村白族刺绣、绣娘
+14,2026-12-25,宾川县,大营镇,宾川 00后 绣郎 非遗 潮起来,腾讯新闻·今日宾川,http://news.qq.com/rain/a/20250512A08BKA00,kept,5,BC-CX-02,萂村刺绣、虎头帽、白族新娘装
+15,2026-12-25,宾川县,大营镇,宾川 绣郎 00后 非遗,风花雪月网（大理州融媒体）,https://www.dlzrm.cn/daliwenl/2025/0520/47593.html,kept,2,BC-CX-03,萂村刺绣工作照
+16,2026-12-25,宾川县,大营镇,当00后遇上非遗 宾川,云南日报-云新闻,https://www.yndaily.com/html/2025/yunxinwen_0516/134913.html,kept,1,BC-CX-04,萂村刺绣场景
+17,2026-12-25,宾川县,县内乡镇原文未注,大理 白族人像 摄影 博客 图集,新浪博客（墨雨清风转载）,https://blog.sina.cn/dpool/blog/s/blog_4a07414701030ayg.html,no-net-new,0,BC-BLOG-01,公开摄影博客图集，含宾川白族人像数幅
+18,2026-12-25,祥云县,禾甸镇,祥云 禾甸 刺绣 指尖上的振兴路,云南网,https://m.yunnan.cn/system/2021/05/13/031447438.shtml,kept,6,XY-HD-01,禾甸大营村七宣刺绣、熊桂存
+19,2026-12-25,祥云县,禾甸镇,七宣村 乡村CEO 祥云,云南日报网,https://www.yndaily.com/html/2024/yunxinwen_1016/129768.html,no-net-new,0,XY-HD-02,七宣村哑巴节队伍（彝族为主）
+20,2026-12-25,祥云县,禾甸镇,新兴苴 桃花 禾甸,关注森林网,http://www.isenlin.cn/sf_778D450BFDED4C22B9A8E4C8F1C929C7_209_31F1CEED749.html,no-net-new,0,XY-HD-03,新兴苴村桃花集市
+21,2026-12-25,祥云县,禾甸镇,禾甸镇 新春庙会 祥云,云南网,https://m.yunnan.cn/system/2023/01/31/032447281.shtml,no-net-new,0,XY-HD-04,新泽村万寿寺庙会集市、白族花灯舞狮
+22,2026-12-25,祥云县,米甸镇,米甸 火把节 民族团结 祥云,中共中央统一战线工作部,https://www.zytzb.gov.cn/zytzb/2026-08/10/article_15623.shtml,kept,2,XY-MD-01,米甸镇火把节（六月二十五）
+23,2026-12-25,祥云县,米甸镇,米甸 火把 团圆 云南网,云南网,https://m.yunnan.cn/system/2026/08/11/034118924.shtml,kept,1,XY-MD-02,米甸火把节人流
+24,2026-12-25,祥云县,米甸镇,祥云 尝新节 庆丰收,人民网,http://m.people.cn/n4/2019/0918/c3309-13205295.html,no-net-new,0,XY-MD-03,自羌朗波罗村尝新节
+25,2026-12-25,祥云县,米甸镇,米甸 街头 野菜 祥云,今日头条·祥云融媒,http://m.toutiao.com/group/7111878464382403106/,no-net-new,0,XY-MD-04,米甸街赶街（四天一街）
+26,2026-12-25,祥云县,云南驿镇,云南驿镇 弦歌 古韵 祥云,新浪财经（祥云时讯）,http://finance.sina.cn/2026-12-05/detail-inkcanyu4838797.d.html,no-net-new,0,XY-YNY-01,左所村洞经音乐体验
+27,2026-12-25,祥云县,云南驿镇,李传富 彩云 民间艺人 祥云,云南网,https://m.yunnan.cn/system/2022/10/25/032325941.shtml,kept,1,XY-YNY-02,云南驿古镇民俗摄影者
+28,2026-12-25,祥云县,沙龙镇,沙龙镇 重阳 祥云,新浪财经（祥云时讯）,http://finance.sina.cn/2026-10-19/detail-inivueui7646745.d.html,kept,2,XY-SL-01,青海营村重阳文艺演出
+29,2026-12-25,祥云县,祥城镇,祥云 民族团结 云南之源,央广网,http://www.cnr.cn/yn/rdzt/dlqszn/tjfj/20261117/t20261117_527876054.shtml,no-net-new,0,XY-CNR-01,天峰山歌会（彝族）、祥云非遗
+30,2026-12-25,弥渡县,密祉镇,密祉 花灯 元宵 非遗 云南网,云南网大理频道,http://dali.yunnan.cn/system/2026/03/06/033902022.shtml,kept,6,MD-MZ-01,密祉元宵灯会灯班上会
+31,2026-12-25,弥渡县,密祉镇,密祉 元宵节 小河淌水 中新网,中国新闻网,http://www.chinanews.com.cn/m/sh/2017/02-11/8147348.shtml,no-net-new,0,MD-MZ-02,密祉村民盛装闹元宵唱花灯
+32,2026-12-25,弥渡县,密祉镇,密祉元宵灯会 茶马古道,腾讯新闻,http://news.qq.com/rain/a/20260303A0620X00,no-net-new,0,MD-MZ-03,10支灯班汇聚密祉花灯广场
+33,2026-12-25,弥渡县,密祉镇,东方花灯狂欢节 弥渡 开屏新闻,今日头条·开屏新闻,http://m.toutiao.com/group/7339176373225030184/,no-net-new,0,MD-MZ-04,密祉灯会龙灯
+34,2026-12-25,弥渡县,密祉镇,茶马古道 元宵灯会 三百年 弥渡,手机搜狐网,https://m.sohu.com/a/858844107_121106902/,no-net-new,0,MD-MZ-05,各村灯班游街
+35,2026-12-25,弥渡县,密祉镇,弥渡 花灯 乡土情 光明日报,光明日报,https://epaper.gmw.cn/gmrb/html/2024-02/25/nw.D110000gmrb_20240225_1-10.htm,no-net-new,0,MD-MZ-06,密祉元宵灯会舞龙
+36,2026-12-25,弥渡县,密祉镇,弥渡 小河淌水 故乡 政协,云南省政协,https://www.ynzx.gov.cn/extend2/270498.jhtml,no-net-new,0,MD-MZ-07,密祉文盛街珍珠泉
+37,2026-12-25,弥渡县,寅街镇,寅街镇 非遗传习所 弥渡,大理日报,https://dalidaily.dlzrm.cn/pad/202506/13/content_70881.html,kept,1,MD-YJ-01,莘野村花灯传习所排练
+38,2026-12-25,弥渡县,寅街镇,大庄村 文明乡风 弥渡,云南文明网,http://yn.wenming.cn/2022gb/zsbb/dlz/202403/t20240322_6754213.html,no-net-new,0,MD-YJ-02,大庄村花灯队排演
+39,2026-12-25,弥渡县,红岩镇,红岩镇 白崖 端午 弥渡,今日头条·小河淌水号,http://m.toutiao.com/group/7654034696929608242/,no-net-new,0,MD-HY-01,红岩镇白崖城端午游百病民俗活动
+40,2026-12-25,弥渡县,红岩镇,红岩 弥渡 故乡 图文,手机搜狐网,https://m.sohu.com/a/235626683_99901123/,no-net-new,0,MD-HY-02,红岩镇观音寺庙会（毕摩、大王操兵）
+41,2026-12-25,弥渡县,苴力镇,苴力 桃花文化旅游活动 弥渡,今日头条·小河淌水号,http://m.toutiao.com/group/7615057951027413538/,no-net-new,0,MD-JL-01,雾本村桃花节文艺演出
+42,2026-12-25,弥渡县,苴力镇,弥渡 苴力上村 村晚 花灯文艺队,今日头条·云南网,http://m.toutiao.com/group/6523785335934026247/,no-net-new,0,MD-JL-02,苴力上村老年花灯文艺队村晚
+43,2026-12-25,大理州（原文未注县）,州级,栽秧会 云南 芒种 民俗,云南省文化和旅游厅,https://dct.yn.gov.cn/ztzl/2022n/zayn/202206/t20220606_1824743.html,kept,1,GEN-ZY-01,栽秧会秧旗下跳霸王鞭
+44,2026-12-25,大理州（原文未注县）,州级,栽秧会 大理 乡村愁带,大理文旅,http://m.daliwenlv.com/p/4132.html,no-net-new,0,GEN-ZY-02,栽秧会田间
+45,2026-12-25,大理州（原文未注县）,州级,芒种 大理 栽秧,今日头条·大理融媒,http://m.toutiao.com/group/7376912999216398859/,no-net-new,0,GEN-ZY-03,开秧门秧官
+46,2026-12-25,宾川县,县内乡镇原文未注,大理 白族人像 摄影 博客 图集（续）,新浪博客（墨雨清风转载）,https://blog.sina.cn/dpool/blog/s/blog_4a07414701030ayf.html,no-net-new,0,BC-BLOG-02,公开摄影博客图集，含宾川白族人像
+47,2026-12-25,宾川县,大营镇,萂村 白族 火把节 非遗宾川,宾川县融媒体中心（看宾川）,http://www.bcrmtzx.com/folder120/folder121/folder138/2026-05-18/k6QCj4hdj7guBIOM.html,kept,8,BC-DY-06,萂村火把节（六月二十五）
+48,2026-12-25,宾川县,鸡足山镇,沙址村 白族 火把节 鸡足山,宾川县融媒体中心（看宾川）,http://www.bcrmtzx.com/folder50/folder57/2024-07-31/vLTuL0lP2a0Szico.html,kept,5,BC-JZS-05,沙址村火把节
+49,2026-12-25,宾川县,鸡足山镇,鸡足山 火把节 民俗 文旅,宾川县融媒体中心（看宾川）,http://www.bcrmtzx.com/folder50/folder58/2026-08-09/tPhkVdHS94onyYa9.html,kept,10,BC-JZS-06,鸡足山火把燃情之夜
+50,2026-12-25,宾川县,鸡足山镇,鸡足山 火把节 万人,腾讯新闻·今日宾川,https://view.inews.qq.com/a/20250720A07Y4H00,kept,2,BC-JZS-07,鸡足山火把节
+51,2026-12-25,大理州（原文未注县）,州级,白族服饰 大理州人民政府 专题,大理白族自治州人民政府,https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html,no-net-new,0,GEN-ZY-04,坝区/山区白族服饰分型，含图片
+52,2026-12-25,祥云县,县级,祥云 非遗 活态传承,云南网,https://m.yunnan.cn/system/2024/01/19/032915366.shtml,no-net-new,0,XY-XY-01,祥云非遗传习所与展示空间
+53,2026-12-25,祥云县,县级,祥云 白族刺绣 王翠松,云南网,https://m.yunnan.cn/system/2021/03/16/031337249.shtml,no-net-new,0,XY-XY-02,祥云白族刺绣传承人
+54,2026-12-25,祥云县,县级,祥云 文化和自然遗产日,今日头条·祥云融媒,http://m.toutiao.com/group/7651790618188710452/,no-net-new,0,XY-XY-03,祥云非遗展区刺绣
+55,2026-12-25,祥云县,县级,祥云 非遗+文旅 民族团结,云南省文化和旅游厅,https://dct.yn.gov.cn/xwzx/zsdt/202612/t20261208_4397269.html,kept,1,XY-XY-04,祥云非遗集市与手作体验
+56,2026-12-25,弥渡县,县级,弥渡 花灯 旅游 大理,网易·大理,https://www.163.com/dy/article/JN0JLTPT0550AN9P.html,no-net-new,0,MD-MD-01,弥渡龙狮灯班贺新春（青螺古坊）
+57,2026-12-25,大理州（原文未注县）,州级,山路上的赶街人 美篇 云南,美篇,https://www.meipian.cn/5ikwxtu7,no-net-new,0,GEN-ZY-05,山区赶街（乡镇原文未注）
+58,2026-12-25,宾川县,平川镇,平川镇 狮灯 过年 宾川,腾讯新闻·今日宾川,http://news.qq.com/rain/a/20230124A01ZA200,kept,5,BC-PC-02,平川观音寺狮灯（正月初一至十五）
+59,2026-12-25,宾川县,平川镇,大理 平川 过年 狮灯 鹤舞,开屏新闻,https://www.ccwb.cn/content/202301/23/c612664.html,kept,4,BC-PC-03,平川观音寺狮灯全景
+60,2026-12-25,宾川县,平川镇,千人打歌 狮灯鹤舞 平川,手机搜狐网,https://m.sohu.com/a/768062442_121106902/,no-net-new,0,BC-PC-04,平川第三届民族团结进步打歌盛会
+61,2026-12-25,宾川县,平川镇,古底坝 狮灯 耍狮子 宾川,宾川县融媒体中心（看宾川）,http://www.bcrmtzx.com/folder50/folder101/2023-03-23/F71JUeOZqAzfFyWQ.html,kept,1,BC-PC-05,古底坝狮灯、马鹿白鹤
+62,2026-12-25,宾川县,州城镇,州城镇 物资交流会 花灯 文艺汇演,腾讯新闻·今日宾川,http://news.qq.com/rain/a/20260921A0900100,kept,8,BC-ZC-02,州城镇集市舞台演出
+63,2026-12-25,宾川县,州城镇,州城镇 群众文艺汇演 乡土文化能人,腾讯新闻·今日宾川,http://news.qq.com/rain/a/20261109A0B18N00,kept,3,BC-ZC-03,州城街农贸市场文艺汇演
+64,2026-12-25,宾川县,大营镇,宾川 千年古乐 非遗舞步,新黄河客户端（开屏新闻）,https://www.jinantimes.com.cn/news-107-9207654.html,no-net-new,0,BC-DY-07,萂村邑尾村文昌宫非遗展演
+65,2026-12-25,祥云县,云南驿镇,云南驿古镇 年味 祥云,今日头条·祥云融媒,http://m.toutiao.com/group/7192924985453773316/,no-net-new,0,XY-YNY-03,云南驿古镇文艺队演出
+66,2026-12-25,祥云县,县级,祥云 逛吃 文旅,祥云县人民政府,https://www.xiangyun.gov.cn/xyxrmzf/c106029/pc/content/1987021855473635328/content_1987021855473635328.html,no-net-new,0,XY-XY-05,祥云民族节庆总述，含白族田间图
+67,2026-12-25,祥云县,县级,祥云 春节 民俗 旅游 人次,关注森林网,http://www.isenlin.cn/sf_D5F734B056B84F1892091372FC6A7DAC_209_EC4F5940790.html,kept,3,XY-XY-06,祥云百姓大舞台春节文艺汇演
+68,2026-12-25,祥云县,县级,祥云 春节 民俗 24.01万人次,今日头条·祥云融媒,http://m.toutiao.com/group/7467862474360898067/,no-net-new,0,XY-XY-07,祥云春节民俗巡游
+69,2026-12-25,弥渡县,县级,弥渡花灯戏 大理非遗,大理文旅,http://m.daliwenlv.com/p/2489.html,no-net-new,0,MD-MD-02,弥渡花灯戏图文拼版
+70,2026-12-25,弥渡县,县级,弥渡 老年艺术节 敬老月,今日头条·新浪财经,http://m.toutiao.com/group/7697970501628756514/,no-net-new,0,MD-MD-03,红岩镇白崖古城老年舞蹈队等
+71,2026-12-25,弥渡县,红岩镇,弥渡 重阳 敬老 观音村,新浪财经（微弥渡）,http://finance.sina.cn/2026-10-18/detail-inivrzvi7754537.d.html,kept,11,MD-HY-03,红岩镇罗营村委会观音村重阳花灯队
+72,2026-12-25,弥渡县,苴力镇,弥渡 花灯 敬老院 苴力 人民网,人民网云南频道,http://yn.people.com.cn/n2/2025/0801/c372453-41310197.html,kept,1,MD-JL-03,苴力镇中心敬老院花灯说唱（杨文虹摄）
+73,2026-12-25,弥渡县,苴力镇,白云村 矣者棚 花灯队 苴力,美篇（白云村‘五个一’活动）,https://www.meipian.cn/1ibcb7xe,no-net-new,0,MD-JL-04,白云村矣者棚／小街村“小矣花灯队”
+74,2026-12-25,-,-,baidu.com 站内检索,https://www.baidu.com,https://www.baidu.com,blocked,0,-,返回 227 字节拦截页，无法取图；改用内置通用搜索
+75,2026-12-25,-,-,宾川县融媒体中心首页,http://www.bcrmtzx.com/,http://www.bcrmtzx.com/,error-500,0,-,首页 500；栏目内页可正常抓取
+76,2026-12-25,-,-,今日头条／搜狐部分页,m.toutiao.com / m.sohu.com,m.toutiao.com / m.sohu.com,blocked,0,-,正文可取但图片 0，反爬；改用同稿他站替代
+77,2026-12-25,-,-,光明日报电子版（MD-MZ-06）,epaper.gmw.cn,epaper.gmw.cn,no-image,0,MD-MZ-06,版面为 PDF 拼版，无可取单图
