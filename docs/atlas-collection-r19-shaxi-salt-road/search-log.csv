@@ -1,0 +1,27 @@
+seq,action,query_or_url,items_found,result,blocked_by
+1,search,剑川 沙溪 寺登街 太子会 白族 盛装 图片,8,得今日头条“纪检人镜头”转载入口（正文反爬）与云南网弥井专题,
+2,fetch,http://m.toutiao.com/group/6398660108477923585/,0,反爬壳页，无正文与图片,头条 JS 壳页
+3,search,剑川 石钟山石窟 庙会 白族 妇女 盛装,8,得澎湃《高山顶上这场音乐会》与 2026 歌会数条,
+4,search,剑川 弥沙 盐井 盐马古道 背盐 村民,8,得澎湃/云南网弥井专题、大理文旅弥井图文、大理日报熬盐报道,
+5,fetch,https://m.thepaper.cn/newsDetail_forward_20108343,138,弥井组图 138 条 URL（去重后约 25 张）,需 Referer m.thepaper.cn
+6,fetch,http://m.daliwenlv.com/p/5318.html,83,弥井同源组图，尺寸不同,
+7,fetch,http://www.isenlin.cn/sf_9DCD0789...html,5,熬盐实景 1 帧可用,图片需 Referer isenlin.cn
+8,search,沙溪 寺登街 四方街 白族 老人 赶街 照片,8,得人民网寺登村版面图、新浪博客赶集、腾讯沙溪稿,
+9,fetch,http://ent.people.com.cn/n1/2022/0912/c1012-32524170.html,1,仅整版版面扫描图，图⑨过小,
+10,fetch,http://blog.sina.com.cn/s/blog_6318481801016ak3.html,20,赶街现场但人物均为便装／游客,
+11,search,剑川 沙溪 华丛村,8,未见“华丛村”独立条目；华丛为山名，山麓为华龙村,
+12,search,剑川 象图乡 白族 妇女 服饰 生活 图文 云南网,8,得云南网象图乡专题（织布妇女）、关注森林象图村,
+13,fetch,https://m.yunnan.cn/system/2025/06/02/033500337.shtml,11,织布妇女 2500px，但 sha256 已命中基线,
+14,fetch,https://fzxy.zstu.edu.cn/info/1046/1363.htm,24,采风图版 7 张全部命中基线,
+15,search,剑川 白族 婚礼 沙溪 新娘 传统 服饰 图文,8,得网易影楼组照（剑川兔耳帽段）、州政府服饰长文,
+16,fetch,https://www.163.com/dy/article/KIOA2SPK0550AN9P.html,22,影楼摆拍，仅标县不标村，不入册,
+17,search,剑川 火把节 沙溪 2025 竖火把 村民 图片,8,得腾讯“火把明灭间”组照（苏金泉摄）、新华网火把节通稿,
+18,fetch,http://news.qq.com/rain/a/20250720A046C600,12,仅 1 帧以服饰为主体,文章图在 om_bt 路径，需二次提取
+19,search,石宝山歌会 2026 剑川 开幕 盛装 群众 图片 报道,8,得风花雪月网（州融媒）、七彩云端、州政府三条 2026 现场稿,
+20,fetch,https://www.dlzrm.cn/daliwenl/2026/0909/83987.html,11,2026 歌会现场图 11 张，5 帧入册,
+21,search,沙溪 太子会 2026 巡游 寺登街 报道 图片,8,仅得旅游攻略与美篇，无党媒 2026 太子会成组图,
+22,fetch,https://www.meipian.cn/5br8mit8,82,2025 太子会现场，游客与戏装为主，不入册,
+23,search,剑川 本主节 迎本主 沙溪 村 白族 盛装 图片 报道,8,得州政府“本主节”通栏图（360px）、中国民俗学网石龙村田野（供品图）,
+24,search,剑川 马登镇 白族 妇女 服饰 山区 图文 云南网,8,仅得服饰类型学文本，无带村名图注的实景,
+25,search,石钟山石窟 庙会 朝山 香客 剑川 白族 妇女 图片,8,得中新网剑川通稿（朝山人群伞海）、界面《修缮千年石窟》,
+26,fetch,http://gngj.gog.cn/system/2025/04/29/018717889.shtml,66,新华社沙溪组稿，逐图图注可绑定，4 帧入册,
