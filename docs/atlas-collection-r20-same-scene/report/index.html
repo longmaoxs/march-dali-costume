@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同框证据：同帧的盛装队伍与日常装旁观者（r20-same-scene）</title>
+<style>
+:root{--ink:#1d2129;--mut:#5c6572;--line:#e3e6eb;--bg:#f7f8fa;--acc:#8c2f39;}
+*{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:15px/1.7 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+header{background:#fff;border-bottom:1px solid var(--line);padding:34px 28px 26px}
+.wrap{max-width:1180px;margin:0 auto;min-width:0}
+h1{font-size:26px;line-height:1.35;margin:0 0 10px}
+h2{font-size:20px;margin:38px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--acc)}
+.sub{color:var(--mut);margin:0 0 18px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:20px 0 4px}
+.kpi div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-size:24px;line-height:1.2}
+.kpi span{color:var(--mut);font-size:13px}
+main{padding:8px 28px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:22px 0;display:grid;grid-template-columns:400px minmax(0,1fr)}
+.shot{position:relative;background:#eceff3}
+.shot img{max-width:100%;display:block;width:100%;height:auto}
+.card{align-items:start}
+.rid{position:absolute;left:0;bottom:0;background:rgba(0,0,0,.62);color:#fff;font-size:12px;padding:3px 8px;letter-spacing:.3px}
+.body{padding:18px 22px;min-width:0}
+.body h3{margin:0 0 8px;font-size:17px;line-height:1.5}
+.meta{color:var(--mut);font-size:13px;margin:0 0 10px}
+.frame3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.frame3>div{min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:13px;line-height:1.6}
+.tag{display:inline-block;background:var(--acc);color:#fff;border-radius:4px;font-size:11px;padding:1px 6px;margin-right:6px}
+dl{margin:8px 0 0;font-size:13.5px}
+dt{font-weight:600;margin-top:9px}
+dd{margin:2px 0 0;color:#333;min-width:0}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 4px}
+td,th{word-break:break-word;overflow-wrap:anywhere}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#f1f3f6;font-weight:600}
+table.diff td:nth-child(4){white-space:normal;color:#8c2f39;font-weight:600}
+.muted{color:var(--mut)}
+h4{margin:18px 0 6px;font-size:14px}
+.note{background:#fff;border-left:4px solid var(--acc);padding:14px 18px;border-radius:0 10px 10px 0;margin:18px 0}
+.note p{margin:6px 0}
+footer{color:var(--mut);font-size:12.5px;padding:26px 28px 46px;border-top:1px solid var(--line);background:#fff}
+@media (max-width:760px){
+  header{padding:22px 16px 18px} main{padding:4px 16px 44px}
+  h1{font-size:21px} h2{font-size:17px}
+  .card{grid-template-columns:1fr}
+  .kpi{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shot img{max-height:240px;object-fit:cover}
+  .frame3{grid-template-columns:1fr}
+  .body{padding:14px}
+  table{font-size:12px} th,td{padding:6px}
+  .kpi b{font-size:20px}
+  footer{padding:20px 16px 40px}
+}
+</style></head><body>
+<header><div class="wrap">
+<h1>同框证据：同一张照片里的“盛装队伍”与“日常装旁观者”</h1>
+<p class="sub">r20-same-scene · 用同帧同光消除拍摄条件这一解释，把 staged-vs-daily 的差值压到最小</p>
+<div class="kpi">
+  <div><b>23</b><span>净新同框帧</span></div>
+  <div><b>6/7</b><span>覆盖场次</span></div>
+  <div><b>95</b><span>差值条目</span></div>
+  <div><b>29</b><span>不可用帧</span></div>
+  <div><b>0</b><span>游客租赁装单列</span></div>
+</div>
+</div></header>
+<main><div class="wrap">
+
+<h2>1　为什么同框比跨照片更有说服力</h2>
+<div class="note"><p>跨照片比（r20-staged）只能说明“盛装照与日常照长得不一样”，但对方总能说“那是光线、场地、镜头、天气不同”。同框帧把这一整类反驳关掉：同一张底片、同一束光、同一台相机、同一个景深平面，左边的人是盛装、右边的人是日常，差异只剩服饰本身。</p>
+<p>因此本册只收<strong>同一帧内同时出现 B（演出队/盛装队伍）与 A（本地村民日常装）或 C（游客/拍摄者）</strong>的画面；只有队伍、或只有围观者的帧一律进 unusable.csv。</p></div>
+
+<h2>2　场次覆盖</h2>
+<div class="tw"><table><thead><tr><th>场次</th><th>场次名</th><th>净新同框帧</th><th>不可用帧</th><th>备注</th></tr></thead><tbody><tr><td>S1</td><td>三月街民族节·民族服饰展演（T台与街区走秀）</td><td>3</td><td>4</td><td>—</td></tr><tr><td>S2</td><td>本主节·接本主巡游</td><td>4</td><td>6</td><td>—</td></tr><tr><td>S3</td><td>火把节</td><td>2</td><td>6</td><td>—</td></tr><tr><td>S4</td><td></td><td>0</td><td>4</td><td>无可用同框（见缺口）</td></tr><tr><td>S5</td><td>村晚（村寨戏台演出）</td><td>2</td><td>1</td><td>—</td></tr><tr><td>S6</td><td>开海节（红山庙会·祭海）</td><td>2</td><td>0</td><td>—</td></tr><tr><td>S7</td><td>非遗展演与古城民俗游演</td><td>10</td><td>8</td><td>—</td></tr></tbody></table></div>
+<p class="muted">证据级分布：A=4／B=13／C=6　（A=有正文图注且部件可逐件辨读；B=有场合交代、部件靠目视；C=部件部分可辨或身份不确定）</p>
+
+<h2>3　逐帧同框台账与差值</h2>
+
+<article class="card" id="AC20-SS-001">
+  <div class="shot"><img src="../images/AC20-SS-001_T04_11.jpg" alt="展演走秀：两对模特（白衬衫＋玫红绣花领褂男、玫红绣花上衣＋孔雀蓝长裤女、红旗袍式" loading="lazy">
+    <div class="rid">AC20-SS-001 · S1</div></div>
+  <div class="body">
+    <h3>展演走秀：两对模特（白衬衫＋玫红绣花领褂男、玫红绣花上衣＋孔雀蓝长裤女、红旗袍式上衣＋白绣花围腰女、白衬衫＋宝蓝领褂男）迎面走来，左侧木栅栏后一排便装观众</h3>
+    <p class="meta">2025年三月街“T台秀”：48套婚庆服饰＋26套创意服饰　2025-04-13　大理古城南门城楼（大理市）</p>
+    <p class="meta">来源：腾讯新闻　未署名（稿件来源：大理市融媒体中心）　《三月街“T台秀”，展示“文献名邦”的服饰美学密码》　原图 960×636　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>木栅栏后一排观众约 8 人：深蓝、黑色夹克与白衬衫，均为便装，未见头饰（A/C 混处，站位于护栏外）</div>
+      <div><span class="tag">中</span>四名模特并肩走来，向两侧挥手（B 演出队）</div>
+      <div><span class="tag">右</span>另一名红衣模特背影与一名米色上衣工作人员（B/工作人员）</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=4 人；A/C=约8人（护栏后）</dd>
+      <dt>身份线索</dt><dd>站位：模特走在浅蓝地毯中轴，观众全部在木栅栏外；道具：模特背后蝶形背板；观众多人举手机</dd>
+      <dt>B 部件与颜色</dt><dd>白衬衫＋绣花领褂＋长裤（男）；对襟绣花上衣＋围腰＋长裤（女）；花冠/绣花头帕；蝶形背板　<b>玫红、宝蓝、翠绿、白，饱和度高且反光</b></dd>
+      <dt>A 部件与颜色</dt><dd>深蓝/黑/灰夹克、白衬衫、牛仔长裤、运动鞋　<b>藏蓝、黑、灰，低饱和</b></dd>
+      <dt>C 部件</dt><dd>同左（护栏后人群未显示可分辨的游客标识）</dd>
+      <dt>光线 / 景深</dt><dd>日间阴天散射光，两侧同光；中景，前后景均清晰，可逐件辨读</dd>
+      <dt>定级说明</dt><dd>正文交代展演与套数，无逐图图注；服饰部件按目视记录</dd>
+    </dl>
+    <h4>同框差值表（6 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>花冠/绣花头帕，冠顶高出头顶约一头长</td><td>无头饰，短发或便帽贴头</td><td>差一头长以上</td><td class="muted">同帧同光，四人冠顶与护栏后人群头顶可直接比较</td></tr><tr><td><b>头饰层数</b></td><td>底帕＋花冠＋绒球/流苏三层</td><td>0–1 层（无）</td><td>差 2 层以上</td><td class="muted">可见发际到下缘的分层</td></tr><tr><td><b>银饰件数</b></td><td>头饰银流苏 1 组＋耳坠 1 对（男装未见银饰）</td><td>0 件</td><td>差 2 件</td><td class="muted">仅记清晰可见者，衣袖与胸前银饰被蝶形背板遮挡</td></tr><tr><td><b>颜色饱和</b></td><td>玫红、宝蓝、翠绿三色并用，缎面反光</td><td>藏蓝、黑、灰，亚光</td><td>饱和度高下立判</td><td class="muted">同帧白平衡一致，可直接比</td></tr><tr><td><b>鞋型</b></td><td>红底绣花布鞋，薄底</td><td>运动鞋（厚底、白/黑）</td><td>布鞋 vs 运动鞋</td><td class="muted">地面浅蓝地毯使鞋型对比清楚</td></tr><tr><td><b>道具</b></td><td>蝶形背板（蓝白蝶翅）、绣花手包</td><td>手机</td><td>有无道具之别</td><td class="muted">背板高出人头，为演出专用</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-002">
+  <div class="shot"><img src="../images/AC20-SS-002_T01_15.jpg" alt="四名演员在地毯上起舞（女：红褂白裙＋银珠头饰；男：白长裤＋红绣花领褂＋红绒球帽）" loading="lazy">
+    <div class="rid">AC20-SS-002 · S1</div></div>
+  <div class="body">
+    <h3>四名演员在地毯上起舞（女：红褂白裙＋银珠头饰；男：白长裤＋红绣花领褂＋红绒球帽），右侧白椅上一排便装观众举相机拍摄</h3>
+    <p class="meta">2025年大理“三月街”民族节全州民族服饰展演　2025-04-12　大理古城南门城楼（大理市）</p>
+    <p class="meta">来源：中国新闻网　中新社记者 李嘉娴　《大理“三月街”民族节全州民族服饰走秀展风采》　原图 700×466　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>左下角一只持相机的手（C 媒体/工作人员，仅露手臂）</div>
+      <div><span class="tag">中</span>四名演员起舞成排（B 演出队）</div>
+      <div><span class="tag">右</span>白椅一排观众：白衬衫、浅灰外套、黑夹克、米色大衣，多人举相机与手机；末端一名蓝衣模特（B）</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=5 人；C=约10人（椅上一排）</dd>
+      <dt>身份线索</dt><dd>站位：演员在地毯中线，观众在椅列；道具：相机、手机；服装：观众全为现代便装、无头饰</dd>
+      <dt>B 部件与颜色</dt><dd>红绣花领褂＋白衬衫＋白长裤＋红绒球帽＋绣花布鞋（男）；红褂＋白纱长裙＋银珠流苏头饰（女）　<b>正红、白，缎面反光</b></dd>
+      <dt>A 部件与颜色</dt><dd>白衬衫、浅灰外套、黑夹克、牛仔长裤　<b>白、灰、黑，无绣花</b></dd>
+      <dt>C 部件</dt><dd>举相机/手机者，未显示可核的游客标识，按 C 记</dd>
+      <dt>光线 / 景深</dt><dd>日间阴天，同光；中景，演员与最近一排观众均可辨读</dd>
+      <dt>定级说明</dt><dd>图注点明“演员走秀展示婚庆服饰”，无逐件说明；部件目视</dd>
+    </dl>
+    <h4>同框差值表（6 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>男：红绒球冠，高出头顶约一头长；女：银珠流苏冠</td><td>无头饰（便帽/素发）</td><td>差一头长</td><td class="muted">同帧，冠顶与椅列观众头顶齐高可直读</td></tr><tr><td><b>头饰层数</b></td><td>底帽＋绣花冠＋绒球串，三层</td><td>0 层</td><td>差 3 层</td><td class="muted">冠面分层可见</td></tr><tr><td><b>银饰件数</b></td><td>女：银珠流苏 1 组；男：冠前银片 1 枚</td><td>0 件</td><td>差 2 件</td><td class="muted">观众举相机的手腕上无银饰可对照</td></tr><tr><td><b>颜色饱和</b></td><td>正红＋白，高对比</td><td>白、灰、黑</td><td>红白 vs 中性色</td><td class="muted">同帧阴天散射光</td></tr><tr><td><b>鞋型</b></td><td>绣花布鞋（软底、绣纹可见）</td><td>运动鞋/皮鞋</td><td>软底绣花 vs 硬底现代鞋</td><td class="muted">抬腿动作使鞋底暴露</td></tr><tr><td><b>道具</b></td><td>无手持道具（舞姿为主）</td><td>相机、手机</td><td>观众有器材、演员无</td><td class="muted">同帧可数</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-003">
+  <div class="shot"><img src="../images/AC20-SS-003_T01_19.jpg" alt="近景：两名盛装女模特（彩色绒球头饰＋银流苏、银泡胸饰）在前，身后一名白色无袖连衣" loading="lazy">
+    <div class="rid">AC20-SS-003 · S1</div></div>
+  <div class="body">
+    <h3>近景：两名盛装女模特（彩色绒球头饰＋银流苏、银泡胸饰）在前，身后一名白色无袖连衣裙年轻女子鼓掌，右侧一名紫披肩男子举手机</h3>
+    <p class="meta">2025年大理“三月街”民族节全州民族服饰展演　2025-04-12　大理古城南门城楼（大理市）</p>
+    <p class="meta">来源：中国新闻网　中新社记者 李嘉娴　《大理“三月街”民族节全州民族服饰走秀展风采》　原图 700×466　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>白衣模特背影（B）与深色便装人群（A/C）</div>
+      <div><span class="tag">中</span>两名盛装女模特（B），头饰高出头顶约一个头长</div>
+      <div><span class="tag">右</span>白色无袖连衣裙女子（C 游客/观众，现代装）、紫披肩举手机男子（C）</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=3 人；C=2 人（可辨）；背景 A/C 混处约10人</dd>
+      <dt>身份线索</dt><dd>站位：模特正面朝镜头、有舞台妆；旁侧女子无妆、便装；道具：手机</dd>
+      <dt>B 部件与颜色</dt><dd>彩绒球冠＋银流苏＋珠串；浅蓝对襟上衣＋银泡胸饰＋白绣花前片；粉红花冠＋深绿绣花上衣　<b>湖蓝、玫红、翠绿、银白，高饱和</b></dd>
+      <dt>A 部件与颜色</dt><dd>白色无袖连衣裙、紫色披肩、深色夹克　<b>白、紫、黑，无银饰</b></dd>
+      <dt>C 部件</dt><dd>白裙女子与紫披肩男子按 C 记（无法核实是否为本地市民）</dd>
+      <dt>光线 / 景深</dt><dd>日间阴天，面部有柔光；近景浅景深，前景模特清晰、背景人群略虚</dd>
+      <dt>定级说明</dt><dd>图注点明“演员与游客互动”，主体身份有原文依据；部件目视</dd>
+    </dl>
+    <h4>同框差值表（5 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>绒球冠＋银流苏，高出头顶约一头长</td><td>无（白裙女子素发）</td><td>差一头长</td><td class="muted">两人前后相距不足一米，同光</td></tr><tr><td><b>头饰层数</b></td><td>底帕＋绒球圈＋银流苏＋珠串，四层</td><td>0 层</td><td>差 4 层</td><td class="muted">近景可数</td></tr><tr><td><b>银饰件数</b></td><td>银泡胸饰一排（约 10 枚）＋银流苏 1 组</td><td>0 件</td><td>差 11 件以上</td><td class="muted">银泡反光清晰可数</td></tr><tr><td><b>颜色饱和</b></td><td>湖蓝＋玫红＋银白，高饱和</td><td>纯白无袖裙，无花纹</td><td>花色 vs 纯色</td><td class="muted">近景同光</td></tr><tr><td><b>道具</b></td><td>无</td><td>手机（右侧男子）</td><td>道具在观众一侧</td><td class="muted">画面右缘可见</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-004">
+  <div class="shot"><img src="../images/AC20-SS-004_T06_01.jpg" alt="三名乐手（白衬衫＋黑绒领褂＋银扣，胸挂彩带）击鼓打钹开道，背后是舞龙队与便装村民" loading="lazy">
+    <div class="rid">AC20-SS-004 · S2</div></div>
+  <div class="body">
+    <h3>三名乐手（白衬衫＋黑绒领褂＋银扣，胸挂彩带）击鼓打钹开道，背后是舞龙队与便装村民</h3>
+    <p class="meta">2023年农历二月初十 大理市挖色镇光邑村“接本主”　2023-03-03　光邑村巷道与戏台（大理市/挖色镇/光邑村）</p>
+    <p class="meta">来源：今日头条·大理融媒　未署名（大理市融媒体中心稿件）　《“接本主”，共祈愿，大理白族民俗活动传承千年》　原图 640×427　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>龙身与举龙杆者（B），左侧一名红衣村民（A）</div>
+      <div><span class="tag">中</span>三名鼓钹乐手（B），其中一人戴墨镜</div>
+      <div><span class="tag">右</span>一名吹唢呐/持钹者（B）与两名深色夹克男子（A）</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=6 人；A=3 人以上</dd>
+      <dt>身份线索</dt><dd>站位：乐手在队伍前列，村民在路侧；道具：鼓、钹、龙杆</dd>
+      <dt>B 部件与颜色</dt><dd>白衬衫＋黑绒对襟领褂（银扣、彩绣滚边）＋深色长裤；鼓、钹、龙　<b>黑、白、银，滚边红蓝绿</b></dd>
+      <dt>A 部件与颜色</dt><dd>深灰/黑色夹克、深色长裤、便帽　<b>黑、灰、深蓝</b></dd>
+      <dt>C 部件</dt><dd>未见可辨游客</dd>
+      <dt>光线 / 景深</dt><dd>日间侧光，面部有阴影但可辨；中近景，人物清晰</dd>
+      <dt>定级说明</dt><dd>正文按队列描述队伍构成；无逐图图注，部件目视</dd>
+    </dl>
+    <h4>同框差值表（4 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>银饰件数</b></td><td>领褂银扣一排（约 5 枚）＋银链 1 条</td><td>0 件</td><td>差 6 件</td><td class="muted">乐手胸前银扣反光可数；村民夹克无金属饰</td></tr><tr><td><b>颜色饱和</b></td><td>黑绒领褂＋白衬衫＋彩绣滚边，对比强</td><td>深灰/黑夹克，单一色</td><td>滚边彩 vs 纯深色</td><td class="muted">同帧侧光一致</td></tr><tr><td><b>道具</b></td><td>鼓 1 面、钹 1 对、龙杆</td><td>无（一人持手机）</td><td>乐器 vs 空手</td><td class="muted">同帧可数</td></tr><tr><td><b>头饰高度</b></td><td>无冠（短发/素头）</td><td>便帽，贴头</td><td>无差异</td><td class="muted">本帧头饰不构成差值，照实记“无”</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-005">
+  <div class="shot"><img src="../images/AC20-SS-005_T06_03.jpg" alt="本主神像花轿（彩扎亭罩）居中，队伍中多名盛装妇女（红/蓝领褂＋白头帕＋绣花围腰）" loading="lazy">
+    <div class="rid">AC20-SS-005 · S2</div></div>
+  <div class="body">
+    <h3>本主神像花轿（彩扎亭罩）居中，队伍中多名盛装妇女（红/蓝领褂＋白头帕＋绣花围腰），前景数名便装男子（棕、黑夹克）随行</h3>
+    <p class="meta">2023年农历二月初十 大理市挖色镇光邑村“接本主”　2023-03-03　光邑村巷道与戏台（大理市/挖色镇/光邑村）</p>
+    <p class="meta">来源：今日头条·大理融媒　未署名（大理市融媒体中心稿件）　《“接本主”，共祈愿，大理白族民俗活动传承千年》　原图 640×427　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>盛装妇女队列（B），红蓝领褂、白头帕，手持花束</div>
+      <div><span class="tag">中</span>彩扎花轿与神像（B 队伍器物），抬轿者着便装</div>
+      <div><span class="tag">右</span>便装男子（A）棕夹克、黑外套，一名戴草帽者</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=10 人以上；A=4 人（前景可辨）</dd>
+      <dt>身份线索</dt><dd>站位：盛装者成列、便装者散立于队列两侧；道具：花轿、香、花束</dd>
+      <dt>B 部件与颜色</dt><dd>红/蓝领褂＋白头帕（红绒花）＋绣花围腰＋长裤；彩扎花轿　<b>大红、宝蓝、白，彩扎处金黄与粉</b></dd>
+      <dt>A 部件与颜色</dt><dd>棕色/黑色夹克、深色裤、草帽　<b>棕、黑、卡其</b></dd>
+      <dt>C 部件</dt><dd>未见可辨游客</dd>
+      <dt>光线 / 景深</dt><dd>日间顶光，巷道有阴影；中景，前后人物均可辨读</dd>
+      <dt>定级说明</dt><dd>正文交代队伍次序与“盛装”；无逐图图注</dd>
+    </dl>
+    <h4>同框差值表（5 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>白头帕盘成圆盘，高出头顶约半头长</td><td>无头饰</td><td>差半头长</td><td class="muted">队列与前景男子同帧</td></tr><tr><td><b>头饰层数</b></td><td>底帕＋盘帕＋绒花，三层</td><td>0 层</td><td>差 3 层</td><td class="muted">近处两位妇女可数</td></tr><tr><td><b>银饰件数</b></td><td>头帕银饰 1 组＋耳坠 1 对</td><td>0 件</td><td>差 2 件</td><td class="muted">仅记清晰者</td></tr><tr><td><b>颜色饱和</b></td><td>大红、宝蓝、白，彩扎金黄</td><td>棕、黑、卡其</td><td>彩 vs 土色系</td><td class="muted">同帧顶光</td></tr><tr><td><b>道具</b></td><td>花轿、香、花束</td><td>手机（前景一人）</td><td>祭仪器物 vs 手机</td><td class="muted">均为画面可数之物</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-006">
+  <div class="shot"><img src="../images/AC20-SS-006_T06_05.jpg" alt="黄色长龙在村巷中盘绕，舞龙者着明黄演出服、一红衣者执龙珠；右侧墙边两名便装村民（" loading="lazy">
+    <div class="rid">AC20-SS-006 · S2</div></div>
+  <div class="body">
+    <h3>黄色长龙在村巷中盘绕，舞龙者着明黄演出服、一红衣者执龙珠；右侧墙边两名便装村民（黑外套＋牛仔裤、深色外套）驻足观看</h3>
+    <p class="meta">2023年农历二月初十 大理市挖色镇光邑村“接本主”　2023-03-03　光邑村巷道与戏台（大理市/挖色镇/光邑村）</p>
+    <p class="meta">来源：今日头条·大理融媒　未署名（大理市融媒体中心稿件）　《“接本主”，共祈愿，大理白族民俗活动传承千年》　原图 640×427　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>龙身与舞龙者（B），黄衣、龙杆</div>
+      <div><span class="tag">中</span>龙头与执龙珠者（B），红袍</div>
+      <div><span class="tag">右</span>两名便装男子（A）贴墙站立观看，黑外套＋牛仔、深色外套</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=6 人以上；A=2 人</dd>
+      <dt>身份线索</dt><dd>站位：舞龙者在巷心，观看者贴墙；道具：龙、龙珠；观看者双手插兜无道具</dd>
+      <dt>B 部件与颜色</dt><dd>明黄对襟上衣＋黄长裤（舞龙）；红袍＋红头巾（龙珠）　<b>明黄、朱红，高饱和</b></dd>
+      <dt>A 部件与颜色</dt><dd>黑色棉夹克、深蓝牛仔、深灰外套　<b>黑、深蓝、深灰</b></dd>
+      <dt>C 部件</dt><dd>未见可辨游客</dd>
+      <dt>光线 / 景深</dt><dd>日间顺光，龙身高光明显；中景全景，人物成组可辨</dd>
+      <dt>定级说明</dt><dd>正文交代舞龙为前阵；无逐图图注</dd>
+    </dl>
+    <h4>同框差值表（4 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>颜色饱和</b></td><td>明黄龙身＋黄演出服，极高饱和</td><td>黑外套＋深蓝牛仔</td><td>黄 vs 黑</td><td class="muted">同帧顺光</td></tr><tr><td><b>道具</b></td><td>龙、龙珠杆</td><td>无</td><td>有无道具</td><td class="muted">龙身横贯画面</td></tr><tr><td><b>头饰高度</b></td><td>红头巾（平贴）</td><td>无</td><td>无显著差</td><td class="muted">照实记“无显著差”</td></tr><tr><td><b>鞋型</b></td><td>黄布鞋（与服装同色）</td><td>运动鞋/皮鞋</td><td>同色布鞋 vs 现代鞋</td><td class="muted">墙面旁二人鞋型可见</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-007">
+  <div class="shot"><img src="../images/AC20-SS-007_T06_06.jpg" alt="盛装妇女队列沿巷道前行（蓝/白领褂、彩绣围腰、白头帕），前景两名观看者背影：一人" loading="lazy">
+    <div class="rid">AC20-SS-007 · S2</div></div>
+  <div class="body">
+    <h3>盛装妇女队列沿巷道前行（蓝/白领褂、彩绣围腰、白头帕），前景两名观看者背影：一人黑色便帽＋黑外套，一人宽檐草帽</h3>
+    <p class="meta">2023年农历二月初十 大理市挖色镇光邑村“接本主”　2023-03-03　光邑村巷道与戏台（大理市/挖色镇/光邑村）</p>
+    <p class="meta">来源：今日头条·大理融媒　未署名（大理市融媒体中心稿件）　《“接本主”，共祈愿，大理白族民俗活动传承千年》　原图 640×427　证据级 C</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>盛装妇女一节队列（B），蓝白配色，配布袋</div>
+      <div><span class="tag">中</span>巷道纵深，队伍连绵（B）</div>
+      <div><span class="tag">右</span>前景两名观看者背影（A/C）：黑色便帽＋黑外套、宽檐草帽＋米色衣</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=20 人以上；A/C=2 人（前景）</dd>
+      <dt>身份线索</dt><dd>站位：观看者在队列外侧、背对镜头；装束为现代便帽与草帽</dd>
+      <dt>B 部件与颜色</dt><dd>蓝/白领褂＋绣花围腰＋白头帕＋布袋　<b>蓝、白、玫红</b></dd>
+      <dt>A 部件与颜色</dt><dd>黑外套＋黑色便帽；宽檐草帽＋米色上衣　<b>黑、米、草黄</b></dd>
+      <dt>C 部件</dt><dd>草帽者无法核实是否游客，按 A/C 记</dd>
+      <dt>光线 / 景深</dt><dd>日间侧逆光，队伍面部偏暗；中景，队伍可辨但细节受距离限制</dd>
+      <dt>定级说明</dt><dd>队伍细节受距离与逆光限制，只记可辨的色块与件数</dd>
+    </dl>
+    <h4>同框差值表（3 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>白/蓝头帕盘起，高于头顶约半头长</td><td>宽檐草帽（平顶）＋黑色便帽</td><td>盘帕 vs 平帽</td><td class="muted">前景两人背影与队伍同帧</td></tr><tr><td><b>头饰层数</b></td><td>3 层（底帕＋盘帕＋花）</td><td>1 层（帽）</td><td>差 2 层</td><td class="muted">近处妇女可辨</td></tr><tr><td><b>颜色饱和</b></td><td>蓝白玫红三色</td><td>黑、米、草黄</td><td>彩 vs 中性</td><td class="muted">同帧侧逆光仍可判</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-008">
+  <div class="shot"><img src="../images/AC20-SS-008_T09_11.jpg" alt="夜间：盛装“新娘”（红色绒花金冠＋绣花上衣）与“新郎”（白底蓝纹长袍＋红绒球帽）" loading="lazy">
+    <div class="rid">AC20-SS-008 · S3</div></div>
+  <div class="body">
+    <h3>夜间：盛装“新娘”（红色绒花金冠＋绣花上衣）与“新郎”（白底蓝纹长袍＋红绒球帽）立于人前，画面下缘一排观众头顶与伸出的手</h3>
+    <p class="meta">2025年喜洲稻田火把节（原文图注：2025年喜洲稻田火把节 施滢 摄）　2026-07-25　喜洲镇稻田与村落道路（大理市/喜洲镇/喜洲村）</p>
+    <p class="meta">来源：腾讯新闻（大理市融媒体中心）　施滢（摄）　《我们一起追过的火把节》　原图 1000×750　证据级 C</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>观众头顶与手臂（A/C），可见发顶、手部，无完整着装</div>
+      <div><span class="tag">中</span>新娘新郎两名盛装者（B），受闪光灯照明</div>
+      <div><span class="tag">右</span>另一名演员侧影（B）与观众举着的手机光点</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=3 人；A/C=4 人以上（仅头部与手）</dd>
+      <dt>身份线索</dt><dd>站位：盛装者被围在人群中央、有迎亲队列动作；观众伸手互动</dd>
+      <dt>B 部件与颜色</dt><dd>红绒花金冠＋银流苏＋红绣花上衣（女）；白底蓝纹长袍＋红绒球冠帽＋披红（男）　<b>正红、金、白、宝蓝</b></dd>
+      <dt>A 部件与颜色</dt><dd>仅见头部与手，无法判读服装　<b>—</b></dd>
+      <dt>C 部件</dt><dd>无法区分观众中的游客</dd>
+      <dt>光线 / 景深</dt><dd>夜间，主体由闪光灯照亮，背景全黑；近景，主体清晰、观众仅见轮廓</dd>
+      <dt>定级说明</dt><dd>夜间单光源；观众服饰不可辨，只能记为“围观者在场”</dd>
+    </dl>
+    <h4>同框差值表（4 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>红绒花金冠，高出头顶约一头半</td><td>不可辨（仅见头顶）</td><td>主体侧可测，围观侧不可测</td><td class="muted">夜间帧，观众只见头顶，差值只能单侧成立</td></tr><tr><td><b>银饰件数</b></td><td>冠前银流苏 1 组＋胸饰银片（可见 3 枚）</td><td>不可辨</td><td>仅主体侧可数</td><td class="muted">闪光灯下银片反光清晰</td></tr><tr><td><b>颜色饱和</b></td><td>大红＋金＋宝蓝</td><td>不可辨</td><td>仅主体侧可判</td><td class="muted">背景全黑，无对照光源</td></tr><tr><td><b>道具</b></td><td>无手持道具</td><td>手机光点 2 处</td><td>观众持机、主体空手</td><td class="muted">画面下缘可见</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-009">
+  <div class="shot"><img src="../images/AC20-SS-009_T09_16.jpg" alt="日间：洱源西湖湖面小船上，四名盛装妇女持升斗与彩旗，船尾一名戴斗笠、深蓝外套的船" loading="lazy">
+    <div class="rid">AC20-SS-009 · S3</div></div>
+  <div class="body">
+    <h3>日间：洱源西湖湖面小船上，四名盛装妇女持升斗与彩旗，船尾一名戴斗笠、深蓝外套的船工撑船</h3>
+    <p class="meta">2025年喜洲稻田火把节（原文图注：2025年喜洲稻田火把节 施滢 摄）　2026-07-25　喜洲镇稻田与村落道路（大理市/喜洲镇/喜洲村）</p>
+    <p class="meta">来源：腾讯新闻（大理市融媒体中心）　施滢（摄）　《我们一起追过的火把节》　原图 960×640　证据级 C</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>持升斗/彩旗的盛装妇女（B），白头帕＋红绒花＋绣花领褂＋围腰</div>
+      <div><span class="tag">中</span>小船与升斗（竹编彩饰）、红绸旗</div>
+      <div><span class="tag">右</span>船工（A 本地日常装）：斗笠＋深蓝外套＋深色裤，持竹篙</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=4 人；A=1 人</dd>
+      <dt>身份线索</dt><dd>站位：船工在船尾撑篙，盛装者分列船中；道具：升斗、彩旗、竹篙</dd>
+      <dt>B 部件与颜色</dt><dd>白头帕＋红绒花＋红/白绣花领褂＋绣花围腰＋长裤　<b>白、正红、宝蓝</b></dd>
+      <dt>A 部件与颜色</dt><dd>竹斗笠＋深蓝外套＋深色裤　<b>深蓝、草黄</b></dd>
+      <dt>C 部件</dt><dd>无</dd>
+      <dt>光线 / 景深</dt><dd>日间湖面散射光，同光；远景，人物约 60px 高，部件可辨到“领褂/围腰/头帕”一级</dd>
+      <dt>定级说明</dt><dd>同船同光，但人物较小，银饰与鞋不可辨</dd>
+    </dl>
+    <h4>同框差值表（3 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>白头帕＋红绒花，高出头顶约半头长</td><td>竹斗笠，宽檐低于额</td><td>盘帕 vs 宽檐笠</td><td class="muted">同船同光</td></tr><tr><td><b>颜色饱和</b></td><td>白＋正红＋宝蓝</td><td>深蓝＋草黄</td><td>彩 vs 暗</td><td class="muted">湖面反光一致</td></tr><tr><td><b>道具</b></td><td>升斗、红绸彩旗</td><td>竹篙</td><td>祭仪道具 vs 生产工具</td><td class="muted">同船可数</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-010">
+  <div class="shot"><img src="../images/AC20-SS-010_T11_06.jpg" alt="村中古戏台上演员着戏服演出，台下一片观众背影：白、粉、蓝、米色羽绒与棉衣，各式帽" loading="lazy">
+    <div class="rid">AC20-SS-010 · S5</div></div>
+  <div class="body">
+    <h3>村中古戏台上演员着戏服演出，台下一片观众背影：白、粉、蓝、米色羽绒与棉衣，各式帽子，一名小孩穿红色盛装</h3>
+    <p class="meta">2025年春节 洱源县茈碧湖镇松鹤村“老庚”唱大戏（第32年）　2025-02-03　松鹤村古戏台（洱源县/茈碧湖镇/松鹤村）</p>
+    <p class="meta">来源：新华网　未署名（新华社稿件）　《文化中国行丨“老庚”新春唱大戏 大理松鹤庆团圆》　原图 1017×572　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>观众背影群（A/C）：白羽绒、粉色棉衣、蓝外套、草帽、毛线帽</div>
+      <div><span class="tag">中</span>戏台与演员（B）：红绿戏服、冠帽，台口挂彩绘布景</div>
+      <div><span class="tag">右</span>观众群延续，一名红衣小孩（可能是盛装）</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=数人（台上）；A/C=30 人以上（台下）</dd>
+      <dt>身份线索</dt><dd>站位：演员在台上、观众成排坐台下；道具：戏台、彩绘布景、板凳</dd>
+      <dt>B 部件与颜色</dt><dd>戏服（长靠/官衣风格）＋冠帽＋厚底靴（远距离仅辨轮廓与色块）　<b>大红、湖蓝、明黄</b></dd>
+      <dt>A 部件与颜色</dt><dd>羽绒服、棉衣、针织帽、宽檐草帽、牛仔　<b>白、粉、蓝、米、黑</b></dd>
+      <dt>C 部件</dt><dd>正文称“吸引了众多游客前来观赏”，但画面无法区分游客与村民</dd>
+      <dt>光线 / 景深</dt><dd>日间，台口有阴影；中远景，观众服装可辨到款式一级</dd>
+      <dt>定级说明</dt><dd>正文与图注交代场合与村民身份；台上戏服细节受距离限制</dd>
+    </dl>
+    <h4>同框差值表（3 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>戏冠/巾，高出头顶约一头长</td><td>毛线帽、草帽，贴头</td><td>台上一侧明显更高</td><td class="muted">台口与台前同帧，距离较远但冠形可辨</td></tr><tr><td><b>颜色饱和</b></td><td>大红、湖蓝、明黄戏服</td><td>白、粉、蓝、米色羽绒</td><td>戏服高饱和 vs 日常浅色</td><td class="muted">同帧日光</td></tr><tr><td><b>道具</b></td><td>水袖、髯口、砌末</td><td>手机、板凳</td><td>戏曲道具 vs 观演用具</td><td class="muted">台下手机屏幕可见</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-011">
+  <div class="shot"><img src="../images/AC20-SS-011_T11_07.jpg" alt="近景：一名穿红色绣花盛装、戴花冠的小女孩被母亲抱在肩上看戏，母亲着深色便装外套；" loading="lazy">
+    <div class="rid">AC20-SS-011 · S5</div></div>
+  <div class="body">
+    <h3>近景：一名穿红色绣花盛装、戴花冠的小女孩被母亲抱在肩上看戏，母亲着深色便装外套；右侧另一名女子侧脸</h3>
+    <p class="meta">2025年春节 洱源县茈碧湖镇松鹤村“老庚”唱大戏（第32年）　2025-02-03　松鹤村古戏台（洱源县/茈碧湖镇/松鹤村）</p>
+    <p class="meta">来源：新华网　未署名（新华社稿件）　《文化中国行丨“老庚”新春唱大戏 大理松鹤庆团圆》　原图 1017×572　证据级 A</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>女孩（B 演出装）：红缎绣花上衣＋白色毛绒滚边＋花冠</div>
+      <div><span class="tag">中</span>母亲（A 本地日常装）：深灰/黑色外套、无妆</div>
+      <div><span class="tag">右</span>另一名女子侧脸（A），深色上衣</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=1 人；A=2 人</dd>
+      <dt>身份线索</dt><dd>站位：孩子被抱在母亲肩头（观看位置）；孩子有妆、母亲无妆；道具：无</dd>
+      <dt>B 部件与颜色</dt><dd>红缎绣花上衣＋白毛绒滚边＋彩珠花冠　<b>正红、白、彩珠</b></dd>
+      <dt>A 部件与颜色</dt><dd>深灰/黑外套　<b>深灰、黑</b></dd>
+      <dt>C 部件</dt><dd>无</dd>
+      <dt>光线 / 景深</dt><dd>日间柔和光，面部清晰；近景，细节可辨</dd>
+      <dt>定级说明</dt><dd>同框两人服饰细节均可逐件辨读，场合有正文与图注双证</dd>
+    </dl>
+    <h4>同框差值表（5 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>彩珠花冠，高出头顶约一头长</td><td>无头饰</td><td>差一头长</td><td class="muted">近景，孩子与母亲头部并列</td></tr><tr><td><b>头饰层数</b></td><td>3 层（底冠＋花饰＋珠串）</td><td>0 层</td><td>差 3 层</td><td class="muted">近景可数</td></tr><tr><td><b>银饰件数</b></td><td>银片胸饰 1 排（约 6 枚）＋耳坠</td><td>0 件</td><td>差 7 件</td><td class="muted">红缎上银片反差清楚</td></tr><tr><td><b>颜色饱和</b></td><td>正红＋白毛边＋彩珠</td><td>深灰/黑外套</td><td>红 vs 深灰</td><td class="muted">同帧柔光</td></tr><tr><td><b>鞋型</b></td><td>未入画</td><td>未入画</td><td>不可比</td><td class="muted">半身构图，照实记不可比</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-012">
+  <div class="shot"><img src="../images/AC20-SS-012_T12_04.jpg" alt="红山本主庙前红毯两侧成列坐满白族妇女（白头帕、白/蓝上衣），红毯尽头是庙门与戏台" loading="lazy">
+    <div class="rid">AC20-SS-012 · S6</div></div>
+  <div class="body">
+    <h3>红山本主庙前红毯两侧成列坐满白族妇女（白头帕、白/蓝上衣），红毯尽头是庙门与戏台，前排一片戴红帽、深色衣的观众</h3>
+    <p class="meta">双廊村红山本主庙会（祭海·开海）　2023-05-10　双廊镇红山半岛 红山本主庙（大理市/双廊镇/双廊村）</p>
+    <p class="meta">来源：今日头条·大理融媒　未署名（大理市融媒体中心稿件）　《大理古村落·双廊村 | 走进双廊村，走进水天一色》　原图 640×481　证据级 C</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>左侧成列的盛装妇女（B），白头帕＋白上衣＋蓝围腰</div>
+      <div><span class="tag">中</span>红毯通道、庙门、庙前台阶上的仪仗（B）</div>
+      <div><span class="tag">右</span>右侧成列盛装妇女（B）与深色便装人群（A/C）</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=40 人以上（两列）；A/C=20 人以上（前排）</dd>
+      <dt>身份线索</dt><dd>站位：盛装者成两列夹道，便装者在前排与侧后；道具：红毯、彩旗</dd>
+      <dt>B 部件与颜色</dt><dd>白头帕＋白/浅蓝上衣＋蓝围腰＋深色长裤　<b>白、浅蓝、藏蓝</b></dd>
+      <dt>A 部件与颜色</dt><dd>深色棉衣、红帽/红围巾、黑色外套　<b>黑、藏蓝、红</b></dd>
+      <dt>C 部件</dt><dd>戴红帽者疑为统一发放的观礼帽，无法核实来源，按 C 记</dd>
+      <dt>光线 / 景深</dt><dd>日间顺光；中远景，成列者可辨到配色与头帕一级</dd>
+      <dt>定级说明</dt><dd>人数多、个体较小，只记成列的配色与件类，不逐件记银饰</dd>
+    </dl>
+    <h4>同框差值表（3 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>白头帕盘起，高出头顶约半头长</td><td>红帽/无帽，贴头</td><td>差半头长</td><td class="muted">两列与前置人群同帧</td></tr><tr><td><b>颜色饱和</b></td><td>白＋浅蓝＋藏蓝，明度高</td><td>黑、藏蓝、红帽</td><td>明度差明显</td><td class="muted">同帧顺光</td></tr><tr><td><b>道具</b></td><td>彩旗、红毯、仪仗</td><td>手机</td><td>仪仗 vs 手机</td><td class="muted">同帧可数</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-013">
+  <div class="shot"><img src="../images/AC20-SS-013_T12_05.jpg" alt="庙前院落：红金龙与执龙珠者居中舞动，四周密集围观（深色棉衣为主，多人举手机），院" loading="lazy">
+    <div class="rid">AC20-SS-013 · S6</div></div>
+  <div class="body">
+    <h3>庙前院落：红金龙与执龙珠者居中舞动，四周密集围观（深色棉衣为主，多人举手机），院墙与戏台围合</h3>
+    <p class="meta">双廊村红山本主庙会（祭海·开海）　2023-05-10　双廊镇红山半岛 红山本主庙（大理市/双廊镇/双廊村）</p>
+    <p class="meta">来源：今日头条·大理融媒　未署名（大理市融媒体中心稿件）　《大理古村落·双廊村 | 走进双廊村，走进水天一色》　原图 640×426　证据级 C</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>围观人群（A/C）深色棉衣、便帽，前排可辨面部</div>
+      <div><span class="tag">中</span>龙队（B）：红金龙、黄龙珠、执杆者蓝白演出服</div>
+      <div><span class="tag">右</span>继续围观，一名白衣者与数名举手机者（C）</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=8 人以上；A/C=60 人以上</dd>
+      <dt>身份线索</dt><dd>站位：龙队在院落中心，围观者沿墙与台阶分布；道具：手机、龙杆</dd>
+      <dt>B 部件与颜色</dt><dd>蓝白演出服＋红腰带（执杆）；红金龙身　<b>朱红、金、蓝白</b></dd>
+      <dt>A 部件与颜色</dt><dd>深色棉衣、羽绒、便帽、围巾　<b>黑、深蓝、灰，少量红</b></dd>
+      <dt>C 部件</dt><dd>举手机者无法核实身份，按 C 记</dd>
+      <dt>光线 / 景深</dt><dd>日间，院落有建筑投影；中景全景，前排人物可辨、后排相互遮挡</dd>
+      <dt>定级说明</dt><dd>人群较密，仅取前景可辨者记部件；后排不计</dd>
+    </dl>
+    <h4>同框差值表（3 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>颜色饱和</b></td><td>朱红金龙的鳞片高光</td><td>深色棉衣</td><td>龙 vs 棉衣</td><td class="muted">同帧院落光</td></tr><tr><td><b>道具</b></td><td>龙杆、龙珠</td><td>手机（多人）</td><td>道具有别</td><td class="muted">前景手机屏幕可见</td></tr><tr><td><b>头饰高度</b></td><td>执杆者白帽/无冠</td><td>便帽、无帽</td><td>无显著差</td><td class="muted">照实记“无显著差”</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-014">
+  <div class="shot"><img src="../images/AC20-SS-014_T13_07.jpg" alt="西湖岸边：一排霸王鞭演员（白头帕红带、白上衣红花边、红白围腰、白长裤）起舞，前景" loading="lazy">
+    <div class="rid">AC20-SS-014 · S7</div></div>
+  <div class="body">
+    <h3>西湖岸边：一排霸王鞭演员（白头帕红带、白上衣红花边、红白围腰、白长裤）起舞，前景五人背对镜头观看拍摄：白色遮阳帽＋蓝上衣＋牛仔、黄外套＋牛仔、灰绿外套＋牛仔、白衬衫＋黑裤＋相机、花上衣＋黑裤</h3>
+    <p class="meta">2025年5月16日 洱源西湖景区 斯甘俏艺术团霸王鞭演出与传习　2025-05-20　洱源西湖景区、右所镇幸福村、凤羽镇凤翔村（洱源县/右所镇/幸福村）</p>
+    <p class="meta">来源：云南网大理频道　未署名（新华社稿件）　《云南洱源霸王鞭：技艺与生活的交响》　原图 1000×667　证据级 A</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>五名观看者（C 游客/拍摄者）：遮阳帽、草编包、手机、相机</div>
+      <div><span class="tag">中</span>霸王鞭演员一列（B），持竹鞭红绸</div>
+      <div><span class="tag">右</span>演员队列延伸，湖面与小船在后</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=9 人；C=5 人（全部背对镜头）</dd>
+      <dt>身份线索</dt><dd>站位：演员面湖起舞，观看者成一排背对镜头、位于演员与镜头之间；道具：手机、相机、草编包；观看者无妆、无头饰</dd>
+      <dt>B 部件与颜色</dt><dd>白头帕＋红带＋白上衣（红/蓝花边）＋红白围腰＋白长裤＋绣花布鞋；霸王鞭（竹鞭＋红绸）　<b>白、正红、宝蓝，高饱和</b></dd>
+      <dt>A 部件与颜色</dt><dd>—（本帧观看者按游客/拍摄者记）　<b>—</b></dd>
+      <dt>C 部件</dt><dd>白色遮阳帽＋浅蓝上衣＋牛仔；明黄外套＋牛仔；灰绿外套＋牛仔；白衬衫＋黑裤＋单反；花上衣＋黑裤</dd>
+      <dt>光线 / 景深</dt><dd>日间阴天散射光，演员与观看者同光；中景，前后两排均清晰，可逐件辨读</dd>
+      <dt>定级说明</dt><dd>图注点名“为游客表演”，三类人各自身份有原文与目视双证；部件可逐件辨读</dd>
+    </dl>
+    <h4>同框差值表（6 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>白头帕＋红带，鼓出头顶约半头长</td><td>白色遮阳帽（宽檐平顶）、无帽</td><td>盘帕 vs 遮阳帽</td><td class="muted">前后两排同一水平线</td></tr><tr><td><b>头饰层数</b></td><td>3 层（底帕＋红带缠绕＋结花）</td><td>1 层（帽）或 0</td><td>差 2 层</td><td class="muted">近处演员可数</td></tr><tr><td><b>银饰件数</b></td><td>耳饰 1 对＋围腰银扣 3 枚</td><td>0 件（相机带、草编包）</td><td>差 5 件</td><td class="muted">演员侧面可见</td></tr><tr><td><b>颜色饱和</b></td><td>白＋正红＋宝蓝，饱和高</td><td>浅蓝、黄、灰绿、白、黑，低饱和</td><td>系统性差异</td><td class="muted">同帧阴天散射光，白平衡一致</td></tr><tr><td><b>鞋型</b></td><td>绣花布鞋（薄底、红绣）</td><td>运动鞋、凉鞋、帆布鞋</td><td>薄底绣花 vs 厚底运动</td><td class="muted">两排脚部同处地面</td></tr><tr><td><b>道具</b></td><td>霸王鞭（竹鞭＋红绸）</td><td>手机、单反、草编包</td><td>表演道具 vs 拍照器材</td><td class="muted">同帧可数</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-015">
+  <div class="shot"><img src="../images/AC20-SS-015_T13_08.jpg" alt="院落：五名霸王鞭演员（红/蓝领褂、绣花围腰）围圈起舞，其中一人着黑领褂白围腰；背" loading="lazy">
+    <div class="rid">AC20-SS-015 · S7</div></div>
+  <div class="body">
+    <h3>院落：五名霸王鞭演员（红/蓝领褂、绣花围腰）围圈起舞，其中一人着黑领褂白围腰；背景台阶上一名蓝衣妇女与一名持相机男子为便装</h3>
+    <p class="meta">2025年5月16日 洱源西湖景区 斯甘俏艺术团霸王鞭演出与传习　2025-05-20　洱源西湖景区、右所镇幸福村、凤羽镇凤翔村（洱源县/右所镇/幸福村）</p>
+    <p class="meta">来源：云南网大理频道　未署名（新华社稿件）　《云南洱源霸王鞭：技艺与生活的交响》　原图 1000×667　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>演员（B）红领褂＋孔雀蓝围腰，举鞭</div>
+      <div><span class="tag">中</span>演员围圈（B），黑领褂＋白围腰者居中</div>
+      <div><span class="tag">右</span>台阶上蓝衣妇女（A）与持相机男子（C），便装</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=5 人；A=1 人；C=1 人</dd>
+      <dt>身份线索</dt><dd>站位：演员成圈起舞，便装者退在台阶；道具：霸王鞭、相机</dd>
+      <dt>B 部件与颜色</dt><dd>红/黑领褂＋绣花围腰＋蓝长裤＋绣花布鞋；霸王鞭　<b>红、黑、孔雀蓝、白</b></dd>
+      <dt>A 部件与颜色</dt><dd>蓝色上衣（便装）、深色外套　<b>蓝、深灰</b></dd>
+      <dt>C 部件</dt><dd>持相机男子按 C 记</dd>
+      <dt>光线 / 景深</dt><dd>日间，院内有屋檐阴影；中景，人物清晰</dd>
+      <dt>定级说明</dt><dd>图注交代交流/传习场合；背景两人身份只能按装束判为便装</dd>
+    </dl>
+    <h4>同框差值表（3 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>蓝/白头帕盘起，高出头顶约半头长</td><td>无头饰</td><td>差半头长</td><td class="muted">台阶上的蓝衣妇女与舞者同帧</td></tr><tr><td><b>颜色饱和</b></td><td>红、孔雀蓝、白，彩绣围腰</td><td>蓝色便装上衣（纯色）</td><td>彩绣 vs 纯色</td><td class="muted">同帧院坝光</td></tr><tr><td><b>道具</b></td><td>霸王鞭</td><td>相机</td><td>道具相对</td><td class="muted">画面右侧可见</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-016">
+  <div class="shot"><img src="../images/AC20-SS-016_T13_09.jpg" alt="湖边三人并排：左为绿开衫＋米色针织帽女子、中为盛装演员（红白上衣＋绣花围腰＋银饰" loading="lazy">
+    <div class="rid">AC20-SS-016 · S7</div></div>
+  <div class="body">
+    <h3>湖边三人并排：左为绿开衫＋米色针织帽女子、中为盛装演员（红白上衣＋绣花围腰＋银饰＋白头帕）、右为白长风衣＋草帽＋印花裙女子；三人同时抬腿做同一舞步</h3>
+    <p class="meta">2025年5月16日 洱源西湖景区 斯甘俏艺术团霸王鞭演出与传习　2025-05-20　洱源西湖景区、右所镇幸福村、凤羽镇凤翔村（洱源县/右所镇/幸福村）</p>
+    <p class="meta">来源：云南网大理频道　未署名（新华社稿件）　《云南洱源霸王鞭：技艺与生活的交响》　原图 1000×658　证据级 A</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>绿开衫女子（C 游客）：米色针织帽、深蓝牛仔、白运动鞋</div>
+      <div><span class="tag">中</span>盛装演员（B）：红白上衣＋绣花围腰＋银饰＋白头帕红带＋绣花布鞋</div>
+      <div><span class="tag">右</span>白长风衣＋草帽＋印花裙女子（C 游客），戴墨镜</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=1 人；C=2 人</dd>
+      <dt>身份线索</dt><dd>站位：三人并肩、同为参与者；只有中间者穿着成套民族盛装并有银饰，另两人为现代便装且持太阳镜</dd>
+      <dt>B 部件与颜色</dt><dd>红白上衣＋绣花围腰＋银项饰＋白头帕红带＋白长裤＋绣花布鞋　<b>正红、白、银</b></dd>
+      <dt>A 部件与颜色</dt><dd>—（本帧两位便装者按游客记）　<b>—</b></dd>
+      <dt>C 部件</dt><dd>绿开衫＋米色针织帽＋牛仔＋白运动鞋；白长风衣＋草帽＋印花裙＋墨镜</dd>
+      <dt>光线 / 景深</dt><dd>日间阴天，三人同光；近景，三人全身清晰</dd>
+      <dt>定级说明</dt><dd>三人同框同光、装束细节可逐件辨读，是最直接的“同场不同装”对照</dd>
+    </dl>
+    <h4>同框差值表（6 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>白头帕＋红带，高出头顶约半头长</td><td>米色针织帽（贴头）、宽檐草帽</td><td>差半头长</td><td class="muted">三人并肩同光，最直接的对照</td></tr><tr><td><b>头饰层数</b></td><td>3 层（底帕＋红带＋结）</td><td>1 层（针织帽）／1 层（草帽）</td><td>差 2 层</td><td class="muted">近景可数</td></tr><tr><td><b>银饰件数</b></td><td>银项饰 1 件＋银片胸饰（可见 3 枚）＋耳饰</td><td>0 件</td><td>差 5 件以上</td><td class="muted">三人胸前同高可比</td></tr><tr><td><b>颜色饱和</b></td><td>正红＋白＋银，高对比</td><td>豆绿＋米色；白＋印花</td><td>高饱和 vs 低饱和</td><td class="muted">阴天同一光位</td></tr><tr><td><b>鞋型</b></td><td>绣花布鞋（红绣、薄底）</td><td>白运动鞋；深色乐福鞋</td><td>薄底绣花 vs 厚底运动</td><td class="muted">三人同时抬腿，鞋底同高可比</td></tr><tr><td><b>道具</b></td><td>霸王鞭（红绸）</td><td>无</td><td>有无道具</td><td class="muted">画面可见</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-017">
+  <div class="shot"><img src="../images/AC20-SS-017_T14_04.jpg" alt="古城街心两只南狮（黄、红）对舞，狮间与两侧有行人穿行：卡其外套＋牛仔＋白运动鞋男" loading="lazy">
+    <div class="rid">AC20-SS-017 · S7</div></div>
+  <div class="body">
+    <h3>古城街心两只南狮（黄、红）对舞，狮间与两侧有行人穿行：卡其外套＋牛仔＋白运动鞋男子、红橙外套女子、黑外套男子、戴口罩者</h3>
+    <p class="meta">2025年正月初一 大理古城“龙腾狮舞贺新春”游演（复兴路—南门）　2025-01-29　大理古城复兴路、五华楼、南门（大理市）</p>
+    <p class="meta">来源：腾讯新闻　未署名（大理市融媒体中心稿件）　《大年初一，大理古城龙腾狮舞贺新春》　原图 960×640　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>红狮（B）与狮尾执者</div>
+      <div><span class="tag">中</span>黄狮（B）与穿行的卡其外套男子（A/C）</div>
+      <div><span class="tag">右</span>红狮（B）与红橙外套女子、黑外套男子（A/C）</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=4 人（狮头狮尾各二）；A/C=5 人以上</dd>
+      <dt>身份线索</dt><dd>站位：狮子沿街行进，行人横穿画面；行人无妆、无道具，一人戴口罩</dd>
+      <dt>B 部件与颜色</dt><dd>南狮狮皮（红/黄毛绒）＋演出裤鞋（狮裤同色）　<b>朱红、明黄</b></dd>
+      <dt>A 部件与颜色</dt><dd>卡其外套＋牛仔＋白运动鞋；红橙外套；黑外套；口罩　<b>卡其、橙红、黑</b></dd>
+      <dt>C 部件</dt><dd>戴口罩者与持机者按 C 记</dd>
+      <dt>光线 / 景深</dt><dd>日间阴天，光线一致；中景，人与狮均清晰</dd>
+      <dt>定级说明</dt><dd>正文交代游演路线与队伍构成；行人身份按装束判为日常</dd>
+    </dl>
+    <h4>同框差值表（3 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>颜色饱和</b></td><td>朱红与明黄狮皮，毛绒反光</td><td>卡其、橙红、黑，棉质哑光</td><td>演出色 vs 日常色</td><td class="muted">同帧阴天，光线一致</td></tr><tr><td><b>鞋型</b></td><td>狮裤同色软鞋（黄/红）</td><td>白运动鞋、黑皮鞋</td><td>同色软鞋 vs 运动/皮鞋</td><td class="muted">街面同高可见</td></tr><tr><td><b>道具</b></td><td>南狮狮头与狮皮</td><td>口罩、手机</td><td>道具相对</td><td class="muted">画面可数</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-018">
+  <div class="shot"><img src="../images/AC20-SS-018_T14_05.jpg" alt="红黄两狮在城楼下对舞，背景一排观众沿街站立：白大衣、黑外套、牛仔，多人举手机拍摄" loading="lazy">
+    <div class="rid">AC20-SS-018 · S7</div></div>
+  <div class="body">
+    <h3>红黄两狮在城楼下对舞，背景一排观众沿街站立：白大衣、黑外套、牛仔，多人举手机拍摄</h3>
+    <p class="meta">2025年正月初一 大理古城“龙腾狮舞贺新春”游演（复兴路—南门）　2025-01-29　大理古城复兴路、五华楼、南门（大理市）</p>
+    <p class="meta">来源：腾讯新闻　未署名（大理市融媒体中心稿件）　《大年初一，大理古城龙腾狮舞贺新春》　原图 960×640　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>红狮（B）占据左半幅</div>
+      <div><span class="tag">中</span>黄狮（B）与远处城楼</div>
+      <div><span class="tag">右</span>观众一排（A/C）白大衣、黑外套、牛仔、手机</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=4 人；A/C=8 人以上</dd>
+      <dt>身份线索</dt><dd>站位：狮子在街心、观众沿线站立；道具：手机；观众无妆</dd>
+      <dt>B 部件与颜色</dt><dd>南狮狮皮（红/黄）＋同色演出裤　<b>朱红、明黄</b></dd>
+      <dt>A 部件与颜色</dt><dd>白大衣、黑外套、牛仔长裤、运动鞋　<b>白、黑、蓝</b></dd>
+      <dt>C 部件</dt><dd>举手机者按 C 记</dd>
+      <dt>光线 / 景深</dt><dd>日间阴天；中景，观众面部略虚但服装可辨</dd>
+      <dt>定级说明</dt><dd>正文点明“群众驻足观看”；无逐图图注</dd>
+    </dl>
+    <h4>同框差值表（3 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>颜色饱和</b></td><td>朱红/明黄狮皮</td><td>白大衣、黑外套、牛仔</td><td>高饱和 vs 中性</td><td class="muted">同帧散射光</td></tr><tr><td><b>道具</b></td><td>狮头狮皮</td><td>手机</td><td>道具相对</td><td class="muted">举机者可见</td></tr><tr><td><b>头饰高度</b></td><td>无冠（狮头罩住人物头部）</td><td>无</td><td>不可比</td><td class="muted">狮头遮挡，照实记不可比</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-019">
+  <div class="shot"><img src="../images/AC20-SS-019_T14_11.jpg" alt="金龙盘绕街心，龙身下数名金花（红领褂＋白长裤＋绣花围腰）持杆随行；左侧两名便装观" loading="lazy">
+    <div class="rid">AC20-SS-019 · S7</div></div>
+  <div class="body">
+    <h3>金龙盘绕街心，龙身下数名金花（红领褂＋白长裤＋绣花围腰）持杆随行；左侧两名便装观看者（米色大衣女、深色外套男）</h3>
+    <p class="meta">2025年正月初一 大理古城“龙腾狮舞贺新春”游演（复兴路—南门）　2025-01-29　大理古城复兴路、五华楼、南门（大理市）</p>
+    <p class="meta">来源：腾讯新闻　未署名（大理市融媒体中心稿件）　《大年初一，大理古城龙腾狮舞贺新春》　原图 960×640　证据级 C</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>米色大衣女子与深色外套男子（A/C）</div>
+      <div><span class="tag">中</span>龙身（B）与执杆金花（B）</div>
+      <div><span class="tag">右</span>金花队列（B）红领褂白长裤</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=8 人以上；A/C=2 人（可辨）</dd>
+      <dt>身份线索</dt><dd>站位：金花在龙身下成列，观看者退至街边；道具：龙杆、霸王鞭</dd>
+      <dt>B 部件与颜色</dt><dd>红领褂＋白衬衫＋白长裤＋绣花围腰＋绣花布鞋；龙身与龙杆　<b>朱红、金、白</b></dd>
+      <dt>A 部件与颜色</dt><dd>米色大衣、深色外套、深色长裤　<b>米、深灰</b></dd>
+      <dt>C 部件</dt><dd>按 C 记</dd>
+      <dt>光线 / 景深</dt><dd>日间阴天；中景，龙身遮挡部分人物</dd>
+      <dt>定级说明</dt><dd>龙身遮挡较多，金花下半身多被遮，只记可辨部件</dd>
+    </dl>
+    <h4>同框差值表（3 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>颜色饱和</b></td><td>朱红龙身＋金鳞，缎面反光</td><td>米色大衣、深色外套</td><td>高饱和 vs 米/深灰</td><td class="muted">同帧阴天</td></tr><tr><td><b>头饰高度</b></td><td>红绒球头饰（略高于头顶）</td><td>无</td><td>差约半头长</td><td class="muted">左缘观看者可对照</td></tr><tr><td><b>道具</b></td><td>龙杆、霸王鞭</td><td>无</td><td>有无道具</td><td class="muted">画面可数</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-020">
+  <div class="shot"><img src="../images/AC20-SS-020_T14_17.jpg" alt="近景：一位穿深红棉衣、深色长裤的老妇手持红旗站在街心，身后一列金花（红领褂、白长" loading="lazy">
+    <div class="rid">AC20-SS-020 · S7</div></div>
+  <div class="body">
+    <h3>近景：一位穿深红棉衣、深色长裤的老妇手持红旗站在街心，身后一列金花（红领褂、白长裤、红绒球头饰）持霸王鞭行进</h3>
+    <p class="meta">2025年正月初一 大理古城“龙腾狮舞贺新春”游演（复兴路—南门）　2025-01-29　大理古城复兴路、五华楼、南门（大理市）</p>
+    <p class="meta">来源：腾讯新闻　未署名（大理市融媒体中心稿件）　《大年初一，大理古城龙腾狮舞贺新春》　原图 960×640　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>老妇（A 本地日常装）：深红棉衣、深色长裤、无头饰，持红旗</div>
+      <div><span class="tag">中</span>金花队列背影（B）：红领褂、白长裤、红绒球头饰</div>
+      <div><span class="tag">右</span>队伍延伸，街边红灯笼与店铺</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=10 人以上；A=1 人</dd>
+      <dt>身份线索</dt><dd>站位：老妇在队伍前方路中，与队伍同向；装束为纯现代棉衣，无任何绣花与银饰；道具：红旗（可能为队伍前导旗）</dd>
+      <dt>B 部件与颜色</dt><dd>红领褂＋白衬衫＋白长裤＋绣花围腰＋红绒球头饰　<b>正红、白</b></dd>
+      <dt>A 部件与颜色</dt><dd>深红棉衣＋深色长裤＋布鞋　<b>深红、黑</b></dd>
+      <dt>C 部件</dt><dd>无</dd>
+      <dt>光线 / 景深</dt><dd>日间阴天，近景清晰；近景，老妇与最近两名金花细节可辨</dd>
+      <dt>定级说明</dt><dd>同框两人装束对比最直接；老妇身份（村民/队伍前导）正文未点名，只记装束</dd>
+    </dl>
+    <h4>同框差值表（5 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>红绒球头饰，高出头顶约半头长</td><td>无头饰（短发/素头）</td><td>差半头长</td><td class="muted">老妇与最近金花并肩同光</td></tr><tr><td><b>银饰件数</b></td><td>围腰银扣 3 枚＋耳饰</td><td>0 件</td><td>差 4 件</td><td class="muted">背影侧可数</td></tr><tr><td><b>颜色饱和</b></td><td>正红＋白＋绣花彩线</td><td>深红棉衣＋黑裤，哑光</td><td>彩绣 vs 单色</td><td class="muted">同帧阴天</td></tr><tr><td><b>鞋型</b></td><td>绣花布鞋</td><td>布鞋（深色、无绣）</td><td>有绣 vs 无绣</td><td class="muted">街面可辨</td></tr><tr><td><b>道具</b></td><td>霸王鞭</td><td>红旗</td><td>各持一物，性质不同</td><td class="muted">老妇所持旗为队伍前导旗</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-021">
+  <div class="shot"><img src="../images/AC20-SS-021_T15_19.jpg" alt="蓝地毯上：一列白族妇女（黑领褂、蓝染大围腰、白头帕）手捧白色绣片行进，右侧一名紫" loading="lazy">
+    <div class="rid">AC20-SS-021 · S7</div></div>
+  <div class="body">
+    <h3>蓝地毯上：一列白族妇女（黑领褂、蓝染大围腰、白头帕）手捧白色绣片行进，右侧一名紫卫衣＋牛仔＋头巾女子持相机拍摄</h3>
+    <p class="meta">2025年 洱源凤羽“大官古道秀”非遗展演（三代同台）　2025-11-30　凤羽古镇街巷与古戏台（洱源县/凤羽镇/凤翔村）</p>
+    <p class="meta">来源：春城晚报·开屏新闻　未署名　《三代同台，非遗新生：文脉传承的生动实践》　原图 1024×682　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>队伍前列（B）：黑领褂＋蓝染围腰＋白头帕，手捧白底绣片</div>
+      <div><span class="tag">中</span>队伍延伸与蓝地毯</div>
+      <div><span class="tag">右</span>紫卫衣女子（C 拍摄者）：头巾、牛仔、相机</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>B=10 人以上；C=1 人</dd>
+      <dt>身份线索</dt><dd>站位：队伍沿地毯行进，拍摄者站在地毯外侧、转身取景；道具：绣片、相机</dd>
+      <dt>B 部件与颜色</dt><dd>黑领褂＋蓝染大围腰＋白头帕＋深色长裤＋布鞋；白底绣片（手捧）　<b>黑、靛蓝、白</b></dd>
+      <dt>A 部件与颜色</dt><dd>—　<b>—</b></dd>
+      <dt>C 部件</dt><dd>紫色卫衣＋深蓝牛仔＋头巾＋相机</dd>
+      <dt>光线 / 景深</dt><dd>日间顺光；中近景，人物清晰</dd>
+      <dt>定级说明</dt><dd>正文交代展演的“三代同台”构成；拍摄者身份按装束与器材判为游客/志愿者</dd>
+    </dl>
+    <h4>同框差值表（4 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>白头帕盘起，高出头顶约半头长</td><td>头巾包发（贴头）</td><td>差半头长</td><td class="muted">队伍与拍摄者同帧同光</td></tr><tr><td><b>颜色饱和</b></td><td>黑＋靛蓝＋白（蓝染），中低饱和但对比强</td><td>紫卫衣＋深蓝牛仔</td><td>染色蓝 vs 工业紫</td><td class="muted">同帧顺光</td></tr><tr><td><b>道具</b></td><td>白底绣片（手捧）</td><td>相机</td><td>绣片 vs 相机</td><td class="muted">画面可数</td></tr><tr><td><b>鞋型</b></td><td>布鞋（黑面红边）</td><td>运动鞋</td><td>布鞋 vs 运动鞋</td><td class="muted">地毯上可见</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-022">
+  <div class="shot"><img src="../images/AC20-SS-022_T15_20.jpg" alt="街巷：三名白族成年妇女（黑领褂、蓝染大围腰、白头帕）与一名穿花上衣、粉裤、戴花头" loading="lazy">
+    <div class="rid">AC20-SS-022 · S7</div></div>
+  <div class="body">
+    <h3>街巷：三名白族成年妇女（黑领褂、蓝染大围腰、白头帕）与一名穿花上衣、粉裤、戴花头饰的小女孩同行，边走边向镜头挥手</h3>
+    <p class="meta">2025年 洱源凤羽“大官古道秀”非遗展演（三代同台）　2025-11-30　凤羽古镇街巷与古戏台（洱源县/凤羽镇/凤翔村）</p>
+    <p class="meta">来源：春城晚报·开屏新闻　未署名　《三代同台，非遗新生：文脉传承的生动实践》　原图 682×1024　证据级 A</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>成年妇女（A 本地日常装）：黑领褂＋蓝染围腰＋白头帕＋深色长裤＋红布鞋</div>
+      <div><span class="tag">中</span>小女孩（B 演出装）：花上衣＋粉色长裤＋花头饰</div>
+      <div><span class="tag">右</span>同行妇女与巷道纵深</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>A=3 人；B=1 人</dd>
+      <dt>身份线索</dt><dd>站位：四人同行、间距均等，属同一队；成年人为白族日常劳作装（大围腰），孩子着演出装并有头饰</dd>
+      <dt>B 部件与颜色</dt><dd>花上衣＋粉长裤＋彩花头饰（儿童）　<b>粉、彩花</b></dd>
+      <dt>A 部件与颜色</dt><dd>黑领褂＋靛蓝大围腰＋白头帕＋深色长裤＋红布鞋　<b>黑、靛蓝、白</b></dd>
+      <dt>C 部件</dt><dd>无</dd>
+      <dt>光线 / 景深</dt><dd>日间顺光，墙面反光；中景，人物清晰</dd>
+      <dt>定级说明</dt><dd>同一队伍内“日常白族装”与“演出装”同框，身份由正文“三代同台”与装束共同支撑</dd>
+    </dl>
+    <h4>同框差值表（4 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>儿童：彩花头饰高出一头长；成人：白头帕盘起高出半头长</td><td>—（同队成人即日常装）</td><td>儿童 vs 成人差约半头长</td><td class="muted">四人同行并列，最直接</td></tr><tr><td><b>头饰层数</b></td><td>儿童 3 层（冠＋花＋飘带）；成人 2 层（底帕＋盘帕）</td><td>—</td><td>差 1 层</td><td class="muted">近景可数</td></tr><tr><td><b>颜色饱和</b></td><td>儿童：粉＋彩花，高饱和；成人：黑＋靛蓝＋白</td><td>—</td><td>同队内即成对比</td><td class="muted">同帧顺光</td></tr><tr><td><b>鞋型</b></td><td>儿童鞋未清晰入画</td><td>成人红布鞋（平底）</td><td>只记成人</td><td class="muted">下半身可辨</td></tr></tbody></table></div>
+  </div>
+</article>
+<article class="card" id="AC20-SS-023">
+  <div class="shot"><img src="../images/AC20-SS-023_T15_22.jpg" alt="院坝：一队白族妇女以日常装（黑领褂、蓝染大围腰、白头帕）跳霸王鞭/扇舞，队伍整齐" loading="lazy">
+    <div class="rid">AC20-SS-023 · S7</div></div>
+  <div class="body">
+    <h3>院坝：一队白族妇女以日常装（黑领褂、蓝染大围腰、白头帕）跳霸王鞭/扇舞，队伍整齐，背景为白墙与“爱国守法”标语墙</h3>
+    <p class="meta">2025年 洱源凤羽“大官古道秀”非遗展演（三代同台）　2025-11-30　凤羽古镇街巷与古戏台（洱源县/凤羽镇/凤翔村）</p>
+    <p class="meta">来源：春城晚报·开屏新闻　未署名　《三代同台，非遗新生：文脉传承的生动实践》　原图 1024×682　证据级 B</p>
+    <div class="frame3">
+      <div><span class="tag">左</span>日常装舞者（A/B 重合）：黑领褂＋蓝染围腰＋白头帕，持扇与霸王鞭</div>
+      <div><span class="tag">中</span>队形中段，动作一致</div>
+      <div><span class="tag">右</span>队尾与墙面，两名围观者（A），深色便装</div>
+    </div>
+    <dl>
+      <dt>同框构成</dt><dd>日常装舞者=9 人；围观=2 人</dd>
+      <dt>身份线索</dt><dd>站位：成排起舞、动作统一；服装为同款蓝染围腰而非定制演出服；道具：扇、霸王鞭</dd>
+      <dt>B 部件与颜色</dt><dd>黑领褂＋蓝染大围腰＋白头帕＋深色长裤＋红布鞋（即日常装本身）　<b>黑、靛蓝、白</b></dd>
+      <dt>A 部件与颜色</dt><dd>深色便装（围观者）　<b>深灰、黑</b></dd>
+      <dt>C 部件</dt><dd>无</dd>
+      <dt>光线 / 景深</dt><dd>日间强侧光，地面有长影；中景，队形清晰</dd>
+      <dt>定级说明</dt><dd>关键特例：演出者本身穿日常装，说明“演出装≠盛装”，故单列说明</dd>
+    </dl>
+    <h4>同框差值表（4 项）</h4>
+    <div class="tw"><table class="diff"><thead><tr><th>对照项</th><th>演出队 / 盛装（B）</th><th>村民日常 / 游客（A·C）</th><th>可见差值</th><th>判读依据（同帧）</th></tr></thead><tbody><tr><td><b>头饰高度</b></td><td>白头帕盘起，高出头顶约半头长</td><td>围观者无头饰</td><td>差半头长</td><td class="muted">队尾与墙边两人同帧</td></tr><tr><td><b>颜色饱和</b></td><td>黑＋靛蓝＋白（未加亮片/彩绣）</td><td>深灰、黑便装</td><td>饱和度接近</td><td class="muted">关键：演出者与旁观者饱和度差很小</td></tr><tr><td><b>道具</b></td><td>扇、霸王鞭</td><td>无</td><td>有无道具</td><td class="muted">成排可数</td></tr><tr><td><b>鞋型</b></td><td>红布鞋（平底）</td><td>运动鞋/皮鞋</td><td>布鞋 vs 现代鞋</td><td class="muted">地面强侧光下阴影清晰</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<h2>4　游客与旅拍单列（tourist-rental.csv）</h2>
+<div class="note"><p>本轮同框帧里<strong>没有一帧能证明“游客穿了商业租赁的白族装”</strong>：要坐实租赁，至少需要店家招牌/化妆台/摄影师引导/统一道具等可核线索之一，23 帧里全无。因此 tourist-rental.csv 记录 0 条，而不是把“看起来像游客”的人硬算进去。</p>
+<p>画面里穿纯白连衣裙、风衣、卫衣的人一律按 C（游客/拍摄者，现代便装）记，既不进 A（村民日常），也不进 B（演出队）。这条边界很重要：把游客的白裙当成“日常白族装”，会直接把 A 与 B 的差值算大。</p></div>
+
+<h2>5　不可用同框（unusable.csv）</h2>
+<div class="tw"><table><thead><tr><th>编号</th><th>场次</th><th>不可用原因</th><th>具体说明</th><th>补救</th></tr></thead><tbody><tr><td>AC20-SS-U-001</td><td>三月街民族节·民族服饰展演（T台与街区走秀）</td><td>广角/俯拍畸变，人物比例失真、部件不可辨</td><td>高空俯拍，模特仅数十像素，观众成色块，部件与身份均不可辨</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-002</td><td>三月街民族节·民族服饰展演（T台与街区走秀）</td><td>广角/俯拍畸变，人物比例失真、部件不可辨</td><td>广角俯拍整条街场，人群成点状，无一组可辨的“队伍—围观”对</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-003</td><td>三月街民族节·民族服饰展演（T台与街区走秀）</td><td>距离过远，部件细节不可辨</td><td>女子舞龙队列整齐（白上衣黑领褂），但围观者在画面最左远处，仅见色块</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-004</td><td>三月街民族节·民族服饰展演（T台与街区走秀）</td><td>主体为摊主与商品，非“队伍—围观”关系</td><td>摊位绣花鞋与售卖者（牛仔外套＋草帽），另一侧为盛装绣娘；主体是摊主与商品，不是“队伍—围观”关系</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-005</td><td>本主节·接本主巡游</td><td>只有队伍、无日常装旁观者，不构成同框</td><td>整幅皆为盛装妇女队列，无日常装对照者，无法构成同框差值</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-006</td><td>本主节·接本主巡游</td><td>主体落在阴影里，细节损失</td><td>大头和尚与领褂男子同在屋檐阴影下，面部与银饰细节埋在暗部</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-007</td><td>本主节·接本主巡游</td><td>队伍全为便装，无盛装部件可对照</td><td>抬轿与随行者全为便装（西装外套、格子衬衫），神轿可辨但无盛装部件可对照</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-008</td><td>本主节·接本主巡游</td><td>人群过密，人物相互遮挡，部件无法逐件记录</td><td>抬阁与人群重叠，前排头部相互遮挡，部件无法逐件记录</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-009</td><td>本主节·接本主巡游</td><td>只有队伍、无日常装旁观者，不构成同框</td><td>迎面而来的队伍占满画面（蓝领褂白上衣），无便装对照者</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-010</td><td>本主节·接本主巡游</td><td>距离过远，部件细节不可辨</td><td>舞龙队在道路中段，人物约 40px，围观者在最右侧仅见轮廓</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-011</td><td>火把节</td><td>夜景低照，服装与脸部落在黑位</td><td>夜色湖岸，人群只剩剪影与火光，服装与部件全不可辨</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-012</td><td>火把节</td><td>人群过密，人物相互遮挡，部件无法逐件记录</td><td>环大火把的圆圈人群远景，队伍与围观混为一体</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-013</td><td>火把节</td><td>广角/俯拍畸变，人物比例失真、部件不可辨</td><td>俯拍蜿蜒田埂，队伍成细线，人物不足 20px，广角致比例失真</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-014</td><td>火把节</td><td>夜景低照，服装与脸部落在黑位</td><td>湖面夜色，船只与人物仅有火光轮廓</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-015</td><td>火把节</td><td>夜景低照，服装与脸部落在黑位</td><td>火把近景逆光，人物面部与服装全在黑位</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-016</td><td>火把节</td><td>夜景低照，服装与脸部落在黑位</td><td>广场远景俯拍，灯火下人群成点，无法辨装</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-017</td><td>村晚（村寨戏台演出）</td><td>只有队伍、无日常装旁观者，不构成同框</td><td>戏曲演员两人在台上，台下未入画，无日常装对照</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-018</td><td>非遗展演与古城民俗游演</td><td>只有队伍、无日常装旁观者，不构成同框</td><td>整幅皆为白/红盛装演员，无观看者在画</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-019</td><td>非遗展演与古城民俗游演</td><td>只有队伍、无日常装旁观者，不构成同框</td><td>五名舞者全为表演者，最右侧仅一只模糊手臂</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-020</td><td>非遗展演与古城民俗游演</td><td>人群过密，人物相互遮挡，部件无法逐件记录</td><td>龙与人群挤在一起，前排举手遮挡，后排只见头部</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-021</td><td>非遗展演与古城民俗游演</td><td>广角/俯拍畸变，人物比例失真、部件不可辨</td><td>屋顶俯拍长队与两侧人群，人物沿纵深压缩，部件不可辨</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-022</td><td>非遗展演与古城民俗游演</td><td>无演出队伍主体</td><td>画面为持旗游客群像，无队伍主体，只有游客与市民</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-023</td><td>非遗展演与古城民俗游演</td><td>无演出队伍主体</td><td>儿童与家长持旗群像，未见演出队伍</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-024</td><td>非遗展演与古城民俗游演</td><td>人群过密，人物相互遮挡，部件无法逐件记录</td><td>台下人群密集且多为背影，舞台在远处，两侧均不可逐件记录</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-025</td><td>非遗展演与古城民俗游演</td><td>彩带/强光斑遮挡主体</td><td>彩带与逆光强光斑遮挡主体，人物被切成碎片</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-026</td><td>赛装（民族服饰赛装秀场）</td><td>舞台与观众分处画面两端，未见同框互动</td><td>舞台与观众席分处画面上下一角，模特成小色块，观众仅见头顶</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-027</td><td>赛装（民族服饰赛装秀场）</td><td>只有围观者、无队伍在画</td><td>整幅为广场观众近景，无队伍在画</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-028</td><td>赛装（民族服饰赛装秀场）</td><td>只有队伍、无日常装旁观者，不构成同框</td><td>纯舞台帧，背景为 LED 大屏，无观众</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr><tr><td>AC20-SS-U-029</td><td>赛装（民族服饰赛装秀场）</td><td>广角/俯拍畸变，人物比例失真、部件不可辨</td><td>广角俯拍全场，舞台与人群均成小块，比例失真</td><td>需另找同场次同框帧或换更高分辨率原图</td></tr></tbody></table></div>
+
+<h2>6　缺口与下一步</h2>
+<div class="note"><p><b>赛装（S4）为 0。</b>洱源“彩云之星”2019 赛装秀的可用帧全部失败：舞台与观众席分处画面两端、广角俯拍、或干脆只有人群，没有一帧能同时看清队伍部件与旁观者部件。这不是“没找到同框”，而是“该场次的公开图在拍摄方式上就不产生同框”。</p>
+<p><b>本主节只剩 4 帧。</b>海印村（T07）、双廊大建旁（T08）的同框帧全部与旧账重（dhash≤4），光邑村只净新 4 帧。若需加强 S2，下一步应找 2019 年以前的地方志/村史馆图版，而不是继续在新闻图集里翻。</p>
+<p><b>夜市与夜景帧基本不可用</b>：火把节夜景（T09#05/#17、T10#03/#07）主体落黑位，差值只能单侧成立，已按 C 级降权并注明。</p></div>
+
+</div></main>
+<footer><div class="wrap">证据口径：只用 evidence_grade；strict_delta 与 publishable_delta 恒为 0；rights＝public-page-citation（公开新闻页引用，仅记录可视图注与部件，不转载整图）。所有来源页链接见 sources.csv 与 README 的来源族表。</div></footer>
+</body></html>
