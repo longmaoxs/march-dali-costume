@@ -1,0 +1,222 @@
+{
+  "before": {
+    "records_total": 2456,
+    "counted": 2286,
+    "museum_object": 339,
+    "usable": 1947,
+    "in_pref": 1800,
+    "in_pref_mo": 79,
+    "in_pref_usable": 1721
+  },
+  "after": {
+    "counted": 2277,
+    "museum_object": 330,
+    "usable": 1947,
+    "in_pref": 1800,
+    "in_pref_mo": 79,
+    "in_pref_usable": 1721
+  },
+  "removed_rows": 9,
+  "zeroed_cells": 0,
+  "frames": {
+    "frames": 42,
+    "with_row": 18,
+    "counted_frames": 13,
+    "counted_rows": 14,
+    "no_row": 24,
+    "row_but_uncounted": 5
+  },
+  "flag_counts": {
+    "non_bai": 37,
+    "ambiguous": 4,
+    "unknown": 1,
+    "unbooked_objects": 28
+  },
+  "counties": [
+    {
+      "county": "大理市",
+      "before": 494,
+      "after": 494,
+      "delta": 0,
+      "mo_before": 2
+    },
+    {
+      "county": "未注",
+      "before": 371,
+      "after": 369,
+      "delta": -2,
+      "mo_before": 228
+    },
+    {
+      "county": "大理州（县级未落）",
+      "before": 252,
+      "after": 252,
+      "delta": 0,
+      "mo_before": 73
+    },
+    {
+      "county": "鹤庆县",
+      "before": 235,
+      "after": 235,
+      "delta": 0,
+      "mo_before": 3
+    },
+    {
+      "county": "剑川县",
+      "before": 227,
+      "after": 227,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "洱源县",
+      "before": 204,
+      "after": 204,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "宾川县",
+      "before": 168,
+      "after": 168,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "兰坪县",
+      "before": 91,
+      "after": 91,
+      "delta": 0,
+      "mo_before": 1
+    },
+    {
+      "county": "云龙县",
+      "before": 77,
+      "after": 77,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "海外馆藏（州外）",
+      "before": 49,
+      "after": 42,
+      "delta": -7,
+      "mo_before": 29
+    },
+    {
+      "county": "桑植县（湖南·州外）",
+      "before": 25,
+      "after": 25,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "弥渡县",
+      "before": 18,
+      "after": 18,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "怒江州（州外）",
+      "before": 17,
+      "after": 17,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "贵州白族（州外）",
+      "before": 16,
+      "after": 16,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "巍山县",
+      "before": 13,
+      "after": 13,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "祥云县",
+      "before": 12,
+      "after": 12,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "漾濞县",
+      "before": 7,
+      "after": 7,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "玉龙县（州外）",
+      "before": 4,
+      "after": 4,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "永平县",
+      "before": 2,
+      "after": 2,
+      "delta": 0,
+      "mo_before": 0
+    },
+    {
+      "county": "楚雄州（州外）",
+      "before": 1,
+      "after": 1,
+      "delta": 0,
+      "mo_before": 1
+    },
+    {
+      "county": "保山市（州外）",
+      "before": 1,
+      "after": 1,
+      "delta": 0,
+      "mo_before": 1
+    },
+    {
+      "county": "红河州（州外）",
+      "before": 1,
+      "after": 1,
+      "delta": 0,
+      "mo_before": 1
+    },
+    {
+      "county": "昆明市（州外）",
+      "before": 1,
+      "after": 1,
+      "delta": 0,
+      "mo_before": 0
+    }
+  ],
+  "cells": [
+    {
+      "cell": "海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注",
+      "in_matrix": "yes",
+      "net_before": 21,
+      "net_after": 14,
+      "grade_b_before": 17,
+      "grade_b_after": 10,
+      "state_before": "filled",
+      "state_after": "filled",
+      "zeroed": "no",
+      "removed": 7
+    },
+    {
+      "cell": "未注||| ‖ 未注 ‖ 未标 ‖ 正面",
+      "in_matrix": "no",
+      "net_before": "",
+      "net_after": "",
+      "state_before": "unattributed（不入矩阵）",
+      "state_after": "同上",
+      "zeroed": "no",
+      "removed": 2
+    }
+  ]
+}
