@@ -115,7 +115,7 @@ for fn in RB_FILES:
         })
 
 with open(OUT + '/rb-recheck.csv', 'w', newline='', encoding='utf-8-sig') as f:
-    w = csv.DictWriter(f, fieldnames=list(rows_out[0].keys()))
+    w = csv.DictWriter(f, fieldnames=list(rows_out[0].keys()), lineterminator='\n')
     w.writeheader()
     w.writerows(rows_out)
 print('rb-recheck rows', len(rows_out), collections.Counter(r['verdict'] for r in rows_out))
@@ -178,7 +178,7 @@ for k in zeroed:
         })
 
 with open(OUT + '/county-ethnic-fill.csv', 'w', newline='', encoding='utf-8-sig') as f:
-    w = csv.DictWriter(f, fieldnames=list(fill_rows[0].keys()))
+    w = csv.DictWriter(f, fieldnames=list(fill_rows[0].keys()), lineterminator='\n')
     w.writeheader()
     w.writerows(fill_rows)
 

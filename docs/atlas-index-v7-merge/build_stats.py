@@ -47,8 +47,8 @@ bucket_new = collections.Counter(r['ethnic_bucket'] for r in new)
 bai = sum(1 for r in rec if r['counted_bai'] == '1')
 bai_matrix = sum(1 for r in rec if r['matrix_state'] == '入格' and r['counted_bai'] == '1')
 bai_unattr = bai - bai_matrix
-bai_written = sum(1 for r in rec if r['ethnic_tier'] == 'N1')
-bai_inferred = sum(1 for r in rec if r['ethnic_tier'] == 'P')
+bai_written = sum(1 for r in rec if r['ethnic_tier'].startswith('N1') and r['counted'] == '1')
+bai_inferred = sum(1 for r in rec if r['ethnic_tier'] in ('P', 'L') and r['counted'] == '1')
 net_new = sum(int(r['net_new']) for r in new)
 
 lane_new = collections.Counter(r['lane'] for r in new if r['net_new'] == '1')
@@ -198,7 +198,8 @@ summary = [
  ('县/州外 填充率（%）', s6['fill']['county'][2], stats['fill_any']['county'][2],
   round(stats['fill_any']['county'][2] - s6['fill']['county'][2], 2), '文本层补 6 格'),
  ('场合场地 填充率（%）', s6['fill']['site'][2], stats['fill_any']['site'][2], 0.0, '不变'),
- ('归零格（仍未填）', 54, 54 - len([c for c in new_text_cells if c]), 0, 'v6 的 54 归零格本轮未回填'),
+ ('归零格（仍未填）', 54, 54 - len([c for c in new_text_cells if c[0] == '大理州（县级未落）' and c[1] == '婚礼/回门']), 0,
+  'v6 的 54 归零格中仅「大理州（县级未落）×婚礼/回门」1 格由文史文本回填，其余 53 格仍为 0；归零格族名逐条复核见 county-ethnic-fill.csv'),
  ('strict／publishable', '0／0', '0／0', 0, '恒 0'),
 ]
 for name, a, b, d, reason in summary:
@@ -209,7 +210,7 @@ for name, a, b, d, reason in summary:
                       'state_change': reason})
 
 with open(OUT + '/v6-v7-diff.csv', 'w', newline='', encoding='utf-8-sig') as f:
-    w = csv.DictWriter(f, fieldnames=list(diff_rows[0].keys()))
+    w = csv.DictWriter(f, fieldnames=list(diff_rows[0].keys()), lineterminator='\n')
     w.writeheader()
     w.writerows(diff_rows)
 

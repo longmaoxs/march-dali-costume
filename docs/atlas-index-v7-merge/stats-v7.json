@@ -51,9 +51,9 @@
   },
   "bucket": {
     "工艺参照": 409,
-    "白族可用（推定）": 915,
-    "白族可用": 872,
-    "他族或未注": 396,
+    "白族可用（推定）": 916,
+    "白族可用": 874,
+    "他族或未注": 393,
     "不计入": 229
   },
   "bucket_v6": {
@@ -64,16 +64,16 @@
     "不计入": 170
   },
   "bucket_new": {
-    "白族可用（推定）": 36,
+    "白族可用（推定）": 37,
     "不计入": 59,
-    "他族或未注": 104,
-    "白族可用": 111,
+    "白族可用": 113,
+    "他族或未注": 101,
     "工艺参照": 55
   },
-  "bai_total": 1787,
-  "bai_written": 858,
-  "bai_inferred": 870,
-  "bai_matrix": 1733,
+  "bai_total": 1790,
+  "bai_written": 874,
+  "bai_inferred": 916,
+  "bai_matrix": 1736,
   "bai_unattributed": 54,
   "cells_total": 72352,
   "cells_evidence_any": 436,
@@ -85,9 +85,9 @@
   "cells_lost": 0,
   "cell_keys_equal": true,
   "text_cells": 21,
-  "text_units_in_matrix": 147,
+  "text_units_in_matrix": 150,
   "image_units_in_matrix": 1586,
-  "units_in_matrix": 1733,
+  "units_in_matrix": 1736,
   "fill_any": {
     "county": [
       120,
@@ -184,7 +184,7 @@
     "site": 5
   },
   "out_of_prefecture_locations": 9,
-  "avg_units_per_filled_cell": 3.97,
+  "avg_units_per_filled_cell": 3.98,
   "avg_images_per_filled_cell": 3.64,
   "strict": 0,
   "publishable": 0,

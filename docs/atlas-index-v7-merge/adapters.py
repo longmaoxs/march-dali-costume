@@ -121,15 +121,20 @@ BAI_COUNTY = {'鹤庆县', '剑川县', '洱源县', '大理市', '大理州（�
               '宾川县', '弥渡县', '祥云县', '漾濞县', '巍山县', '兰坪县', '永平县'}
 
 
-def eth_from(text, place_ok=False, bai_county=False, obj=False):
-    """text: 原句/篇题/著录串。返回 (tier, basis)"""
-    for other in OTHER_ETH:
-        if other in text:
-            return 'N3', '原文族属字段／原句明写「%s」' % other
+def eth_from(text, place_ok=False, bai_county=False, obj=False, ignore_other=False):
+    """text: 原句/篇题/著录串。返回 (tier, basis)
+
+    次序：先判「白族／民家」是否明写（主语可以是白族而句中带他族作对照），
+    再判他族；ignore_other 用于「他族仅作对照语」的源（如周城村志比价句）。
+    """
     if '白族' in text:
         return 'N1', '原文明写「白族」'
     if '民家' in text:
         return 'N1', '原文自称「民家」（白族旧称）'
+    if not ignore_other:
+        for other in OTHER_ETH:
+            if other in text:
+                return 'N3', '原文族属字段／原句明写「%s」' % other
     if place_ok:
         return 'P', '无族名；落位落在白族聚居村，按地名推定'
     if bai_county:
@@ -149,7 +154,7 @@ def a_sp20():
         t = x['quote']
         county, town, vill = x['county'], x['township'], x['village']
         c, tw, v, s, key, lvl, rule, note = place(county, town, vill)
-        tier, eb = eth_from(t, True)
+        tier, eb = eth_from(t, True, ignore_other=True)
         gz = x['gz_id']
         out.append(dict(
             src='sp20', rec_id=x['row_id'], lane='r21-sp20-zhoucheng-gazetteer',

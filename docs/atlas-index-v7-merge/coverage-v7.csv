@@ -31324,7 +31324,7 @@ county,town,village,site,location_key,fallback_level,out_of_prefecture,occasion,
 大理市,喜洲镇,周城村,,大理市|喜洲镇|周城村|,village,no,未注,7–12,正面,0,0,0,0,0,0,0,0,0,0,0,,zero,zero,zero,不变,0
 大理市,喜洲镇,周城村,,大理市|喜洲镇|周城村|,village,no,未注,7–12,背面,0,0,0,0,0,0,0,0,0,0,0,,zero,zero,zero,不变,0
 大理市,喜洲镇,周城村,,大理市|喜洲镇|周城村|,village,no,未注,未标,侧面,0,0,0,0,0,0,0,0,0,0,0,,zero,zero,zero,不变,0
-大理市,喜洲镇,周城村,,大理市|喜洲镇|周城村|,village,no,未注,未标,未注,0,0,0,0,4,0,4,0,4,0,0,R21,filled,zero,zero,新填,0
+大理市,喜洲镇,周城村,,大理市|喜洲镇|周城村|,village,no,未注,未标,未注,0,0,0,0,7,0,7,0,7,0,0,R21,filled,zero,zero,新填,0
 大理市,喜洲镇,周城村,,大理市|喜洲镇|周城村|,village,no,未注,未标,正面,7,7,7,0,0,0,0,0,0,7,0,round3;supplements-diannan-zhoucheng,filled,filled,filled,不变,100.0
 大理市,喜洲镇,周城村,,大理市|喜洲镇|周城村|,village,no,未注,未标,背面,3,3,3,0,0,0,0,0,0,3,0,supplements-diannan-zhoucheng,filled,filled,filled,不变,100.0
 大理市,喜洲镇,周城村,,大理市|喜洲镇|周城村|,village,no,本主节/接本主,0–3,侧面,0,0,0,0,0,0,0,0,0,0,0,,zero,zero,zero,不变,0

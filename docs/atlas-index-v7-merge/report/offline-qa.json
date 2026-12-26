@@ -1,0 +1,26 @@
+{
+  "1280": {
+    "scrollWidth": 1280,
+    "bodyWidth": 1280,
+    "clientWidth": 1280,
+    "tables": 7,
+    "images": 0,
+    "h2": 7,
+    "external_refs": 0,
+    "scripts": 0,
+    "missing_numbers": [],
+    "squeezed_tables": 0
+  },
+  "390": {
+    "scrollWidth": 390,
+    "bodyWidth": 390,
+    "clientWidth": 390,
+    "tables": 7,
+    "images": 0,
+    "h2": 7,
+    "external_refs": 0,
+    "scripts": 0,
+    "missing_numbers": [],
+    "squeezed_tables": 0
+  }
+}

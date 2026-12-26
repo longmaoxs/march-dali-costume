@@ -76,51 +76,69 @@ add('E3', 'D024/D025/D026/D027…（甸南量目下游）', 'value_cm', '按实�
     WS_URL)
 
 with open(OUT + '/errata-applied.csv', 'w', newline='', encoding='utf-8-sig') as f:
-    w = csv.DictWriter(f, fieldnames=list(E[0].keys()))
+    w = csv.DictWriter(f, fieldnames=list(E[0].keys()), lineterminator='\n')
     w.writeheader()
     w.writerows(E)
 
 # ---------------- dims-inventory 补丁版 ----------------
 P = 'recall_value'
-cols2 = cols + [P]
+cols2 = cols + [P, 'status', 'superseded_by', 'errata_id']
 out = []
 for r in rows:
     r = dict(r)
     r[P] = 'no'
+    r['status'] = ''
+    r['superseded_by'] = ''
+    r['errata_id'] = ''
     if r['rec_id'] == 'MF01':
         r['value_cm'] = ''
         r['n_cm'] = '0'
         r['evidence_grade'] = 'D'
         r['note'] = '【R21 勘误】原记 117／150 未在任何可访问藏品页或著录找到，已撤回，仍为无出处；' + r['note']
+        r['status'] = 'no_source'
+        r['errata_id'] = 'E1'
     if r['rec_id'] in ('D022', 'D055'):
         r['value_cm'] = ''
         r['n_cm'] = '0'
         r['note'] = '【R21 勘误】判 superseded：以一手 1994 原句为准，见 D0%s；本条为政府页转抄，偏差 2cm。' % ('23' if r['rec_id'] == 'D022' else '56') + r['note']
+        r['status'] = 'superseded'
+        r['superseded_by'] = 'D023' if r['rec_id'] == 'D022' else 'D056'
+        r['errata_id'] = 'E2'
     if r['rec_id'] in ('O05',):
         r['value_cm'] = '16'
         r['n_cm'] = '1'
         r['value_text'] = '16 厘米（一手 1994 原句）'
         r['note'] = '【R21 勘误】冲突已消解：一手原句 16cm，州政府页 14 为转抄。'
+        r['status'] = 'resolved_canonical'
+        r['errata_id'] = 'E2'
     if r['rec_id'] in ('O06',):
         r['value_cm'] = '33'
         r['n_cm'] = '1'
         r['value_text'] = '33 厘米（一手 1994 原句）'
         r['note'] = '【R21 勘误】冲突已消解：一手原句 33cm，州政府页 35 为转抄。'
+        r['status'] = 'resolved_canonical'
+        r['errata_id'] = 'E2'
     if r['rec_id'] == 'ODN-VEST-01':
         r['value_cm'] = '33'
         r['value_text'] = 'armhole 33（一手 33cm；第三方原记 35 为转抄偏差）'
         r['note'] = '【R21 勘误】第三方 armhole 35 与一手 33 差 +2cm，按一手改 33 并标 transferred_error。'
+        r['status'] = 'transferred_error'
+        r['errata_id'] = 'E2'
     if r['rec_id'] in ('D023', 'D056'):
         r['note'] = '【R21 勘误】升为唯一值：一手原句即本值。' + r['note']
+        r['status'] = 'canonical'
+        r['errata_id'] = 'E2'
     if r['rec_id'].startswith(('D02', 'D05', 'O0')) or r['rec_id'] in ('D024',):
         pass
     # 回忆值：甸南套与州/县政府转抄下游
     if r['rec_id'] in ('D022', 'D023', 'D024', 'D055', 'D056', 'O05', 'O06', 'ODN-VEST-01'):
         r[P] = 'yes'
+        if not r['errata_id']:
+            r['errata_id'] = 'E3'
     out.append(r)
 
 with open(OUT + '/dims-inventory-v7.csv', 'w', newline='', encoding='utf-8-sig') as f:
-    w = csv.DictWriter(f, fieldnames=cols2)
+    w = csv.DictWriter(f, fieldnames=cols2, lineterminator='\n')
     w.writeheader()
     for r in out:
         w.writerow({k: r.get(k, '') for k in cols2})

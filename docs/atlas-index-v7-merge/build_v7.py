@@ -94,7 +94,7 @@ def main():
 
     all_rows = v6 + new_rows
     with open(OUT + '/records-v7.csv', 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, fieldnames=ALL_COLS)
+        w = csv.DictWriter(f, fieldnames=ALL_COLS, lineterminator='\n')
         w.writeheader()
         for r in all_rows:
             w.writerow({k: r.get(k, '') for k in ALL_COLS})
@@ -145,7 +145,7 @@ def main():
             bai_share=c['bai_share'],
         ))
     with open(OUT + '/coverage-v7.csv', 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, fieldnames=list(cov7[0].keys()))
+        w = csv.DictWriter(f, fieldnames=list(cov7[0].keys()), lineterminator='\n')
         w.writeheader()
         w.writerows(cov7)
 
@@ -174,7 +174,7 @@ def main():
             text_units=tx, registered_in=x['registered_in'], zero_target=x['zero_target'],
         ))
     with open(OUT + '/locations-v7.csv', 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, fieldnames=list(loc7[0].keys()))
+        w = csv.DictWriter(f, fieldnames=list(loc7[0].keys()), lineterminator='\n')
         w.writeheader()
         w.writerows(loc7)
 
