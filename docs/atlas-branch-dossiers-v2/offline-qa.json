@@ -1,0 +1,182 @@
+{
+  "task": "九支系形制档案 v2 离线验收（空目录副本）",
+  "date": "2026-12-26",
+  "reportPath": "Users/louis/orca/workspaces/march-dali-costume/atlas-form-pilot/build/atlas-branch-dossiers-v2/report.html",
+  "reportBytes": 147067,
+  "reportSha256": "3769b76e9d558cf2e3eb8ffa1e5951054b056b05c872fc6868a85e3b84d8cc88",
+  "copiedIntoEmptyDir": "空目录副本（位于 build/atlas-branch-dossiers-v2/offline-*；验收后清理）",
+  "offlineMode": {
+    "networkOffline": true,
+    "cacheDisabled": true
+  },
+  "viewports": [
+    1280,
+    390
+  ],
+  "expected": {
+    "branches": 9,
+    "navLinks": 13,
+    "rows": 108,
+    "partRows": 80,
+    "structuralRows": 18,
+    "conflicts": 20,
+    "conflictSides": 40,
+    "filters": 7,
+    "maturityRows": 9,
+    "villageRows": 26,
+    "auditRows": 315,
+    "visible": {
+      "confirmed": 0,
+      "suspected": 25,
+      "text_only": 11,
+      "conflict": 7,
+      "missing": 31,
+      "gap": 34,
+      "all": 108
+    }
+  },
+  "checks": [
+    {
+      "onLine": false,
+      "statItems": 8,
+      "navLinks": 13,
+      "images": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "docWidth": 1280,
+      "overflowNodes": [],
+      "scrollingTables": 0,
+      "branches": 9,
+      "rows": 108,
+      "specRows": 80,
+      "structural": 18,
+      "conflicts": 20,
+      "conflictSides": 40,
+      "detailsWithBothSides": 20,
+      "detailsWithRuling": 20,
+      "filters": 7,
+      "maturityRows": 9,
+      "villageRows": 26,
+      "auditRows": 315,
+      "counts": {
+        "conflict": 7,
+        "suspected": 25,
+        "text_only": 11,
+        "missing": 31,
+        "gap": 34
+      },
+      "filterLog": {
+        "confirmed": {
+          "shown": 0,
+          "chip": "0 / 108 行",
+          "pressed": 1
+        },
+        "suspected": {
+          "shown": 25,
+          "chip": "25 / 108 行",
+          "pressed": 1
+        },
+        "text_only": {
+          "shown": 11,
+          "chip": "11 / 108 行",
+          "pressed": 1
+        },
+        "conflict": {
+          "shown": 7,
+          "chip": "7 / 108 行",
+          "pressed": 1
+        },
+        "missing": {
+          "shown": 31,
+          "chip": "31 / 108 行",
+          "pressed": 1
+        },
+        "gap": {
+          "shown": 34,
+          "chip": "34 / 108 行",
+          "pressed": 1
+        },
+        "all": {
+          "shown": 108,
+          "chip": "108 / 108 行",
+          "pressed": 1
+        }
+      },
+      "clickable": true
+    },
+    {
+      "onLine": false,
+      "statItems": 8,
+      "navLinks": 13,
+      "images": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "docWidth": 390,
+      "overflowNodes": [],
+      "scrollingTables": 0,
+      "branches": 9,
+      "rows": 108,
+      "specRows": 80,
+      "structural": 18,
+      "conflicts": 20,
+      "conflictSides": 40,
+      "detailsWithBothSides": 20,
+      "detailsWithRuling": 20,
+      "filters": 7,
+      "maturityRows": 9,
+      "villageRows": 26,
+      "auditRows": 315,
+      "counts": {
+        "conflict": 7,
+        "suspected": 25,
+        "text_only": 11,
+        "missing": 31,
+        "gap": 34
+      },
+      "filterLog": {
+        "confirmed": {
+          "shown": 0,
+          "chip": "0 / 108 行",
+          "pressed": 1
+        },
+        "suspected": {
+          "shown": 25,
+          "chip": "25 / 108 行",
+          "pressed": 1
+        },
+        "text_only": {
+          "shown": 11,
+          "chip": "11 / 108 行",
+          "pressed": 1
+        },
+        "conflict": {
+          "shown": 7,
+          "chip": "7 / 108 行",
+          "pressed": 1
+        },
+        "missing": {
+          "shown": 31,
+          "chip": "31 / 108 行",
+          "pressed": 1
+        },
+        "gap": {
+          "shown": 34,
+          "chip": "34 / 108 行",
+          "pressed": 1
+        },
+        "all": {
+          "shown": 108,
+          "chip": "108 / 108 行",
+          "pressed": 1
+        }
+      },
+      "clickable": true
+    }
+  ],
+  "passed": true,
+  "failedReasons": []
+}
