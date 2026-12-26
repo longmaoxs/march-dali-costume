@@ -287,7 +287,7 @@ SRC = {
 
 def write_csv(path, fields, rows):
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        w = csv.DictWriter(f, fieldnames=fields, quoting=csv.QUOTE_MINIMAL)
+        w = csv.DictWriter(f, fieldnames=fields, quoting=csv.QUOTE_MINIMAL, lineterminator="\n")
         w.writeheader()
         for r in rows:
             w.writerow(r)
