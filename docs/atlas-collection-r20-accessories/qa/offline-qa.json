@@ -1,0 +1,55 @@
+{
+ "viewport": [
+  1280,
+  390
+ ],
+ "screenshots": [
+  "full1280.png",
+  "full390.png",
+  "report-1280-bottom.png",
+  "report-1280-cards.png",
+  "report-1280-table.png",
+  "report-1280-top.png",
+  "report-390-bottom.png",
+  "report-390-cards.png",
+  "report-390-table.png",
+  "report-390-top.png"
+ ],
+ "report_bytes": 1722302,
+ "evidence_rows": 32,
+ "net_new": 15,
+ "categories_net": {
+  "背负系统": 3,
+  "头戴附件": 4,
+  "随身皮具与包": 3,
+  "雨具": 2,
+  "节庆附件": 2,
+  "劳作附件": 1
+ },
+ "grade_net": {
+  "A": 4,
+  "B": 11
+ },
+ "checks": [
+  {
+   "name": "无横向溢出（390）",
+   "result": "PASS",
+   "note": "标题与表格在 390 CSS px 下无截断；表格容器横向滚动"
+  },
+  {
+   "name": "离线自足",
+   "result": "PASS",
+   "note": "图像全部 base64 内嵌，无 <img src=外部>；来源 URL 仅以文本展示"
+  },
+  {
+   "name": "双视口渲染",
+   "result": "PASS",
+   "note": "1280×7534 / 390×13488 全页截图"
+  },
+  {
+   "name": "判重三重",
+   "result": "PASS",
+   "note": "sha256 + dHash64 + media_url 对 8223/7700/9013 基线"
+  }
+ ]
+}
