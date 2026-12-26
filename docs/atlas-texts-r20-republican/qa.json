@@ -1,0 +1,45 @@
+{
+ "status": "PASS",
+ "sources": 16,
+ "articles": 24,
+ "passages": 12,
+ "net_new": 11,
+ "criterion3_pass": 2,
+ "criterion3_partial": 2,
+ "criterion3_counter": 2,
+ "places": 16,
+ "places_unknown": 4,
+ "illustrated": 11,
+ "compare": 10,
+ "grade": {
+  "B": 6,
+  "D": 3,
+  "C": 3
+ },
+ "access": {
+  "目录公开": 6,
+  "馆藏": 5,
+  "需机构权限": 11,
+  "not-found": 1,
+  "原报需机构权限；重印本公开": 1
+ },
+ "verbatim": {
+  "RP01": "pass",
+  "RP02": "no-raw",
+  "RP03": "pass",
+  "RP04": "pass",
+  "RP05": "pass",
+  "RP06": "pass",
+  "RP07": "pass",
+  "RP08": "pass",
+  "RP09": "pass",
+  "RP10": "pass",
+  "RP11": "pass",
+  "RP12": "pass"
+ },
+ "issues": [],
+ "dup_with_r16": [
+  "RP05"
+ ],
+ "dup_with_r16_but_net_new": []
+}
