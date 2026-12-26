@@ -9,7 +9,7 @@
 | 净新幅数 | 只计净新，SHA／dHash 双指纹对基线判重 | 35（`image-delta.csv` 全部 `net_new=1`） | 通过 |
 | strict_delta | 一律 0 | 35 行全 0 | 通过 |
 | publishable_delta | 一律 0 | 35 行全 0 | 通过 |
-| evidence_grade | 只用 A/B/C/D | A 19 / B 15 / C 1 / D 0 | 通过 |
+| evidence_grade | 只用 A/B/C/D | A 20 / B 14 / C 1 / D 0 | 通过 |
 | daily / performance / commercial | 三栏分记、互不折算 | 8 / 11 / 16 = 35 | 通过 |
 | 商铺条数 | 卖什么／做什么／顾客是谁 | 13 条，逐条有来源 URL 与限度 | 通过 |
 | 文字段落数 | 逐段原文 | 18 段，逐段有原文摘句与用途 | 通过 |

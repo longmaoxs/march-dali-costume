@@ -83,7 +83,7 @@ p.lead{color:#333;margin:8px 0 0}
 .kpi span{font-size:11.5px;color:var(--mut);letter-spacing:.04em}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:14px}
 .card{background:#fff;border:1px solid var(--line);border-radius:10px;margin:0;overflow:hidden}
-.card img{width:100%;height:230px;object-fit:cover;display:block;background:#eee}
+.card img{width:100%;height:240px;object-fit:contain;display:block;background:#f4f1ea}
 figcaption{padding:10px 12px 12px}
 .rid{font-weight:700;font-size:12px}
 .grade{font-size:11px;color:#fff;background:#8a8a8a;border-radius:4px;padding:1px 5px;margin-left:4px}
@@ -107,7 +107,7 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:14px;font-si
   h1{font-size:21px}
   .kpi div{min-width:calc(50% - 5px);flex:1 1 calc(50% - 5px);padding:8px 10px}
   .grid{grid-template-columns:1fr;gap:14px}
-  .card img{height:210px}
+  .card img{height:220px}
   table{font-size:11.5px}
   th,td{padding:5px 6px}
 }
