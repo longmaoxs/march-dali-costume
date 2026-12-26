@@ -485,7 +485,7 @@ def build_sources():
 def write_csv(name, cols, rows):
     path = os.path.join(HERE, name)
     with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, quoting=csv.QUOTE_ALL)
+        w = csv.writer(f, quoting=csv.QUOTE_ALL, lineterminator="\n")
         w.writerow(cols)
         w.writerows(rows)
     print("%-24s %2d 列 × %3d 行" % (name, len(cols), len(rows)))
@@ -510,6 +510,9 @@ def check(cols, rows, ncol):
 
 def main():
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
+    if what == "report":
+        build_report()
+        return
     names = list(TABLES) if what == "all" else [what]
     for n in names:
         cols, rows = TABLES[n]()
@@ -535,6 +538,7 @@ p{margin:8px 0}
 table{border-collapse:collapse;width:100%;font-size:12.5px;background:#fff}
 th,td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
 th{background:#f1efe9;font-weight:600;white-space:nowrap}
+td:first-child,th:first-child{white-space:nowrap}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
 code{background:#f1efe9;padding:1px 4px;border-radius:3px;font-size:12px}
 .scroll{overflow-x:auto}
@@ -545,7 +549,9 @@ code{background:#f1efe9;padding:1px 4px;border-radius:3px;font-size:12px}
 @media (max-width:700px){
  .wrap{padding:20px 14px 48px}
  h1{font-size:21px}
- table{min-width:680px}
+ table{width:auto;min-width:100%}
+ th,td{padding:5px 7px;min-width:72px}
+ td.long{min-width:260px}
 }
 """
 
@@ -557,7 +563,12 @@ def _table(cols, rows, numcols=()):
     for r in rows:
         out.append("<tr>")
         for i, c in enumerate(r):
-            cls = ' class="num"' if i in numcols else ""
+            parts = []
+            if i in numcols:
+                parts.append("num")
+            if len(str(c)) > 60:
+                parts.append("long")
+            cls = (' class="%s"' % " ".join(parts)) if parts else ""
             out.append("<td%s>%s</td>" % (cls, html.escape(str(c))))
         out.append("</tr>")
     out.append("</tbody></table></div>")
