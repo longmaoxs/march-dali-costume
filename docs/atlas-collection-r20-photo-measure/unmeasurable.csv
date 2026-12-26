@@ -1,0 +1,75 @@
+record_id,branch,title,reason_code,reason,detail,occlusion,evidence_grade,strict,publishable
+E-P001,heqing-diannan,甸南新娘侧面实拍,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.1,B,0,0
+E-P002,heqing-diannan,甸南新娘正面/侧面实拍（春城晚报）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.05,B,0,0
+E-P003,heqing-diannan,甸南新娘侧面近景,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.05,B,0,0
+E-P004,dali-zhoucheng,周城新娘凤冠实拍,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.05,B,0,0
+E-P005,dali-zhoucheng,白族新娘红绒球高冠实拍,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.1,B,0,0
+E-P006,yunlong-heibupa,云龙山地包头实拍,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.1,B,0,0
+E-P007,yunlong-guanping,云龙关坪黑布包头全身照,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.1,B,0,0
+E-P008,jianchuan-sanhe,剑川白族少女两组（兔耳/叠帕）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.05,B,0,0
+E-P009,heqing-dianbei,甸北包头佩戴背面（蓝折扇面＋白锯齿＋红箍＋六银簪＋红穗）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0.05,B,0,0
+E-P010,heqing-dianbei,甸北包头实物近景（卸下平放）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P011,heqing-dianbei,甸北包头佩戴背面（另一拍摄对象）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0.05,B,0,0
+E-P014,heqing-dianbei,甸北少女 3/4 侧身（夜拍，云鹤楼前）,OBLIQUE_FACE,3/4 侧身近拍，瞳距被透视压缩,侧脸使瞳距在像面上显著缩短，无法与正面解剖先验对齐,0.1,C,0,0
+E-P015,heqing-dianbei,甸北女子五人合影（多角度并置）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0.2,C,0,0
+E-P016,heqing-dianbei,甸北新娘与新郎合影,CROP_OUT,头部后仰、帽体左缘出画,头部后仰使帽体投影严重压缩，瞳距法与面宽法互差近一倍；帽体左缘超出画幅，宽度不可闭合,0.1,C,0,0
+E-P020,heqing-dianbei,甸北头饰斜上近景（裁切自全身照）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,C,0,0
+E-P021,dali-yunnan,白族女装全套（云南民族博物馆，无头人台·绣衣）,NO_REF_MANNEQUIN,无头人台,无头人台展示，人台尺寸未著录，画面内无已知器物,0.1,B,0,0
+E-P022,dali-yunnan,白族女装（云南民族博物馆，麻布＋贝壳饰）,NO_REF_MANNEQUIN,无头人台,同上,0.1,B,0,0
+E-P023,dali-yunnan,白族老年男装＋已婚青年女装（大阪国立民族学博物馆，2001 年大理采集）,NO_REF_MANNEQUIN,无头人台,博物馆展柜人台，展具尺寸未著录,0.1,B,0,0
+E-P024,dali-yunnan,白族男装（普洱市博物馆·序厅，舞台化陈列）,NO_REF_MANNEQUIN,无头人台,男装人台，无头无手，画面内无参照,0.1,B,0,0
+E-P025,dali-yunnan,1963 年白族姑娘（历史档案照，侧面）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0.1,B,0,0
+E-P026,dali-yunnan,白族群像：多名青年女子与一名男子（演出／接待场合）,NO_REF_REVIEWED,已看网格图，未找到可核参照,逐图看过：画面内无可核已知参照，或参照与目标不共面,0.1,C,0,0
+E-P027,dali-yunnan,扎染布（大理金梭岛扎染世家）,CLOTH_NOWIDTH,扎染布,布幅宽无原文可核，不能当已知量,0.1,B,0,0
+E-P028,dali-yunnan,扎染布（云南省博物馆藏品）,CLOTH_NOWIDTH,扎染布,同上,0.1,B,0,0
+E-P029,dali-yunnan,老年白族妇女·头帕变体 A（黑包头＋白蓝条＋桃红长穗＋银耳坠）,CLOSEUP_DEPTH,近距特写，深度差不共面,头饰戴在头上、位于面部平面之后约 8–10 cm，近距离下该深度差与参照量同量级,0,B,0,0
+E-P030,dali-yunnan,老年白族妇女·半身（彩条卷边包头＋玫红上衣＋黑背带＋银镯）,ANATOMY_FAIL,瞳距/面宽比低于解剖下限,判读瞳距 335 px、面宽约 1011 px，比值 0.33，低于解剖下限 0.42，说明端点未落在双瞳中心；比例尺不可靠,0,B,0,0
+E-P031,dali-yunnan,老年白族妇女·头饰近景（同 E-P030 同一人同套）,TWO_METHOD_CONFLICT,同图两法互斥,瞳距法得头帕宽约 19 cm、面宽法得约 36 cm，差近一倍，无法建立单一比例尺,0,B,0,0
+E-P032,eryuan-fengyu,凤羽凤凰帽·银饰与红宝帽花特写,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P033,eryuan-fengyu,凤羽凤凰帽·正面银饰特写,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P034,eryuan-fengyu,凤羽·编毛线场景中的戴帽妇女,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P035,eryuan-fengyu,凤羽·母亲与幼儿（凤凰帽正面）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P036,eryuan-fengyu,凤羽·群体白蓝服（全身多角度）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P038,heqing-dianbei,甸北·红领褂＋黑绣围腰（人台正面）,NO_REF_MANNEQUIN,人台正面,人台尺寸未著录,0,B,0,0
+E-P039,heqing-dianbei,甸北·两套并置（红底／黑底围腰对照）,NO_REF_MANNEQUIN,两套并置人台,同上,0,B,0,0
+E-P040,heqing-dianbei,甸北·围腰与飘带平铺（多件并列）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P041,heqing-dianbei,甸北·围腰平铺按花色排列,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P042,heqing-dianbei,甸北·围腰串珠绣面特写,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P043,heqing-dianbei,甸北·飘带平铺特写,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P044,heqing-dianbei,甸北·两位妇女坐姿织腰带（正面／斜侧）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0,B,0,0
+E-P047,dali-zhoucheng,周城·「风花雪月」包头背面特写（两组）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P048,jianchuan-sanhe-excluded-N003,三河·服饰排面（人台，多色并置）,NO_REF_MANNEQUIN,叠衣平铺,平铺衣物，无参照尺,0,B,0,0
+E-P049,yunlong-guanping,关坪·妇女全身（黑菱包头）,PRIOR_CONFLICT,体高先验与肩宽先验互斥,体高得 0.232 cm/px、肩宽得 0.281 cm/px，差 25%；按体高反算身高 192 cm，画面存在俯视压缩,0,B,0,0
+E-P051,yunlong-guanping,关坪·集市群像（正面近景）,CROWD,人群场景,遮挡与人脸尺度均不足,0,B,0,0
+E-P053,yunlong-shandi,云龙山地·围腰与绒球腰带特写（两人并列）,CROP_NO_REF,裁到腰以下,画面只到腰部以下，无头无身高端，图内也无已知器物,0,B,0,0
+E-P054,yunlong-shandi,云龙山地·绣坊内景（围腰半成品）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P056,yunlong-shandi,云龙山地·绣花鞋平铺（多双）,FLAT_LAY,绣花鞋平铺,平铺鞋，画面内无参照；鞋长文本仅沙坪 22 cm，不足以当参照,0,B,0,0
+E-P057,yunlong-shandi,云龙山地·绣花挎包特写,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P059,heqing-diannan,甸南·四位节庆妇女群体全身（低清）,OCCLUDED,遮挡 0.35 且低清,叠加遮挡与分辨率不足,0.35,B,0,0
+E-P060,dali-zhoucheng,周城·新娘高顶绒球花冠与新郎三滴水（省博展品）,NO_PUPIL,戴墨镜,无瞳孔参照；冠体绒球无清晰边界,0,B,0,0
+E-P062,dali-zhoucheng,周城·扎染布晾晒（九幅并列）,CLOTH_NOWIDTH,扎染布晾晒,九幅并列但单幅幅宽无原文,0,B,0,0
+E-P063,dali-zhoucheng,周城·扎染九种纹样（蝴蝶／团花／方格）,CLOTH_NOWIDTH,扎染布,同上,0,B,0,0
+E-P064,dali-zhoucheng,周城·扎染单幅（蝴蝶与团花）,CLOTH_NOWIDTH,扎染布,同上,0,B,0,0
+E-P067,heqing-dianbei,甸北·黑巾已婚妇女群体（黑长帕螺形盘绕）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P068,eryuan-fengyu,凤羽·凤凰帽两顶（侧后，帽尾上翘可见）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P069,eryuan-fengyu,凤羽·凤凰帽顶部银饰与红宝（特写）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P070,eryuan-fengyu,凤羽·凤凰帽群舞（全身，白蓝配色）,MOTION,群舞动态,动态模糊、斜侧,0,B,0,0
+E-P071,eryuan-fengyu,凤羽·红绒「白兔帽」少女群像（节庆）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P072,jianchuan-sanhe,三河·兔耳帽少女装群舞（红坎肩／蓝白围腰）,MOTION,群舞动态,同上,0,B,0,0
+E-P073,dali-zhoucheng,周城·霸王鞭群舞（粉坎肩／白头帕，全身背面居多）,MOTION,霸王鞭群舞,动态、远距，人脸不足 20 px,0,B,0,0
+E-P074,yunlong-shandi,云龙山地·四位老年妇女全身（各式头帕并列）,CROWD,集市人群,多人叠压、俯视，登记 occlusion=0.0 与实际不符,0,B,0,0
+E-P075,yunlong-shandi,云龙山地·四人背面（黑帕垂至腰）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P076,yunlong-shandi,云龙山地·绣花围腰特写（手持，中绣／底绣／边绣）,NOT_REVIEWED,未逐图判读,本轮按人脸可读性与参照可得性筛选，此图未展开判读,0,B,0,0
+E-P077,yunlong-shandi,云龙山地·三条围腰并置（在身）,CROP_NO_REF,裁到腰以下,同 E-P053，裁切后无比例参照,0,B,0,0
+E-P078,dali-yunnan,大理·船型绣花鞋（平铺，鞋头高翘／尾扣）,FLAT_LAY,船型绣花鞋平铺,平铺，无参照,0,B,0,0
+E-P079,dali-yunnan,大理·绣花鞋博物馆陈列（绿底彩绣）,FLAT_LAY,绣花鞋平铺,平铺，无参照,0,B,0,0
+E-P080,dali-yunnan,大理·绣花鞋多双并列（平铺）,FLAT_LAY,多双绣花鞋并列,平铺，无参照,0,B,0,0
+E-P081,dali-yunnan,大理·凤头绣花鞋（紫面，赶月街用）,FLAT_LAY,绣花鞋平铺,平铺，无参照,0,B,0,0
+E-P082,jianchuan-shaxi,沙溪白族妇女四人合影（剑川县政府页）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.2,C,0,0
+E-P083,eryuan-dengchuan,右所镇团结村白族刺绣报道配图1（页面级候选）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0,C,0,0
+E-P084,eryuan-dengchuan,右所镇团结村白族刺绣报道配图2（页面级候选）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0,C,0,0
+E-P085,eryuan-dengchuan,右所镇团结村白族刺绣培训场景（页面级候选）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0,C,0,0
+E-P086,eryuan-dengchuan,右所镇团结村绣花鞋垫与童鞋特写（页面级候选）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0,C,0,0
+E-P087,eryuan-fengyu,凤羽白族妇女编织场景（凤凰帽与花头巾）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.1,C,0,0
+E-P088,eryuan-fengyu,凤凰帽银饰与红宝石特写,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.1,C,0,0
+E-P089,eryuan-fengyu,凤羽白族妇女跳霸王鞭（凤凰帽群像）,NO_LOCAL,无本地文件,登记仅为 external 或无可用本地副本；测量不可复现，不纳入,0.1,C,0,0
