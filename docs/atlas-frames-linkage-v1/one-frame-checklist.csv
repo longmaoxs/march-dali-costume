@@ -1,0 +1,52 @@
+cell_id,object_group,c1_before,c1_after,change,same_object_multiframe,faces_present,strict_face_count,frames_not_counted,missing_face,missing_face_where,basis,corroborating_groups,alt_reading,note
+b-yunlong-head,OBJ-UNK-YL-HEAD,blank,blank,不变,yes(1),正,4,,侧、背,背仅存群体帧（E-P075，yunlong-shandi）；侧全库无,无(unknown),,,正 E-P006／E-P007（另有 E-P049–052 为关坪 55° 斜前低头组）；背只有 yunlong-shandi 的四人群体照 E-P075，不当单件背；无 90° 侧。三类严格面不齐。
+b-yunlong-top,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,仅正面；无侧、无背；帧号挂接后仍无同件两面。
+b-yunlong-apron,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无围腰本体帧；帧号挂接后仍无同件两面。
+b-yunlong-trouser,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无裤帧；帧号挂接后仍无同件两面。
+b-yunlong-shoe,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无足部帧；帧号挂接后仍无同件两面。
+b-diannan-head-cap,OBJ-DN-HATA,band,band,不变,yes(1),正+侧,6,,无（正侧齐）,背向：faces.csv uncertain F-DN-06–10 未取帧,图注＋场地＋序列三合判(中),E-P001–E-P003（春城晚报同组，另一批人物；b 案判「非同件」）,,正＋侧都在册（F-DN-01 正 8°／F-DN-02 侧 88°），但同件只到「衣着＋场地＋序列三合判、未同框」，不是器物号／图注原句／同框尺；另一组 E-P001–003 为不同人物，b 案另判「非同件」。
+b-diannan-head-roundcap,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无证据格；帧号挂接后仍无同件两面。
+b-diannan-head-scarf,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,v1 无任何证据格；帧号挂接后仍无同件两面。
+b-diannan-head-tiger,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无证据格；帧号挂接后仍无同件两面。
+b-diannan-top,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,4 张实拍全在头饰；帧号挂接后仍无同件两面。
+b-diannan-apron,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无一张围腰帧；帧号挂接后仍无同件两面。
+b-diannan-trouser,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无裤帧；帧号挂接后仍无同件两面。
+b-diannan-shoe,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,23 幅婚礼未见足部特写；帧号挂接后仍无同件两面。
+b-zhoucheng-head-crown,OBJ-Z23B-CROWN,pass,band,pass→band,yes(1),正+侧+背,7,,无（正＋侧＋背齐）,面齐；细部级缺口见 note,图注原句（同组对读）(中),OBJ-C26B-CROWN（苍洱另一对新人，只有正＋斜，不作①）,若用户认定「同一新人同一场婚礼」算同件可核 → pass（1 格）,背向帧挂上了：Z23-26（双人背向，641×962，档内自注「仅见外轮廓」）。正面是 Z23-30（双人正向全身，641×962），不是原判所据的 Z23-25／SP-G10-R1——那一帧是正斜，不入 0±10 带。侧面另有 Z23-27（侧向近景，冠侧珠串可见，手遮冠基与脸颊）。三个严格面在册，但同件只到「同一新人同一场婚礼（Z23 组同组对读）」，未达 ① 的缝线／破损／编号／同框尺任一；且正面／背面均为全身级、冠细部不足 400px 可测，侧面被手遮。
+b-zhoucheng-head-scarf,OBJ-UNK-ZC-SCARF,blank,blank,不变,yes(1),无严格面,0,,正、侧,全库无周城头帕正向单帧,无(unknown),,,E-P045 斜侧群像、E-P046 斜侧列队、E-P047 背面特写（两组）、zhou-03 斜侧群像：全为群体帧，一张正向都没有；E-P047 的背是两个人的背，不能当单件背面。
+b-zhoucheng-top,OBJ-Z23B-TOP,blank,band,blank→band,yes(1),正+背,8,,侧：全库无新娘红绣衣 90° 侧,,图注原句（同组对读）(中),OBJ-CTC-006125／001124／001126（器物号级正＋背，硬同件，但为中年／老妇装，非新娘变体）,若按「同支系同部件他变体也算」→ pass（1 格）,新娘红绣衣：正 Z23-30＋背 Z23-26（同人同场级，全身级）。另有三个器物号级正＋背对（CTCCC 006125 中年女盛装上衣、001124 老妇背心、001126 老妇长衫，底边均印器物号），是硬同件，但都不是本格所指的新娘红绣衣变体。若口径允许「同支系同部件他变体」充当 ① 证据，本格可升 pass；不许则维持 band。
+b-zhoucheng-apron,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无围腰本体帧（旧判）；本轮清点未见围腰正／侧／背任何一帧，museum-02/03 人台婚礼衣为正面全景。
+b-zhoucheng-trouser,OBJ-Z23B-TROUSER,blank,band,blank→band,yes(1),正+背,2,,侧,全身级；裤细部 <400px,图注原句（同组对读）(中),,,旧判「无帧」不确：Z23-30（正面全身，红绣裤）＋Z23-26（背向，裤口＋后跟）双面在册，但为全身级、无严格侧，同件同人同场级。
+b-zhoucheng-shoe,OBJ-Z23B-SHOE,blank,band,blank→band,yes(1),正+背,2,,严格侧、鞋底,Z23-12 档内注「鞋底与固定法未见」,图注原句（同组对读）(中),,,旧判「无帧」不确：Z23-12（脚部斜侧，两只红绣鞋）＋Z23-30（正面鞋）＋Z23-26（后跟）三向在册；但 Z23-12 是脚部斜侧（非 90°），鞋底与固定法档内自注未见，同件同人同场级。
+b-xizhou-head,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,零张支系专属实拍；帧号挂接后仍为零帧。
+b-xizhou-top,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,零张支系专属实拍；帧号挂接后仍为零帧。
+b-xizhou-apron,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,零张支系专属实拍；帧号挂接后仍为零帧。
+b-xizhou-trouser,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,零张支系专属实拍；帧号挂接后仍为零帧。
+b-xizhou-shoe,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,零张支系专属实拍；帧号挂接后仍为零帧。
+b-fengyu-head,OBJ-UNK-FY-HEAD,blank,blank,不变,yes(1),正,3,,侧、背,无,无(unknown),,,E-P032–E-P037 六帧里五帧同一位三婶同角度；无 90° 侧、无 180° 背。faces.csv F-FY-01／02 亦只到「正面 5°／正面近景 3°」。
+b-fengyu-top,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,仅正面；无同件第二面。
+b-fengyu-apron,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,仅正面；无同件第二面。
+b-fengyu-trouser,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,无帧；无同件第二面。
+b-fengyu-shoe,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,无帧；无同件第二面。
+b-dengchuan-head,OBJ-UNK-DC-HEAD,blank,blank,不变,yes(1),正,3,,侧、背,无,无(unknown),,,4 张均单场次，无第二面；无同件两面。
+b-dengchuan-top,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,无；无同件两面。
+b-dengchuan-apron,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,无；无同件两面。
+b-dengchuan-trouser,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,无；无同件两面。
+b-dengchuan-shoe,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,无；无同件两面。
+b-heqing-head-fan,OBJ-UNK-HQ-SCARF,band,band,不变,yes(1),正+背,2,E-P010,穿戴侧（只有平放厚度）,E-P010 为平放侧面，no-flat-side,无(unknown),,,与头帕格共用 E-P009／E-P010／E-P019：正（E-P019 近景）、背（E-P009 佩戴）。E-P010 虽是「严格侧面」，但为卸下实物的平放侧视，只判厚度，不入可用的 90° 穿戴侧面。E-P009 与 E-P011 自注「另一拍摄对象」，同件未证（E-P009 与 E-P010 同背景只能提示同物，属『看起来像』）。
+b-heqing-head-roundcap,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,E-P067 是黑巾群像，文称「出嫁后换黑长头帕」，非圆帽本体；无圆帽专属帧。
+b-heqing-head-scarf,OBJ-UNK-HQ-SCARF,band,band,不变,yes(1),正+背,3,E-P010,穿戴侧,E-P010 为平放侧面,无(unknown),,,同上组：正面近景在、背面（两名对象）在，严格侧只有平放厚度；同件未证；四类硬据任一皆无。
+b-heqing-top,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,全身帧多为正面；无同件侧／背。
+b-heqing-apron,,blank,blank,不变,no,正,6,,侧、背,无,无同件组,,,E-P038–E-P043 全为正面平铺／人台正面，无侧、无背；平铺正面不能冒充穿戴正面，更不能凑两面。
+b-heqing-trouser,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无裤帧；无同件两面。
+b-heqing-shoe,,blank,blank,不变,no,无严格面,0,,全部,无,无同件组,,,无足部帧；无同件两面。
+b-lanping-head,OBJ-UNK-LP-HEAD,blank,blank,不变,no,侧,1,,正、背,无,无(unknown),,,仅 1 幅背柴侧身（侧面），无第二面；帧号挂接后仍单帧。
+b-lanping-top,,blank,blank,不变,no,无严格面,0,,正、背,无,无同件组,,,仅 1 幅背柴侧身（侧面），无第二面；帧号挂接后仍单帧。
+b-lanping-apron,,blank,blank,不变,no,无严格面,0,,正、背,无,无同件组,,,仅 1 幅背柴侧身（侧面），无第二面；帧号挂接后仍单帧。
+b-lanping-trouser,,blank,blank,不变,no,无严格面,0,,正、背,无,无同件组,,,仅 1 幅背柴侧身（侧面），无第二面；帧号挂接后仍单帧。
+b-lanping-shoe,,blank,blank,不变,no,无严格面,0,,正、背,无,无同件组,,,仅 1 幅背柴侧身（侧面），无第二面；帧号挂接后仍单帧。
+b-jinhua-head,OBJ-UNK-JH-HEAD,blank,blank,不变,no,正,2,,侧、背,,无(unknown),OBJ-JH-G01（同一人十帧：正＋斜侧＋3/4，无 90° 侧）,,E-P066 正面一帧；另一组 G01（同一人十帧，含 45° 俯身侧背）只有斜侧，不入 90° 带；正＋侧两类严格面不齐。
+b-jinhua-top,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,仅斜侧坐姿；无同件两面。
+b-jinhua-apron,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,仅正面；无同件两面。
+b-jinhua-trouser,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,无；无同件两面。
+b-jinhua-shoe,,blank,blank,不变,no,无严格面,0,,侧、背,无,无同件组,,,无；无同件两面。
