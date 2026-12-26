@@ -89,10 +89,10 @@ AXES = [
         definition="长／上口宽／下口宽／镶边宽四项是否分项列出、量法是否说清（分口比是否可算）。",
         upstream_terms="size-ranges 围腰长／上口宽／下口宽／单侧直镶宽；size_kind 三类分栏",
         upstream_files="apron-v1/size-ranges.csv、heqing-conflict.md",
-        v={"diannan": "text", "zhoucheng": "object"},
+        v={"diannan": "text", "zhoucheng": "object+text"},
         measure_noted="部分（甸南长/上口/下口分列；周城馆卡『长/宽』部位未注）",
         blockers="量法不明;仅器物;支系未注",
-        detail="甸南 72/72/96＋镶边 14 或 16（AE02/AE03，两稿冲突并列）；周城三件实物 57×46、97.8×68.3、80×55＋腰头10 全部未标到周城（SR14–SR16），不得当周城值；甸北只有『二尺四左右』约数与照片估算 38–46，二者不可互校。",
+        detail="甸南 72/72/96＋镶边 14 或 16（AE02/AE03，两稿冲突并列）；周城三件实物 57×46、97.8×68.3、80×55＋腰头10 全部未标到周城（SR14–SR16），不得当周城值；周城另有 SP20-06（村志稿 A 级）三级长度档（少女盖膝以上／中年过膝／老年没过小腿），只到相对词、无 cm，故本轴记 object+text 而不记 text：object 是长宽数（部位未注），text 是长度档（无 cm）；甸北只有『二尺四左右』约数与照片估算 38–46，三者互不校。",
         refs="apron SR01–SR04,SR09–SR16,SR20; AE02,AE03,AE12,AE27–AE32",
     ),
     dict(
@@ -274,7 +274,7 @@ Q = "缺册"
 CELL = {
     ("apron", "yunlong"): (H, "关坪只有朵数/题材规矩，无一句写外廓（AE67–AE72）；黑布帕、白石各 0 条；云龙通层『等腰梯形』不得下沉（AE59–AE66）"),
     ("apron", "diannan"): (S, "上窄下宽＋长72/上口72/下口96＋镶边14或16，可引原句两稿（AE01–AE03）；图像仅 1 张群体低清"),
-    ("apron", "zhoucheng"): (H, "三件实物著录数字最硬（57×46／97.8×68.3／80×55）但支系未标；无一句写周城围腰形状（AE27–AE32；SR14–SR16）"),
+    ("apron", "zhoucheng"): (S, "SP20-06（村志稿 A 级，落周城）「女性从老到少一律都系围腰，少女盖至膝盖以上，中年过膝，老年一直没过小腿，且黑或兰色；腰子用漂白布缝制，边脚以白丝线绣福寿花／万字花／石榴花／蝴蝶花」——三级长度档＋材质＋绣样，落 AP-2 的长项（只有相对词、无 cm）；器物三件 57×46／97.8×68.3／80×55＋腰头 10 仍支系未标（AE27–AE32；SR14–SR16），不与村志句互推"),
     ("apron", "xizhou"): (Z, "0 条（by-branch dali-xizhou：apron_evidence=无）"),
     ("apron", "fengyu"): (N, "只到颜色与料种（白/绿灯芯绒/红筒绒），照片为群体远景（AE52–AE56）"),
     ("apron", "dengchuan"): (N, "E-L055 摘录文件缺失，无可引原句，只存 locator（AE57）"),
@@ -294,7 +294,7 @@ CELL = {
 
     ("headwrap", "yunlong"): (S, "黑布帕长2.4丈×1尺、折2寸宽、留2尺须四项齐（EW56–EW59）；关坪只有相对描述（EW60/EW84）；缠后高/径 unknown"),
     ("headwrap", "diannan"): (Z, "帕类 0 条，且青年『不戴帽子和头巾』是硬否定；5 条证据全属帽（EW17–EW23）——零证据中的『确认无』型"),
-    ("headwrap", "zhoucheng"): (S, "四喻四构件一一对应＋背面绒球/帕脚特写（EW25–EW30）；帕类尺寸 0；新娘冠另有跨册冲突见 conflicts C-01"),
+    ("headwrap", "zhoucheng"): (S, "四喻四构件一一对应＋背面绒球/帕脚特写（EW25–EW30）；另 SP20-01/SP20-02（村志稿 A 级）「男子头上打白布包头（长二丈四尺，宽二尺，两头绣花，吊有玻璃圆珠）」，单位尺（长／宽），量的是**布幅**不是缠后高／径，二者不得互推；帕类缠后尺寸仍 0；新娘冠另有跨册冲突见 C-01"),
     ("headwrap", "xizhou"): (Z, "0 条（by-branch dali-xizhou：headwrap_evidence=无），属『未查』"),
     ("headwrap", "fengyu"): (H, "帕侧只有『扎染帕成月形绕于额前』一句（EW36–EW41）；帽侧完整（两片鱼尾帽帮缝合）；帕类照片 0"),
     ("headwrap", "dengchuan"): (H, "『白洋布绣花头巾或彩色毛巾＋红毛线缠辫盘系』（EW42–EW44）：缠法一句、材质本身不定"),
@@ -304,7 +304,7 @@ CELL = {
 
     ("trousers", "yunlong"): (H, "关坪只有照片黑裙、文字侧无原句（TE22/TE44）；黑布帕下装槽 src=unresolved；白石 0 条"),
     ("trousers", "diannan"): (S, "7 条文字可复述『黑宽腰大裆＋下口扎脚带＋绞腿』（TE03–TE07/TE54）；裤长 0、无单人裤脚近景"),
-    ("trousers", "zhoucheng"): (S, "绿直筒＋膝下两圈绣＋喜鹊＋裤脚边（TE08–TE10/TE37–TE39）；全库唯一『膝下第几圈』；尺寸 0"),
+    ("trousers", "zhoucheng"): (S, "绿直筒＋膝下两圈绣＋喜鹊＋裤脚边（TE08–TE10/TE37–TE39）；另 SP20-01/SP20-03（村志稿 A 级）「大短裤一条（裤管约八至九寸）」，量目是**裤管宽窄**（8—9 寸，band 不改单值），不是裤长；SP20-01 另有『腿上打绣花绑腿（白布）』属 legwear、不入裤型；裤长仍 0"),
     ("trousers", "xizhou"): (Z, "0 条（周城属喜洲镇但支系另立，不得挪用）"),
     ("trousers", "fengyu"): (N, "只证明『有裤』（组件清单），照片多为群像舞姿（TE13/TE40/TE41）"),
     ("trousers", "dengchuan"): (Z, "同一页写了头饰与围裙、独缺下装，连裤还是裙都未注（TE15）——『未注』型零证据"),
@@ -314,14 +314,14 @@ CELL = {
 
     # 鞋履（本轮新增：鞋履册已落盘）
     ("shoes", "yunlong"): (Z, "三行全空：关坪 FE89 列「鞋」但鞋部不可判；黑布帕 FE33 绞腿槽位 src=unresolved（连穿不穿腿绑都无原文）；白石 0 条。通层「胶底绣花鞋」属 yunlong-shandi，不得下沉"),
-    ("shoes", "diannan"): (S, "FE03 红色缎面绣花尖绑鞋（B）；FE27 鞋底三层牛皮、鞋似船形（A）；FE28 船形三层牛皮底（B）。尖绑／鞋颜／三层牛皮三说并列不合并；全支鞋长 0（SR23）"),
-    ("shoes", "zhoucheng"): (S, "FE06 新娘绣花鞋（B）；FE07 新郎布底绣花鞋（B，SH-2 底材质有值）；FE08 老年分头鞋「形似小驳船」（B，名与喻不重合，不并入船形）。三名并存、零照零量（SR25）"),
+    ("shoes", "diannan"): (S, "FE03 红色缎面绣花尖绑鞋（B）；FE27 鞋底三层牛皮、鞋似船形（A）；FE28 船形三层牛皮底（B）；FE02「鞋颜」调节松紧（A）。**唯一有量目出处的支**：SR21 单列「鞋底厚」单位=层、量法=层数（原文「三层牛皮」），故按委托门槛仍判可定；但层≠厘米（SR21）、鞋长 0（SR23）；尖绑／船形／鞋颜三说并列不合并"),
+    ("shoes", "zhoucheng"): (H, "FE06 新娘绣花鞋（B）；FE07 新郎布底绣花鞋（B，SH-2 底材质有值）；FE08 老年分头鞋「形似小驳船」（B）；SP20-01（村志稿 A 级）「脚穿扎满红绒珠的芝麻草鞋（花线做的，有各种颜色的花草鞋），又称『凤凰头鞋』」——四条原句齐，但**无任何量目出处**（SR25 只有一条零证据行，鞋长 0、底厚 0）；按委托 2026-12-26 门槛退回半可定（C-07）"),
     ("shoes", "xizhou"): (Z, "0 条（周城属喜洲镇但支系另立，不得挪用）"),
-    ("shoes", "fengyu"): (S, "FE75（B 级逐帧）船形绣花鞋一对陈列：鞋头高翘成尖、鞋尾起立成尾扣、鞋口大敞、口沿缀银泡串（SH-1 有值）；FE12 只到绣色（C）；FE87 明写不作鞋证据。上游 by-branch 记『弱（只到绣色）』，不一致见 C-06"),
+    ("shoes", "fengyu"): (H, "FE75（B 级逐帧）船形绣花鞋一对陈列：鞋头高翘成尖、鞋尾起立成尾扣、鞋口大敞、口沿缀银泡串（SH-1 有值）；FE12 只到绣色（C）；FE87 明写不作鞋证据。本支在 size-ranges 里**一行也没有**（0 条量目），按委托 2026-12-26 门槛退回半可定（C-07）；上游 by-branch 记『弱（只到绣色）』，不一致见 C-06"),
     ("shoes", "dengchuan"): (N, "FE36（C）一帧里 1 只儿童绣花鞋＋8–9 只鞋垫：件数不可当双数、童鞋不入成人型谱"),
     ("shoes", "heqing"): (N, "甸北 FE70 蹲姿只见鞋面（黑面有绣），鞋型与鞋底不可判；FE31 绑腿布属 legwear；六合 0 条"),
     ("shoes", "lanping"): (H, "FE78（B）白布鞋多双：白面、平底、无绣、鞋口低——但拍摄地为泸水洛本卓（拉玛人、怒江州外），只能作对照、不记到兰坪"),
-    ("shoes", "jinhua"): (S, "FE20（B）千层底圆口绣花鞋（SH-2 底结构有专名）＋FE21 黑布鞋（C）；原为展签摘录、无鞋件近景；童鞋 FE71/FE72 单列不入成人型谱"),
+    ("shoes", "jinhua"): (H, "FE20（B）千层底圆口绣花鞋（SH-2 底结构有专名）＋FE21 黑布鞋（C）；本支无量目行（本支 size-ranges 0 条），「千层底」是形容不折厘米；原为展签摘录、无鞋件近景；童鞋 FE71/FE72 单列不入成人型谱；按委托 2026-12-26 门槛退回半可定（C-07）"),
 }
 
 # 扩支 15 支 × 5 部件（本轮新增 75 格）
@@ -556,6 +556,24 @@ CONFLICTS = [
         settle_by="上游 by-branch 重跑摘要；或本册下一轮按统一台阶重判旧 36 格（两者都不在本轮权限内）",
         note="这不是争执对错：证据行没变，变的是「摘要一句话」与「矩阵一格」的判据粒度。列出来是为了让下一轮知道两套判据同时存在，别再拿摘要词当唯一依据。"
     ),
+    dict(
+        conflict_id="C-07", cross_volume="no",
+        topic="鞋履「可定」门槛：委托要求可定须有量法／量目出处，3 格退回半可定",
+        parts_involved="鞋履（九支 4 格可定 → 1 格）",
+        side_a_claim="本册 register-rule §三 的可定定义：≥1 条可引原句的结构描述，且**该轴量法或形制**有出处（形制轴不要求量目）",
+        side_a_value="按此定义，甸南／周城／凤羽／金华 4 格可定",
+        side_a_source="register-rule.md §三；本轮 v2 初判",
+        side_b_claim="委托 2026-12-26 追加门槛：鞋履列若判可定，必须给出该支系鞋的**可引原句与量法出处**，否则退回半可定（理由：鞋的 J2≈全库为零）",
+        side_b_value="周城／凤羽／金华 三格退回半可定；甸南保留（唯一有量目出处）",
+        side_b_source="协调者 msg_556c29372282（2026-12-26）；footwear-v1 size-ranges（SR21 vs SR25／本支 0 行）",
+        same_object="同一批证据、两套门槛：本册原定义属'形制出处'，委托新门槛属'量目出处'",
+        volume_owner="鞋履册（size-ranges 的零证据行决定了谁能过门槛）",
+        matrix_handling="鞋履列按委托门槛执行：**只甸南 1 格可定**（SR21 单列「鞋底厚」单位=层、量法=层数），周城（SR25 仅零行）／凤羽（0 行）／金华（0 行）退回半可定，basis 写明'无量目出处'；**其余四部件不适用该门槛**（否则鹤庆上衣、宾川上衣等零厘米可定格将同时失效，属另一次口径变更）",
+        upstream_status="不改；鞋履册 by-branch 原词不变",
+        reproducible="可：size-ranges.csv 逐支 grep 行数——heqing-diannan 3 行（SR21/22/23）、dali-zhoucheng 1 行（SR25 零证据）、eryuan-fengyu 0 行、jianchuan-jinhua 0 行",
+        settle_by="鞋履册补出任一支的底厚／鞋长量目后，该支可按本门槛重判；或委托方撤销该门槛，回到 register-rule §三 原定义",
+        note="这是**本册唯一一处对不同部件用不同门槛**的地方，出自委托指令而非本册自定；因此鞋履 1/24 可定率不能与其它部件直接比较，比较时必须带上这条。"
+    ),
 ]
 
 CONFLICT_COLS = ["conflict_id", "cross_volume", "topic", "parts_involved",
@@ -582,7 +600,7 @@ def write_csv(name, cols, rows, multivalue=()):
     print("written", name, len(rows), "rows")
 
 
-BADGE = re.compile(r"(AE[0-9]|J-[0-9]|EW[0-9]|TE[0-9]|FE[0-9]|SR[0-9]|VL-[0-9]|PS-[0-9]|R20OS-|E-[LEPM][0-9]|S-OBJ-)")
+BADGE = re.compile(r"(AE[0-9]|J-[0-9]|EW[0-9]|TE[0-9]|FE[0-9]|SR[0-9]|VL-[0-9]|PS-[0-9]|SP[0-9]|R20OS-|E-[LEPM][0-9]|S-OBJ-)")
 
 
 def check():
@@ -630,8 +648,16 @@ def check():
     # 相邻矛盾格照旧保留（C-03）
     assert CELL[("apron", "diannan")][0] == S and CELL[("apron", "heqing")][0] == S
 
+    # C-07：鞋履列只有甸南可定（唯一有量目出处 SR21）；周城/凤羽/金华退回半
+    assert CELL[("shoes", "diannan")][0] == S
+    for b in ("zhoucheng", "fengyu", "jinhua"):
+        assert CELL[("shoes", b)][0] == H, b
+    # SP20-06：周城围腰因村级 A 级三级长度档升可定（新证据，非口径放宽）
+    assert CELL[("apron", "zhoucheng")][0] == S
+    assert "SP20-06" in CELL[("apron", "zhoucheng")][1]
+
     cf = CONFLICTS
-    assert len(cf) == 6
+    assert len(cf) == 7
     assert sum(1 for c in cf if c["cross_volume"] == "yes") == 3
 
     print("ASSERT-OK axes=14 parts=5 rows=24 cells=120 states=%s cross_conflicts=3" % counts)

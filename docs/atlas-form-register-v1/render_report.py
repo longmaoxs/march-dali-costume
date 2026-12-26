@@ -192,13 +192,13 @@ HTML = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>五册形制进度表 · 部件×支系矩阵</title><style>%(css)s</style></head><body><div class="wrap">
 <h1>五册形制进度表 · 部件 × 支系矩阵</h1>
-<div class="sub">atlas-form-register-v1（v2）｜2026-12-26｜只整理不新采｜净新 0 幅｜strict 0 · publishable 0｜只用 evidence_grade</div>
+<div class="sub">atlas-form-register-v1（v3）｜2026-12-26｜只整理不新采｜净新 0 幅｜strict 0 · publishable 0｜只用 evidence_grade</div>
 <div class="rule"></div>
-<div class="meta"><b>一句话：</b>九支合册 9 行 ＋ 15 个扩支行 ＝ <b>24 行 × 5 部件 ＝ 120 格</b>，其中 <b>25 格可定</b>；
+<div class="meta"><b>一句话：</b>九支合册 9 行 ＋ 15 个扩支行 ＝ <b>24 行 × 5 部件 ＝ 120 格</b>，其中 <b>%(c_a)s 格可定</b>；
 可定的意思是"这句能引、换个人能复述"，<b>不是 ready（全库 ready 仍为 0）</b>，也<b>不是可画</b>。
-鞋履册已于 2026-12-26 落盘，原 9 格"缺册"全部换成实判（可定 4／半 1／只有名 2／零 2）。</div>
+鞋履册已落盘、原 9 格"缺册"已换实判；v3 按委托加设**鞋履量目门槛**（C-07），该列只甸南 1 格可定（1／8／5／10）。另接入第六源周城村志稿（`SP20-*`，A 级），**周城围腰**因三级长度档升可定——这是新证据，不是口径放宽。</div>
 <div class="kpi">
-<div><b>%(c_a)s</b><span>可定（120 格中；九支 15＋扩支 10）</span></div>
+<div><b>%(c_a)s</b><span>可定（120 格中；九支 13＋扩支 10）</span></div>
 <div><b>%(c_b)s</b><span>半可定</span></div>
 <div><b>%(c_c)s</b><span>只有名无可核形</span></div>
 <div><b>%(c_d)s</b><span>零证据</span></div>
@@ -218,12 +218,13 @@ HTML = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <div class="note">九列是「该九支系在这一轴有没有值」：文＝原文原句，物＝器物著录，照＝可判影像，—＝无。扩支 15 支的轴级依据不并入此表，逐格见上节 basis。</div>
 %(axes)s
 
-<h2>四 · 冲突台账（6 条：跨册 3 ＋ 非跨册 3）</h2>
+<h2>四 · 冲突台账（7 条：跨册 3 ＋ 非跨册 4）</h2>
 %(conflicts)s
 
 <div class="foot">
 本页离线自包含：无外链、无 CDN、无图床、无脚本。<br>
-数据来源：part-axis-register.csv（14 行）／branch-part-matrix.csv（24 行 × 120 格）／conflicts.csv（6 条）。<br>
+数据来源：part-axis-register.csv（14 行）／branch-part-matrix.csv（24 行 × 120 格）／conflicts.csv（7 条）。<br>
+第六源补证：atlas-collection-r20-village-gazetteer 的 SP20-01／02／03／06（周城村志稿 1985，A 级，只挂 basis 后段）。<br>
 复现：python3 build_tables.py all → python3 render_report.py → python3 shoot.py
 </div>
 </div></body></html>
