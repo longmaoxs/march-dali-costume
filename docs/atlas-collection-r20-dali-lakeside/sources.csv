@@ -1,0 +1,14 @@
+family_id,publisher,title,url,published_at,admitted_images,fetch_method,rights
+F01,腾讯新闻（大理融媒·大理市融媒体中心官方账号）,大理·人物｜杨玉章：千锤百炼，炉火人生,https://view.inews.qq.com/k/20240611A09ZPZ00?no-redirect=1&web_channel=wap&openApp=false,2024-06-11,1,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F02,腾讯新闻（转载页，署名未注）,挖色糕点：传统老味道 闯出广阔新天地,https://news.qq.com/rain/a/20241219A08AQP00,2024-12-19,1,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F03,今日头条（账号：走乡串镇pj，图文水印）,康廊村给你惊喜的地方,https://m.toutiao.com/group/7613378769071489542/,未注,1,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F04,今日头条（文·图：薪淇，账号名未注）,去苍山洱海边，来一场风花雪月,https://m.toutiao.com/group/6283018708983185665/,未注,1,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F05,今日头条（大理市融媒体中心账号，署名：北雁）,明日之湖——青年作家北雁环洱海田野调查笔记之十,https://m.toutiao.com/group/6779487777466614276/,2020-01-08,1,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F06,今日头条（大理融媒账号，账号名未注）,最美乡村：古生村——绿水青山 乡愁古生,https://m.toutiao.com/group/7258083357798793740/,未注,1,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F07,澎湃新闻·澎湃号·湃客（超级乡村研究所）,云南大理洱海边上有个2000年历史传统村落｜村庄里的中国,https://m.thepaper.cn/newsDetail_forward_30138569,2025-02-17,2,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F08,腾讯新闻,人大代表风采｜杨跃平：办好群众贴心事 建设幸福桃源村,https://news.qq.com/rain/a/20230203A08YD700,2023-02-03,1,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F09,今日头条（大理融媒账号，账号名未注）,实名羡慕！想过这样的节,http://m.toutiao.com/group/7567279421116252706/,2025-10-31,1,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F10,大理日报（数字报）,大理日报图片报道（2025-07-31）,https://dalidaily.dlzrm.cn/pad/202507/31/content_72348.html,2025-07-31,1,HTTP GET（Python urllib，桌面 UA；头条域用移动 UA＋Referer），无 cookie、无登录,internal-only（媒体公开页，未取得再发布授权）
+F11,人民网云南频道,白族习俗拾零,http://yn.people.com.cn/n2/2020/0216/c378439-33799642.html,2020-02-16,0,HTTP GET（仅取文字，页内无白族服饰图）,internal-only
+F12,云南网,在喜洲邂逅白族“栽秧会”,https://m.yunnan.cn/system/2023/06/14/032629025.shtml,2023-06-14,0,HTTP GET（页面图片全为占位，未取到实体图）,internal-only
+F13,大理白族自治州人民政府,大理白族建房习俗,https://www.dali.gov.cn/dlzrmzf/c101708/pc/content/1968886671180140544/content_1968886671180140544.html,2021-09-01,0,HTTP GET（文字页，无对应图）,internal-only
