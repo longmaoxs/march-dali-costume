@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>atlas-collection-r20-multi-face · 同件多面补齐</title>
+<style>
+:root{--ink:#1b1a17;--mute:#6b6760;--line:#d9d4ca;--bg:#faf8f4;--card:#fff;--ok:#2f6b3a;--no:#8c3a2b;--mid:#8a6d1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 20px 64px}
+h1{font-size:26px;line-height:1.35;margin:0 0 6px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:22px 0 8px}
+.sub{color:var(--mute);font-size:13px;margin:0 0 18px}
+.kpi{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-width:150px}
+.kpi b{display:block;font-size:22px;line-height:1.2}
+.kpi span{color:var(--mute);font-size:12px}
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:8px;margin:10px 0 4px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:7px 9px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f2eee6;font-weight:600;white-space:nowrap;position:relative}
+td.num{font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+.b{display:inline-block;padding:0 6px;border-radius:4px;font-size:12px;border:1px solid}
+.b.ok{color:var(--ok);border-color:#b8cfbc;background:#eef5ef}
+.b.no{color:var(--no);border-color:#e0c3bc;background:#faf0ee}
+.b.mid{color:var(--mid);border-color:#e2d4a8;background:#fbf6e7}
+ul{margin:8px 0 0 18px;padding:0}
+li{margin:4px 0}
+.note{background:var(--card);border-left:3px solid #c9bda5;padding:10px 14px;margin:12px 0;color:#3d3a34}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px}
+.foot{margin-top:28px;color:var(--mute);font-size:12px}
+@media (max-width:520px){h1{font-size:21px}.wrap{padding:18px 14px 48px}}
+</style></head>
+<body><div class="wrap">
+<h1>同件多面补齐：九支系判据①专项</h1>
+<p class="sub">atlas-collection-r20-multi-face · 2026-12-26 · 九支系成熟度 ready 0 ／ partial 6 ／ not-ready 3 · 本轮只补「同件第二、第三个角度」</p>
+
+<div class="kpi">
+  <div><b>10</b><span>净新帧（faces.csv）</span></div>
+  <div><b>1</b><span>新增严格面</span></div>
+  <div><b>4</b><span>只到 near／结构面</span></div>
+  <div><b>10</b><span>判不出（不计入）</span></div>
+  <div><b>1</b><span>本轮可打勾①的支系</span></div>
+  <div><b>0</b><span>本轮可直接进 ready</span></div>
+</div>
+
+<h2>一 结论</h2>
+<div class="note">
+<p><b>甸南</b>是九支里唯一能打勾①的：盘盘帽拿到同一件（<code>DN-HAT-A</code>）正面 8° ＋ 严格侧面 88°，落在 <code>90±10</code> 容差内；配合在册的 ②（帽檐径 30／帽口 15／褶 60 cm，机构记录）与 ③（TX16-28 帽文），三条全绿 —— 2/3 升 3/3，<b>可望进 ready</b>。</p>
+<p><b>周城</b>由 1/3 升 <b>2/3</b>：③ 用四条当代逐件文本补齐（省博展签、云南网、大理融媒、孝感市博展签），但②在册的是腰带（CTCCC 94.6×15.5 cm），与①③所在的「新娘冠」不是同一格，冠这一格仍缺一项可量参照。</p>
+<p><b>云龙、凤羽、邓川右所、鹤庆</b>①仍未打勾。拿到的只是 55° 前侧低头、25° 3/4 前侧、俯视、平放、同人同角的两帧 —— 按 <code>field-spec</code> 全部不计面。邓川右所本轮零帧可归本支。</p>
+</div>
+
+<h2>二 逐支系状态（只给状态，不下结论）</h2>
+<div class="tablewrap"><table><thead><tr>
+<th>支系</th><th>关键部件</th><th>①面≥2</th><th>②可量</th><th>③同代文</th><th>三条计</th><th>距 ready</th><th>走向</th><th>唯一阻塞项</th>
+</tr></thead><tbody>
+<tr><td>云龙（含长新关坪）</td><td>头帕</td><td><span class="b no">否</span></td><td><span class="b no">否</span></td><td><span class="b ok">是</span></td><td class='num'>1</td><td class='num'>2不进</td><td>不进 ready</td><td>缺一条 90° 侧面或 180° 背面（同件同人）＋一次带尺实量</td></tr><tr><td>甸南（剑川／鹤庆交界）</td><td>盘盘帽</td><td><span class="b ok">是</span></td><td><span class="b ok">是</span></td><td><span class="b ok">是</span></td><td class='num'>3</td><td class='num'>0可望</td><td>可望进 ready</td><td>无（三条皆可打勾；仅需复核同一性判定）</td></tr><tr><td>凤羽（洱源）</td><td>头帕</td><td><span class="b no">否</span></td><td><span class="b no">否</span></td><td><span class="b ok">是</span></td><td class='num'>1</td><td class='num'>2不进</td><td>不进 ready</td><td>缺 90° 侧面／180° 背面（同件同人）＋数值</td></tr><tr><td>邓川右所（洱源）</td><td>头帕</td><td><span class="b no">否</span></td><td><span class="b no">否</span></td><td><span class="b ok">是</span></td><td class='num'>1</td><td class='num'>2不进</td><td>不进 ready</td><td>先要有第一张能归到本支的穿戴帧</td></tr><tr><td>鹤庆（松桂六合）</td><td>头帕</td><td><span class="b no">否</span></td><td><span class="b ok">是</span></td><td><span class="b mid">部分</span></td><td class='num'>1</td><td class='num'>2不进</td><td>不进 ready</td><td>缺同件第二面；③只有少女档文本，与中老年黑帕不同档</td></tr><tr><td>周城（大理）</td><td>新娘冠</td><td><span class="b ok">是</span></td><td><span class="b ok">是</span></td><td><span class="b ok">是</span></td><td class='num'>3</td><td class='num'>1</td><td>可望</td><td>可望进 ready（差一项数）</td></tr><tr><td>喜洲（大理）</td><td>头帕</td><td><span class="b no">否</span></td><td><span class="b no">否</span></td><td><span class="b no">否</span></td><td class='num'>0</td><td class='num'>3</td><td>不进</td><td>not ready（本轮不在范围）</td></tr><tr><td>兰坪（含拉玛／那马）</td><td>头帕</td><td><span class="b no">否</span></td><td><span class="b no">否</span></td><td><span class="b no">否</span></td><td class='num'>0</td><td class='num'>3</td><td>不进</td><td>not ready（本轮不在范围）</td></tr><tr><td>金华（剑川）</td><td>头帕</td><td><span class="b no">否</span></td><td><span class="b no">否</span></td><td><span class="b no">否</span></td><td class='num'>0</td><td class='num'>3</td><td>不进</td><td>not ready（本轮不在范围）</td></tr>
+</tbody></table></div>
+<p class="sub">每支只列最容易补齐的那一件；完整字段见 <code>branch-upgrade.csv</code>。</p>
+
+<h2>三 净新帧（faces.csv，10 行）</h2>
+<div class="tablewrap"><table class=""><thead><tr><th>face_id</th><th>支系</th><th>部件</th><th>角度</th><th>angle_deg</th><th>容差内</th><th>面别</th><th>新增严格面</th><th>garment_key</th><th>grade</th><th>来源</th></tr></thead><tbody><tr><td>F-DN-01</td><td>甸南（剑川／鹤庆交界）</td><td>盘盘帽</td><td>正面</td><td>8</td><td>是</td><td>严格面</td><td>否</td><td>DN-HAT-A</td><td>B</td><td>S01</td></tr><tr><td>F-DN-02</td><td>甸南（剑川／鹤庆交界）</td><td>盘盘帽</td><td>严格侧面</td><td>88</td><td>是</td><td>严格面</td><td>是</td><td>DN-HAT-A</td><td>B</td><td>S01</td></tr><tr><td>F-DN-03</td><td>甸南（剑川／鹤庆交界）</td><td>盘盘帽</td><td>俯视（顶面）</td><td>15</td><td>否</td><td>结构面</td><td>否</td><td>DN-HAT-A</td><td>B</td><td>S01</td></tr><tr><td>F-DN-04</td><td>甸南（剑川／鹤庆交界）</td><td>盘盘帽</td><td>正面</td><td>5</td><td>是</td><td>严格面</td><td>否</td><td>DN-HAT-B</td><td>A</td><td>S03</td></tr><tr><td>F-DN-05</td><td>甸南（剑川／鹤庆交界）</td><td>盘盘帽</td><td>俯视（戴帽瞬间）</td><td>25</td><td>否</td><td>结构面</td><td>否</td><td>DN-HAT-B</td><td>A</td><td>S03</td></tr><tr><td>F-YL-01</td><td>云龙（含长新关坪）</td><td>头帕</td><td>正面</td><td>10</td><td>是</td><td>严格面</td><td>否</td><td>YL-GUANPING-A</td><td>B</td><td>S04</td></tr><tr><td>F-YL-02</td><td>云龙（含长新关坪）</td><td>头帕</td><td>前侧低头（见顶面与扎结）</td><td>55</td><td>否</td><td>near</td><td>否</td><td>YL-GUANPING-A</td><td>B</td><td>S04</td></tr><tr><td>F-FY-01</td><td>凤羽（洱源）</td><td>头帕</td><td>正面</td><td>5</td><td>是</td><td>严格面</td><td>否</td><td>FY-SANSHEN-A</td><td>B</td><td>S06</td></tr><tr><td>F-FY-02</td><td>凤羽（洱源）</td><td>头帕</td><td>正面近景</td><td>3</td><td>是</td><td>严格面</td><td>否</td><td>FY-SANSHEN-A</td><td>B</td><td>S06</td></tr><tr><td>F-HQ-01</td><td>鹤庆（松桂六合）</td><td>头帕</td><td>前侧3/4</td><td>25</td><td>否</td><td>near</td><td>否</td><td>HQ-SONGGUI-A</td><td>C</td><td>S07</td></tr></tbody></table></div>
+<p class="sub">容差按 正面 0±10／侧面 90±10／背面 180±10；俯视与平放记作结构面，不计面。所有帧 <code>strict=0</code>、<code>publishable=0</code>。</p>
+
+<h2>四 判不出（uncertain.csv，10 行，不计入判据）</h2>
+<div class="tablewrap"><table class=""><thead><tr><th>uncertain_id</th><th>支系</th><th>部件</th><th>角度</th><th>估角</th><th>为何判不出</th><th>什么能定案</th><th>grade</th></tr></thead><tbody><tr><td>U-01</td><td>甸南（剑川／鹤庆交界）</td><td>盘盘帽</td><td>侧面</td><td>75</td><td>与 F-DN-01/02 同款同组但换了场地（土墙前）与站姿；该帧另两名年轻女子改戴蓝布箍，无法确认站立者即 A 组右侧同一人</td><td>同一篇的原图注／摄影师提供带人物编号的连拍顺序，或一张含该站立者正面的同景帧</td><td>B</td></tr><tr><td>U-02</td><td>甸南（剑川／鹤庆交界）</td><td>盘盘帽</td><td>后侧</td><td>135</td><td>与正面帧不同人；且 135° 出容差</td><td>同一次巡游的同人正面帧（同一相机时间戳连拍）</td><td>C</td></tr><tr><td>U-03</td><td>甸南（剑川／鹤庆交界）</td><td>盘盘帽</td><td>后侧</td><td>145</td><td>队列集体侧后，个体与新娘子身份皆不可辨</td><td>同上</td><td>C</td></tr><tr><td>U-04</td><td>甸南（剑川／鹤庆交界）</td><td>云肩（疑）</td><td>平放（俯拍）</td><td>0</td><td>部件归属未定：形制近云肩／领饰，术语 part-16 云肩，但文中未点名；且平放不计穿戴面</td><td>原文图注或同组穿戴帧</td><td>B</td></tr><tr><td>U-05</td><td>云龙（含长新关坪）</td><td>头帕</td><td>侧后</td><td>120</td><td>与字勤飞非同一人，包头形制亦不同（蓝箍＋长垂布）</td><td>同村同户另一位穿戴者的正面帧</td><td>B</td></tr><tr><td>U-06</td><td>云龙（含长新关坪）</td><td>围腰</td><td>平放（俯拍）</td><td>0</td><td>平放挂晾，非穿戴；且不能确认与字勤飞同件</td><td>穿戴帧</td><td>B</td></tr><tr><td>U-07</td><td>凤羽（洱源）</td><td>头帕</td><td>前侧3/4</td><td>30</td><td>人物非「三婶」，与在册 SP-G07 非同人同件</td><td>该老人正面帧</td><td>B</td></tr><tr><td>U-08</td><td>凤羽（洱源）</td><td>头帕</td><td>前侧3/4</td><td>35</td><td>同一张图内右侧另一人为正面但系另一人；无同人第二帧</td><td>同一次年集拍摄的同人另一帧</td><td>B</td></tr><tr><td>U-09</td><td>鹤庆（松桂六合）</td><td>头帕</td><td>正面／前侧</td><td>15</td><td>仅此一帧，无同人第二面；blog 级来源</td><td>州／县融媒或馆藏的松桂同人两面</td><td>C</td></tr><tr><td>U-10</td><td>邓川右所（洱源）</td><td>头帕</td><td>无</td><td>0</td><td>本轮未找到任何可归属到邓川右所的穿戴帧</td><td>邓川右所任一穿戴帧＋同人第二面</td><td>B</td></tr></tbody></table></div>
+
+<h2>五 同一性判定规则</h2>
+<ul>
+<li><b>三条同时成立才算同件</b>：衣着细节逐项一致（面料色、边饰、花位、流苏／垂布位置）＋场地与日期可辨识一致（门、楹联、台基、摊位、时间戳）＋同一作者／同一图集／同图并列帧。</li>
+<li><b>算</b>：甸南 <code>DN-HAT-A</code> 正面 × 侧面 —— 同雕花门＋红楹联、同日同组四人、黑坎肩＋品红绣袖＋绿流苏＋帽花在左＋蓝箍一致。</li>
+<li><b>不算</b>：甸南 2013 影会巡游后侧（135°／145° 出容差且不同人）；云龙蓝箍包头女子侧后（人物与形制都不同）；凤羽蓝帕老人 3/4（非在册同一人）。</li>
+<li><b>平放不当穿戴面</b>：甸南绣片领围、云龙挂晾围腰只作形态资料，不进面数。</li>
+</ul>
+
+<h2>六 周城 ③：本轮顺手收的四条当代文本</h2>
+<div class="tablewrap"><table><thead><tr><th>来源</th><th>原文要点</th><th>级别</th></tr></thead><tbody>
+<tr><td>S08 云南省博物馆《蝴蝶泉边好梳妆》展签</td><td>新娘头戴各色绒线球做成的高顶花帽</td><td>A</td></tr>
+<tr><td>S09 云南网《大理周城 白族民俗活化石》</td><td>花冠以红色为主，配以黄绿色的许多小绒球，像一座高高的小花山</td><td>B</td></tr>
+<tr><td>S10 大理融媒《白族传统婚俗——正喜》</td><td>人们给新娘戴上高高的花冠，这是周城独有的新娘头饰</td><td>B</td></tr>
+<tr><td>孝感市博《大理白族服饰之美》展签</td><td>绣球帽由众多花绣球连成，好友各送一朵，绣球越多帽越高</td><td>B</td></tr>
+</tbody></table></div>
+
+<h2>七 来源（13 条，全部 internal-only）</h2>
+<div class="tablewrap"><table class=""><thead><tr><th>id</th><th>机构</th><th>题名</th><th>发布</th><th>级别</th><th>许可档</th><th>用途</th></tr></thead><tbody><tr><td>S01</td><td>文旅头条</td><td>【艺术大理】雍容大气的鹤庆甸南白族服饰</td><td>2022-05-28</td><td>B</td><td>internal-only</td><td>甸南盘盘帽正面／严格侧面／俯视三帧</td></tr><tr><td>S02</td><td>大理白族自治州人民政府</td><td>白族服饰</td><td>2026-04-07</td><td>A</td><td>internal-only</td><td>甸南盘盘帽可量记录（帽檐径30／帽口15／褶60）</td></tr><tr><td>S03</td><td>人民网云南频道</td><td>彩线穿梭 云南鹤庆甸南刺绣“绣出文化新韵”</td><td>2025-05-12</td><td>A</td><td>internal-only</td><td>甸南盘盘帽俯视（戴帽瞬间）与另一戴者正面</td></tr><tr><td>S04</td><td>昆明信息港（春城晚报）</td><td>山地白族绣娘字勤飞</td><td>2019-02-13</td><td>B</td><td>internal-only</td><td>云龙关坪头帕正面与前侧低头（见顶面）</td></tr><tr><td>S05</td><td>云南网·大理频道</td><td>大理云龙山地白族服饰：浓彩厚质藏山野 针线绣出“致富花”</td><td>2026-01-30</td><td>B</td><td>internal-only</td><td>云龙山地白族服饰通篇描述与场景帧（未给出可比对角度）</td></tr><tr><td>S06</td><td>大理日报·风花雪月网</td><td>凤·羽百位白族女性肖像展第十二次采风：破立见真</td><td>2025-08-28</td><td>B</td><td>internal-only</td><td>凤羽头帕同人两帧（并列合成图）</td></tr><tr><td>S07</td><td>Destination Lijiang</td><td>Unexplored Lijiang: Heqing</td><td>2020-04-17</td><td>C</td><td>internal-only</td><td>鹤庆松桂圆黑绒帽前侧一帧＋松桂头饰文字</td></tr><tr><td>S08</td><td>云南省博物馆／大理州博物馆</td><td>《蝴蝶泉边好梳妆——白族服饰精品展》展陈说明（周城白族新娘、新郎服条）</td><td>2020-06-12</td><td>A</td><td>internal-only</td><td>周城新娘冠（高顶花帽）逐部件文本</td></tr><tr><td>S09</td><td>云南网</td><td>大理周城 白族民俗活化石</td><td>2020-01-10</td><td>B</td><td>internal-only</td><td>周城新娘花冠（红＋黄绿绒球）描述</td></tr><tr><td>S10</td><td>大理融媒（今日头条号／网易号转载）</td><td>大理风物丨白族传统婚俗——正喜</td><td>2024-07-16</td><td>B</td><td>internal-only</td><td>周城花冠为「周城独有的新娘头饰」</td></tr><tr><td>S11</td><td>新浪博客（陈萍／大理阿成）</td><td>鹤庆甸南白族新娘服赏析</td><td>2014-11-13</td><td>C</td><td>internal-only</td><td>2013-08-01 大理国际影会巡游的后侧／侧背帧</td></tr><tr><td>S12</td><td>论文转载（shturl.cc）</td><td>《大理地区白族女性服饰的类型》</td><td>2006-11-01</td><td>B</td><td>internal-only</td><td>鹤庆型／洱源型头巾头帕的逐件描述</td></tr><tr><td>S13</td><td>新华网</td><td>云南：山乡大集年味浓</td><td>2025-01-23</td><td>B</td><td>internal-only</td><td>凤羽古镇年集，黑底白点头帕侧面包法</td></tr></tbody></table></div>
+
+<div class="foot">单文件离线报告：无图片、无外链、无外部字体；CSV 与报告同目录。生成脚本 build_report.py。</div>
+</div>
+<script>
+window.__qa=function(){
+  var d=document.documentElement, b=document.body;
+  function inScroll(el){while(el&&el!==b){if(el.classList&&el.classList.contains('tablewrap'))return true;el=el.parentElement;}return false;}
+  var wide=[].slice.call(document.querySelectorAll('body *')).filter(function(el){
+    if(inScroll(el))return false;
+    var r=el.getBoundingClientRect();
+    return r.right > d.clientWidth + 1 || r.left < -1;
+  }).length;
+  var ext=[].slice.call(document.querySelectorAll('link[href],script[src],img[src],iframe[src]')).length;
+  var qa={vw:d.clientWidth,docW:d.scrollWidth,bodyW:b.scrollWidth,overflowNodes:wide,images:document.images.length,extRes:ext,rows:document.querySelectorAll('tbody tr').length,tables:document.querySelectorAll('table').length,onLine:navigator.onLine};
+  b.setAttribute('data-qa',JSON.stringify(qa));
+  return qa;
+};
+(function(){function run(){window.__qa();}
+  if(document.readyState==='complete'){run();}else{window.addEventListener('load',run);}})();
+</script>
+</body></html>
