@@ -1,0 +1,66 @@
+{
+  "report": "report/index.html",
+  "sha256": "c7d1565a7e4b9afadeeb556a75c0180ca38bcac2b5ccd2800464217e98882784",
+  "viewports": {
+    "1280": {
+      "sw": 1280,
+      "cw": 1280,
+      "bsw": 1280,
+      "tables": 8,
+      "rows": [
+        11,
+        11,
+        4,
+        11,
+        8,
+        7,
+        11,
+        8
+      ],
+      "img": 0,
+      "link": 0,
+      "script": 0,
+      "iframe": 0,
+      "a": 0,
+      "h": 4700,
+      "external_requests": [],
+      "h_overflow": 0
+    },
+    "390": {
+      "sw": 390,
+      "cw": 390,
+      "bsw": 390,
+      "tables": 8,
+      "rows": [
+        11,
+        11,
+        4,
+        11,
+        8,
+        7,
+        11,
+        8
+      ],
+      "img": 0,
+      "link": 0,
+      "script": 0,
+      "iframe": 0,
+      "a": 0,
+      "h": 13212,
+      "external_requests": [],
+      "h_overflow": 0
+    }
+  },
+  "failures": [],
+  "dom_rows_expected": [
+    11,
+    11,
+    4,
+    11,
+    8,
+    7,
+    11,
+    8
+  ],
+  "verdict": "PASS"
+}

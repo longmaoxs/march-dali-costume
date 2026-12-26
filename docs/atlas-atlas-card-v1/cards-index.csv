@@ -1,0 +1,12 @@
+branch_id,branch_cn,core9_branch,status_c3,status_c2,status_c1,open_cells,cell_level,license_tier,records_5vol,records_index,source_groups,max_grade_5vol,has_measure,has_true_dual_source,card_path
+dali-zhoucheng,周城（大理）,是,是（头帕＋新娘冠 3/3）,是（影像区间；单源，u=17.4%）,band（b-cell-matrix 最新判；maturity-v3 记「是」——两说）,1,部件级,仅内部,28,77,12,A,有（cm 实物＋影像估算＋尺制未折算＋相对档）,两说（cell-matrix 记 2 格真双源；maturity 记 1 文本＋1 影像不互证）,cards/zhoucheng.md
+dali-xizhou,喜洲（大理）,是,否,两说（cell-matrix 记 pass 单源著录 111/31/92；maturity 记 否/0）,否,0,—,无开画格,0,32,0,缺（五册无行）,两说（见②栏）,无,cards/xizhou.md
+heqing-diannan,甸南（鹤庆·金墩）,是,是,单源（30/15/60 等回忆值；一套 10 件＝1 来源组）,band（b-cell-matrix；maturity 记「不成立」——两说）,1,部件级,可画不可印,53,94,20,A,有（cm 文本值＋位置量＋回忆值＋层数）,无（支系级单源；格级一处差值同值对上）,cards/diannan.md
+heqing-dianbei,甸北（鹤庆坝区）,是,部分（头饰格成立／整支否）,单源（1 尺 2 寸；另有「两源一致」自注——两说）,band,2,部件级（同源两格）,可画不可印,55,2（heqing 通层 82）,16,A,有（尺制未折算＋约数＋照片估算）,两说（见①栏）,cards/heqing-dianbei.md
+heqing-liuhe,鹤庆松桂六合,是,缺（无格）,缺（无格）,缺（无格）,0,—,无开画格,0,0,0,缺（无行）,无,无,cards/heqing-liuhe.md
+jianchuan-jinhua,剑川金华,是,否,否（4 尺见方尺制未标）,否（1 正面＋45° 斜背，两类帧不齐）,0,—,无开画格,19,15,11,B,有数值但不可用（尺制未标／跨县照片估算）,无,cards/jinhua.md
+eryuan-fengyu,凤羽（洱源）,是,是,否（无 cm）,否（仅正面，同一位两帧同角）,0,—,无开画格,22,43（另 villages 36）,11,A,无,无,cards/fengyu.md
+yunlong,云龙（含长新关坪）,是,是,否（尺制不能折算）,否（仅正面／前侧）,0,—,无开画格,39,69,12,A,有（尺制未折算）,无,cards/yunlong.md
+eryuan-xishan-qiaohou,洱源西山／乔后,否（扩支）,部分（部位齐、材质与颜色缺；单源 C 级）,否,未判（b-cell-matrix 无本格）,0,—,无开画格,8,7,5,A,无,无,cards/eryuan-xishan-qiaohou.md
+eryuan-dengchuan,邓川右所（洱源）,是,是（仅头饰／领褂范围）,否,否（4 张单场次，无第二面）,0,—,无开画格,7,32,6,B,有数值但量的不是本件（帽尾二寸）,无,cards/dengchuan-yousuo.md
+lanping,兰坪（含拉玛／那马）,是,否,否,否（仅 1 幅背柴侧身）,0,—,无开画格,2,86,2,B,无,无,cards/lanping.md
