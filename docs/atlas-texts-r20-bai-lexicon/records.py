@@ -315,7 +315,7 @@ VARIANTS = [
 
 # by-part 结论表：(部位, 是否查到, 词条数由脚本统计, 结论, 说明)
 PARTS_ORDER = [
-    ("头帕/包头", "部分", "只有“包头一端缝合的工序”zua* denp zix ga* 是正式词条；成品名（头帕）未见独立词条，仅见例句中的 sei* jil，等级 C。"),
+    ("头帕/包头", "部分（成品名未见白语词记录）", "只有“包头一端缝合的工序”zua* denp zix ga* 是正式词条；成品名（头帕）未见独立词条，仅见例句中的 sei* jil，等级 C。"),
     ("帽", "有", "帽类最全：通名 mao* zit、鱼尾帽 denp jil denp、童帽 gol zix jinl denp、笠帽 cit gul denp／lol wa*、毡帽 zail mao*／yond mal lil lux 等。"),
     ("上衣", "有", "通名两形（yil beip／yil guanl beip）＋方志“衣光”＋白上衣、麻布衣、对襟衣、汗衣、花衣、小褂、短棉袄，另有领、袖、襟、扣等部件词。"),
     ("领褂", "有", "汉语“领褂”落在 bit jial（坎肩）条下，另有 vup beid bit jial（麂皮领褂）、til pil bit jial（氆氇坎肩）。"),
@@ -325,7 +325,7 @@ PARTS_ORDER = [
     ("裤", "有", "guanl 及裤裆／裤脚／裤腰／裤兜、zond guanl（长裤）、两种“套裤”；“大摆裆裤”未见对应词条。"),
     ("绑腿", "有", "bant tuit（疑汉语借词）与 ngeid zaid fvp（裹腿布）并存，另有裹脚布 lo* go* bop。"),
     ("鞋", "有", "词量最大：ngeid 及帮／底／面／带，草鞋按草种分名（gaip、ma* gaip、cvt gaip mox、six gaip），另有绣花鞋、木底雨鞋、鞋后跟菱形鞋饰。"),
-    ("背被", "未见（仅相关）", "**背被本身无白语词记录**。只有背带 zal dei* 与量词 dond（“一套背带抱被”），“抱被”的白语词形未见。"),
+    ("背被", "未见白语词记录（仅见背带）", "**背被本身无白语词记录**。只有背带 zal dei* 与量词 dond（“一套背带抱被”），“抱被”的白语词形未见。"),
     ("银饰", "有", "guaix zox（领上银饰）、jid（手镯）、yui* jid、yenx gond（耳环）、sex gul（戒指）、zainl tvnl neid（三须袋针筒）、针插两种、银锁、香蒿镯。"),
     ("裙（附加）", "有", "hait gut 裙子；白族日常下装以裤为主，此词只证明“裙”有本族词。"),
 ]
