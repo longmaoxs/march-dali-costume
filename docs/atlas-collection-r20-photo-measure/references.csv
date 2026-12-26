@@ -1,0 +1,17 @@
+ref_id,record_id,branch,kind,object,cm_lo,cm_hi,u_ref,basis,ref_grade,n_targets
+R-IPD-012,E-P012,heqing-dianbei,R-A,瞳距,6,6.5,0.05,同 R-IPD-019；该图人脸仅 56 px 瞳距，判读误差占比偏高,C,2
+R-IPD-013,E-P013,heqing-dianbei,R-A,瞳距,6,6.5,0.05,同 R-IPD-019；人脸 48 px 瞳距，为可读下限,C,2
+R-IPD-017,E-P017,heqing-dianbei,R-A,瞳距,6,6.5,0.05,同 R-IPD-019；人物低头，瞳孔纵坐标受睫毛遮挡，判读风险 +1 px,C,2
+R-IPD-018,E-P018,heqing-dianbei,R-A,瞳距,6,6.5,0.05,同 R-IPD-019；人脸 38 px 瞳距，接近不可读,C,1
+R-IPD-019,E-P019,heqing-dianbei,R-A,瞳距（左右瞳孔中心）,6,6.5,0.05,成年女性瞳距先验 60–65 mm；本库自设常数，非引用某次测量,C,1
+R-IPD-037,E-P037,eryuan-fengyu,R-A,瞳距,6,6.5,0.05,同 R-IPD-019；此图瞳距 80 px、面宽 150 px，比值 0.53，落在解剖合理区间（0.42–0.55）,C,1
+R-IPD-045,E-P045,dali-zhoucheng,R-A,瞳距,6,6.5,0.05,同 R-IPD-019；侧脸，瞳距已被透视缩短,C,1
+R-IPD-050,E-P050,yunlong-guanping,R-A,瞳距（左侧第一位）,6,6.5,0.05,同 R-IPD-019；人脸偏小且略侧,C,1
+R-IPD-052L,E-P052,yunlong-guanping,R-A,瞳距（左一位）,6,6.5,0.05,同 R-IPD-019,C,1
+R-IPD-052R,E-P052,yunlong-guanping,R-A,瞳距（右一位）,6,6.5,0.05,同 R-IPD-019,C,1
+R-IPD-055,E-P055,yunlong-shandi,R-A,瞳距（右侧立者）,6,6.5,0.05,同 R-IPD-019；人脸约 130 px 宽，瞳距 57 px，属可读区间下缘,C,2
+R-IPD-065,E-P065,dali-yunnan,R-A,瞳距,6,6.5,0.05,同 R-IPD-019；男性瞳距先验同区间,C,2
+R-IPD-066,E-P066,jianchuan-jinhua,R-A,瞳距,6,6.5,0.05,同 R-IPD-019,C,2
+R-ST-046,E-P046,dali-zhoucheng,R-E,含头饰身高（列队中段一名全身可见者）,146,162,0.05,滇西农村中老年女性含头饰身高先验 146–162 cm；本库自设,C,1
+R-ST-058,E-P058,binchuan,R-E,含头饰身高（冠顶至鞋底）,156,168,0.04,全身人台，冠顶至鞋底；含冠高约 8–10 cm，故取 156–168,C,3
+R-ST-061,E-P061,heqing-dianbei,R-E,含头饰身高（最左一位全身可见者）,146,162,0.05,滇西农村中老年女性含头饰身高先验 146–162 cm；本库自设,C,1
