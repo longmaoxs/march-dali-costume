@@ -1,0 +1,59 @@
+{
+  "report": "docs/atlas-texts-r20-caption-corpus/report/index.html",
+  "report_sha256": "64f8bacf58821397d066c0b573656c20e8034e8751109e5f9f65c8468ad990a6",
+  "csv_rows": {
+    "caption-corpus.csv": 2105,
+    "elements.csv": 9051,
+    "qualified.csv": 2105,
+    "by-branch.csv": 56,
+    "criterion3-matrix.csv": 2072,
+    "blacklist.csv": 73
+  },
+  "viewports": {
+    "1280": {
+      "docScrollW": 1280,
+      "docClientW": 1280,
+      "wideEls": [],
+      "ext": [],
+      "scripts": 0,
+      "tables": 6,
+      "bodyRows": [
+        4,
+        4,
+        56,
+        107,
+        13,
+        40
+      ],
+      "screenshot": "report/acceptance/report-1280.png",
+      "no_h_overflow": true,
+      "no_external": true
+    },
+    "390": {
+      "docScrollW": 390,
+      "docClientW": 390,
+      "wideEls": [
+        "TABLE.tight",
+        "THEAD.",
+        "TR.",
+        "TH.",
+        "TBODY."
+      ],
+      "ext": [],
+      "scripts": 0,
+      "tables": 6,
+      "bodyRows": [
+        4,
+        4,
+        56,
+        107,
+        13,
+        40
+      ],
+      "screenshot": "report/acceptance/report-390.png",
+      "no_h_overflow": true,
+      "no_external": true
+    }
+  },
+  "pass": true
+}
