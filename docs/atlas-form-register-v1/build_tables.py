@@ -367,7 +367,7 @@ CONFLICT_COLS = ["conflict_id", "cross_volume", "topic", "parts_involved",
 def write_csv(name, cols, rows, multivalue=()):
     path = os.path.join(D, name)
     with open(path, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=cols)
+        w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
         w.writeheader()
         for r in rows:
             rr = dict(r)
