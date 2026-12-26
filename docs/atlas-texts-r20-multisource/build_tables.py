@@ -623,7 +623,7 @@ INDEP = [
          basis="藏品卡单条", note="甸南只有『三层牛皮/船形』，无通长 → 甸南鞋通长 0"),
     dict(cid="IC21", part="上衣衣长/摆宽", scope="大理·喜洲、沙坪", claim="111；108/61", families="FAM-S11",
          n_family=1, tier="1", basis="同一页两件", note="—"),
-    dict(cid="IC22", part="上衣衣长", scope="大理·周城型", claim="87/107；71.5/61；111.5/122.8；88/117", families="FAM-CTCCC / FAM-YN-MUSEUM",
+    dict(cid="IC22", part="上衣衣长/摆宽", scope="大理·周城型", claim="87/107；71.5/61；111.5/122.8；88/117", families="FAM-CTCCC / FAM-YN-MUSEUM",
          n_family=2, tier="2＋", basis="辅仁 CTCCC 三件＋省博卡一件，互不引用", note="可互校量级（衣长 71—112），不可互证同一件"),
     dict(cid="IC23", part="背被", scope="三机构三件", claim="68×192；53×36；46×66", families="FAM-S04 / FAM-S05 / FAM-S06",
          n_family=3, tier="2＋", basis="中国美术馆、云南民族博物馆、中央民族大学三条独立",
