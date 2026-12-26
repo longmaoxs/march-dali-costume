@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视觉形制轴试点 · 照片能定什么｜atlas-form-visual-axes-v1</title>
+<style>
+  :root{
+    --ink:#1a1c20; --ink2:#4a4f57; --ink3:#757c86;
+    --line:#dcdfe4; --bg:#fbfbfa; --card:#ffffff;
+    --accent:#2f5d62; --ok:#1f6f4a; --okbg:#e8f2ec;
+    --tilt:#8a6420; --tiltbg:#f6efe1; --no:#8c2f2f; --nobg:#f6e7e7;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
+  body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+       font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+  header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff, #f7f8f7)}
+  header .wrap{padding-top:44px;padding-bottom:34px}
+  .kicker{font-size:12px;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin:0 0 12px}
+  h1{font-size:34px;line-height:1.3;margin:0 0 10px;letter-spacing:-.4px}
+  .sub{color:var(--ink2);margin:0;max-width:62ch}
+  .meta-line{margin-top:18px;font-size:13px;color:var(--ink3);display:flex;gap:22px;flex-wrap:wrap}
+  section{padding:44px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:22px;margin:0 0 6px;letter-spacing:-.2px}
+  h2 .n{color:var(--accent);font-weight:600;margin-right:10px;font-variant-numeric:tabular-nums}
+  .lede{color:var(--ink2);margin:0 0 26px;max-width:70ch}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 26px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 18px 14px}
+  .kpi .v{font-size:30px;font-weight:600;letter-spacing:-.5px;font-variant-numeric:tabular-nums;line-height:1.1}
+  .kpi .v small{font-size:13px;font-weight:500;color:var(--ink3);margin-left:4px}
+  .kpi .l{font-size:12.5px;color:var(--ink3);margin-top:8px}
+  .kpi.hl{border-color:#cfe0d8;background:#f4faf6}
+  .kpi.hl .v{color:var(--ok)}
+  .part{margin-top:36px}
+  .part h3{display:flex;align-items:baseline;gap:12px;margin:0 0 16px;padding-bottom:8px;border-bottom:1px dashed var(--line)}
+  .pnum{font-size:17px;font-weight:600}
+  .part h3 em{font-style:normal;font-size:12px;color:var(--ink3);letter-spacing:.08em}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 12px 14px;display:flex;flex-direction:column}
+  .chead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+  .aid{font-size:11.5px;letter-spacing:.06em;color:var(--ink3);font-variant-numeric:tabular-nums}
+  .badge{font-size:11px;padding:2px 8px;border-radius:999px;font-weight:600;letter-spacing:.02em}
+  .b-ok{color:var(--ok);background:var(--okbg)}
+  .b-tilt{color:var(--tilt);background:var(--tiltbg)}
+  .b-no{color:var(--no);background:var(--nobg)}
+  .card h4{font-size:14px;margin:0 0 8px;line-height:1.4;min-height:2.8em}
+  figure{margin:0}
+  figure img{width:100%;height:132px;object-fit:cover;border-radius:6px;background:#eee;display:block}
+  figcaption{font-size:10.5px;color:var(--ink3);margin-top:5px;line-height:1.4}
+  .rate{margin-top:10px;display:flex;align-items:baseline;gap:2px}
+  .rv{font-size:19px;font-weight:600;font-variant-numeric:tabular-nums}
+  .rd{font-size:11px;color:var(--ink3)}
+  .bar{height:4px;background:#eceef0;border-radius:2px;margin:7px 0 9px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
+  .enum{font-size:11px;color:var(--ink2);margin:0 0 8px;line-height:1.5}
+  .verdict{font-size:11.5px;color:var(--ink);margin:0;line-height:1.55;border-top:1px solid #f0f1f2;padding-top:8px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f4f5f4;font-weight:600;font-size:12.5px;color:var(--ink2)}
+  td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  .callout{border-left:3px solid var(--accent);background:#f5f8f8;padding:16px 18px;border-radius:0 8px 8px 0;margin:22px 0}
+  .callout p{margin:0}
+  .callout strong{color:var(--accent)}
+  .warn{border-left-color:var(--tilt);background:#faf6ee}
+  .warn strong{color:var(--tilt)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  ul{margin:0;padding-left:20px}
+  li{margin:5px 0}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:#f1f2f3;padding:1px 5px;border-radius:4px}
+  footer{padding:34px 0 60px;color:var(--ink3);font-size:12.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  @media (max-width:1100px){ .grid{grid-template-columns:repeat(3,1fr)} .kpis{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:760px){
+    .wrap{padding:0 18px}
+    h1{font-size:25px}
+    h2{font-size:19px}
+    .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+    figure img{height:104px}
+    .kpis{grid-template-columns:1fr 1fr;gap:10px}
+    .kpi .v{font-size:24px}
+    .two{grid-template-columns:1fr}
+    table{font-size:12px}
+    th,td{padding:7px 8px}
+    section{padding:30px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="kicker">atlas-form-visual-axes-v1 · 形制研究 · 第 3 条路</p>
+    <h1>不量数，改判形：照片上的 20 条视觉轴</h1>
+    <p class="sub">cm 采不到（可测率 7.3%），尺数只能给区间。于是换一个问法：<strong>从照片上看，结构轴能不能看见、看见的是哪一档</strong>。本报告是这条路的第一次试点——20 条轴、49 张图、980 个判读格。</p>
+    <div class="meta-line">
+      <span>样本 49 张 · 覆盖 12 个支系分层</span>
+      <span>标注 980 行 = 49 图 × 20 轴</span>
+      <span>strict 0 · publishable 0 · 净新 0（只打形，不计幅）</span>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section>
+    <h2><span class="n">01</span>一句话结论</h2>
+    <p class="lede">把"能不能量"换成"能不能判档"之后，可判率从 7.3% 抬到 25.3%；但严格按门槛，只有 <strong>6 条轴（8 个支系×轴组合）</strong>能真正定档，其余全是"倾向"或"不可定"。</p>
+    <div class="kpis">
+      <div class="kpi hl"><div class="v">25.3<small>%</small></div><div class="l">图×轴 可判率（248 / 980）</div></div>
+      <div class="kpi"><div class="v">7.3<small>%</small></div><div class="l">照片测量路可测率（对照，单位不同不可相减）</div></div>
+      <div class="kpi"><div class="v">6<small>/20 轴</small></div><div class="l">至少对一个支系达门槛</div></div>
+      <div class="kpi"><div class="v">8<small>个组合</small></div><div class="l">支系×轴 达 "≥3 图 / ≥2 源 / 无相反档"</div></div>
+    </div>
+    <div class="callout">
+      <p><strong>最有用的发现不是"能定几个"，而是"哪类轴能定"</strong>：定得住的全是<strong>对构图不敏感</strong>的轴（领型 51%、袖型 59%、门襟 43%、覆额 67%）；定不住的全是<strong>需要画面边缘</strong>的轴（围腰外廓 10%、脚口 4%、鞋底 2%）。下一批该采什么图，由这张表直接决定。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">02</span>判定门槛（先立规则，再谈结论）</h2>
+    <p class="lede">一条"某支系某轴 = 某档"必须同时满足三条，缺一条只能写"倾向"。</p>
+    <table>
+      <thead><tr><th style="width:52px">#</th><th style="width:220px">条件</th><th>为什么</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1</td><td>≥3 张该支系该轴 <code>可判</code> 图</td><td>1–2 张无法排除"这是偶然一张"（场合/个体差异）</td></tr>
+        <tr><td class="num">2</td><td>来自 ≥2 个独立源</td><td>同页连拍 5 张仍只是一次拍摄、一个村的一次场合，等于 1 个源</td></tr>
+        <tr><td class="num">3</td><td>所有可判取值落在同一枚举档</td><td>出现第二档即"该支系不止一档"，禁止二选一</td></tr>
+      </tbody>
+    </table>
+    <div class="callout warn">
+      <p><strong>第 3 条是本轮杀伤力最大的规则。</strong>头帕结扎形态（VA-11）可判率 69.4%，全线最高，却<strong>零支系可定</strong>——因为周城同时有"满月弧 3 / 帽圈 2 / 盘发加饰 1"，甸南"帽圈 6 / 长条盘绕 1"。照片层面头帕是"一村多款"，不是"一村一款"。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">03</span>五个部件、二十条轴：逐轴可判率</h2>
+    <p class="lede">每张卡片：上方为示例裁图（注明图序与支系），数字为该轴在 49 张样本里的可判图数，色条为可判率，标签为按门槛得出的判定。裁图只证明"这条轴长什么样"，不代表该支系结论。</p>
+    
+    <section class="part">
+      <h3><span class="pnum">围腰</span><em>5 轴</em></h3>
+      <div class="grid">
+      <article class="card">
+        <div class="chead"><span class="aid">VA-01</span><span class="badge b-tilt">倾向</span></div>
+        <h4>外廓形</h4>
+        <figure><img src="../crops/VA-01.jpg" alt="VA-01 示例裁图"><figcaption>示例裁图 · 图 20 · heqing-dianbei</figcaption></figure>
+        <div class="rate"><span class="rv">5</span><span class="rd">/ 49 图可判 · 10.2%</span></div>
+        <div class="bar"><i style="width:10.2%"></i></div>
+        <p class="enum">整幅近矩形／上窄下宽梯形（扇形）／等腰梯形对称拼接</p>
+        <p class="verdict">单图可判「整幅近矩形」，支系级不可定（每支系 ≤1 图）</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-02</span><span class="badge b-tilt">倾向</span></div>
+        <h4>纵向覆盖终点</h4>
+        <figure><img src="../crops/VA-02.jpg" alt="VA-02 示例裁图"><figcaption>示例裁图 · 图 20 · heqing-dianbei</figcaption></figure>
+        <div class="rate"><span class="rv">4</span><span class="rd">/ 49 图可判 · 8.2%</span></div>
+        <div class="bar"><i style="width:8.2%"></i></div>
+        <p class="enum">及胯／膝上／及膝／膝下</p>
+        <p class="verdict">单图可判，支系级不可定</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-03</span><span class="badge b-tilt">倾向</span></div>
+        <h4>系带位置</h4>
+        <figure><img src="../crops/VA-03.jpg" alt="VA-03 示例裁图"><figcaption>示例裁图 · 图 46 · heqing-diannan</figcaption></figure>
+        <div class="rate"><span class="rv">3</span><span class="rd">/ 49 图可判 · 6.1%</span></div>
+        <div class="bar"><i style="width:6.1%"></i></div>
+        <p class="enum">前系（飘带在腹前打结）／后系／侧系／宽腰带束腰（无飘带外露）</p>
+        <p class="verdict">甸南 2 图 2 源均「前系」，差第 3 图即达门槛</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-04</span><span class="badge b-tilt">倾向</span></div>
+        <h4>下摆缘形</h4>
+        <figure><img src="../crops/VA-04.jpg" alt="VA-04 示例裁图"><figcaption>示例裁图 · 图 20 · heqing-dianbei</figcaption></figure>
+        <div class="rate"><span class="rv">3</span><span class="rd">/ 49 图可判 · 6.1%</span></div>
+        <div class="bar"><i style="width:6.1%"></i></div>
+        <p class="enum">平直／微弧（圆下摆）／多褶荷叶边／平直加一圈镶滚</p>
+        <p class="verdict">3 图 3 支系各 1 张，方向一致但不够数</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-05</span><span class="badge b-tilt">倾向</span></div>
+        <h4>面幅构成</h4>
+        <figure><img src="../crops/VA-05.jpg" alt="VA-05 示例裁图"><figcaption>示例裁图 · 图 38 · yunlong-guanping</figcaption></figure>
+        <div class="rate"><span class="rv">7</span><span class="rd">/ 49 图可判 · 14.3%</span></div>
+        <div class="bar"><i style="width:14.3%"></i></div>
+        <p class="enum">整幅单色无分割／横向分色拼接／竖向拼幅／上下两段（绣段＋素段）</p>
+        <p class="verdict">6 图「整幅单色」同向；周城差第 3 图</p>
+      </article></div>
+    </section>
+    <section class="part">
+      <h3><span class="pnum">上衣</span><em>5 轴</em></h3>
+      <div class="grid">
+      <article class="card">
+        <div class="chead"><span class="aid">VA-06</span><span class="badge b-ok">可定</span></div>
+        <h4>门襟</h4>
+        <figure><img src="../crops/VA-06.jpg" alt="VA-06 示例裁图"><figcaption>示例裁图 · 图 6 · dali-zhoucheng</figcaption></figure>
+        <div class="rate"><span class="rv">21</span><span class="rd">/ 49 图可判 · 42.9%</span></div>
+        <div class="bar"><i style="width:42.9%"></i></div>
+        <p class="enum">大襟右衽／对襟（中线对开）／大襟左衽／斜襟</p>
+        <p class="verdict">喜洲可定「对襟」；周城/甸南内部两档并存，不得二选一</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-07</span><span class="badge b-ok">可定</span></div>
+        <h4>领型</h4>
+        <figure><img src="../crops/VA-07.jpg" alt="VA-07 示例裁图"><figcaption>示例裁图 · 图 8 · dali-xizhou</figcaption></figure>
+        <div class="rate"><span class="rv">25</span><span class="rd">/ 49 图可判 · 51.0%</span></div>
+        <div class="bar"><i style="width:51.0%"></i></div>
+        <p class="enum">立领／翻领（尖角外翻）／大披领（鸡冠状）／圆领无领／V 形敞口（领褂）</p>
+        <p class="verdict">喜洲/周城/甸南三支系均可定「立领」——本轮最稳的轴</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-08</span><span class="badge b-ok">可定</span></div>
+        <h4>袖型</h4>
+        <figure><img src="../crops/VA-08.jpg" alt="VA-08 示例裁图"><figcaption>示例裁图 · 图 20 · heqing-dianbei</figcaption></figure>
+        <div class="rate"><span class="rv">29</span><span class="rd">/ 49 图可判 · 59.2%</span></div>
+        <div class="bar"><i style="width:59.2%"></i></div>
+        <p class="enum">长袖至腕／中袖（肘下）／短袖（肘上）／无袖</p>
+        <p class="verdict">喜洲可定「长袖至腕」；周城长袖/无袖/中袖并存</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-09</span><span class="badge b-ok">可定</span></div>
+        <h4>衣长</h4>
+        <figure><img src="../crops/VA-09.jpg" alt="VA-09 示例裁图"><figcaption>示例裁图 · 图 20 · heqing-dianbei</figcaption></figure>
+        <div class="rate"><span class="rv">17</span><span class="rd">/ 49 图可判 · 34.7%</span></div>
+        <div class="bar"><i style="width:34.7%"></i></div>
+        <p class="enum">及腰／及臀／及膝长衣／长及踝</p>
+        <p class="verdict">甸南可定「及腰」；周城多档</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-10</span><span class="badge b-ok">可定</span></div>
+        <h4>下摆线</h4>
+        <figure><img src="../crops/VA-10.jpg" alt="VA-10 示例裁图"><figcaption>示例裁图 · 图 7 · dali-zhoucheng</figcaption></figure>
+        <div class="rate"><span class="rv">7</span><span class="rd">/ 49 图可判 · 14.3%</span></div>
+        <div class="bar"><i style="width:14.3%"></i></div>
+        <p class="enum">平齐／前短后长／侧开衩／弧形</p>
+        <p class="verdict">甸南可定「平齐」</p>
+      </article></div>
+    </section>
+    <section class="part">
+      <h3><span class="pnum">头帕</span><em>4 轴</em></h3>
+      <div class="grid">
+      <article class="card">
+        <div class="chead"><span class="aid">VA-11</span><span class="badge b-no">不可定</span></div>
+        <h4>结扎形态</h4>
+        <figure><img src="../crops/VA-11.jpg" alt="VA-11 示例裁图"><figcaption>示例裁图 · 图 35 · binchuan</figcaption></figure>
+        <div class="rate"><span class="rv">34</span><span class="rd">/ 49 图可判 · 69.4%</span></div>
+        <div class="bar"><i style="width:69.4%"></i></div>
+        <p class="enum">满月弧（布立起成半圆）／长条盘绕（包头）／方巾对角折包／帽圈（硬质帽或冠）／盘发加饰（无帕）</p>
+        <p class="verdict">可判率最高却零支系可定：同支系内多档并存（周城满月弧/帽圈，甸南帽圈/长条盘绕）</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-12</span><span class="badge b-no">不可定</span></div>
+        <h4>顶饰与帕端饰</h4>
+        <figure><img src="../crops/VA-12.jpg" alt="VA-12 示例裁图"><figcaption>示例裁图 · 图 35 · binchuan</figcaption></figure>
+        <div class="rate"><span class="rv">27</span><span class="rd">/ 49 图可判 · 55.1%</span></div>
+        <div class="bar"><i style="width:55.1%"></i></div>
+        <p class="enum">竖排白绒／绢花绣带／珠串银饰／红绒球／无饰</p>
+        <p class="verdict">同支系多档并存（绢花绣带/无饰混出）</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-13</span><span class="badge b-no">不可定</span></div>
+        <h4>垂带与垂绦</h4>
+        <figure><img src="../crops/VA-13.jpg" alt="VA-13 示例裁图"><figcaption>示例裁图 · 图 43 · dali-zhoucheng</figcaption></figure>
+        <div class="rate"><span class="rv">7</span><span class="rd">/ 49 图可判 · 14.3%</span></div>
+        <div class="bar"><i style="width:14.3%"></i></div>
+        <p class="enum">单侧垂绦／双侧垂带／后垂长飘带／无垂带</p>
+        <p class="verdict">遮挡 16 张（垂带多在侧后）</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-14</span><span class="badge b-ok">可定</span></div>
+        <h4>覆额与露发</h4>
+        <figure><img src="../crops/VA-14.jpg" alt="VA-14 示例裁图"><figcaption>示例裁图 · 图 24 · eryuan-fengyu</figcaption></figure>
+        <div class="rate"><span class="rv">33</span><span class="rd">/ 49 图可判 · 67.3%</span></div>
+        <div class="bar"><i style="width:67.3%"></i></div>
+        <p class="enum">全包覆额／露刘海／露前顶发／加额圈（银珠或花带）</p>
+        <p class="verdict">喜洲可定「全包覆额」</p>
+      </article></div>
+    </section>
+    <section class="part">
+      <h3><span class="pnum">下装</span><em>3 轴</em></h3>
+      <div class="grid">
+      <article class="card">
+        <div class="chead"><span class="aid">VA-15</span><span class="badge b-no">不可定</span></div>
+        <h4>裤型</h4>
+        <figure><img src="../crops/VA-15.jpg" alt="VA-15 示例裁图"><figcaption>示例裁图 · 图 20 · heqing-dianbei</figcaption></figure>
+        <div class="rate"><span class="rv">8</span><span class="rd">/ 49 图可判 · 16.3%</span></div>
+        <div class="bar"><i style="width:16.3%"></i></div>
+        <p class="enum">宽腰大裆（阔腿）／直筒／束脚灯笼裤／裙装（非裤）</p>
+        <p class="verdict">直筒 6 / 裙装 2，支系内均不足 3</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-16</span><span class="badge b-no">不可定</span></div>
+        <h4>脚口</h4>
+        <figure><img src="../crops/VA-16.jpg" alt="VA-16 示例裁图"><figcaption>示例裁图 · 图 20 · heqing-dianbei</figcaption></figure>
+        <div class="rate"><span class="rv">2</span><span class="rd">/ 49 图可判 · 4.1%</span></div>
+        <div class="bar"><i style="width:4.1%"></i></div>
+        <p class="enum">扎脚带束口／散口垂盖脚背／绑腿缠裹／裤脚塞入鞋帮</p>
+        <p class="verdict">脚口在最下缘，系统性被裁</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-17</span><span class="badge b-no">不可定</span></div>
+        <h4>裤长</h4>
+        <figure><img src="../crops/VA-17.jpg" alt="VA-17 示例裁图"><figcaption>示例裁图 · 图 40 · lanping-jinding</figcaption></figure>
+        <div class="rate"><span class="rv">3</span><span class="rd">/ 49 图可判 · 6.1%</span></div>
+        <div class="bar"><i style="width:6.1%"></i></div>
+        <p class="enum">及踝／露踝（九分）／盖脚背／及小腿（七分）</p>
+        <p class="verdict">同上</p>
+      </article></div>
+    </section>
+    <section class="part">
+      <h3><span class="pnum">鞋履</span><em>3 轴</em></h3>
+      <div class="grid">
+      <article class="card">
+        <div class="chead"><span class="aid">VA-18</span><span class="badge b-no">不可定</span></div>
+        <h4>鞋型</h4>
+        <figure><img src="../crops/VA-18.jpg" alt="VA-18 示例裁图"><figcaption>示例裁图 · 图 17 · heqing-diannan</figcaption></figure>
+        <div class="rate"><span class="rv">8</span><span class="rd">/ 49 图可判 · 16.3%</span></div>
+        <div class="bar"><i style="width:16.3%"></i></div>
+        <p class="enum">浅口绣花布鞋／圆头厚底布鞋／兽头童鞋／船形翘尖鞋／便鞋·胶鞋·靴</p>
+        <p class="verdict">喜洲浅口 2 + 便鞋 1，相反档</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-19</span><span class="badge b-no">不可定</span></div>
+        <h4>鞋底与跟</h4>
+        <figure><img src="../crops/VA-19.jpg" alt="VA-19 示例裁图"><figcaption>示例裁图 · 图 40 · lanping-jinding</figcaption></figure>
+        <div class="rate"><span class="rv">1</span><span class="rd">/ 49 图可判 · 2.0%</span></div>
+        <div class="bar"><i style="width:2.0%"></i></div>
+        <p class="enum">平软布底（千层）／硬白底（胶或塑）／带跟（鞋颜）／厚底</p>
+        <p class="verdict">全线最低 2.0%，鞋底需俯拍/低角</p>
+      </article>
+      <article class="card">
+        <div class="chead"><span class="aid">VA-20</span><span class="badge b-no">不可定</span></div>
+        <h4>鞋与脚口关系</h4>
+        <figure><img src="../crops/VA-20.jpg" alt="VA-20 示例裁图"><figcaption>示例裁图 · 图 40 · lanping-jinding</figcaption></figure>
+        <div class="rate"><span class="rv">4</span><span class="rd">/ 49 图可判 · 8.2%</span></div>
+        <div class="bar"><i style="width:8.2%"></i></div>
+        <p class="enum">裤脚覆鞋面／露脚踝／鞋帮高过踝（靴或高帮）</p>
+        <p class="verdict">需同时看清脚踝与裤脚</p>
+      </article></div>
+    </section></section>
+
+  <section>
+    <h2><span class="n">04</span>围腰三态：只报图侧倾向</h2>
+    <p class="lede">"甸南扇形 vs 甸北整幅 vs 等腰梯形拼接"三态未定。这里只给"可见图实际是哪档"的证据分布，<strong>不定案</strong>。</p>
+    <table>
+      <thead><tr><th style="width:56px">图序</th><th>record_id</th><th style="width:110px">支系</th><th style="width:120px">取值</th><th>判读依据</th></tr></thead>
+      <tbody>
+        <tr><td class="num">2</td><td><code>AC10-5d80c4f4d65fffd7-f24387</code></td><td>周城</td><td>整幅近矩形</td><td>蓝染前片左右外缘近直，未见外撇</td></tr>
+        <tr><td class="num">8</td><td><code>AC8-902deecff0775ea4-ff6247</code></td><td>喜洲</td><td>整幅近矩形</td><td>粉红前片左右外缘近直</td></tr>
+        <tr><td class="num">20</td><td><code>AC3-f205d3a8a093d273-13b2a3</code></td><td><strong>甸北</strong></td><td>整幅近矩形</td><td>黑围腰左右外缘近直，未见下口外撇</td></tr>
+        <tr><td class="num">38</td><td><code>AC10-d22b1b3b62d4db34-1459ce</code></td><td>云龙关坪</td><td>整幅近矩形</td><td>围腰前片左右外缘近直</td></tr>
+        <tr><td class="num">40</td><td><code>L18-12</code></td><td>兰坪金顶</td><td>整幅近矩形</td><td>白色前片左右外缘近直</td></tr>
+      </tbody>
+    </table>
+    <div class="two" style="margin-top:22px">
+      <div class="callout">
+        <p><strong>图侧倾向：</strong>5 张可判、5 个支系，全部读作"整幅近矩形"，<strong>0 张读出"上窄下宽外撇"</strong>。辅助轴同向：下摆缘形 3 张均"平直加一圈镶滚"（扇形通常伴随外弧下摆，这里没有）。</p>
+      </div>
+      <div class="callout warn">
+        <p><strong>但必须同时说清：</strong>甸南自身 <strong>0 张</strong>可判外廓（13 张甸南图里裁切 3、远距 1、遮挡 1、压根没围腰 8）。所以"甸南扇形"只有文本侧支撑，照片侧既不能证实、也不能否证。<strong>三态仍不定案。</strong></p>
+      </div>
+    </div>
+    <table style="margin-top:8px">
+      <thead><tr><th>辅助轴</th><th>可判证据</th><th>读法</th></tr></thead>
+      <tbody>
+        <tr><td>VA-03 系带位置</td><td>甸北 20 = 宽腰带束腰（无飘带外露）；甸南 46、49 = 前系（带端垂于腹前）</td><td>两支系在"怎么系"上分得开</td></tr>
+        <tr><td>VA-04 下摆缘形</td><td>喜洲 8、甸北 20、兰坪 40 均"平直 + 一圈镶滚"</td><td>无外弧迹象</td></tr>
+      </tbody>
+    </table>
+    <p style="color:var(--ink3);font-size:12.5px;margin-top:14px">引用纪律：任何把本节读成"已证明整幅"的转述都是误读；本节不改变上游任何表。</p>
+  </section>
+
+  <section>
+    <h2><span class="n">05</span>样本怎么来的（可复现）</h2>
+    <div class="two">
+      <div>
+        <p class="lede" style="margin-bottom:12px">池子 = <code>counted_bai=1</code> 且本地有原图、短边 ≥400px，共 <strong>1334 张</strong>。仓库没有按 sha 命名的图库，只能全仓算内容 sha256 再与 records-v6 join。</p>
+        <ul>
+          <li>两级分层：<strong>支系 × 视图类</strong>（人物优先，器物 ≤2）</li>
+          <li>层内按 <code>(sha256, record_id)</code> 排序<strong>连续取前 N 张</strong>——用哈希排序，让取样与"好不好看/好不好判"彻底脱钩</li>
+          <li>跳过只看 4 条：重复记录 / 同 sha 已入样 / 派生缩略件 / 非服饰内容帧（本轮剔 1 张蒸笼食物帧）</li>
+          <li>第二波是<strong>缺口驱动</strong>加抽，不是挑好看：周城补系带 +2、甸南补整身 +6</li>
+        </ul>
+      </div>
+      <div>
+        <table>
+          <thead><tr><th>支系</th><th class="num">池</th><th class="num">实抽</th></tr></thead>
+          <tbody>
+            <tr><td>周城 dali-zhoucheng</td><td class="num">61</td><td class="num">9</td></tr>
+            <tr><td>喜洲 dali-xizhou</td><td class="num">26</td><td class="num">5</td></tr>
+            <tr><td>甸南 heqing-diannan</td><td class="num">66</td><td class="num">13</td></tr>
+            <tr><td>甸北 heqing-dianbei</td><td class="num">2</td><td class="num">2</td></tr>
+            <tr><td>鹤庆（未落支系）</td><td class="num">73</td><td class="num">2</td></tr>
+            <tr><td>凤羽 / 邓川 / 云龙关坪</td><td class="num">42 / 25 / 25</td><td class="num">3 / 3 / 3</td></tr>
+            <tr><td>宾川 / 剑川 / 金华</td><td class="num">49 / 79 / 13</td><td class="num">3 / 2 / 2</td></tr>
+            <tr><td>兰坪金顶</td><td class="num">10</td><td class="num">2</td></tr>
+            <tr><td><strong>合计</strong></td><td class="num"><strong>1334</strong></td><td class="num"><strong>49</strong></td></tr>
+          </tbody>
+        </table>
+        <p style="color:var(--ink3);font-size:12px;margin-top:12px">甸北池子里只有 2 条白族可用记录——其厚素材在另一条谱系，本轮不许越层取材。故甸北的可判率没有统计意义。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">06</span>纪律与边界</h2>
+    <div class="two">
+      <div>
+        <ul>
+          <li>只标"看得见什么"：<strong>不从照片推族属、推村籍、推年代</strong></li>
+          <li>不用风格/地形/植被/服饰细节推村籍；不合并同名</li>
+          <li>不改上游任何表（<code>records-v6.csv</code>、<code>part-axis-register.csv</code>、<code>conflicts.csv</code>）</li>
+          <li>strict 与 publishable 一律 <strong>0</strong>，只用 <code>evidence_grade</code>；净新 <strong>0</strong>（本轮不打标计量，只打形）</li>
+        </ul>
+      </div>
+      <div>
+        <p class="lede" style="margin-bottom:10px">与上游"可定"口径<strong>不可互替</strong>：</p>
+        <table>
+          <thead><tr><th>口径</th><th>判据</th><th>本轮</th></tr></thead>
+          <tbody>
+            <tr><td>register-rule §三 "可定"</td><td>有 ≥1 条可引原句结构描述（<strong>文本侧</strong>）</td><td>不引用、不改动</td></tr>
+            <tr><td>本轮 "可判"</td><td>照片上该轴能落到枚举档（<strong>图侧</strong>）</td><td>248 / 980</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>atlas-form-pilot · docs/atlas-form-visual-axes-v1 · 2026-12-26</span>
+    <span>visual-axis-definition.csv · sampled-images.csv · visual-axis-labels.csv · axis-tally.csv</span>
+  </div>
+</footer>
+
+</body>
+</html>
