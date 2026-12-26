@@ -43,7 +43,8 @@ photos:
       u_lens: 0.05
       u_depth: 0.0
       pose: 正面平视
-      note: 取冠体最宽层 y=250 的左外缘 118 与右外缘 540；冠顶白发绒毛在 y<120，按方法不计入软质边界；右侧下垂白发流苏不计入横向。
+      note: 【与 v2 E2-006（N007）为同一张图，本表不重复计数，仅作跨轮复测；v3 读 25–30 cm vs v2 读 29–34 cm，差因取层与软质羽状流苏计入口径不同】取冠体最宽层
+        y=250 的左外缘 118 与右外缘 540；冠顶白发绒毛在 y<120，按方法不计入软质边界；右侧下垂白发流苏不计入横向。
   E3-002:
     branch: unattributed
     file: atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-36.jpg
