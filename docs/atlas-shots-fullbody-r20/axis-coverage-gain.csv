@@ -1,0 +1,201 @@
+branch_id,axis_id,part_zh,axis_zh,prior_images,prior_sources_proxy,prior_has_opposite_class,new_qualified_frames,new_sources,post_images,post_sources_proxy,post_has_opposite_class,gate_images_3,gate_sources_2,need_images_gap,need_sources_gap,gain,threshold_met,note
+dali-zhoucheng,VA-01,围腰,外廓形,1,4,no,0,0,1,4,no,no,yes,2,0,no,no,上轮 judgeable=1/9；dist=×OCC:1；整幅近矩形:1；×ID:1；×CROP:1
+dali-zhoucheng,VA-02,围腰,纵向覆盖终点,1,4,no,0,0,1,4,no,no,yes,2,0,no,no,上轮 judgeable=1/9；dist=×OCC:1；膝上:1；×ID:1；×CROP:1
+dali-zhoucheng,VA-03,围腰,系带位置,0,4,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/9；dist=×OCC:3；×ID:1
+dali-zhoucheng,VA-04,围腰,下摆缘形,0,4,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/9；dist=×OCC:2；×ID:1；×CROP:1
+dali-zhoucheng,VA-05,围腰,面幅构成,2,4,no,0,0,2,4,no,no,yes,1,0,no,no,上轮 judgeable=2/9；dist=整幅单色无分割:2；×OCC:1；×ID:1
+dali-zhoucheng,VA-06,上衣,门襟,3,4,yes,0,0,3,4,yes,yes,yes,0,0,no,no,上轮 judgeable=3/9；dist=×OCC:2；×ID:2；大襟右衽:2；对襟:1；×CROP:1；×BACK:1
+dali-zhoucheng,VA-07,上衣,领型,5,4,no,0,0,5,4,no,yes,yes,0,0,no,yes,上轮 judgeable=5/9；dist=立领:5；×ID:2；×OCC:1
+dali-zhoucheng,VA-08,上衣,袖型,7,4,yes,0,0,7,4,yes,yes,yes,0,0,no,no,上轮 judgeable=7/9；dist=长袖至腕:4；×ID:2；无袖:2；中袖（肘下）:1
+dali-zhoucheng,VA-09,上衣,衣长,5,4,yes,0,0,5,4,yes,yes,yes,0,0,no,no,上轮 judgeable=5/9；dist=及腰:2；×ID:2；及臀:2；×OCC:1；×CROP:1；长及踝:1
+dali-zhoucheng,VA-10,上衣,下摆线,2,4,no,0,0,2,4,no,no,yes,1,0,no,no,上轮 judgeable=2/9；dist=×OCC:3；×ID:2；×CROP:2；平齐:2
+dali-zhoucheng,VA-11,头帕,结扎形态,6,4,yes,0,0,6,4,yes,yes,yes,0,0,no,no,上轮 judgeable=6/9；dist=满月弧:3；帽圈:2；盘发加饰:1
+dali-zhoucheng,VA-12,头帕,顶饰与帕端饰,4,4,yes,0,0,4,4,yes,yes,yes,0,0,no,no,上轮 judgeable=4/9；dist=竖排白绒:2；绢花绣带:1；×ID:1；×DIST:1；红绒球:1
+dali-zhoucheng,VA-13,头帕,垂带与垂绦,2,4,yes,0,0,2,4,yes,no,yes,1,0,no,no,上轮 judgeable=2/9；dist=×CROP:2；单侧垂绦:1；×ID:1；×OCC:1；双侧垂带:1
+dali-zhoucheng,VA-14,头帕,覆额与露发,6,4,yes,0,0,6,4,yes,yes,yes,0,0,no,no,上轮 judgeable=6/9；dist=全包覆额:5；露前顶发:1
+dali-zhoucheng,VA-15,下装,裤型,0,4,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/9；dist=×CROP:1
+dali-zhoucheng,VA-16,下装,脚口,0,4,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/9；dist=
+dali-zhoucheng,VA-17,下装,裤长,0,4,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/9；dist=
+dali-zhoucheng,VA-18,鞋履,鞋型,0,4,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/9；dist=
+dali-zhoucheng,VA-19,鞋履,鞋底与跟,0,4,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/9；dist=
+dali-zhoucheng,VA-20,鞋履,鞋与脚口关系,0,4,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/9；dist=
+heqing-diannan,VA-01,围腰,外廓形,0,5,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/13；dist=×CROP:3；×DIST:1；×OCC:1
+heqing-diannan,VA-02,围腰,纵向覆盖终点,0,5,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/13；dist=×CROP:3；×DIST:1；×OCC:1
+heqing-diannan,VA-03,围腰,系带位置,2,5,no,0,0,2,5,no,no,yes,1,0,no,no,上轮 judgeable=2/13；dist=×OCC:2；前系:2；×DIST:1
+heqing-diannan,VA-04,围腰,下摆缘形,0,5,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/13；dist=×CROP:3；×DIST:1；×OCC:1
+heqing-diannan,VA-05,围腰,面幅构成,0,5,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/13；dist=×CROP:3；×DIST:1；×OCC:1
+heqing-diannan,VA-06,上衣,门襟,5,5,yes,0,0,5,5,yes,yes,yes,0,0,no,no,上轮 judgeable=5/13；dist=大襟右衽:3；对襟:2；×DIST:2；×OCC:1
+heqing-diannan,VA-07,上衣,领型,6,5,no,0,0,6,5,no,yes,yes,0,0,no,yes,上轮 judgeable=6/13；dist=立领:6；×DIST:2
+heqing-diannan,VA-08,上衣,袖型,6,5,yes,0,0,6,5,yes,yes,yes,0,0,no,no,上轮 judgeable=6/13；dist=长袖至腕:5；×DIST:2；中袖（肘下）:1
+heqing-diannan,VA-09,上衣,衣长,3,5,no,0,0,3,5,no,yes,yes,0,0,no,yes,上轮 judgeable=3/13；dist=及腰:3；×HALF:3；×DIST:2
+heqing-diannan,VA-10,上衣,下摆线,3,5,no,0,0,3,5,no,yes,yes,0,0,no,yes,上轮 judgeable=3/13；dist=平齐:3；×HALF:3；×DIST:2
+heqing-diannan,VA-11,头帕,结扎形态,7,5,yes,0,0,7,5,yes,yes,yes,0,0,no,no,上轮 judgeable=7/13；dist=帽圈:6；×ID:2；长条盘绕:1；×DIST:1
+heqing-diannan,VA-12,头帕,顶饰与帕端饰,6,5,yes,0,0,6,5,yes,yes,yes,0,0,no,no,上轮 judgeable=6/13；dist=绢花绣带:4；无饰:2；×ID:2；×DIST:2
+heqing-diannan,VA-13,头帕,垂带与垂绦,0,5,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/13；dist=×OCC:6；×ID:2；×DIST:2
+heqing-diannan,VA-14,头帕,覆额与露发,7,5,yes,0,0,7,5,yes,yes,yes,0,0,no,no,上轮 judgeable=7/13；dist=露前顶发:4；全包覆额:3；×ID:2；×DIST:1
+heqing-diannan,VA-15,下装,裤型,1,5,no,0,0,1,5,no,no,yes,2,0,no,no,上轮 judgeable=1/13；dist=裙装（非裤）:1
+heqing-diannan,VA-16,下装,脚口,0,5,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/13；dist=×CROP:1
+heqing-diannan,VA-17,下装,裤长,0,5,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/13；dist=×CROP:1
+heqing-diannan,VA-18,鞋履,鞋型,2,5,yes,0,0,2,5,yes,no,yes,1,0,no,no,上轮 judgeable=2/13；dist=浅口绣花布鞋:1；×DIST:1；兽头童鞋:1
+heqing-diannan,VA-19,鞋履,鞋底与跟,0,5,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/13；dist=×OCC:2；×DIST:1
+heqing-diannan,VA-20,鞋履,鞋与脚口关系,0,5,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/13；dist=×ID:2；×DIST:1
+heqing-dianbei,VA-01,围腰,外廓形,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=整幅近矩形:1；×DIST:1
+heqing-dianbei,VA-02,围腰,纵向覆盖终点,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=膝下:1；×DIST:1
+heqing-dianbei,VA-03,围腰,系带位置,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=宽腰带束腰:1；×DIST:1
+heqing-dianbei,VA-04,围腰,下摆缘形,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=平直加一圈镶滚:1；×DIST:1
+heqing-dianbei,VA-05,围腰,面幅构成,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=整幅单色无分割:1；×DIST:1
+heqing-dianbei,VA-06,上衣,门襟,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/2；dist=对襟:2
+heqing-dianbei,VA-07,上衣,领型,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/2；dist=立领:2
+heqing-dianbei,VA-08,上衣,袖型,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/2；dist=长袖至腕:2
+heqing-dianbei,VA-09,上衣,衣长,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/2；dist=及腰:2
+heqing-dianbei,VA-10,上衣,下摆线,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=平齐:1；×DIST:1
+heqing-dianbei,VA-11,头帕,结扎形态,2,2,yes,0,0,2,2,yes,no,yes,1,0,no,no,上轮 judgeable=2/2；dist=长条盘绕:1；帽圈:1
+heqing-dianbei,VA-12,头帕,顶饰与帕端饰,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/2；dist=×DIST:2
+heqing-dianbei,VA-13,头帕,垂带与垂绦,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/2；dist=×DIST:2
+heqing-dianbei,VA-14,头帕,覆额与露发,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/2；dist=全包覆额:2
+heqing-dianbei,VA-15,下装,裤型,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=直筒:1；×DIST:1
+heqing-dianbei,VA-16,下装,脚口,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=散口垂盖脚背:1；×DIST:1
+heqing-dianbei,VA-17,下装,裤长,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=及踝:1；×DIST:1
+heqing-dianbei,VA-18,鞋履,鞋型,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=浅口绣花布鞋:1；×DIST:1
+heqing-dianbei,VA-19,鞋履,鞋底与跟,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/2；dist=×DIST:2
+heqing-dianbei,VA-20,鞋履,鞋与脚口关系,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/2；dist=裤脚覆鞋面:1；×DIST:1
+dali-xizhou,VA-01,围腰,外廓形,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/5；dist=整幅近矩形:1；×DIST:1；×BACK:1；×CROP:1
+dali-xizhou,VA-02,围腰,纵向覆盖终点,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/5；dist=膝上:1；×DIST:1；×BACK:1；×CROP:1
+dali-xizhou,VA-03,围腰,系带位置,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/5；dist=×OCC:1；×DIST:1；×BACK:1；×CROP:1
+dali-xizhou,VA-04,围腰,下摆缘形,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/5；dist=平直加一圈镶滚:1；×DIST:1；×BACK:1；×CROP:1
+dali-xizhou,VA-05,围腰,面幅构成,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/5；dist=整幅单色无分割:1；×DIST:1；×BACK:1；×CROP:1
+dali-xizhou,VA-06,上衣,门襟,3,2,no,0,0,3,2,no,yes,yes,0,0,no,yes,上轮 judgeable=3/5；dist=对襟:3；×BACK:1
+dali-xizhou,VA-07,上衣,领型,3,2,no,0,0,3,2,no,yes,yes,0,0,no,yes,上轮 judgeable=3/5；dist=立领:3；×BACK:1
+dali-xizhou,VA-08,上衣,袖型,4,2,no,0,0,4,2,no,yes,yes,0,0,no,yes,上轮 judgeable=4/5；dist=长袖至腕:4
+dali-xizhou,VA-09,上衣,衣长,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/5；dist=及腰:2；×BACK:1；×HALF:1
+dali-xizhou,VA-10,上衣,下摆线,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/5；dist=平齐:1；×DIST:1；×BACK:1；×HALF:1
+dali-xizhou,VA-11,头帕,结扎形态,4,2,yes,0,0,4,2,yes,yes,yes,0,0,no,no,上轮 judgeable=4/5；dist=长条盘绕:3；满月弧:1
+dali-xizhou,VA-12,头帕,顶饰与帕端饰,4,2,yes,0,0,4,2,yes,yes,yes,0,0,no,no,上轮 judgeable=4/5；dist=绢花绣带:3；竖排白绒:1
+dali-xizhou,VA-13,头帕,垂带与垂绦,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/5；dist=双侧垂带:1；×DIST:1；×BACK:1；×OCC:1
+dali-xizhou,VA-14,头帕,覆额与露发,3,2,no,0,0,3,2,no,yes,yes,0,0,no,yes,上轮 judgeable=3/5；dist=全包覆额:3；×BACK:1
+dali-xizhou,VA-15,下装,裤型,3,2,yes,0,0,3,2,yes,yes,yes,0,0,no,no,上轮 judgeable=3/5；dist=直筒:2；裙装（非裤）:1；×OCC:1
+dali-xizhou,VA-16,下装,脚口,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/5；dist=×OCC:2；散口垂盖脚背:1；×CROP:1
+dali-xizhou,VA-17,下装,裤长,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/5；dist=×OCC:2；露踝（九分）:1；×CROP:1
+dali-xizhou,VA-18,鞋履,鞋型,3,2,yes,0,0,3,2,yes,yes,yes,0,0,no,no,上轮 judgeable=3/5；dist=浅口绣花布鞋:2；便鞋·胶鞋·靴:1
+dali-xizhou,VA-19,鞋履,鞋底与跟,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/5；dist=×OCC:2；×DIST:1
+dali-xizhou,VA-20,鞋履,鞋与脚口关系,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/5；dist=露脚踝:2；×OCC:1
+eryuan-fengyu,VA-01,围腰,外廓形,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×ID:2
+eryuan-fengyu,VA-02,围腰,纵向覆盖终点,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×ID:2
+eryuan-fengyu,VA-03,围腰,系带位置,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×ID:2
+eryuan-fengyu,VA-04,围腰,下摆缘形,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×ID:2
+eryuan-fengyu,VA-05,围腰,面幅构成,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×ID:2
+eryuan-fengyu,VA-06,上衣,门襟,1,1,no,0,0,1,1,no,no,no,2,1,no,no,上轮 judgeable=1/3；dist=对襟:1；×ID:1
+eryuan-fengyu,VA-07,上衣,领型,1,1,no,0,0,1,1,no,no,no,2,1,no,no,上轮 judgeable=1/3；dist=立领:1；×ID:1
+eryuan-fengyu,VA-08,上衣,袖型,1,1,no,0,0,1,1,no,no,no,2,1,no,no,上轮 judgeable=1/3；dist=长袖至腕:1；×ID:1
+eryuan-fengyu,VA-09,上衣,衣长,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×CROP:1；×ID:1
+eryuan-fengyu,VA-10,上衣,下摆线,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×CROP:1；×ID:1
+eryuan-fengyu,VA-11,头帕,结扎形态,2,1,yes,0,0,2,1,yes,no,no,1,1,no,no,上轮 judgeable=2/3；dist=方巾对角折包:1；盘发加饰:1；×ID:1
+eryuan-fengyu,VA-12,头帕,顶饰与帕端饰,1,1,no,0,0,1,1,no,no,no,2,1,no,no,上轮 judgeable=1/3；dist=×ID:2；无饰:1
+eryuan-fengyu,VA-13,头帕,垂带与垂绦,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×ID:2；×OCC:1
+eryuan-fengyu,VA-14,头帕,覆额与露发,2,1,yes,0,0,2,1,yes,no,no,1,1,no,no,上轮 judgeable=2/3；dist=全包覆额:1；露前顶发:1；×ID:1
+eryuan-fengyu,VA-15,下装,裤型,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-fengyu,VA-16,下装,脚口,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-fengyu,VA-17,下装,裤长,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-fengyu,VA-18,鞋履,鞋型,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-fengyu,VA-19,鞋履,鞋底与跟,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-fengyu,VA-20,鞋履,鞋与脚口关系,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-dengchuan,VA-01,围腰,外廓形,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-dengchuan,VA-02,围腰,纵向覆盖终点,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-dengchuan,VA-03,围腰,系带位置,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-dengchuan,VA-04,围腰,下摆缘形,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-dengchuan,VA-05,围腰,面幅构成,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-dengchuan,VA-06,上衣,门襟,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/3；dist=对襟:2
+eryuan-dengchuan,VA-07,上衣,领型,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/3；dist=立领:2
+eryuan-dengchuan,VA-08,上衣,袖型,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/3；dist=长袖至腕:2
+eryuan-dengchuan,VA-09,上衣,衣长,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/3；dist=及腰:2
+eryuan-dengchuan,VA-10,上衣,下摆线,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×HALF:2
+eryuan-dengchuan,VA-11,头帕,结扎形态,2,2,yes,0,0,2,2,yes,no,yes,1,0,no,no,上轮 judgeable=2/3；dist=帽圈:1；方巾对角折包:1
+eryuan-dengchuan,VA-12,头帕,顶饰与帕端饰,2,2,yes,0,0,2,2,yes,no,yes,1,0,no,no,上轮 judgeable=2/3；dist=绢花绣带:1；无饰:1
+eryuan-dengchuan,VA-13,头帕,垂带与垂绦,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×OCC:2
+eryuan-dengchuan,VA-14,头帕,覆额与露发,2,2,no,0,0,2,2,no,no,yes,1,0,no,no,上轮 judgeable=2/3；dist=全包覆额:2
+eryuan-dengchuan,VA-15,下装,裤型,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/3；dist=×HALF:1；直筒:1
+eryuan-dengchuan,VA-16,下装,脚口,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-dengchuan,VA-17,下装,裤长,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+eryuan-dengchuan,VA-18,鞋履,鞋型,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/3；dist=浅口绣花布鞋:1
+eryuan-dengchuan,VA-19,鞋履,鞋底与跟,1,2,no,0,0,1,2,no,no,yes,2,0,no,no,上轮 judgeable=1/3；dist=硬白底（胶或塑）:1
+eryuan-dengchuan,VA-20,鞋履,鞋与脚口关系,0,2,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×ID:1
+jianchuan-wajin,VA-01,围腰,外廓形,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-02,围腰,纵向覆盖终点,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-03,围腰,系带位置,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-04,围腰,下摆缘形,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-05,围腰,面幅构成,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-06,上衣,门襟,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-07,上衣,领型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-08,上衣,袖型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-09,上衣,衣长,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-10,上衣,下摆线,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-11,头帕,结扎形态,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-12,头帕,顶饰与帕端饰,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-13,头帕,垂带与垂绦,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-14,头帕,覆额与露发,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-15,下装,裤型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-16,下装,脚口,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-17,下装,裤长,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-18,鞋履,鞋型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-19,鞋履,鞋底与跟,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-wajin,VA-20,鞋履,鞋与脚口关系,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-01,围腰,外廓形,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-02,围腰,纵向覆盖终点,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-03,围腰,系带位置,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-04,围腰,下摆缘形,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-05,围腰,面幅构成,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-06,上衣,门襟,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-07,上衣,领型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-08,上衣,袖型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-09,上衣,衣长,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-10,上衣,下摆线,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-11,头帕,结扎形态,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-12,头帕,顶饰与帕端饰,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-13,头帕,垂带与垂绦,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-14,头帕,覆额与露发,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-15,下装,裤型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-16,下装,脚口,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-17,下装,裤长,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-18,鞋履,鞋型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-19,鞋履,鞋底与跟,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+binchuan-hecun,VA-20,鞋履,鞋与脚口关系,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-01,围腰,外廓形,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-02,围腰,纵向覆盖终点,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-03,围腰,系带位置,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-04,围腰,下摆缘形,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-05,围腰,面幅构成,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-06,上衣,门襟,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-07,上衣,领型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-08,上衣,袖型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-09,上衣,衣长,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-10,上衣,下摆线,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-11,头帕,结扎形态,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-12,头帕,顶饰与帕端饰,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-13,头帕,垂带与垂绦,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-14,头帕,覆额与露发,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-15,下装,裤型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-16,下装,脚口,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-17,下装,裤长,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-18,鞋履,鞋型,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-19,鞋履,鞋底与跟,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+jianchuan-shaxi,VA-20,鞋履,鞋与脚口关系,0,0,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/0；dist=（上轮该支系无 scope 行）
+yunlong-guanping,VA-01,围腰,外廓形,1,1,no,0,0,1,1,no,no,no,2,1,no,no,上轮 judgeable=1/3；dist=整幅近矩形:1；×ID:1
+yunlong-guanping,VA-02,围腰,纵向覆盖终点,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×CROP:1；×ID:1
+yunlong-guanping,VA-03,围腰,系带位置,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×OCC:1；×ID:1
+yunlong-guanping,VA-04,围腰,下摆缘形,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×CROP:1；×ID:1
+yunlong-guanping,VA-05,围腰,面幅构成,1,1,no,0,0,1,1,no,no,no,2,1,no,no,上轮 judgeable=1/3；dist=上下两段（绣段＋素段）:1；×ID:1
+yunlong-guanping,VA-06,上衣,门襟,1,1,no,0,0,1,1,no,no,no,2,1,no,no,上轮 judgeable=1/3；dist=×OCC:1；对襟:1；×ID:1
+yunlong-guanping,VA-07,上衣,领型,2,1,no,0,0,2,1,no,no,no,1,1,no,no,上轮 judgeable=2/3；dist=立领:2；×ID:1
+yunlong-guanping,VA-08,上衣,袖型,2,1,no,0,0,2,1,no,no,no,1,1,no,no,上轮 judgeable=2/3；dist=长袖至腕:2；×ID:1
+yunlong-guanping,VA-09,上衣,衣长,1,1,no,0,0,1,1,no,no,no,2,1,no,no,上轮 judgeable=1/3；dist=×HALF:1；及腰:1；×ID:1
+yunlong-guanping,VA-10,上衣,下摆线,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×HALF:1；×OCC:1；×ID:1
+yunlong-guanping,VA-11,头帕,结扎形态,2,1,no,0,0,2,1,no,no,no,1,1,no,no,上轮 judgeable=2/3；dist=长条盘绕:2；×ID:1
+yunlong-guanping,VA-12,头帕,顶饰与帕端饰,2,1,no,0,0,2,1,no,no,no,1,1,no,no,上轮 judgeable=2/3；dist=无饰:2；×ID:1
+yunlong-guanping,VA-13,头帕,垂带与垂绦,2,1,no,0,0,2,1,no,no,no,1,1,no,no,上轮 judgeable=2/3；dist=无垂带:2；×ID:1
+yunlong-guanping,VA-14,头帕,覆额与露发,2,1,no,0,0,2,1,no,no,no,1,1,no,no,上轮 judgeable=2/3；dist=全包覆额:2；×ID:1
+yunlong-guanping,VA-15,下装,裤型,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=×CROP:1
+yunlong-guanping,VA-16,下装,脚口,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+yunlong-guanping,VA-17,下装,裤长,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+yunlong-guanping,VA-18,鞋履,鞋型,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+yunlong-guanping,VA-19,鞋履,鞋底与跟,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
+yunlong-guanping,VA-20,鞋履,鞋与脚口关系,0,1,no,0,0,0,0,no,no,no,3,2,no,no,上轮 judgeable=0/3；dist=
