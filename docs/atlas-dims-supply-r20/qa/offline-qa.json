@@ -1,0 +1,71 @@
+{
+  "report": "docs/atlas-dims-supply-r20/report/index.html",
+  "report_sha256": "2b6d803357d96adf21958b09b7a88f9caedbd36f99d797237a39fbc5f2b62674",
+  "csv_rows": {
+    "institutions.csv": 24,
+    "supply-matrix.csv": 24,
+    "dims-inventory.csv": 431
+  },
+  "viewports": {
+    "1280": {
+      "docScrollW": 1280,
+      "docClientW": 1280,
+      "wideEls": [
+        "TABLE.dense",
+        "THEAD.",
+        "TR.",
+        "TH.",
+        "TH."
+      ],
+      "ext": [],
+      "scripts": 0,
+      "tables": 8,
+      "bodyRows": [
+        4,
+        24,
+        24,
+        8,
+        5,
+        8,
+        26,
+        41
+      ],
+      "screenshot": "report/acceptance/report-1280.png",
+      "no_h_overflow": true,
+      "no_external": true
+    },
+    "390": {
+      "docScrollW": 390,
+      "docClientW": 390,
+      "wideEls": [
+        "TABLE.dense",
+        "THEAD.",
+        "TR.",
+        "TH.",
+        "TH."
+      ],
+      "ext": [],
+      "scripts": 0,
+      "tables": 8,
+      "bodyRows": [
+        4,
+        24,
+        24,
+        8,
+        5,
+        8,
+        26,
+        41
+      ],
+      "screenshot": "report/acceptance/report-390.png",
+      "no_h_overflow": true,
+      "no_external": true
+    }
+  },
+  "rows_match": {
+    "institutions": true,
+    "supply": true,
+    "reach4_sum": true
+  },
+  "pass": true
+}
