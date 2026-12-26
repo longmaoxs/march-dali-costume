@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>周城支系头饰合并与缺口核算</title>
+<style>
+:root{--ink:#1a1816;--muted:#6b645c;--line:#ddd6cc;--bg:#fbfaf7;--card:#fff;--acc:#8c2f39;--ok:#1f6b45;--bad:#9a2a2a;--warn:#8a5b0b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 24px 72px}
+h1{font-size:26px;line-height:1.35;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:13px;margin-bottom:28px}
+h2{font-size:17px;margin:38px 0 12px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+h2 span{color:var(--muted);font-weight:400;font-size:12px;margin-left:8px}
+p{font-size:14px}
+.lead{font-size:14px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);
+padding:14px 16px;border-radius:3px;margin:0 0 22px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px;margin:18px 0 4px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:12px 13px}
+.kpi b{display:block;font-size:23px;line-height:1.2;letter-spacing:-.02em}
+.kpi em{display:block;font-style:normal;color:var(--muted);font-size:11.5px;margin-top:3px}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:12.5px;margin:10px 0 4px;
+border:1px solid var(--line);border-radius:4px;overflow:hidden}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f3efe8;font-weight:600;font-size:11.5px;letter-spacing:.02em;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.v{white-space:nowrap}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ok{color:var(--ok);font-weight:600}
+.bad{color:var(--bad);font-weight:600}
+.warn{color:var(--warn);font-weight:600}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px}
+.note{color:var(--muted);font-size:12px;margin:6px 0 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px 16px;margin:12px 0}
+.box h3{margin:0 0 8px;font-size:13.5px}
+ul{margin:6px 0 0;padding-left:20px;font-size:13.5px}
+li{margin:4px 0}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:10px;border:1px solid var(--line);
+background:#f3efe8;color:var(--muted);margin-right:4px}
+.foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:11.5px}
+@media(max-width:640px){
+ .wrap{padding:24px 14px 52px}h1{font-size:20px}
+ table{font-size:11.5px}
+ th,td{padding:6px 7px;white-space:normal}
+ th{font-size:10.5px}
+ .kpi{grid-template-columns:repeat(2,1fr)}
+ .m-hide{display:none}
+ .t1 th:nth-child(3),.t1 td:nth-child(3){display:none}
+ .t2 th:nth-child(2),.t2 td:nth-child(2){display:none}
+ .t2 th:nth-child(6),.t2 td:nth-child(6){display:none}
+ .t3 th:nth-child(2),.t3 td:nth-child(2){display:none}
+}
+</style></head><body><div class="wrap">
+<h1>周城支系 · 头饰并入与三判据缺口核算</h1>
+<div class="sub">docs/atlas-branch-zhoucheng-headdress-merge · V&amp;A FE.148／149／150-2025 × 周城既有文字与器物条目 · 只合并不采集</div>
+
+<div class="lead">周城第一次有了带登录号、带厘米著录、带多视角的实物头饰三件。但三件是<strong>器物</strong>，不是整套；
+① 成立靠馆号，② 成立靠一张纸，③ 成立靠三条句。<strong>本页只算已有什么、还差哪一步，不画像也不补齐。</strong></div>
+
+<div class="kpi"><div><b>3</b><em>并入周城头饰（净新 0）</em></div><div><b>14 / 7</b><em>帧已读 / 计严格面</em></div><div><b>14</b><em>厘米量（0 件双源）</em></div><div><b>2 / 1</b><em>③ 4-of-4 / 缺穿法</em></div><div><b>1</b><em>交叉真对上</em></div><div><b>2</b><em>交叉对不上</em></div><div><b>1 / 1 / 13</b><em>①有 / 部分 / 无（15 部件）</em></div><div><b>4 + 10</b><em>零证据：部件 + 子部件</em></div><div><b>0 / 0</b><em>strict / publishable</em></div></div>
+
+<h2>一 · 并入周城档案的三件 <span>151 不入（只到大理市）</span></h2>
+<table class="t1"><thead><tr><th>登录号</th><th>形制</th><th>年代</th><th class="m-hide">严格面</th>
+<th>帧 / 计面</th><th class="m-hide">厘米著录</th><th>量数</th><th>③ 四项</th>
+<th class="m-hide">备注</th><th>支系置信</th></tr></thead>
+<tbody><tr><td class='mono'>FE.148-2025</td><td>未婚女子式（长白穗垂至上身）</td><td>2000</td><td class='m-hide'>0°（外表面）/180°（内表面）</td><td class='num'>4 / <b>2</b></td><td class='m-hide'>外弧 55（approx.）·内弧 41·高 15·厚 5·穗 69</td><td class='num'>5</td><td><span class='bad'>过（4/4）</span></td><td class='m-hide'>平置未上人台，结构上给不出 90° 侧立面；穗长 69 是四件里唯一把「未婚」身份与穗长绑在一起的写法</td><td><span class='tag'>medium</span></td></tr><tr><td class='mono'>FE.149-2025</td><td>已婚女子式·节庆盛装（玻璃珠穗及肩）</td><td>2020</td><td class='m-hide'>0°／90°／180°</td><td class='num'>6 / <b>3</b></td><td class='m-hide'>外弧 54·高 12·厚 8·穗 20（内弧长缺）</td><td class='num'>4</td><td><span class='bad'>过（4/4）</span></td><td class='m-hide'>唯一有真 90° 且在节庆档的一件；厚 8 为四件最厚，是节庆与日用的结构差所在。上轮 form_zh 写「银钉」，Materials 字段无银，本表不沿用该词</td><td><span class='tag'>medium</span></td></tr><tr><td class='mono'>FE.150-2025</td><td>已婚女子式·日用（梅花纹戳绣）</td><td>2015</td><td class='m-hide'>0°（外表面）/180°（内表面）</td><td class='num'>4 / <b>2</b></td><td class='m-hide'>外弧 51·内弧 36·高 12·厚 6·穗 20</td><td class='num'>5</td><td><span class='bad'>不过（3/4，缺穿法）</span></td><td class='m-hide'>③ 唯一缺口在穿法；不得借 148 的 long plaits 或 149 的 false plait 补句。平置，无 90°</td><td><span class='tag'>medium</span></td></tr></tbody></table>
+<p class="note">支系归属证据只到叙述段村名，三件置信一律 <strong>medium</strong>，均未经独立复核。151（祖母式，1980s）叙述与字段都只到大理市，不并入周城。</p>
+
+<h2>二 · 与既有条目交叉：实物与文字是否同制 <span>10 行，逐行判</span></h2>
+<table class="t2"><thead><tr><th>ID</th><th>部件</th><th>条目</th><th>数值 cm</th><th>源数</th>
+<th class="m-hide">等级</th><th>判定</th><th>理由</th><th class="m-hide">对轴</th></tr></thead>
+<tbody><tr><td class='mono'>XC-01</td><td>围腰</td><td>少女套装·围腰</td><td class='mono'>57 × 46</td><td class='num'>1</td><td class='m-hide'>B</td><td><span class='v note'>不可比</span></td><td>围腰与头饰不是同一部件，尺寸不能互证；只共享「周城一带同一批采集」这一层背景</td><td class='m-hide'>无同轴可比量</td></tr><tr><td class='mono'>XC-02</td><td>围腰</td><td>白族绣花围腰</td><td class='mono'>80 × 55（含 head_width 10）</td><td class='num'>1</td><td class='m-hide'>C</td><td><span class='v note'>不可比</span></td><td>部件不同，且支系未注明；本行用于记录「3 源」里实际只有 2 源可归周城</td><td class='m-hide'>无同轴可比量</td></tr><tr><td class='mono'>XC-03</td><td>围腰</td><td>手缝压线花蝶纹围腰</td><td class='mono'>97.8 × 68.3</td><td class='num'>1</td><td class='m-hide'>B</td><td><span class='v note'>不可比</span></td><td>同为腰腹部件，与头饰无同轴可比量；仅记入缺口核算</td><td class='m-hide'>无同轴可比量</td></tr><tr><td class='mono'>XC-04</td><td>上衣（衣长）</td><td>少女套装上衣 vs 中年盛装上衣</td><td class='mono'>衣长 88（省博） / 衣长 87.0（CTCCC）</td><td class='num'>2</td><td class='m-hide'>B / B</td><td><span class='v ok'>对上</span></td><td>两卡两件、量法同为直读衣长，差 1 cm 在两卡精度内——这是周城既有条目里唯一一处真正的双源互证</td><td class='m-hide'>88 vs 87.0，差 1.0 cm（1.1%）</td></tr><tr><td class='mono'>XC-05</td><td>上衣（宽）</td><td>少女套装上衣 vs 中年盛装上衣</td><td class='mono'>宽 117（省博） / 宽 107.0（CTCCC）</td><td class='num'>2</td><td class='m-hide'>B / B</td><td><span class='v bad'>对不上</span></td><td>差 10 cm 超出同一量法的合理误差；两卡均未注明量法，无法判断是「两件本来不同」还是「同一量法两种读法」。按对不上记，不替它圆</td><td class='m-hide'>117 vs 107.0，差 10 cm（8.5%）</td></tr><tr><td class='mono'>XC-06</td><td>上衣（摆宽）</td><td>少女套装上衣</td><td class='mono'>摆 55</td><td class='num'>1</td><td class='m-hide'>B</td><td><span class='v note'>不可比</span></td><td>摆宽只有一条，构不成「区间能不能对上」这个问句；本行存在只为标明它是单条</td><td class='m-hide'>单条，无从比对</td></tr><tr><td class='mono'>XC-07</td><td>头饰（新娘冠）</td><td>周城新娘塔形帽</td><td class='mono'>高 40 / 径 15</td><td class='num'>1</td><td class='m-hide'>C</td><td><span class='v bad'>对不上</span></td><td>塔形帽与满月弧冠是两个形制，高度差近三倍不是误差。三件 V&amp;A 都不是新娘塔形帽，塔形帽也不能反过来充当「周城头饰标准形」</td><td class='m-hide'>40 vs 12–15，差 25–28 cm</td></tr><tr><td class='mono'>XC-08</td><td>上衣（新娘档）</td><td>周城新娘上衣（与塔形帽同套）</td><td class='mono'>衣长 96 / 通长 124</td><td class='num'>1</td><td class='m-hide'>C</td><td><span class='v warn'>非同档</span></td><td>新娘上衣比常服长 8–9 cm，属换整套的档差，不是矛盾，也不能拿来补常服衣长</td><td class='m-hide'>96 vs 87–88，差 8–9 cm</td></tr><tr><td class='mono'>XC-09</td><td>头饰（少女）</td><td>少女套装·头饰</td><td class='mono'>44 × 15</td><td class='num'>1</td><td class='m-hide'>B</td><td><span class='v warn'>部分对上</span></td><td>高度这一项对上了，是周城头饰第一次出现「不同馆、不同件、同一竖向读数」；横向那一个 44 因为量法未注，不能当弧长或周长用</td><td class='m-hide'>高 15 vs 15 完全一致；44 与 55／41 无法定同轴（44 未注是周长、直径还是宽）</td></tr><tr><td class='mono'>XC-10</td><td>孝布（头裹白布）</td><td>周城孝布 男／女</td><td class='mono'>117 ／ 150</td><td class='num'>0</td><td class='m-hide'>—</td><td><span class='v note'>不可比</span></td><td>既无出处又非冠类（头裹白布 vs 弧冠），两项都不成立；本行只登记「这两条数字至今仍无出处」</td><td class='m-hide'>无出处，无从比对</td></tr></tbody></table>
+<p class="note">「对上」只有 1 项（上衣衣长 88 / 87.0，差 1 cm，两馆两张卡）；「部分对上」1 项（头饰高 15 = 15，但 44 的量法未注）；
+「对不上」2 项（新娘塔形帽高 40 vs 12–15；上衣「宽」117 vs 107 差 10 cm 且量法未定）；其余 6 项不可比或非同档。
+<strong>不对上的逐条列在表里，没有为了凑数把不可比写成对上。</strong></p>
+
+<h2>三 · 周城三判据总账 <span>15 个受控槽位逐行</span></h2>
+<table class="t3"><thead><tr><th>槽位</th><th>部件</th><th>① 同件</th><th>② 可量</th><th>③ 原文</th><th>差哪一步</th></tr></thead>
+<tbody><tr><td class='mono'>head</td><td>头饰</td><td class='ok'>有</td><td class='warn'>部分</td><td class='warn'>部分</td><td>② 差互证、③ 差一条穿法</td></tr><tr><td class='mono'>hair</td><td>束发</td><td class='bad'>无</td><td class='bad'>无</td><td class='bad'>无</td><td>①②③ 全缺，且原有的说法被撤</td></tr><tr><td class='mono'>collar</td><td>领（非受控槽位）</td><td class='bad'>无</td><td class='bad'>无</td><td class='bad'>无</td><td>三项全缺；连槽位都没有</td></tr><tr><td class='mono'>under-layer</td><td>内层上衣</td><td class='bad'>无</td><td class='bad'>无</td><td class='bad'>无</td><td>三项全缺，现有写法被撤</td></tr><tr><td class='mono'>outer-robe</td><td>外层长衣</td><td class='bad'>无</td><td class='warn'>部分</td><td class='warn'>部分</td><td>② 衣长可用、宽与摆缺；①③ 缺</td></tr><tr><td class='mono'>vest</td><td>领褂/坎肩</td><td class='bad'>无</td><td class='warn'>部分</td><td class='bad'>无</td><td>仅② 有一条，①③ 缺</td></tr><tr><td class='mono'>apron</td><td>围腰</td><td class='bad'>无</td><td class='warn'>部分</td><td class='bad'>无</td><td>②有量无互证，③ 一句都没有</td></tr><tr><td class='mono'>sash</td><td>腰带/飘带</td><td class='bad'>无</td><td class='warn'>部分</td><td class='bad'>无</td><td>仅② 一条，①③ 缺</td></tr><tr><td class='mono'>trousers</td><td>裤</td><td class='bad'>无</td><td class='warn'>部分</td><td class='warn'>部分</td><td>② 单源整卡，③ 只到大类</td></tr><tr><td class='mono'>legwear</td><td>绑腿/腿套</td><td class='bad'>无</td><td class='bad'>无</td><td class='bad'>无</td><td>三项全零——周城是否存在绑腿本身未解决</td></tr><tr><td class='mono'>shoes</td><td>鞋</td><td class='bad'>无</td><td class='bad'>无</td><td class='warn'>部分</td><td>只有名字，没数没结构</td></tr><tr><td class='mono'>silver</td><td>银饰</td><td class='warn'>部分</td><td class='bad'>无</td><td class='bad'>无</td><td>有正面图、无原文无尺寸</td></tr><tr><td class='mono'>carried</td><td>携持物</td><td class='bad'>无</td><td class='bad'>无</td><td class='bad'>无</td><td>三项全零</td></tr><tr><td class='mono'>textile</td><td>织物/面料</td><td class='bad'>无</td><td class='bad'>无</td><td class='warn'>部分</td><td>有产地句、无结构句</td></tr><tr><td class='mono'>ritual</td><td>仪式性组件（孝布）</td><td class='bad'>无</td><td class='bad'>无</td><td class='bad'>无</td><td>三条数字无出处，属不可引用状态</td></tr></tbody></table>
+<p class="note">① 只有 <span class="mono">head</span> 一格为「有」（3 件 2–3 面，馆号锚定）；② 有量的 6 个槽位里，<strong>真独立双源 = 0</strong>
+（唯一一处双源互证是 outer-robe 的衣长 88/87，但它证的是文字条目之间，不是同一件器物）；③ 有合格句的 5 个槽位，10 个槽位一句都没有。</p>
+
+<h2>四 · 零证据 <span>4 个部件 + 10 个子部件</span></h2>
+<table><thead><tr><th>层级</th><th>槽位</th><th>名称</th><th>为什么是零</th>
+<th class="m-hide">最可能的补法材料</th><th>可行性</th></tr></thead>
+<tbody><tr><td>部件</td><td class='mono'>legwear</td><td>绑腿/腿套</td><td>无照片、无周城专用文献；既不能证有也不能证无</td><td class='m-hide'>传承人口述</td><td>低</td></tr><tr><td>部件</td><td class='mono'>carried</td><td>携持物</td><td>现有周城影像未见可确认的携持物</td><td class='m-hide'>传承人口述</td><td>低</td></tr><tr><td>部件</td><td class='mono'>under-layer</td><td>内层上衣</td><td>无可见内层；bride.yaml 的「两件短衬衣」无原句支撑已被撤</td><td class='m-hide'>馆藏著录／图录</td><td>中</td></tr><tr><td>部件</td><td class='mono'>ritual</td><td>孝布（周城专条）</td><td>117／150 无出处；E-L025 为州域、例在马登</td><td class='m-hide'>县志</td><td>低</td></tr><tr><td>子部件</td><td class='mono'>hair</td><td>发式与固着（全部年龄档）</td><td>唯一说法「少女独辫盘帕外缠红绒线」引的是剑川 E-L012，已撤</td><td class='m-hide'>传承人口述</td><td>中低</td></tr><tr><td>子部件</td><td class='mono'>head</td><td>后结／系结路径</td><td>四件馆页只写「secured with plaits / pin」，不写结在哪、怎么收</td><td class='m-hide'>馆藏著录／田野</td><td>低</td></tr><tr><td>子部件</td><td class='mono'>head</td><td>顶部结构（弧冠上缘的收口）</td><td>148／150 平置只拍外表面与内表面；149／151 人台正视看不到顶</td><td class='m-hide'>馆藏著录</td><td>低</td></tr><tr><td>子部件</td><td class='mono'>head</td><td>白绒毛与绒球固定方式</td><td>branches-report 提到帕端竖白绒毛，但无任何周城原句写它怎么立起来</td><td class='m-hide'>传承人口述</td><td>中低</td></tr><tr><td>子部件</td><td class='mono'>collar</td><td>领型（全部年龄档）</td><td>非受控槽位；E-P060 被遮挡，E-L015 未写领型</td><td class='m-hide'>馆藏著录／田野</td><td>中</td></tr><tr><td>子部件</td><td class='mono'>sash</td><td>腰后结与飘带路径</td><td>群像不可分件；CTCCC 只有平铺长条尺寸</td><td class='m-hide'>田野</td><td>低</td></tr><tr><td>子部件</td><td class='mono'>trousers</td><td>膝下绣带与裤脚</td><td>E-L015 只说「有绣」，无宽度、无纹样位置</td><td class='m-hide'>馆藏著录／田野</td><td>中低</td></tr><tr><td>子部件</td><td class='mono'>shoes</td><td>鞋面结构与鞋底</td><td>只有名称「绣花鞋／分头鞋」</td><td class='m-hide'>馆藏著录</td><td>中低</td></tr><tr><td>子部件</td><td class='mono'>silver</td><td>件数、背面、固定方式</td><td>E-P004 只有正面；E-P005 归属待核</td><td class='m-hide'>馆藏著录／田野</td><td>低</td></tr><tr><td>子部件</td><td class='mono'>textile</td><td>幅宽与扎结</td><td>E-P062–P064 无比例尺、无逐图归属</td><td class='m-hide'>馆藏著录／田野</td><td>中</td></tr></tbody></table>
+
+<h2>五 · 纪律（写死在这里）</h2>
+<div class="box"><h3>三条不许</h3><ul>
+<li><strong>不由头饰推整套形制。</strong>三件是器物，只有头组；围腰、上衣、裤、鞋一件都不能从它们推出来。</li>
+<li><strong>151 不得借 148／149／150 的村名。</strong>它叙述只到 Dali City，支系 unknown，只能作州域／老年档对照。</li>
+<li><strong>不把三件合成「周城头饰标准形」。</strong>三件是三个形制（未婚／已婚节庆／已婚日用），有共同点也有结构差（厚度 5／8／6），它们不是一套四件，也不是一个标准形。</li>
+</ul></div>
+
+<div class="box"><h3>本轮的两处更正</h3><ul>
+<li>上轮 149 的形制描述里写了「银钉」，但该页 Materials 字段为 cotton／silk threads／sequins／glass beads，<strong>无银</strong>。本表不沿用该词。</li>
+<li>上轮 object-faces 把 149 的 <span class="mono">2026PP1196</span> 计为一面；va-hats 轮已因俯角超 ±10° 降为 0 面。本表按 <strong>3 面</strong>记，不按 4 面。</li>
+</ul></div>
+
+<div class="foot">docs/atlas-branch-zhoucheng-headdress-merge · 净新 0 · strict 0 · publishable 0 ·
+evidence_grade 单一口径 · 不推送、不联系机构、未登录、未绕任何校验</div>
+</div></body></html>
