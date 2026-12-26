@@ -847,7 +847,7 @@ def write_table(key):
     for row in rows:
         assert len(row) == len(header), (key, row[0], len(row), len(header))
     with open(os.path.join(HERE, fname), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, quoting=csv.QUOTE_MINIMAL)
+        w = csv.writer(f, quoting=csv.QUOTE_MINIMAL, lineterminator="\n")
         w.writerow(header)
         w.writerows(rows)
     print(f"{fname}: {len(rows)} 行")
@@ -883,7 +883,7 @@ def build_review():
                 verdict = "keep-pending（待直取原文复核）"
             rows.append([rid, kind, tid, url_ok, quote_ok, RIGHTS, issue, verdict, grade])
     with open(os.path.join(HERE, "review.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, quoting=csv.QUOTE_MINIMAL)
+        w = csv.writer(f, quoting=csv.QUOTE_MINIMAL, lineterminator="\n")
         w.writerow(REVIEW_HEADER)
         w.writerows(rows)
     print(f"review.csv: {len(rows)} 行")
