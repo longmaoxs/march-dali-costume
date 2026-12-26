@@ -1,0 +1,72 @@
+{
+  "1280": {
+    "imgs": 20,
+    "data": 20,
+    "decoded": 20,
+    "bad": [],
+    "extAnchor": 0,
+    "extSrc": 0,
+    "cw": 1280,
+    "sw": 1280,
+    "tables": [
+      {
+        "w": 1040,
+        "ov": false
+      },
+      {
+        "w": 1040,
+        "ov": false
+      },
+      {
+        "w": 1040,
+        "ov": false
+      },
+      {
+        "w": 1040,
+        "ov": false
+      },
+      {
+        "w": 1040,
+        "ov": false
+      }
+    ],
+    "cards": 20,
+    "cardsOv": 0,
+    "onLine": true
+  },
+  "390": {
+    "imgs": 20,
+    "data": 20,
+    "decoded": 20,
+    "bad": [],
+    "extAnchor": 0,
+    "extSrc": 0,
+    "cw": 390,
+    "sw": 390,
+    "tables": [
+      {
+        "w": 366,
+        "ov": false
+      },
+      {
+        "w": 366,
+        "ov": false
+      },
+      {
+        "w": 366,
+        "ov": false
+      },
+      {
+        "w": 366,
+        "ov": false
+      },
+      {
+        "w": 366,
+        "ov": false
+      }
+    ],
+    "cards": 20,
+    "cardsOv": 0,
+    "onLine": true
+  }
+}
