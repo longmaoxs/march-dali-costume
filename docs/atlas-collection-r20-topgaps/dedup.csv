@@ -1,0 +1,5 @@
+cand_id,family_id,locality,occasion,pixel_size,near_distance,admitted,exclude_reason,record_id,sha_dhash
+R21-001,S01,云南·大理·大理市·喜洲镇·庆洞村,绕三灵,640x427,17,yes,,R21-001,6164a3a3b3b33358
+R21-002,S01,云南·大理·大理市·喜洲镇·金河村·河矣城自然村,绕三灵,640x427,19,yes,,R21-002,cce17140443e0f2b
+R21-003,S03,云南·大理·洱源县（县境，图注未注乡镇村）,火把节,700x467,16,yes,,R21-003,030729035330b4a4
+R21-004,S04,云南·大理·洱源县（县境，图注未注乡镇村）,火把节,700x395,15,yes,,R21-004,62c94c4aca4a4a0c
