@@ -1,0 +1,22 @@
+{
+  "1280": {
+    "sw": 1280,
+    "cw": 1280,
+    "sh": 5666,
+    "tables": 5,
+    "imgs": 0,
+    "broken": 0,
+    "small": 0,
+    "file": "report-1280.png"
+  },
+  "390": {
+    "sw": 390,
+    "cw": 390,
+    "sh": 10949,
+    "tables": 5,
+    "imgs": 0,
+    "broken": 0,
+    "small": 0,
+    "file": "report-390.png"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "issues": [],
+  "counts": {
+    "sources": 11,
+    "readable_body": 0,
+    "toc_only": 8,
+    "passages": 0,
+    "sections": 26,
+    "hot_sections": 7,
+    "no_access": 17,
+    "vs_modern": 7,
+    "net_new_plates": 0
+  }
+}

@@ -1,0 +1,18 @@
+na_id,source_id,channel,entry_url,http_result,verdict,blocking_reason
+NA01,ES01+ES02+ES03,云南数字方志馆 dfz.yn.gov.cn,https://dfz.yn.gov.cn/,库内检索：无《白族社会历史调查》,无,该库是方志/年鉴/旧志库，丛刊不在收录范围；州志可检到但正文页 403
+NA02,ES10,云南数字方志馆 · 正文页图,https://oss.ybsjdyn.cn:12005/yunnan-fangzhinew/file/fangzhi/book/new100182/31.jpg,403 ×5（五种路径写法）,无,OSS bucket 私有，须签名 URL；不绕
+NA03,ES10,云南数字方志馆 · 阅读器鉴权,https://dfz.yn.gov.cn/api/readRight/path/new100182,500 NullPointerException,需注册,阅读接口要求登录态，本轮不登录
+NA04,ES01–ES04,超星汇雅 book.chaoxing.com,https://book.chaoxing.com/search?sw=白族社会历史调查,404 Not Found,无,检索入口已改版/下线；馆内“汇雅”阅读需机构账号
+NA05,ES01–ES04,读秀 duxiu.com,https://www.duxiu.com/search,204 空响应,需注册,检索与会话绑定，未登录不可读
+NA06,ES01–ES04,豆丁 docin.com,https://m.docin.com/search?nkey=白族社会历史调查,204 空响应；站点检索 0 命中,无,同站 preview_new.do 对已收录单篇可读，但丛刊 0 收录
+NA07,ES01–ES04,道客巴巴 doc88.com,https://www.doc88.com/search?q=白族社会历史调查,302 → 用户主页，检索参数丢失,无,检索不可用，0 命中
+NA08,ES01–ES04,原创力 book118.com,https://max.book118.com/search.html?q=白族社会历史调查,200 但“全部下架”,无,原单篇 8071043114002005 预览仅首段并提示“该文档已下架”
+NA09,ES01–ES04,百度文库 wenku.baidu.com,https://wenku.baidu.com/search?word=白族社会历史调查,200 SPA 无结果；站内 site: 0 条,无,检索接口 302 跳登录
+NA10,ES01–ES04,孔夫子旧书网 kongfz,https://mbook.kongfz.com/6713/10738963310/,200，详情页图=站标占位图,无,该书商品页无内页书影，只有封面与品相描述；不联系卖家
+NA11,ES08,历史仓库 lscangku.com,https://lscangku.com/book_detail?id=4536,200，PDF 标价 ¥10,付费,按纪律不购书
+NA12,ES08/ES09,中国方志网 difangzhi.cn,https://www.difangzhi.cn/,只检到 2026 年第三轮修志新闻,无,该站为工作动态站，不提供 1980s 丛书全文
+NA13,ES09,浙江图书馆统一检索 superlib,http://zjlib.superlib.net/s?sw=author(赵立雄),200，仅馆藏与“快递借书”,需注册,纸本通道，无电子全文
+NA14,ES01–ES11,Internet Archive,https://archive.org/advancedsearch.php,000 连接超时（20s）,墙/网络,本机网络不可达
+NA15,ES01–ES11,HathiTrust,https://babel.hathitrust.org/cgi/ls,000 连接超时,墙/网络,本机网络不可达
+NA16,ES01–ES11,Google Books API,https://www.googleapis.com/books/v1/volumes,000 连接被拒,墙/网络,本机网络不可达；即便可达也多为 snippet 视图
+NA17,ES04,各馆 OPAC（四辑）,多个 OPAC 检索,只回书目元数据,只有目录,四辑完整篇目页本轮未落库
