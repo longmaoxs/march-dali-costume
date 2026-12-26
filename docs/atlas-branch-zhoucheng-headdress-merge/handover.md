@@ -49,7 +49,7 @@
 
 ## 6 · 文件
 
-`merge-zhoucheng.csv`（3 行 × 31 列）· `cross-check.csv`（10 行）· `criteria-ledger.csv`（15 行）·
+`merge-zhoucheng.csv`（3 行 × 32 列）· `cross-check.csv`（10 行）· `criteria-ledger.csv`（15 行）·
 `zero-parts.csv`（14 行）· `gap-list.md` · `README.md` · `verification.md` · `stats.json` ·
 `report/index.html` · `verification-1280.png` / `verification-390.png` ·
 `build_tables.py` / `build_report.py` / `shots.py`

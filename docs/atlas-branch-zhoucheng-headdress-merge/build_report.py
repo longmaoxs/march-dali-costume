@@ -167,7 +167,7 @@ def main():
 <th>帧 / 计面</th><th class="m-hide">厘米著录</th><th>量数</th><th>③ 四项</th>
 <th class="m-hide">备注</th><th>支系置信</th></tr></thead>
 <tbody>{''.join(mrows)}</tbody></table>
-<p class="note">支系归属证据只到叙述段村名，三件置信一律 <strong>medium</strong>，均未经独立复核。151（祖母式，1980s）叙述与字段都只到大理市，不并入周城。</p>
+<p class="note">四件共 20 帧，其中 151 的 6 帧不在本轮并入范围内；三件合计 14 帧、计严格面 7 帧。支系归属证据只到叙述段村名，三件置信一律 <strong>medium</strong>，均未经独立复核。151（祖母式，1980s）叙述与字段都只到大理市，不并入周城。</p>
 
 <h2>二 · 与既有条目交叉：实物与文字是否同制 <span>10 行，逐行判</span></h2>
 <table class="t2"><thead><tr><th>ID</th><th>部件</th><th>条目</th><th>数值 cm</th><th>源数</th>
