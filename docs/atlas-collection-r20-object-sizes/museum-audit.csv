@@ -1,0 +1,19 @@
+holder,url,reach,size_field,bai_items,with_size,note
+云南省博物馆,http://www.ynmuseum.org/html/ethnic/index.html,ok,有（『规格：』行，数字相连，未标单位）,4（1 套装／1 背被／1 香包／1 扎染）,3,唯一给出『通高／宽／摆』分项的中国馆；无馆藏号
+云南民族博物馆,https://www.ynnmuseum.cn/collection-1/list-60.html,ok,服饰类无；银饰／古籍／工具类有（直径／全长／重量）,2（大理中老年五件套／兰坪勒墨人）,0,服饰配饰栏 12 件逐页核过，服饰无一有尺寸栏；背扇底样（民间工艺栏）例外有 53×36
+大理州博物馆,https://www.dlzbwg.com,blocked-403,未能核（Cloudflare 403）,未知（馆藏 1.6 万件，白族服饰为其核心）,0,官网被 Cloudflare 拦截；其馆藏著录数值仅见第三方转载（见 R20OS-033～036）
+大理市博物馆,—,no-site,未发现公开藏品数据库,未知,0,未检索到可访问的官网藏品页
+中国民族博物馆,https://www.cnmuseum.com,ok,无（栏目为图文报道，无尺寸位）,未见单件著录,0,『藏品集萃』按专题成组展示，不逐件给尺寸
+中国国家博物馆,https://www.chnmuseum.cn,ok,部分展览页有；云南民族服饰未见,0,0,检索未见白族服饰藏品页；馆藏云南民族文物以银器研究项目为主
+贵州省博物馆,https://www.gzmuseum.com,blocked-maint,未能核（站点维护中）,1（白素衣，库内 E-M005）,0,全站返回『网站维护中』；E-M005 本身也无尺寸
+贵州省民族博物馆,https://www.gzsmzmuseum.cn/collection_search.html,ok,有（『尺寸(厘米cm)重量(克g)』独立字段）,129（检索『白族』）,129（服饰类 28）,本轮唯一成规模给出厘米尺寸的馆；含 5 件云南大理白族
+广西民族博物馆,—,no-site,未发现可访问的官方藏品库（gxmb.com 域名已易主）,未知,0,原域名现为无关站点；未找到替代官方藏品检索入口
+SMVK（Världskulturmuseerna）,https://samlingar.varldskulturmuseet.se,partial,单条 API 可取（/api/object/{id}），但被测条目无 Mått 字段；检索接口需 POST 未公开,未定位,0,站点已改 Next.js，检索页客户端渲染；未能按民族检索到白族藏品
+The British Museum,https://www.britishmuseum.org/collection,blocked-403,未能核（Cloudflare 人机校验）,未定位,0,未绕校验
+The Metropolitan Museum of Art,https://collectionapi.metmuseum.org,ok,有（Dimensions 字段，英制＋厘米）,0（Yunnan 21 条无服饰）,0,有尺寸字段但无对象；不作为覆盖
+V&A,https://collections.vam.ac.uk,ok,有（Dimensions）；检索 yunnan 15 条,未见白族服饰,0,检索结果需 JS 渲染，未见白族条目
+Brooklyn Museum,https://www.brooklynmuseum.org/opencollection,blocked-429,未能核（429 Vercel 校验）,未定位,0,未绕校验
+Museum Rietberg,https://rietberg.ch/sammlungen,ok,线上藏品无逐件尺寸栏,0,0,中国藏品以陶瓷／漆器为主
+Musée du quai Branly,https://collections.quaibranly.fr,timeout,未能核（连接超时）,未定位,0,多次连接超时
+Wereldmuseum（Leiden 民族学藏品）,https://collectie.wereldmuseum.nl,ok,有（Dimensions 检索项）,Yunnan 64 条以照片为主；未见白族服饰,0,有字段无对象
+Pitt Rivers Museum,https://prm.web.ox.ac.uk,ok,在线藏品库未检索到白族条目,0,0,

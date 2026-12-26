@@ -1,0 +1,8 @@
+holder,object,reg_no,page,what_page_has,why_unusable,code
+云南民族博物馆,白族女服（大理中老年五件套）,—,https://www.ynnmuseum.cn/collection-1/show-43.html,页面只有『云南大理 棉、丝绒质』＋五件构成（头帕／长袖衣／坎肩／长围裙／长裤）,该馆服饰类藏品页统一只写产地与质地，无尺寸栏；整类不可用,NO_FIELD
+云南民族博物馆,白族女服（兰坪勒墨人，麻、贝质）,—,https://www.ynnmuseum.cn/collection-1/show-44.html,只有『云南兰坪 麻、贝质』＋九件构成描述,同上；兰坪支系全库无任何实测数,NO_FIELD
+云南省博物馆,白族扎染,,https://www.ynmuseum.org/html/ethnic/2020/2/19/a6abf4fc-563d-48ce-b41a-22fa0766d49e.html,只有工艺介绍（扎花、浸染、针法 30 余种），无『规格』行,同馆其它三件都有『规格：』行，此件缺；不是漏抄，是页面本身没有,NO_FIELD
+云南民族博物馆,白族背扇底样（杨慧英作）,—,https://www.ynnmuseum.cn/collection-6/show-228.html,长53 厘米 宽36 厘米（有尺寸，非本条对象）,列此仅作对照：同馆『民间工艺』类有尺寸，『服饰配饰』类没有——缺的不是全馆，是服饰类,CONTRAST
+中国民族博物馆,藏品集萃栏目整体,—,https://www.cnmuseum.com/cn/category/2410/0053-1.htm,栏目为图文报道式条目，正文无尺寸字段,不是单件缺，是栏目层面没有尺寸位；无法据此判定任何一件的尺幅,NO_FIELD
+Museum Rietberg,中国藏品（陶瓷／漆器为主）,—,https://rietberg.ch/sammlungen,线上藏品按地域分馆陈列，未见白族或云南民族服饰条目,馆藏结构不含此类；不是缺字段，是没有对象,NO_OBJECT
+The Metropolitan Museum of Art,Yunnan 相关 21 条,—,https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=Yunnan,21 条全为佛教造像、甲胄、鼓、钱币、照片，无白族服饰,MET 的云南收藏不含民族服饰；有尺寸字段但无对象可记,NO_OBJECT

@@ -1,0 +1,20 @@
+{
+ "objects_total": 35,
+ "objects_net_new": 33,
+ "objects_dup": 2,
+ "museum_rows": 83,
+ "holders_total": 3,
+ "museums_audited": 18,
+ "museums_with_size_field": 5,
+ "museums_no_size_field": 1,
+ "museums_blocked": 8,
+ "grade_A": 28,
+ "grade_B": 3,
+ "grade_C": 4,
+ "unit_cm_objects": 27,
+ "unit_unknown_objects": 8,
+ "part_groups": 29,
+ "sizeless": 7,
+ "strict_delta": 0,
+ "publishable_delta": 0
+}
