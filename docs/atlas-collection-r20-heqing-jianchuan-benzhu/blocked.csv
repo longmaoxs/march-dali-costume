@@ -1,0 +1,9 @@
+bid,url,source,blocked_reason,fallback
+B-01,https://www.sohu.com/a/307297028_750248,搜狐《白族接本主》（大理日报 洪松平）,"图片全为加密 data-src（形如 <img src=""//sf1-cdn-tos.toutiaostatic.com…"" data-src=""0""> 的混淆串），无 JS 无法还原；该文图注含“鹤庆县安乐村 2015 年”，是本轮最贴近鹤庆出巡的一条线索",仅引文字，未用任何替代图
+B-02,https://www.meipian.cn/5pms4jh7,美篇《鹤庆本主风俗记》,页面正文由脚本注入，无 <img> 标签可取,仅取文字入 L07
+B-03,https://www.sohu.com/a/215459355_99896650,搜狐《鹤庆甸北“春客”》,同上，加密 data-src；该页配图为大龙潭远景，非仪仗,仅取文字入 L01—L03
+B-04,http://travel.sina.com.cn/china/2015-03-27/1710302462.shtml,新浪旅游 2015 剑川太子会,六幅配图最长边仅 450px，低于 480 宽门槛,不纳入，改用 2016／2017 两组
+B-05,http://blog.sina.com.cn/s/blog_5edca6f40102v6j8.html,观远《本主节全纪实（二）》,正文图在脚本内，仅取到 0 幅,（一）31 幅已入 unknown-location
+B-06,https://www.meipian.cn/5nsg1evw,美篇《鹤庆金甲干落将军庙》,JS 壳，无图,—
+B-07,https://www.doc88.com/…,章虹宇《鹤庆白族本主会》（《大理民族文化研究论丛》第二辑）,文档站需登录／付费，正文不可取,朵兮薄主祭之说仅作旁注，未引原文
+B-08,https://www.sohu.com/a/226720682_105999,搜狐《沙溪太子会》,加密 data-src，0 幅可下载,沙溪仅用 S10 一帧（JC-12）
