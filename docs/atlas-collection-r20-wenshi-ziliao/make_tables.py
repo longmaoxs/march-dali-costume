@@ -357,7 +357,32 @@ PASSAGES = [
      "然后把粘合剂粘合在4公分宽的光纸上待用。",
      "数量", "县（大理古城）", "未注", "yes", "4", "公分（光纸宽）",
      "金箔工艺尺寸；首饰流通背景，非穿戴原句（等级 B）"],
+    ["WS20-28", "鹤庆", "WS-H03", "鹤庆文史资料 第3辑", "鹤庆县甸南白族新娘服饰", "谢嘉槐",
+     "回忆年：1940 年代中期前后", "174", "179",
+     "长衣袖外另加长22cm,宽25cm的袖套",
+     "数量", "镇（甸南片区）", "未注", "yes", "22／25", "cm（长／宽）",
+     "同页另有「袖口宽24cm」「长衣比衬衣短15cm」；标点半角照录"],
+    ["WS20-29", "鹤庆", "WS-H03", "鹤庆文史资料 第3辑", "鹤庆县甸南白族新娘服饰", "谢嘉槐",
+     "回忆年：1940 年代中期前后", "175", "180",
+     "坎肩为大襟衣,有一条2cm的站领,上面绣有金色花纹或图案,肩窝特别大,足有33cm。",
+     "数量", "镇（甸南片区）", "未注", "yes", "2／33", "cm（站领／肩窝）",
+     "「足有33cm」为原文强调写法"],
+    ["WS20-30", "鹤庆", "WS-H03", "鹤庆文史资料 第3辑", "鹤庆县甸南白族新娘服饰", "谢嘉槐",
+     "回忆年：1940 年代中期前后", "175", "180",
+     "围腰带长58cm,宽3cm,常选用碎花面料做成。",
+     "数量", "镇（甸南片区）", "未注", "yes", "58／3", "cm（长／宽）",
+     "同页围腰另有「把手为双层…长35cm,宽3.5cm」"],
+    ["WS20-31", "鹤庆", "WS-H03", "鹤庆文史资料 第3辑", "鹤庆县甸南白族新娘服饰", "谢嘉槐",
+     "回忆年：1940 年代中期前后", "175", "180",
+     "围腰左上部另有一块方巾,用粉红缎料做成,边长43cm,四周用长10cm的翠绿缘须镶边",
+     "数量", "镇（甸南片区）", "未注", "yes", "43／10", "cm（边长／缘须长）",
+     "方巾对角叠三角别在围腰左上部，见同句后半"],
 ]
+# 句子级等级：只按句子直接程度；不走作者身份
+GRADE_B = {"WS20-26"}   # 间接句（行业工艺，不含穿戴描述）
+for p in PASSAGES:
+    p.append("B" if p[0] in GRADE_B else "A")
+
 # 剔除占位行
 PASSAGES = [p for p in PASSAGES if p[2] != "—"]
 
@@ -386,6 +411,7 @@ PASSAGES.append(
      "全村男女老幼穿红着绿，喜气洋洋，欢度佳节。",
      "服饰", "村（兆邑村）", "兆邑村", "no", "", "",
      "同篇 229 页另有「兆邑是一个白族聚居的村子」，村籍与族属同句可查"])
+PASSAGES[-1].append("A")
 
 # ---------------------------------------------------------------- 读不到
 # 字段：na_id, 县, 条目, 渠道, 何处见到, http, 读不到原因, 试过什么
@@ -442,7 +468,7 @@ def build():
     write_csv("passages.csv",
               ["row_id", "county", "ws_id", "volume", "title", "author", "recall_year",
                "book_page", "pdf_page", "quote", "category", "level", "village",
-               "quant_flag", "quant_value", "quant_unit", "note"], PASSAGES)
+               "quant_flag", "quant_value", "quant_unit", "note", "evidence_grade"], PASSAGES)
     write_csv("by-village.csv",
               ["village", "county", "township", "ws_id", "volume", "title", "first_row",
                "rows", "cat", "level", "note"], BYVILLAGE)
@@ -454,7 +480,7 @@ def build():
 
 def write_csv(name, head, rows):
     with open(os.path.join(HERE, name), "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(head)
         for r in rows:
             assert len(r) == len(head), (name, len(r), len(head), r[0])

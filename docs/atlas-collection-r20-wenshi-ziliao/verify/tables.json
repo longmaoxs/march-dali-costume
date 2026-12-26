@@ -3,14 +3,14 @@
  "source_access": {
   "full_scan": 58
  },
- "sp_rows": 26,
+ "sp_rows": 30,
  "sp_category": {
   "服饰": 12,
-  "数量": 9,
+  "数量": 13,
   "族属": 5
  },
  "sp_level": {
-  "镇": 8,
+  "镇": 12,
   "区域": 6,
   "乡": 7,
   "县": 2,
@@ -18,7 +18,7 @@
   "片区": 1
  },
  "sp_village": 2,
- "sp_quant": 9,
+ "sp_quant": 13,
  "byvillage": 5,
  "noaccess": 20,
  "bad": []
