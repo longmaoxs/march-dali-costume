@@ -64,7 +64,8 @@ def read_csv(path):
 def write_csv(name, rows, cols):
     path = os.path.join(OUT, name)
     with open(path, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=cols, quoting=csv.QUOTE_MINIMAL)
+        w = csv.DictWriter(f, fieldnames=cols, quoting=csv.QUOTE_MINIMAL,
+                           lineterminator="\n")
         w.writeheader()
         for r in rows:
             w.writerow({k: r.get(k, "") for k in cols})
