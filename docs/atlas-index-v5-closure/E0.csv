@@ -1,0 +1,2 @@
+row_no,cls,county,town,village,site,occasion,priority_score,priority_tier,recommendation,basis_grade,basis_note,basis_kind,basis_strength,basis_rule,basis_evidence,basis_quote,missing_info
+251,E0,大理市,挖色镇,康廊村,,本主节/接本主,42,P2,待核,A 逐行证据,why-empty.md / R16 台账对具体格写过结论，直接引用。,逐行判据,A,ROW-KANGLANG-BENZHU,atlas-collection-r7/docs/atlas-collection-r16-lake-jianchuan-gaps/gap-fill-report.csv 康廊村行,镇级稿明载“康廊村……不过本主节，只庆祝本主生日”（L16-03），本主类图像天然缺位,矩阵是否应保留该格（该村不办该场合、或格落在非建制村/非白族支系）；应由矩阵维护者删格或改格，不是采集问题
