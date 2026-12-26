@@ -1,0 +1,13 @@
+frame_id,branch,file,px,px_ok_400,angle,cuff_visible,body_layers_visible,segments_counted,segments_conf,color_order,resolution_note,usable_for_count,note
+PS-01,heqing-diannan,docs/atlas-collection-r20-diannan-layering-conflict/frames/PL-12_ccwb-elder.jpg,3944x7008,yes,正面坐姿半身,yes,2—3（白衬衫＋黑坎肩／围腰）,8,高,粉白碎花→绿→黑→绿→黑→绿→黑→白底蓝菱格,原图 3944×7008，袖口区约 350×250 px，可数,yes,全库最清楚的甸南袖口计数帧；老年日常装，非新娘装
+PS-02,heqing-diannan,docs/atlas-collection-r20-diannan-layering-conflict/frames/PL-08_back.jpg,690x690,yes,背面全身,yes,2（比甲＋长衣；衬衣背面被遮）,5—6,低,深蓝缎刺绣→粉红→白→绿→深→浅窄边,690×690，袖口区约 90×70 px，段边界部分融合,限（±1）,背面视角，可见两袖；袖套主体为深蓝缎刺绣，末端接窄边带
+PS-03,heqing-diannan,docs/atlas-collection-r20-diannan-layering-conflict/frames/PL-13_163-three.jpg,640x640,yes,正面全身（三人）,yes,3（衬衣＋长衣＋坎肩）,5—7,低,紫红宽→浅蓝→白斑点→绿→白蕾丝→浅粉→淡紫蕾丝,640×640，单人袖口区仅约 70×50 px,限,三人并立，左一右臂袖口最清楚；左二／右一袖口被手或花束遮挡
+PS-04,heqing-diannan,docs/atlas-collection-r20-diannan-layering-conflict/frames/PL-09_km-exhibit.jpg,334x500,no(宽334<400),正面全身（省博展品）,yes,3,unknown,unknown,unknown,原图宽仅 334 px，低于 400 门槛,no,此帧即 S035 展签所述展品的官方配图；因低于 400 px 门槛，本轮不作计数依据，仅记「袖口可见多重窄边」
+PS-05,heqing-diannan,docs/atlas-collection-r20-diannan-layering-conflict/frames/PL-09_km-cuff-zoom.png,700x600（自 PS-04 放大）,no(源图 334),袖口放大,yes,na,unknown,unknown,unknown,放大自 334 px 源，放大不增信息,no,可见蓝缎底＋牡丹刺绣（与「袖套以蓝色缎子为底，上绣…纹样」相合），但段数不可数
+PS-06,binchuan,01-evidence/photos/binchuan/p01-bride-full.jpg,600x900,yes,正面全身,yes,1（单层短袖衣）,7,中,黑(白线)→孔雀绿→白→黑→白→彩花→粉红,600×900，袖口区约 96×95 px，7 段边界清楚,yes,单层衣却 7 段：本轮「段≠件」的第一条影像反例
+PS-07,dali-zhoucheng,01-evidence/photos/dali-zhoucheng/p07-bride-groom.jpg,600x900,yes,正面双人半身,yes,1（单层长衣）,6,中,红花边→白绿底粉花→深蓝窄→绿粉花→棕金细→粉白花,袖口区约 144×162 px，6 段可读,yes,与 E-L015「袖口由多层滚边和绣花图案组成」互证；「多层」＝6 段，不是 6 件
+PS-08,jianchuan-sanhe,01-evidence/photos/jianchuan-sanhe/p02-rows-mannequins.jpg,600x400,yes,人台列（侧 3/4）,yes,1（单件上衣）,4—5,低,黑底金锯齿→白→黑底绣玫瑰→白黑链纹,600×400，袖口区约 40×60 px，边界可辨但窄带已糊,限,另有上臂带（3—4 段）；剑川把装饰放在袖臂，与甸南全在袖口不同
+PS-09,yunlong-guanping,01-evidence/photos/yunlong-guanping/p04-pair-front.jpg,641x427,yes,正面半身（双人）,yes,1（素袖）,0,高,无（纯湖蓝素袖）,袖为纯色，无镶滚,yes,零段：云龙关坪袖口无装饰，是「有／无」表里的「无」
+PS-10,heqing-dianbei,01-evidence/photos/heqing-dianbei/p10-bride-couple.jpg,1080x1504,yes,正面半身（双人）,yes,1（白衬衫）,0,中,无（纯白素袖）,现代婚礼装，袖为素白衬衫,限,甸北新娘此帧为现代婚礼装，不能代表传统甸北袖制——只记「本帧素袖」，不作支系结论
+PS-11,eryuan-fengyu,01-evidence/photos/eryuan-fengyu/f06-portrait-indoor.jpg,1080x624,yes,胸像,no,unknown,unknown,unknown,unknown,袖不入画,no,凤羽现有照片均为头饰特写或胸像，袖口不入画
+PS-12,dali-yunnan,01-evidence/photos/dali-yunnan/w06-group-full-front.jpg,2288x1712,yes,正面群像（室内）,partial,unknown,unknown,unknown,unknown,多人并立、支系混杂（周城／洱滨多支），无法归到单一支系,no,群像里最左一人伸出右臂，袖口有窄带，但不能确认支系，故不计数
