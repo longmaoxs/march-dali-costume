@@ -1,6 +1,6 @@
 {
   "report": "build/atlas-form-scenario-b-exec/report.html",
-  "report_sha256": "234f1390454f93b1d9282beb910e579f230150f28669d4e4ace85187fe201779",
+  "report_sha256": "eef2186e2c84053a7dabd7cd69b7a3eb7f877c8f853dc6b422ce1dd0cc0d6a94",
   "csv_rows": {
     "b-cell-matrix.csv": 51,
     "b-open-list.csv": 4,
@@ -11,11 +11,12 @@
       "scrollWidth": 1280,
       "clientWidth": 1280,
       "bodyScrollWidth": 1220,
-      "tables": 6,
+      "tables": 7,
       "rows": [
-        10,
+        11,
         4,
         51,
+        2,
         4,
         47,
         4
@@ -23,7 +24,8 @@
       "heads": [
         2,
         2,
-        10,
+        12,
+        5,
         8,
         8,
         2
@@ -32,7 +34,7 @@
       "link": 0,
       "script": 0,
       "iframe": 0,
-      "height": 8778,
+      "height": 9584,
       "external_requests": [],
       "h_overflow": 0,
       "screenshot": "build/atlas-form-scenario-b-exec/review-1280.png"
@@ -41,11 +43,12 @@
       "scrollWidth": 390,
       "clientWidth": 390,
       "bodyScrollWidth": 390,
-      "tables": 6,
+      "tables": 7,
       "rows": [
-        10,
+        11,
         4,
         51,
+        2,
         4,
         47,
         4
@@ -53,7 +56,8 @@
       "heads": [
         2,
         2,
-        10,
+        12,
+        5,
         8,
         8,
         2
@@ -62,7 +66,7 @@
       "link": 0,
       "script": 0,
       "iframe": 0,
-      "height": 56863,
+      "height": 63910,
       "external_requests": [],
       "h_overflow": 0,
       "screenshot": "build/atlas-form-scenario-b-exec/review-390.png"
@@ -70,9 +74,10 @@
   },
   "failures": [],
   "dom_rows_expected": [
-    10,
+    11,
     4,
     51,
+    2,
     4,
     47,
     4

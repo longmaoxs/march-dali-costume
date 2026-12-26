@@ -39,7 +39,7 @@ def main():
         sha = hashlib.sha256(f.read()).hexdigest()
 
     # 表顺序与行数：关键数(10) / 口径(4) / 51 格矩阵 / 开画(4) / 卡住(47) / 许可门(4)
-    expect_rows = [10, 4, len(mx), len(op), len(bl), 4]
+    expect_rows = [11, 4, len(mx), 2, len(op), len(bl), 4]
     result = {"report": os.path.relpath(REPORT, ROOT), "report_sha256": sha,
               "csv_rows": {"b-cell-matrix.csv": len(mx), "b-open-list.csv": len(op),
                            "b-blocked.csv": len(bl)},
@@ -97,7 +97,7 @@ def main():
             need(mt["script"] == 0, "出现 <script> %d" % mt["script"])
             need(mt["iframe"] == 0, "出现 <iframe> %d" % mt["iframe"])
             need(len(external) == 0, "外部请求 %s" % external)
-            need(mt["tables"] == 6, "表格数 %d≠6" % mt["tables"])
+            need(mt["tables"] == 7, "表格数 %d≠7" % mt["tables"])
             need(mt["rows"] == expect_rows, "行数 %s ≠ 期望 %s" % (mt["rows"], expect_rows))
         browser.close()
 

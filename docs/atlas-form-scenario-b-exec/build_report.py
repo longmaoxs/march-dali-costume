@@ -23,6 +23,10 @@ def rows(name):
 LABELS = {
     "cell_id": "格", "branch_cn": "支系", "part_cn": "部件", "variant": "形制",
     "c1": "①", "c2": "②", "c3": "③", "c1_basis": "① 依据", "c2_basis": "② 依据",
+    "c1_prev": "① 原判", "c1_change": "① 变化", "c1_alt": "① alt",
+    "level_alt": "级别（alt）", "open_alt": "开画（alt）",
+    "reading": "读法", "open_n": "开画格", "lv_qiwu": "器物级", "lv_bujian": "部件级",
+    "crown_figure": "周城冠能出的图",
     "c3_basis": "③ 依据", "c2_source": "② 源", "met": "过项", "band": "带项",
     "level": "级别", "open": "开画", "summary": "一句话",
     "source_class": "② 源", "evidence_rows": "证据行（帧／表）", "missing_item": "缺哪一项",
@@ -64,6 +68,7 @@ def main():
     mx = rows("b-cell-matrix.csv")
     op = rows("b-open-list.csv")
     bl = rows("b-blocked.csv")
+    two = rows("b-two-readings.csv")
 
     n_open = len(op)
     n_block = len(bl)
@@ -74,15 +79,17 @@ def main():
     summary = [
         {"k": "试算格数", "v": "%d 格（9 支系×5 部件，头饰列按具名形制展开为 15 格）" % len(mx)},
         {"k": "能开画", "v": "%d 格 / %d 支（周城、甸南、鹤庆）" % (n_open, n_branch_open)},
-        {"k": "器物级", "v": "1 格（周城新娘冠）"},
-        {"k": "部件级", "v": "3 格（甸南盘盘帽、鹤庆头帕、鹤庆扇面包头）"},
+        {"k": "器物级", "v": "0 格（① 补挂后由 1 格变 0 格：周城新娘冠 ① 由 pass 降 band）"},
+        {"k": "部件级", "v": "4 格（周城新娘冠、甸南盘盘帽、鹤庆头帕、鹤庆扇面包头）"},
         {"k": "整套级", "v": "0 格（无一支的全部部件同时达部件级）"},
         {"k": "卡住", "v": "%d 格" % n_block},
         {"k": "开画格：单源 / 真双源", "v": "%d / %d" % (single, n_open - single)},
         {"k": "全网格「真双源」格", "v": "2 格（周城上衣 IC22、周城围腰 IC08）——两格都被 ①③ 卡死"},
-        {"k": "① 通过 / 区间", "v": "%d / %d 格" % (sum(1 for r in mx if r["c1"] == "pass"),
-                                                     sum(1 for r in mx if r["c1"] == "band"))},
-        {"k": "许可门挡住的印", "v": "%d / %d 格（4 格全部 internal-only，可画不可印）" % (n_open, n_open)},
+        {"k": "① 通过 / 区间 / 空白", "v": "%d / %d / %d 格（上一轮 1 / 3 / 47）" % (
+            sum(1 for r in mx if r["c1"] == "pass"), sum(1 for r in mx if r["c1"] == "band"),
+            sum(1 for r in mx if r["c1"] == "blank"))},
+        {"k": "① 变动的格", "v": "4 格：周城冠 pass→band；周城上衣／下装／鞋 blank→band（后三格因 ②③ 仍空而不开）"},
+        {"k": "许可门挡住的印", "v": "%d / %d 格（可印范围全 0；3 格可画不可印，周城冠降为仅内部）" % (n_open, n_open)},
     ]
 
     criteria = [
@@ -93,8 +100,8 @@ def main():
     ]
 
     gate = [
-        {"k": "周城·新娘冠（器物级）", "v": "可画不可印；可印范围 0；仅内部（背面帧 SP-G10 本库无 yaml、无许可档位）"},
-        {"k": "甸南·盘盘帽（部件级）", "v": "可画不可印；可印范围 0；仅内部（E-P001/E-P002 internal-only，E-P003 带水印弃用）"},
+        {"k": "周城·新娘冠（部件级）", "v": "仅内部（比「可画不可印」更严）；可印范围 0；① 所依 Z23-30／27／26 三帧授权与肖像许可均未核，无 license 字段"},
+        {"k": "甸南·盘盘帽（部件级）", "v": "可画不可印；可印范围 0（E-P001/E-P002 internal-only，E-P003 带水印弃用）"},
         {"k": "鹤庆·头帕（部件级）", "v": "可画不可印；可印范围 0；仅内部（6 张全 internal-only）"},
         {"k": "鹤庆·扇面包头（部件级）", "v": "可画不可印；可印范围 0；仅内部（与头帕共用 3 张）"},
     ]
@@ -107,7 +114,8 @@ def main():
     body.append("<h2>0 · 四个数</h2>")
     body.append("<ol>"
                 "<li><b>试算 51 格</b>：9 支系 × 5 部件；头饰列必须按具名形制展开（15 格），否则开画格会被压成 3 格。</li>"
-                "<li><b>能开 4 格 / 3 支</b>：周城新娘冠（器物级）、甸南盘盘帽、鹤庆头帕、鹤庆扇面包头（部件级）；整套级 0。</li>"
+                "<li><b>能开 4 格 / 3 支</b>：周城新娘冠、甸南盘盘帽、鹤庆头帕、鹤庆扇面包头——<b>四格全是部件级，器物级 0 格</b>，整套级 0。"
+                "器物级由 1 格变 0 格，是 ① 补挂后周城冠由 pass 降 band 的直接结果。</li>"
                 "<li><b>卡住 47 格</b>：其中 30 格三判据全空；只有 1 格是「两项齐但第三项是空白」（甸南围腰），1 格同型（周城头帕）。</li>"
                 "<li><b>单源 4 / 真双源 0</b>：这是本轮最该被看见的一句——能开的 4 格，② 全是单源；"
                 "全库唯二的「真双源」格（周城上衣、周城围腰）反而被 ①③ 卡死。</li>"
@@ -129,14 +137,41 @@ def main():
 
     body.append("<h2>3 · 51 格逐格试算</h2>")
     body.append('<p><b>①</b> 同件两面（pass／band／blank）；<b>②</b> 有数；<b>③</b> 三项齐。'
-                'band＝有明确区间，blank＝空白。级别按 B 案：三过为器物级，两过且第三项有区间为部件级。</p>')
+                'band＝有明确区间，blank＝空白。级别按 B 案：三过为器物级，两过且第三项有区间为部件级。'
+                '<b>① 原判</b>＝上一轮的值，<b>① 变化</b>＝上游 <code>one-frame-checklist.csv</code> 给的变化标记；'
+                '本轮 ① 逐格取该表的 <code>c1_after</code>，脚本每次重读并逐格断言。</p>')
     body.append(table("逐格试算（b-cell-matrix.csv，%d 行）" % len(mx),
-                      ["branch_cn", "part_cn", "variant", "c1", "c2", "c3", "c2_source",
-                       "level", "open", "summary"],
+                      ["branch_cn", "part_cn", "variant", "c1_prev", "c1", "c1_change",
+                       "c2", "c3", "c2_source", "level", "open", "summary"],
                       mx))
 
+    # ---- 两套读法
+    def agg(key_open, key_level):
+        o = [r for r in two if r[key_open] == "是"]
+        return o
+    strict = agg("open_strict", "level_strict")
+    alt = agg("open_alt", "level_alt")
+    readings = []
+    for name, o, lvkey, fig in (
+        ("主算：同件需缝线／破损／编号／同框尺", strict, "level_strict", "局部轮廓锚点图（三面只作锚点）"),
+        ("alt：同一新人同一场婚礼即同件", alt, "level_alt", "四视图框架（仍缺斜侧一帧，G1.8 卡面不齐）")):
+        readings.append({
+            "reading": name,
+            "open_n": "%d 格 / %d 支" % (len(o), len({r["branch_id"] for r in o})),
+            "lv_qiwu": str(sum(1 for r in o if r[lvkey] == "器物级")),
+            "lv_bujian": str(sum(1 for r in o if r[lvkey] == "部件级")),
+            "crown_figure": fig})
+
+    body.append("<h2>3b · 两套读法并列（① 补挂后的口径差）</h2>")
+    body.append('<p>上游 <code>one-frame-checklist.csv</code> 另给了 <code>alt_reading</code>：'
+                '「若认定同一新人同一场婚礼算同件可核」。两套都算出来并列，<b>不是二选一之后的结论</b>。'
+                '逐格并列见 <code>b-two-readings.csv</code>（51 行），alt 版开画清单见 <code>b-alt-open-list.csv</code>。</p>')
+    body.append(table("两套读法对比（%d 行）" % len(readings),
+                      ["reading", "open_n", "lv_qiwu", "lv_bujian", "crown_figure"], readings))
+
     body.append("<h2>4 · 能开画的 4 格：画什么、不许画什么</h2>")
-    body.append('<p>绘图暂停期先把它写清，恢复后直接照此画。<b>「不许画」这一栏和「允许画」一样重要。</b></p>')
+    body.append('<p>绘图暂停期先把它写清，恢复后直接照此画。<b>「不许画」这一栏和「允许画」一样重要。</b>'
+                '注意：<b>四格全是部件级，四视图这一档已经没有了</b>。</p>')
     body.append(table("开画清单（b-open-list.csv，%d 行）" % len(op),
                       ["branch_cn", "part_cn", "variant", "level", "source_class",
                        "figure_type", "draw_allowed", "draw_forbidden"],
@@ -158,9 +193,9 @@ def main():
     body.append("<p>V&amp;A 四件的条款逐条挂上：<b>非 CC</b>（自有条款）、<b>无再分发授权</b>、"
                 "<b>非商业印刷限 A5／≤4000 册／单次单版／仅内文</b>、<b>封面与整页图版属商业条款</b>（须逐图书面授权）。"
                 "本册图鉴是整页图版，幅面超 A5 → 超条款范围。"
-                "91 张登记照里 10 张 redistributable 全在州域通用层，没有一张是支系专属主体件，所以 4 格的「可印范围」都是 0。</p>")
+                "89 帧登记照里 10 张 redistributable 全在州域通用层，没有一张是支系专属主体件，所以 4 格的「可印范围」都是 0。</p>")
 
-    body.append("<h2>7 · 三件必须由用户拍板的事（我不裁）</h2>")
+    body.append("<h2>7 · 四件必须由用户拍板的事（我不裁）</h2>")
     body.append("<ol>"
                 "<li><b>②「单源可标」与 V&amp;A 复核「单源不足以过 ②」正面冲突。</b>"
                 "本轮 4 个开画格的 ② 全是单源。三种读法后果完全不同："
@@ -169,16 +204,20 @@ def main():
                 "「单源是否足以让 ② 过——这是口径选择，不是材料事实……这一条交用户拍板，复核方不给终裁。」</li>"
                 "<li><b>鹤庆两格是不是一格。</b>头帕与扇面包头共用同一组照片与同一个数值源（IC01）。"
                 "按「一件一格」是 3 支 3 格，按「一种具名形制一格」是 3 支 4 格（上一轮与本轮按后者）。</li>"
-                "<li><b>周城冠的 ① 帧号未挂。</b>上游写「正＋背两面在册」但 faces_refs 为空，背面帧在另一仓、本库无 yaml。"
-                "若按「帧号挂不上即降为区间」，器物级不成立，B 变成 0 器物级 + 4 部件级。</li>"
+                "<li><b>① 的同件标准：严格 vs alt。</b>严格读法下周城冠 ① 是 band，器物级 0 格；"
+                "若认定「同一新人同一场婚礼」算同件可核，① 回到 pass，器物级回到 1 格、可出四视图框架（仍缺斜侧一帧）。"
+                "两套的差别只在周城冠这一格，不改变「开 4 格」这个数。</li>"
+                "<li><b>B-4：要不要为了 1 格器物级去补采。</b>主算下四格全是局部图，若一定要有器物级/四视图，"
+                "只有两条路：接受 alt 读法（等于把①的「同件可核」降级，须明示同意），或补拍一帧 90±10 斜侧／一帧同框尺后重算。</li>"
                 "</ol>")
 
     body.append("<h2>8 · 成本与三条不降</h2>")
-    body.append("<p>4 格共 <b>16 张在册底图</b>（可用 14、弃用 1、低清辅助 1），另有 1 张背面帧在本库之外（SP-G10）。"
-                "返工点：周城冠 5 处、甸南帽 4 处、鹤庆头帕 4 处、扇面包头 3 处。"
-                "最硬的一条：<b>周城冠的三张底图全是正面</b>，侧面与斜侧一帧都没有——"
-                "按 <code>16-three-views.md</code>「某一面找不到依据，该面不出图」与 <code>G1.8</code> 四视图闸，"
-                "这件器物级的完整四视图<b>现在出不来</b>，只能出正／背两面。</p>")
+    body.append("<p>4 格共 <b>16 张在册底图</b>（可用 14、弃用 1、低清辅助 1），另有 <b>Z23 三帧</b>（正／侧／背，"
+                "在 lane 帧表、照片册无 yaml、无 license 字段）。"
+                "返工点：周城冠 <b>7 处</b>（原 5 处）、甸南帽 4 处、鹤庆头帕 4 处、扇面包头 3 处。"
+                "最硬的一条：<b>器物级归零后，四格全部走「局部有锚点图」这条通道，没有一张四视图卡面</b>；"
+                "周城冠虽有三面，但冠细部 &lt;400 px、侧面被手遮基，只能作轮廓与层位锚点。"
+                "要四视图只有两条路：alt 读法（仍缺斜侧一帧，卡面不齐）或补拍。</p>")
     body.append("<p><b>B 案不降低 400 px、不放宽量法、不合并同名。</b>"
                 "400 px 门槛（min(w,h)≥400）不降：u=17.4% 已经是勉强过门槛的结果。"
                 "量法不放宽：未注量法的数只能标 provisional，不进比例表。"
@@ -224,7 +263,7 @@ def main():
         with open(path, "w", encoding="utf-8", newline="\n") as f:
             f.write(doc)
     print("OK report.html：%d 张表 / %d 字节" % (doc.count("<table"), len(doc.encode("utf-8"))))
-    print("  表格期望：6（关键数 1、口径 1、矩阵 1、开画 1、卡住 1、许可门 1）")
+    print("  表格期望：7（关键数、口径、矩阵、两套读法、开画、卡住、许可门）")
     return 0
 
 
