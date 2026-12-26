@@ -1,0 +1,410 @@
+{
+  "built_from": {
+    "records_v5": "docs/atlas-index-v5-coverage/records-v5.csv",
+    "coverage_v5": "docs/atlas-index-v5-coverage/coverage-v5.csv",
+    "locations_v5": "docs/atlas-index-v5-coverage/locations-v5.csv",
+    "gaps_v5": "docs/atlas-index-v5-coverage/gaps-priority-v5.csv",
+    "net_after": "docs/atlas-ledger-audit-r20/net-after.csv",
+    "audit": [
+      "rb02-audit.csv",
+      "rb04-audit.csv",
+      "rb05-audit.csv",
+      "rb06-audit.csv"
+    ],
+    "closure": "docs/atlas-index-v5-closure/closure-class.csv"
+  },
+  "records_total": 2456,
+  "records_counted": 2286,
+  "records_not_counted": 170,
+  "net_new": 0,
+  "bucket": {
+    "工艺参照": 354,
+    "白族可用（推定）": 879,
+    "白族可用": 761,
+    "他族或未注": 292
+  },
+  "bucket_bai": 1640,
+  "bai_written": 761,
+  "bai_inferred": 879,
+  "bai_total": 1640,
+  "bai_matrix": 1586,
+  "bai_unattributed": 54,
+  "v5_headline_bai": 1947,
+  "v5_counted": 2286,
+  "v5_museum": 339,
+  "cells_total": 72352,
+  "cells_evidence": 426,
+  "cells_evidence_v5": 480,
+  "units_in_matrix": 1586,
+  "units_in_matrix_v5": 1915,
+  "cells_zeroed": 54,
+  "cells_shrunk": 45,
+  "cells_zeroed_county": 53,
+  "cells_zeroed_town": 1,
+  "cells_zeroed_village": 0,
+  "cells_shrunk_county": 42,
+  "cells_shrunk_town": 2,
+  "cells_shrunk_village": 0,
+  "cells_shrunk_site": 1,
+  "locations": 133,
+  "fill": {
+    "village": [
+      176,
+      39712,
+      0.44
+    ],
+    "town": [
+      131,
+      20128,
+      0.65
+    ],
+    "county": [
+      114,
+      9792,
+      1.16
+    ],
+    "site": [
+      5,
+      2720,
+      0.18
+    ]
+  },
+  "fill_v5": {
+    "village": [
+      176,
+      39712,
+      0.44
+    ],
+    "town": [
+      132,
+      20128,
+      0.66
+    ],
+    "county": [
+      167,
+      9792,
+      1.71
+    ],
+    "site": [
+      5,
+      2720,
+      0.18
+    ]
+  },
+  "split": {
+    "county_in": [
+      5440,
+      132,
+      2.43,
+      88,
+      1.62
+    ],
+    "town": [
+      20128,
+      132,
+      0.66,
+      131,
+      0.65
+    ],
+    "village": [
+      39712,
+      176,
+      0.44,
+      176,
+      0.44
+    ],
+    "county_out": [
+      4352,
+      35,
+      0.8,
+      26,
+      0.6
+    ],
+    "site": [
+      2720,
+      5,
+      0.18,
+      5,
+      0.18
+    ]
+  },
+  "recovered_cells": 9,
+  "recovered_full": 3,
+  "recovered_partial": 6,
+  "recovered_records": 20,
+  "not_admitted_records": 14,
+  "gap_rows": 766,
+  "gap_actionable": 590,
+  "gap_unreachable": 176,
+  "gap_new_blocks": 0,
+  "gap_tier": {
+    "P1": 3,
+    "P2": 288,
+    "P3": 47,
+    "P4": 252
+  },
+  "gap_score_changed": 0,
+  "gap_rank_changed": 0,
+  "gap_tier_changed": 0,
+  "gap_verdict": {
+    "关格（不变）": 596,
+    "留观（不变）": 169,
+    "待核（不变）": 1
+  },
+  "closure_rows": 766,
+  "core": {
+    "core_registered": 42,
+    "core_cells": 22848,
+    "core_fill5": 135,
+    "core_fill6": 135,
+    "core_rate5": 0.59,
+    "core_rate6": 0.59,
+    "core_empty6": 1,
+    "core_empty_names": [
+      "梨园村"
+    ],
+    "villages_total": 73,
+    "villages_empty6": 1,
+    "villages_empty5": 1,
+    "villages_face6": 72
+  },
+  "nosource": {
+    "attempts": 207,
+    "status_filled": 38,
+    "status_no_source": 169,
+    "filled_v6": 15,
+    "no_source_v6": 192,
+    "no_source_rate_v6": 92.8,
+    "no_source_rate_v5": 81.6,
+    "by_lane": {
+      "r20-eryuan-gaps": 123,
+      "r20-jianchuan-gaps": 25,
+      "r20-male-craft": 16,
+      "r20-dali-lakeside": 16,
+      "r20-urban-dali": 6,
+      "r20-lanping-nujiang": 12,
+      "r20-bridal-headdress": 5,
+      "r20-diannan-bride": 4
+    }
+  },
+  "county": {
+    "大理市": {
+      "白族可用（推定）": 320,
+      "all": 494,
+      "白族可用": 129,
+      "他族或未注": 30,
+      "工艺参照": 15
+    },
+    "未注": {
+      "工艺参照": 197,
+      "all": 371,
+      "白族可用": 54,
+      "他族或未注": 120
+    },
+    "大理州（县级未落）": {
+      "工艺参照": 59,
+      "all": 252,
+      "白族可用": 157,
+      "他族或未注": 26,
+      "白族可用（推定）": 10
+    },
+    "鹤庆县": {
+      "白族可用（推定）": 114,
+      "all": 235,
+      "白族可用": 109,
+      "工艺参照": 7,
+      "他族或未注": 5
+    },
+    "剑川县": {
+      "白族可用（推定）": 107,
+      "all": 227,
+      "白族可用": 100,
+      "他族或未注": 16,
+      "工艺参照": 4
+    },
+    "洱源县": {
+      "他族或未注": 8,
+      "all": 204,
+      "白族可用": 72,
+      "白族可用（推定）": 118,
+      "工艺参照": 6
+    },
+    "宾川县": {
+      "他族或未注": 31,
+      "all": 168,
+      "工艺参照": 32,
+      "白族可用": 67,
+      "白族可用（推定）": 38
+    },
+    "兰坪县": {
+      "他族或未注": 9,
+      "all": 91,
+      "白族可用": 5,
+      "白族可用（推定）": 77
+    },
+    "云龙县": {
+      "白族可用（推定）": 34,
+      "all": 77,
+      "白族可用": 30,
+      "他族或未注": 13
+    },
+    "海外馆藏（州外）": {
+      "他族或未注": 27,
+      "all": 49,
+      "白族可用": 6,
+      "工艺参照": 16
+    },
+    "桑植县（湖南·州外）": {
+      "白族可用": 11,
+      "all": 25,
+      "白族可用（推定）": 13,
+      "工艺参照": 1
+    },
+    "弥渡县": {
+      "白族可用（推定）": 18,
+      "all": 18
+    },
+    "怒江州（州外）": {
+      "白族可用（推定）": 8,
+      "all": 17,
+      "白族可用": 4,
+      "工艺参照": 5
+    },
+    "贵州白族（州外）": {
+      "白族可用": 8,
+      "all": 16,
+      "工艺参照": 7,
+      "白族可用（推定）": 1
+    },
+    "巍山县": {
+      "工艺参照": 5,
+      "all": 13,
+      "他族或未注": 4,
+      "白族可用（推定）": 2,
+      "白族可用": 2
+    },
+    "祥云县": {
+      "白族可用（推定）": 12,
+      "all": 12
+    },
+    "漾濞县": {
+      "白族可用": 2,
+      "all": 7,
+      "白族可用（推定）": 5
+    },
+    "玉龙县（州外）": {
+      "白族可用": 4,
+      "all": 4
+    },
+    "永平县": {
+      "白族可用（推定）": 2,
+      "all": 2
+    },
+    "楚雄州（州外）": {
+      "他族或未注": 1,
+      "all": 1
+    },
+    "保山市（州外）": {
+      "他族或未注": 1,
+      "all": 1
+    },
+    "红河州（州外）": {
+      "他族或未注": 1,
+      "all": 1
+    },
+    "昆明市（州外）": {
+      "白族可用": 1,
+      "all": 1
+    }
+  },
+  "occasion": {
+    "未注": {
+      "v5": 842,
+      "v6": 458
+    },
+    "展览/陈列": {
+      "v5": 243,
+      "v6": 154
+    },
+    "劳作/工艺": {
+      "v5": 225,
+      "v6": 186
+    },
+    "表演/舞台": {
+      "v5": 208,
+      "v6": 186
+    },
+    "其他节庆": {
+      "v5": 152,
+      "v6": 118
+    },
+    "婚礼/回门": {
+      "v5": 100,
+      "v6": 90
+    },
+    "日常": {
+      "v5": 98,
+      "v6": 84
+    },
+    "本主节/接本主": {
+      "v5": 98,
+      "v6": 90
+    },
+    "火把节": {
+      "v5": 75,
+      "v6": 63
+    },
+    "赶街/集市": {
+      "v5": 57,
+      "v6": 53
+    },
+    "三月街": {
+      "v5": 47,
+      "v6": 46
+    },
+    "其他明注": {
+      "v5": 39,
+      "v6": 37
+    },
+    "丧葬/孝服": {
+      "v5": 33,
+      "v6": 26
+    },
+    "栽秧会/开秧门": {
+      "v5": 32,
+      "v6": 27
+    },
+    "祭仪/供物": {
+      "v5": 17,
+      "v6": 13
+    },
+    "绕三灵": {
+      "v5": 17,
+      "v6": 6
+    },
+    "开海节": {
+      "v5": 3,
+      "v6": 3
+    }
+  },
+  "duplicate_record_ids": 11,
+  "duplicate_record_rows": 22,
+  "shrunk_by_level": {
+    "county": 42,
+    "site": 1,
+    "town": 2
+  },
+  "zeroed_by_level": {
+    "county": 53,
+    "town": 1
+  },
+  "villages_with_bai": 72,
+  "counties_with_bai": 19,
+  "counties_zero_bai": [
+    "楚雄州（州外）",
+    "保山市（州外）",
+    "红河州（州外）"
+  ],
+  "avg_images_per_filled_cell": 3.72,
+  "avg_images_per_filled_cell_v5": 3.99
+}
