@@ -1,4 +1,4 @@
-ws_id,county,volume,editor,year,page_amount,file_code,access,read_mode,pages_read,toc_hits,note,grade
+ws_id,county,volume,editor,year,page_amount,file_code,access,read_mode,pages_read,toc_hits,grade,note
 WS-Z01,大理州,大理州文史资料 第1辑,政协大理州委员会文史资料研究委员会,1983,176,0001_ts_31012167,full_scan,扫描件无文本层，逐页目视转录；PDF 页 = 书页 + 3,166-176（书页 163-172）,洱海东西两岸白族的婚俗；三十年代大理中乡白族婚俗,A,婚俗两篇集中出服饰句：催妆红衣凉帽纱帕、新郎长衫马褂洋毡帽、红盖头帕
 WS-Z02,大理州,大理州文史资料 第2辑,政协大理州委员会文史资料研究委员会,1984,—,0001_ts_31012168,full_scan,只读目录,—,白族取乳名习俗（无服饰句）,C,篇目级：礼俗篇不涉穿戴
 WS-Z03,大理州,大理州文史资料 第3辑,政协大理州委员会文史资料研究委员会,1985,—,0001_ts_31012022,full_scan,只读目录,—,—,C,篇目未见服饰专题

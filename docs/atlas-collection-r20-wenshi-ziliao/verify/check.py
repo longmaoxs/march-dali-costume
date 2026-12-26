@@ -32,6 +32,10 @@ def tables():
     acc = {}
     for r in src.values():
         acc[r["access"]] = acc.get(r["access"], 0) + 1
+        if r["grade"] not in ("A", "B", "C"):
+            bad.append([r["ws_id"], "来源级 grade 越界（列序错？）: " + r["grade"]])
+        if not r["note"].strip():
+            bad.append([r["ws_id"], "缺备注"])
     res["source_access"] = acc
 
     sp = read("passages.csv")

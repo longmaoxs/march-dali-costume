@@ -801,7 +801,7 @@ def build():
     os.makedirs(VER, exist_ok=True)
     write_csv("wenshi-sources.csv",
               ["ws_id", "county", "volume", "editor", "year", "page_amount", "file_code",
-               "access", "read_mode", "pages_read", "toc_hits", "note", "grade"], SOURCES)
+               "access", "read_mode", "pages_read", "toc_hits", "grade", "note"], SOURCES)
     write_csv("passages.csv",
               ["row_id", "county", "ws_id", "volume", "title", "author", "recall_year",
                "book_page", "pdf_page", "quote", "category", "level", "village",
