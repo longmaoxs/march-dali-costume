@@ -1,0 +1,82 @@
+{
+  "report": "build/atlas-form-criteria-proposal/report.html",
+  "report_sha256": "23a5b92b792220ca9df6922a60fd34f10c3ec0419fabf915a0fdcbace220e17f",
+  "csv_rows": {
+    "current-state.csv": 9,
+    "scenario-compare.csv": 3,
+    "by-branch-verdict.csv": 9,
+    "mandatory-gaps.csv": 22
+  },
+  "viewports": {
+    "1280": {
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "bodyScrollWidth": 1220,
+      "tables": 6,
+      "rows": [
+        10,
+        9,
+        3,
+        9,
+        22,
+        12
+      ],
+      "heads": [
+        2,
+        8,
+        7,
+        9,
+        6,
+        3
+      ],
+      "img": 0,
+      "link": 0,
+      "script": 0,
+      "iframe": 0,
+      "height": 4703,
+      "external_requests": [],
+      "h_overflow": 0,
+      "screenshot": "build/atlas-form-criteria-proposal/review-1280.png"
+    },
+    "390": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyScrollWidth": 390,
+      "tables": 6,
+      "rows": [
+        10,
+        9,
+        3,
+        9,
+        22,
+        12
+      ],
+      "heads": [
+        2,
+        8,
+        7,
+        9,
+        6,
+        3
+      ],
+      "img": 0,
+      "link": 0,
+      "script": 0,
+      "iframe": 0,
+      "height": 22210,
+      "external_requests": [],
+      "h_overflow": 0,
+      "screenshot": "build/atlas-form-criteria-proposal/review-390.png"
+    }
+  },
+  "failures": [],
+  "dom_rows_expected": [
+    10,
+    9,
+    3,
+    9,
+    22,
+    12
+  ],
+  "verdict": "PASS"
+}
