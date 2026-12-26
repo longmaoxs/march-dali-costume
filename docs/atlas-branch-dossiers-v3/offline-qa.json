@@ -1,0 +1,78 @@
+{
+  "report": "build/atlas-branch-dossiers-v3/report.html",
+  "report_sha256": "4c5a66b46c4c6319c428a4a449446f743f368e742f747aa3e966b94bc3e82bce",
+  "csv_rows": {
+    "quadrant-checks.csv": 32,
+    "maturity-v3.csv": 9
+  },
+  "viewports": {
+    "1280": {
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "tables": 6,
+      "rows": [
+        8,
+        7,
+        6,
+        7,
+        4,
+        9
+      ],
+      "heads": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        8
+      ],
+      "img": 0,
+      "link": 0,
+      "script": 0,
+      "iframe": 0,
+      "height": 5615,
+      "fonts": 1,
+      "external_requests": [],
+      "h_overflow": 0,
+      "screenshot": "build/atlas-branch-dossiers-v3/review-1280.png"
+    },
+    "390": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "bodyScrollWidth": 390,
+      "tables": 6,
+      "rows": [
+        8,
+        7,
+        6,
+        7,
+        4,
+        9
+      ],
+      "heads": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        8
+      ],
+      "img": 0,
+      "link": 0,
+      "script": 0,
+      "iframe": 0,
+      "height": 23670,
+      "fonts": 1,
+      "external_requests": [],
+      "h_overflow": 0,
+      "screenshot": "build/atlas-branch-dossiers-v3/review-390.png"
+    }
+  },
+  "failures": [],
+  "dom_rows_expected": {
+    "quadrant": 32,
+    "maturity": 9
+  },
+  "verdict": "PASS"
+}
