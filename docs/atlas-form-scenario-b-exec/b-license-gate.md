@@ -94,7 +94,7 @@
 
 ## 5 · "可印范围 = 0"不是保守，是算术
 
-`01-evidence/photos/*.yaml` 91 条逐条统计 `license_class`：
+`01-evidence/photos/*.yaml` 逐条统计 `license_class`（**89 帧**；目录里 91 个 yaml 中 2 个是 `_index.yaml`，不计为帧）：
 
 | 档位 | 张数 | 分布 |
 | --- | ---: | --- |
