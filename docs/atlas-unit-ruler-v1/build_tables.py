@@ -364,7 +364,7 @@ def conv(lo_chi, hi_chi, pool_key, approx=False):
 RECOUNT = []
 def add(rc_id, item_id, part, branch, place, quote, orig_value, orig_unit, cls, lo_chi, hi_chi, pool,
         prior, now, src, note, approx=False, lo_fixed=None, hi_fixed=None, width=None, formula=None,
-        dims=None):
+        dims=None, eg="B"):
     """dims: [(标签, 尺下限, 尺上限), ...] 主量在前、次量在后。第二量只写进 conv2 两列。"""
     lo2 = hi2 = ""
     if cls == "A":
@@ -394,7 +394,8 @@ def add(rc_id, item_id, part, branch, place, quote, orig_value, orig_unit, cls, 
                         ruler_class=cls, pool=pool if cls == "B" else "",
                         conv_lo_cm=lo, conv_hi_cm=hi, conv2_lo_cm=lo2, conv2_hi_cm=hi2,
                         conv_width_cm=w, conv_formula=f,
-                        prior_status=prior, now_status=now, source_id=src, note=note))
+                        prior_status=prior, now_status=now, source_id=src, note=note,
+                        evidence_grade=eg))
 
 # 头帕·鹤庆型
 add("RC01", "D001/D002/O07", "头帕", "鹤庆型", "鹤庆·甸北",
@@ -548,9 +549,15 @@ def wcsv(fn, rows, fields):
             w.writerow(r)
     print("wrote", fn, len(rows))
 
+for r in BYBRANCH:
+    r.setdefault("evidence_grade", "B")
 for r in SOURCES + RULERS + RECOUNT + BYBRANCH:
     r.setdefault("strict", 0)
     r.setdefault("publishable", 0)
+    if "grade" in r:
+        r["evidence_grade"] = r.pop("grade")
+    if "quote" in r:
+        r["quote_verbatim"] = r.pop("quote")
 
 wcsv("ruler-sources.csv", SOURCES,
      ["src_id", "category", "title", "issuer", "source_date", "region", "doc_type",
@@ -558,13 +565,14 @@ wcsv("ruler-sources.csv", SOURCES,
       "note", "strict", "publishable"])
 wcsv("ruler-table.csv", RULERS,
      ["ruler_id", "name", "alias", "y0", "y1", "region", "cm", "cm_src", "tier", "srcs",
-      "applies", "usable", "grade", "note", "strict", "publishable"])
+      "applies", "usable", "evidence_grade", "note", "strict", "publishable"])
 wcsv("recount.csv", RECOUNT,
      ["rc_id", "item_id", "part", "branch_scope", "place", "quote_verbatim", "orig_value",
       "orig_unit", "ruler_class", "pool", "conv_lo_cm", "conv_hi_cm", "conv2_lo_cm", "conv2_hi_cm", "conv_width_cm",
-      "conv_formula", "prior_status", "now_status", "source_id", "note", "strict", "publishable"])
+      "conv_formula", "prior_status", "now_status", "source_id", "note", "evidence_grade",
+      "strict", "publishable"])
 wcsv("by-branch.csv", BYBRANCH,
-     ["branch", "cells_before", "cells_after", "parts", "items", "status", "need",
+     ["branch", "cells_before", "cells_after", "parts", "items", "status", "need", "evidence_grade",
       "strict", "publishable"])
 
 # 统计
