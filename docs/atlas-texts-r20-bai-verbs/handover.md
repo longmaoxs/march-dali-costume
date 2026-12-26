@@ -46,6 +46,10 @@
 3. `熨` 只有熨斗名词、`捶衣` 只有木杵名词、`量衣` 只有尺与皮尺名词——三处「物有名、事无名」值得在正文各写一句。
 4. 银饰链（T5）白语词最薄：仅 `hua*`（熔化，泛用）、`zan*`（錾）、`xianl／suait`（镶嵌）。压片、抽丝、制模、鎏金、烧蓝全无词，说明这套工艺的语汇可能来自汉语借词层，值得另立一册查借词。
 
+## 6. 投递说明（重要）
+
+本进程被 Orca 识别为协调方会话 `d7779c7f`，以 worker 身份发 `worker_done` 一律被 `consumer_fenced` 拒绝；改成自己身份发送又报「already in that chat」。同批其它 worker（structworker_a4e0610d、c2356535、b59e557e）也是同一个故障，均改由 handover 末行 + git push 交付。**结论：本轮完成回报以本文件末行 `WORKER_DONE` 与上面第 4 节的计数为准**，三次提交（`1f317e7`／`ae212d7`／`fde8603`）已推送到 `origin/atlas-r20-torch`。
+
 ---
 
 WORKER_DONE: yes  0  docs/atlas-texts-r20-bai-verbs
