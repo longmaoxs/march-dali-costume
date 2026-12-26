@@ -29,7 +29,9 @@
 | ③ 同代逐部件文本 | 2,105 条图注级记录 | **13 个部件格**（周城 2／甸南 9／鹤庆 2），对应 21 条合格文本行 | **0.62%** | 分母是图注，分子是"部位＋材质＋颜色＋穿法"四要素齐的部件格；两个分母不能互换 |
 | ④ 许可可再分发 | 91 张登记照 | **10 张** redistributable，**全部**在 `dali-yunnan` 州域通用层 | 0 支专属 | V&A 四件是 V&A 自有条款（非 CC、无再分发授权）；其余中文来源保留所有权利 |
 
-**分母来源**：`01-evidence/photos/*.yaml` 实有 91 条（本轮逐条统计 `license_class`：internal-only 71、redistributable 10、reference-only 4、未标 6）；② 来自 `docs/atlas-texts-r20-multisource/independent-count.csv`（24 行，其中 tier=2＋ 三行）；③ 来自 `docs/atlas-texts-r20-contemporary-parts/contemporary-parts.csv`（21 行合格，覆盖 3 支 13 个部件格）；④ 来自同一批 yaml 与 `docs/atlas-recheck-r20-va-hats/license.csv`。
+**分母来源**：`01-evidence/photos/*.yaml` 实有 91 条（本轮逐条统计 `license_class`：internal-only 71、redistributable 10、reference-only 4、未标 6）；② 来自 `docs/atlas-texts-r20-multisource/independent-count.csv`（24 行，其中 tier=2＋ 三行）；③ 的分子来自 `docs/atlas-texts-r20-contemporary-parts/contemporary-parts.csv`（21 行合格，覆盖 3 支 13 个部件格）；④ 来自同一批 yaml 与 `docs/atlas-recheck-r20-va-hats/license.csv`。
+
+**③ 的分母要单独说一句**：2,105 是**上游清点口径**（本轮前置数字），**在本仓库里无法由单张表复现**；用四张 `evidence.csv` 的部位级记录重算得 2,139（`atlas-form-round11` 2,030＋`atlas-collection-r13` 62＋`atlas-form-pilot` 36＋`atlas-existing-review` 11），差 34 条待核。本目录**不改上游分母**，只把差异写出来——这正是本报告 `self-cert-checklist.md` 第 10 条（出处错挂）要求的行为：数字要能回到那一页那一句，回不去就标明。
 
 ### 1.2 交集算术：为什么一定是 0
 
@@ -286,7 +288,7 @@ A 的问题不是"太严"，是**错位**：
 2. **器物级的 ② 若为影像估算，画稿上必须写明。** 周城冠 21.7 cm 是估算，不是实测；按 `13-proportion-sheet.md`，单张独证要标 `provisional`。
 3. **④ 的法务边界需要确认。** 本报告的主张是：重绘不复制原照片像素、形制事实不受版权保护，所以 internal-only 素材可用于研究性重绘。但"高度还原的重绘是否构成改编"须法务判断——**这一条不由本报告裁**。
 4. **三支能开画不等于三支能出版。** 出版仍要回到 A 的 ④，而 ④ 现在是 0 支。
-5. **本轮的 ③ 分母存在两个口径**：任务口径 2,105 条图注／13 格；库内可复核的是 21 条合格文本行／13 个部件格。两者分母不同、**不可互换**；本报告一律用"13 个部件格"作为分子。
+5. **本轮的 ③ 分母存在三个口径**：任务口径 2,105 条图注／13 格；库内可复算的部位级记录 2,139（四张 `evidence.csv` 合计）／13 格；合格文本行 21 条／13 格。三者分母不同、**不可互换**；本报告一律用"13 个部件格"作为分子，并在 §1.1 标明 2,105 无法由单表复现。
 6. **② 的"4 处"与"3 处"**：文本侧真独立源 2＋ 是 3 处；第 4 处是周城冠的"1 文本＋1 影像（不同件、不互证）"。本报告按 4 处记，但在交集算术里**不把这一格当作 ② 已过**。
 
 ---

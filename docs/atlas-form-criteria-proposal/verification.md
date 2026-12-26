@@ -38,7 +38,7 @@ OK current-state 9 行 / scenario-compare 3 行 / by-branch-verdict 9 行 / mand
 
 ```text
 $ python3 docs/atlas-form-criteria-proposal/build_report.py
-OK report.html：6 张表 / 23039 字节
+OK report.html：6 张表 / 23096 字节
 $ python3 docs/atlas-form-criteria-proposal/verify_viewports.py
 {"verdict": "PASS", "failures": [],
  "csv_rows": {"current-state.csv": 9, "scenario-compare.csv": 3,
@@ -61,7 +61,7 @@ $ python3 docs/atlas-form-criteria-proposal/verify_viewports.py
 | 表格数 | 6 | 6 | 关键数／现状／方案／逐支／口子／清单 |
 | 行数 | [10,9,3,9,22,12] | 同 | 与 CSV 行数逐张对齐 |
 
-**报告 sha256**：`23a5b92b792220ca9df6922a60fd34f10c3ec0419fabf915a0fdcbace220e17f`
+**报告 sha256**：`f2dd459a42613754abdc7a111eddab2ad8ad1d83db470c419a487075bc97b7b0`
 （`docs/report.html` 与 `build/report.html` 两处同值，同一次生成、逐字节一致）
 
 ### 版式说明（390 不是"缩小的 1280"）
@@ -90,7 +90,8 @@ $ python3 docs/atlas-form-criteria-proposal/verify_viewports.py
 | ② 第 4 处 | 周城冠（影像区间，不互证） | `docs/atlas-collection-r20-zhoucheng-crown/verdict.md` §3 |
 | ③ 合格文本行 | 21 | `docs/atlas-texts-r20-contemporary-parts/contemporary-parts.csv` |
 | ③ 部件格 | 13（周城 2／甸南 9／鹤庆 2） | 同上，按 `branch_cn`＋`part_name` 去重 |
-| ③ 分母 | 2,105 条图注 | 本轮前置口径（`docs/atlas-form-round11/evidence.csv` 等部位级记录合计） |
+| ③ 分母（上游） | 2,105 条图注 | 上游清点口径；**无法由单表复现**（见下一行） |
+| ③ 分母（可复算） | 2,139 条部位级记录 | 四张 `evidence.csv`：`atlas-form-round11` 2,030＋`atlas-collection-r13` 62＋`atlas-form-pilot` 36＋`atlas-existing-review` 11；与上游差 34 条，待核 |
 | ① 达标格 | 1（周城新娘冠） | `maturity-v3.csv` 周城行 `lane_multiangle=已覆盖（正＋背）` |
 | ④ 支系专属可分发 | 0 | 上表；九支 `redistributable_n` 全 0 |
 | 必补口子 | 22（P0 11／P1 8／P2 3） | `mandatory-gaps.csv` |

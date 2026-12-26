@@ -1,6 +1,6 @@
 {
   "report": "build/atlas-form-criteria-proposal/report.html",
-  "report_sha256": "23a5b92b792220ca9df6922a60fd34f10c3ec0419fabf915a0fdcbace220e17f",
+  "report_sha256": "f2dd459a42613754abdc7a111eddab2ad8ad1d83db470c419a487075bc97b7b0",
   "csv_rows": {
     "current-state.csv": 9,
     "scenario-compare.csv": 3,
