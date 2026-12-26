@@ -1,0 +1,59 @@
+{
+  "task": "R20 当代逐部件文本 · 离线双视口验收",
+  "date": "2026-12-26",
+  "reportPath": "Users/louis/orca/workspaces/march-dali-costume/atlas-form-pilot/build/atlas-texts-r20/report.html",
+  "reportBytes": 26005,
+  "reportSha256": "3e8cb327ccd1476c3a8afda525254ee6113b8fc6bbd633c4c0980cb0195beace",
+  "offlineMode": {
+    "networkOffline": true,
+    "cacheDisabled": true
+  },
+  "viewports": [
+    1280,
+    390
+  ],
+  "expected": {
+    "rows": 21,
+    "rejects": 24,
+    "stats": 6,
+    "branches": 3
+  },
+  "checks": [
+    {
+      "onLine": false,
+      "images": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "docWidth": 1280,
+      "overflowNodes": [],
+      "rows": 21,
+      "rejects": 24,
+      "stats": 6,
+      "branches": 3,
+      "badParts": 0,
+      "badRejects": 0,
+      "title": "R20 当代逐部件文本 · 21 条合格 / 24 条被拒"
+    },
+    {
+      "onLine": false,
+      "images": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "docWidth": 390,
+      "overflowNodes": [],
+      "rows": 21,
+      "rejects": 24,
+      "stats": 6,
+      "branches": 3,
+      "badParts": 0,
+      "badRejects": 0,
+      "title": "R20 当代逐部件文本 · 21 条合格 / 24 条被拒"
+    }
+  ],
+  "passed": true,
+  "failedReasons": []
+}
