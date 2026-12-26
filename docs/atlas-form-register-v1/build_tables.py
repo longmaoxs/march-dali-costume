@@ -232,8 +232,32 @@ AXES = [
     ),
 ]
 
-AXIS_COLS = (["axis_id", "part_id", "part_zh", "axis_no", "axis_zh", "axis_definition",
-              "axis_defined", "upstream_axis_terms", "upstream_files", "n_branch_with_value",
+# ------------------------------------------------- 一·B · 轴型（v4 口径统一）
+# 委决 2026-12-26 晚：C-07 不按「部件」推广也不按「部件」保留，改按「轴型」统一。
+#   量目型 = 轴的值是一个尺寸或一个数的关系；
+#   枚举型 = 轴的值是一个结构档位。
+# 规则：量目型轴判「可定」必须有量目出处（写清量目名与量法）；
+#       枚举型轴不要求量目，只要求可引原句（或本轴判据允许的原图）的结构描述。
+# 这不是新收紧，是把 register-rule §三「量法或形制有出处」里被读松的「或」落到实处的执行。
+AXIS_TYPES = {
+    "AP-1": ("枚举型", "取值是轮廓档位（整幅矩形／上窄下宽／等腰梯形／弧面），判据是原句或原图能把外缘画出来；本轴不含尺寸"),
+    "AP-2": ("量目型", "取值是长／上口宽／下口宽／镶边宽的分项数值关系，要求能算分口比"),
+    "JA-1": ("枚举型", "取值是襟向档位（右衽／对襟／斜襟／大襟／旁扣）"),
+    "JA-2": ("枚举型", "取值是领型档位（方领／圆领／立领／鸡冠大披领／无领）"),
+    "JA-3": ("枚举型", "取值是袖的结构档位（长短／袖套／袖箍／滚边道数）；段数≠层数；袖长 cm 全库仅喜洲单袖 31 一条，不构成本轴取值"),
+    "JA-4": ("量目型", "取值是横向轮廓量（身宽／摆宽／通袖），且只认注明部位的数值"),
+    "JA-5": ("量目型", "取值是衣长的数值；相对词（及膝／前短后长）只算档，不算量，单靠相对词不能支撑本轴可定"),
+    "HW-1": ("枚举型", "取值是缠法结构档位（长条缠绕／方巾折叠／立起成弧／两片缝合／帕＋箍簪）；缠后高与径是量目，全库 unknown，不构成本轴取值"),
+    "HW-2": ("枚举型", "取值是层级序数（层／圈／几幅拼成）；层数是序数不是尺寸"),
+    "TR-1": ("枚举型", "取值是裤型档位（宽腰大裆／直筒／阔腿宽脚／裙）；裤长与裤脚宽是量目，本册未立轴"),
+    "TR-2": ("枚举型", "取值是收法档位（扎脚带／绑腿／护腿）；束口位置（距下口多少）是附带量目，不是本轴主值"),
+    "SH-1": ("枚举型", "取值是鞋头形与翘法档位（尖／圆／方／船形／凤头／兽面／高翅／微翘／平）；鞋长与鞋宽是量目，本册未立轴（SSR 全库 0 条）"),
+    "SH-2": ("枚举型", "取值是底结构档位（层数／材质／底形）；层是序数不是厘米，「鞋底厚 cm」全库 0 条，不构成本轴取值"),
+    "SH-3": ("量目型", "取值是帮高（鞋口到鞋底）；鞋口形（敞口／低帮／剪刀口）是附带定性档，不能替帮高；全库帮高 0 条"),
+}
+
+AXIS_COLS = (["axis_id", "part_id", "part_zh", "axis_no", "axis_zh", "axis_type", "axis_definition",
+              "axis_type_reason", "axis_defined", "upstream_axis_terms", "upstream_files", "n_branch_with_value",
               "register_scope"]
              + ["v_" + b for b in BID]
              + ["measure_noted", "blockers", "blocker_detail", "evidence_refs"])
@@ -250,6 +274,8 @@ def rows_axis():
             "axis_id": a["axis_id"], "part_id": a["part"], "part_zh": part_zh,
             "axis_no": counter[a["part"]],
             "axis_zh": a["axis_zh"], "axis_definition": a["definition"],
+            "axis_type": AXIS_TYPES[a["axis_id"]][0],
+            "axis_type_reason": AXIS_TYPES[a["axis_id"]][1],
             "axis_defined": "yes",
             "upstream_axis_terms": a["upstream_terms"], "upstream_files": a["upstream_files"],
             "n_branch_with_value": sum(1 for b in BID if vals[b] != "none"),
@@ -314,14 +340,14 @@ CELL = {
 
     # 鞋履（本轮新增：鞋履册已落盘）
     ("shoes", "yunlong"): (Z, "三行全空：关坪 FE89 列「鞋」但鞋部不可判；黑布帕 FE33 绞腿槽位 src=unresolved（连穿不穿腿绑都无原文）；白石 0 条。通层「胶底绣花鞋」属 yunlong-shandi，不得下沉"),
-    ("shoes", "diannan"): (S, "FE03 红色缎面绣花尖绑鞋（B）；FE27 鞋底三层牛皮、鞋似船形（A）；FE28 船形三层牛皮底（B）；FE02「鞋颜」调节松紧（A）。**唯一有量目出处的支**：SR21 单列「鞋底厚」单位=层、量法=层数（原文「三层牛皮」），故按委托门槛仍判可定；但层≠厘米（SR21）、鞋长 0（SR23）；尖绑／船形／鞋颜三说并列不合并"),
-    ("shoes", "zhoucheng"): (H, "FE06 新娘绣花鞋（B）；FE07 新郎布底绣花鞋（B，SH-2 底材质有值）；FE08 老年分头鞋「形似小驳船」（B）；SP20-01（村志稿 A 级）「脚穿扎满红绒珠的芝麻草鞋（花线做的，有各种颜色的花草鞋），又称『凤凰头鞋』」——四条原句齐，但**无任何量目出处**（SR25 只有一条零证据行，鞋长 0、底厚 0）；按委托 2026-12-26 门槛退回半可定（C-07）"),
+    ("shoes", "diannan"): (S, "FE03 红色缎面绣花尖绑鞋（B）；FE27 鞋底三层牛皮、鞋似船形（A）；FE28 船形三层牛皮底（B）；FE02「鞋颜」调节松紧（A）。可定的支撑是 SH-1（尖／船形）与 SH-2（三层牛皮底）两条**枚举型**轴；甸南同时是全库唯一另有量目出处的支（SR21「鞋底厚」单位=层、量法=层数），量目只是加分项、不是过关条件；层≠厘米（SR21）、鞋长 0（SR23）；尖绑／船形／鞋颜三说并列不合并"),
+    ("shoes", "zhoucheng"): (S, "FE06 新娘绣花鞋（B）；FE07 新郎布底绣花鞋（B，SH-2 底结构有值）；FE08 老年分头鞋「形似小驳船」（B，SH-1 头形有值）；SP20-01（村志稿 A 级）「脚穿扎满红绒珠的芝麻草鞋（花线做的，有各种颜色的花草鞋），又称『凤凰头鞋』」。v4 按轴型重判：SH-1／SH-2 是枚举型轴，只要求结构描述，**不要求量目**，故 v3 的「退回半可定」撤销（C-07 结案）；鞋长 0（SR25 仅零证据行）、底厚 0 仍如实记，但不影响本格"),
     ("shoes", "xizhou"): (Z, "0 条（周城属喜洲镇但支系另立，不得挪用）"),
-    ("shoes", "fengyu"): (H, "FE75（B 级逐帧）船形绣花鞋一对陈列：鞋头高翘成尖、鞋尾起立成尾扣、鞋口大敞、口沿缀银泡串（SH-1 有值）；FE12 只到绣色（C）；FE87 明写不作鞋证据。本支在 size-ranges 里**一行也没有**（0 条量目），按委托 2026-12-26 门槛退回半可定（C-07）；上游 by-branch 记『弱（只到绣色）』，不一致见 C-06"),
+    ("shoes", "fengyu"): (S, "FE75（B 级逐帧）船形绣花鞋一对陈列：鞋头高翘成尖、鞋尾起立成尾扣、鞋口大敞、口沿缀银泡串——SH-1（枚举型）有结构描述，v4 按轴型回可定（v3 的退回撤销）；FE12 只到绣色（C）；FE87 明写不作鞋证据；本支 size-ranges 仍是 0 行（鞋长／帮高全空），只在量目型轴上无值，不影响枚举型轴；上游 by-branch 记『弱（只到绣色）』，不一致见 C-06"),
     ("shoes", "dengchuan"): (N, "FE36（C）一帧里 1 只儿童绣花鞋＋8–9 只鞋垫：件数不可当双数、童鞋不入成人型谱"),
     ("shoes", "heqing"): (N, "甸北 FE70 蹲姿只见鞋面（黑面有绣），鞋型与鞋底不可判；FE31 绑腿布属 legwear；六合 0 条"),
     ("shoes", "lanping"): (H, "FE78（B）白布鞋多双：白面、平底、无绣、鞋口低——但拍摄地为泸水洛本卓（拉玛人、怒江州外），只能作对照、不记到兰坪"),
-    ("shoes", "jinhua"): (H, "FE20（B）千层底圆口绣花鞋（SH-2 底结构有专名）＋FE21 黑布鞋（C）；本支无量目行（本支 size-ranges 0 条），「千层底」是形容不折厘米；原为展签摘录、无鞋件近景；童鞋 FE71/FE72 单列不入成人型谱；按委托 2026-12-26 门槛退回半可定（C-07）"),
+    ("shoes", "jinhua"): (S, "FE20（B）千层底圆口绣花鞋：SH-2（枚举型）底结构有专名「千层底」（层数＋布底档位，不折厘米），v4 按轴型回可定（v3 的退回撤销）；FE21 黑布鞋（C）；本支 size-ranges 0 行，鞋长／帮高全空（SH-3 量目型无值）；原为展签摘录、无鞋件近景——此点仍记在 basis，不影响枚举型轴；童鞋 FE71/FE72 单列不入成人型谱"),
 }
 
 # 扩支 15 支 × 5 部件（本轮新增 75 格）
@@ -418,9 +444,42 @@ CELL_X = {
     ("shoes", "baoshan-ashizhai"): (Z, "0 条（E-L046 一句只给「护腿」，legwear 不入鞋）"),
 }
 
+
+# ------------------------------------------------- 二·B · 逐格支撑轴（v4 新增）
+# 每格「可定」由哪条轴撑住、该轴属量目型还是枚举型、量目型是否给出量目名与量法。
+# 非可定格一律空串。matrix 的 <part>_keep_axis 列直接取此表，使「掉格清单」可逐格核。
+KEEP = {
+    ("headwrap", "yunlong"): "HW-1 枚举型（原句『折 2 寸宽后裹』EW56–EW59；2.4 丈×1 尺为布幅，不入缠后尺寸）",
+    ("apron", "diannan"): "AP-1 枚举型（原句『上窄下宽』AE01/AE02）；AP-2 量目型（量目：围腰长／上口宽／下口宽／单侧镶边宽；量法：四项分列、分口比可算；出处 AE02/AE03）",
+    ("jacket", "diannan"): "JA-1 枚举型（右衽 J-001 系）；JA-2 枚举型（方领）；JA-3 枚举型（长衣＋活动袖套 J-013/J-014）",
+    ("trousers", "diannan"): "TR-1 枚举型（黑宽腰大裆 TE03–TE07）；TR-2 枚举型（下口扎脚带／绞腿；束口位置 8–10 cm 为附带量目）",
+    ("shoes", "diannan"): "SH-1 枚举型（尖绑／船形 FE03/FE27/FE28）；SH-2 枚举型（三层牛皮底 FE27；层数不折厘米）；另有 SR21 量目出处（加分项，非过关条件）",
+    ("apron", "zhoucheng"): "AP-2 量目型（量目：围腰长；量法：以膝上／过膝／过小腿为界的三级相对档；出处 SP20-06 书页 103）。**全表唯一靠量目型轴单独站住的格**：无 cm，只支撑『长』一项，不支撑分口比；若委托方把量目型加严到「须有数值」，本格为首个应降格",
+    ("jacket", "zhoucheng"): "JA-1 枚举型（男装对襟三滴水 J-057/PS-07）；JA-3 枚举型（袖口多层滚边 J-056）",
+    ("headwrap", "zhoucheng"): "HW-1 枚举型（白布包头缠绕 SP20-01；四喻四构件 EW25–EW30）",
+    ("trousers", "zhoucheng"): "TR-1 枚举型（绿直筒＋膝下两圈绣 TE08–TE10）；SP20-03 裤管 8—9 寸为附带量目，不作裤长",
+    ("apron", "heqing"): "AP-1 枚举型（整幅矩形，12 张实拍可画外缘 AE09/AE10/AE17–AE25——本轴判据本就允许原图）",
+    ("jacket", "heqing"): "JA-2 枚举型（鸡冠大披领 J-022 系）；JA-1 枚举型（前短后长＋领褂最外层 J-022–J-030）",
+    ("headwrap", "heqing"): "HW-1 枚举型（折扇冠／卸下平放 EW10/EW11）；HW-2 枚举型（冠／箍／簪／穗四件可数）",
+    ("trousers", "heqing"): "TR-1 枚举型（宽腰大裆 TE01；黑布宽腿裤 TE33–TE36，两词同版未注仍记）",
+    ("headwrap", "jianchuan-sanhe"): "HW-1 枚举型（环扎翻披 EW50）；HW-2 枚举型（单层／双层／八至十余层 EW49–EW53，层数为序数）",
+    ("trousers", "jianchuan-sanhe"): "TR-1 枚举型（宽大裤口＋宽松裤裆 TE17）",
+    ("headwrap", "jianchuan-shaxi"): "HW-1 枚举型（两块鱼形布缝合 EW54）",
+    ("headwrap", "eryuan-xishan-qiaohou"): "HW-1 枚举型（束发插银管再以黑布包头 EW46/EW47）",
+    ("trousers", "dali-shangguan"): "TR-1 枚举型（绿色滚边阔腿裤 TE11）",
+    ("jacket", "binchuan"): "JA-1 枚举型（右衽 J-052–J-054）；JA-3 枚举型（及肘短袖 J-052）",
+    ("headwrap", "binchuan"): "HW-1 枚举型（勒子／凤凰帽／八角包头三型分列 EW80–EW83；无绕折词，属型名档位，本册按弱支撑记）",
+    ("trousers", "binchuan"): "TR-1 枚举型（绿色阔腿裤＋裤脚滚边 TE23）",
+    ("headwrap", "lijiang-jiuhe"): "HW-1 枚举型（12 条彩布叠成头包 EW65/EW66）",
+    ("jacket", "baoshan-ashizhai"): "JA-1 枚举型（对襟 J-063/J-064）；JA-3 枚举型（臂套袖筒）",
+    ("shoes", "zhoucheng"): "SH-1 枚举型（老年分头鞋『形似小驳船』FE08；芝麻草鞋／凤凰头鞋 SP20-01）；SH-2 枚举型（新郎布底绣花鞋 FE07）",
+    ("shoes", "fengyu"): "SH-1 枚举型（船形绣花鞋，鞋头高翘成尖、鞋尾起立成尾扣 FE75）",
+    ("shoes", "jinhua"): "SH-2 枚举型（千层底 FE20，层数＋布底档位，不折厘米）；帮高（SH-3）仍是 0 条，『圆口』只作附带定性档，不能替帮高",
+}
+
 MATRIX_COLS = (["branch_id", "branch_zh", "branch_level", "group", "county",
                 "register", "core9_branch", "part_rows_in_volumes"]
-               + [c for p in PARTS for c in (p[0] + "_state", p[0] + "_basis")])
+               + [c for p in PARTS for c in (p[0] + "_state", p[0] + "_basis", p[0] + "_keep_axis")])
 
 
 def rows_matrix():
@@ -433,6 +492,7 @@ def rows_matrix():
             st, basis = CELL[(pid, bid)]
             r[pid + "_state"] = st
             r[pid + "_basis"] = basis
+            r[pid + "_keep_axis"] = KEEP.get((pid, bid), "") if st == S else ""
         out.append(r)
     for bid, zh, grp, keys, county in EXTRA:
         r = {"branch_id": bid, "branch_zh": zh, "branch_level": "L3",
@@ -442,6 +502,7 @@ def rows_matrix():
             st, basis = CELL_X[(pid, bid)]
             r[pid + "_state"] = st
             r[pid + "_basis"] = basis
+            r[pid + "_keep_axis"] = KEEP.get((pid, bid), "") if st == S else ""
         out.append(r)
     return out
 
@@ -558,23 +619,170 @@ CONFLICTS = [
     ),
     dict(
         conflict_id="C-07", cross_volume="no",
-        topic="鞋履「可定」门槛：委托要求可定须有量法／量目出处，3 格退回半可定",
-        parts_involved="鞋履（九支 4 格可定 → 1 格）",
-        side_a_claim="本册 register-rule §三 的可定定义：≥1 条可引原句的结构描述，且**该轴量法或形制**有出处（形制轴不要求量目）",
-        side_a_value="按此定义，甸南／周城／凤羽／金华 4 格可定",
-        side_a_source="register-rule.md §三；本轮 v2 初判",
-        side_b_claim="委托 2026-12-26 追加门槛：鞋履列若判可定，必须给出该支系鞋的**可引原句与量法出处**，否则退回半可定（理由：鞋的 J2≈全库为零）",
-        side_b_value="周城／凤羽／金华 三格退回半可定；甸南保留（唯一有量目出处）",
-        side_b_source="协调者 msg_556c29372282（2026-12-26）；footwear-v1 size-ranges（SR21 vs SR25／本支 0 行）",
-        same_object="同一批证据、两套门槛：本册原定义属'形制出处'，委托新门槛属'量目出处'",
-        volume_owner="鞋履册（size-ranges 的零证据行决定了谁能过门槛）",
-        matrix_handling="鞋履列按委托门槛执行：**只甸南 1 格可定**（SR21 单列「鞋底厚」单位=层、量法=层数），周城（SR25 仅零行）／凤羽（0 行）／金华（0 行）退回半可定，basis 写明'无量目出处'；**其余四部件不适用该门槛**（否则鹤庆上衣、宾川上衣等零厘米可定格将同时失效，属另一次口径变更）",
-        upstream_status="不改；鞋履册 by-branch 原词不变",
-        reproducible="可：size-ranges.csv 逐支 grep 行数——heqing-diannan 3 行（SR21/22/23）、dali-zhoucheng 1 行（SR25 零证据）、eryuan-fengyu 0 行、jianchuan-jinhua 0 行",
-        settle_by="鞋履册补出任一支的底厚／鞋长量目后，该支可按本门槛重判；或委托方撤销该门槛，回到 register-rule §三 原定义",
-        note="这是**本册唯一一处对不同部件用不同门槛**的地方，出自委托指令而非本册自定；因此鞋履 1/24 可定率不能与其它部件直接比较，比较时必须带上这条。"
+        topic="C-07 结案：鞋履「可定」的部件门槛废止，改按轴型统一（量目型须量目出处／枚举型只须结构描述）",
+        parts_involved="全 5 部件 14 轴（原案只涉鞋履列 9 格）",
+        side_a_claim="v3 执行版：委托 2026-12-26 要求「鞋履列若判可定，必须给出该支系鞋的可引原句与量法出处」，否则退回半可定；据此周城／凤羽／金华 3 格退回（甸南有 SR21 保留）",
+        side_a_value="鞋履列 1／8／5／10（可定仅甸南）",
+        side_a_source="协调者 msg_556c29372282（2026-12-26 上午）；本册 v3 提交 67fbc62",
+        side_b_claim="2026-12-26 晚委托裁决：不按部件推广、也不按部件保留，改按轴型统一——量目型轴（值是一个尺寸或数的关系）判可定须有量目出处（写清量目名与量法）；枚举型轴（值是一个结构档位）不要求量目，只要求可引原句的结构描述。理由：一条「领型是立领」不会因库内没有领高厘米而失效；一条「围腰长 72 宽 96」若不说量的是通长还是下摆宽，本就不该判可定",
+        side_b_value="鞋履三格回可定（SH-1／SH-2 属枚举型）；全表可定 23 → 26，半可定 31 → 28",
+        side_b_source="协调者本轮指令（2026-12-26 晚）；本册 register-rule §三·二 与 build_tables.py AXIS_TYPES",
+        same_object="同一批证据、同一条可定定义：争议不在证据，而在「量法或形制有出处」的『或』字此前被读成『随便有一个就行』；本轮把它落到轴型上",
+        volume_owner="五册均涉；鞋履册 size-ranges 的零证据行只影响量目型轴（SH-3 帮高），不影响枚举型轴（SH-1 鞋头／SH-2 底结构）",
+        matrix_handling="全表按轴型重判：26 格可定，逐格把「支撑轴＋轴型＋量目出处」写入 <part>_keep_axis 列；**掉格 0 格**（23 格中 22 格原就靠枚举型轴站住，1 格靠已注明量目与量法的 AP-2）；**回格 3 格**（周城／凤羽／金华鞋，系撤掉部件门槛所致，与 v3「新证据所致升级」那一格无关）；扇形式／整幅式相邻矛盾格与跨册互证禁令照旧",
+        upstream_status="五册一字未改；鞋履册 by-branch 原词（含凤羽『弱（只到绣色）』）不变，不一致仍挂 C-06",
+        reproducible="可：part-axis-register.csv 的 axis_type 列（4 量目型／10 枚举型）；branch-part-matrix.csv 任一可定格看 <part>_keep_axis，含量目型者必带「量目：」「量法：」；鞋履列 grep SR25／本支 0 行仍为 0 条量目",
+        settle_by="已由委托方 2026-12-26 晚裁决（按轴型统一，本条目结案）；后续若需再动，只能动「轴型归类」本身，须逐轴复议并整表重算",
+        note="这是本册第一次把「可定」的过关条件写成可机器核的形式（轴型＋量目字段），也是唯一一处口径沿革被完整留档（v3 部件版 → v4 轴型版）。鞋履 4/24 可定率从此可与其他部件直比，但仍不得与 ready 混读。"
     ),
 ]
+
+
+# ------------------------------------------------- 四 · 村志稿逐句登记（v4）
+# 第六源 atlas-collection-r20-village-gazetteer 的 15 句，逐句登记：
+# 原句／页／能落层级／量目（若有）／evidence_grade；并标明是否够格进轴、不够格的原因。
+# 纪律：不新增支系（全部落 dali-zhoucheng）、不改任何旧判（本表只登记，不进矩阵 basis 的判定）。
+SP20_COLS = ["sentence_id", "village", "branch_id", "chapter", "book_page", "pdf_page",
+             "category", "level", "evidence_grade", "quant_value", "quant_unit",
+             "quote_zh", "can_land_level", "part_axis", "qualifies_for_axis",
+             "not_qualified_reason", "matrix_link", "note"]
+
+SP20 = [
+    dict(sentence_id="SP20-01", chapter="第六章 习俗·二、服饰", book_page="102", pdf_page="109",
+         category="服饰", quant_value="", quant_unit="",
+         quote_zh="衣对襟汗褂或中山装……内穿白衬衣一件，外披黑白、兰色于襟褂子三至五件（布纽扣三个一对，约四对），外套黑领褂一件，头上打白布包头（长二丈四尺，宽二尺，两头绣花，吊有玻璃圆珠，）大短裤一条（裤管约八至九寸）腿上打的是绣花绑腿（白布），系绣花拖鬃裤带，脚穿扎满红绒珠的芝麻草鞋（花线做的，有各种颜色的花草鞋），又称「凤凰头鞋」。",
+         part_axis="头帕 HW-1（缠法）／下装 TR-1（裤型）／鞋履 SH-1（头形）；另含 legwear 绑腿",
+         qualifies_for_axis="yes",
+         not_qualified_reason="",
+         matrix_link="已挂：zhoucheng 头帕／下装／鞋履三格 basis（v3 起）",
+         note="男子全套原句。「于襟」疑为「羊襟」、「拖鬃」二字待核，按扫描原样照录未改字；「三至五件」是件数（序数），本册无件数轴，不入轴值。"),
+    dict(sentence_id="SP20-02", chapter="第六章 习俗·二、服饰", book_page="102", pdf_page="109",
+         category="数量", quant_value="24／2", quant_unit="尺（长／宽）",
+         quote_zh="头上打白布包头（长二丈四尺，宽二尺，两头绣花，吊有玻璃圆珠，）",
+         part_axis="头帕 HW-1（附带量目：布幅长／宽）",
+         qualifies_for_axis="partial",
+         not_qualified_reason="量目是**布幅**（平铺长／宽），不是缠后高／径；缠后尺寸全库 unknown（SR21–SR24），故只能作 HW-1 的材质与用布量补证，不能支撑任何缠后量目",
+         matrix_link="已挂：zhoucheng 头帕格 basis（并写明『量的是布幅、不得与缠后高／径互推』）",
+         note="尺值不折算；「二丈四尺」按原句保留丈尺写法。"),
+    dict(sentence_id="SP20-03", chapter="第六章 习俗·二、服饰", book_page="102", pdf_page="109",
+         category="数量", quant_value="8—9", quant_unit="寸（裤管）",
+         quote_zh="大短裤一条（裤管约八至九寸）",
+         part_axis="下装 TR-1（附带量目：裤管宽）",
+         qualifies_for_axis="partial",
+         not_qualified_reason="本册未立「裤管宽／裤脚宽」轴（全库裤长亦 0 条），故该量目只作 TR-1 的补证；且量目是**裤管**不是裤长，不得相加相减",
+         matrix_link="已挂：zhoucheng 下装格 basis（并写明『量的是裤管、不是裤长』）",
+         note="区间原句，不改写为单值。"),
+    dict(sentence_id="SP20-04", chapter="第六章 习俗·二·服饰", book_page="102", pdf_page="109",
+         category="数量", quant_value="3—5", quant_unit="件（褂子）",
+         quote_zh="外披黑白、兰色于襟褂子三至五件（布纽扣三个一对，约四对）",
+         part_axis="上衣 JA-1（层次／件数）",
+         qualifies_for_axis="no",
+         not_qualified_reason="件数与纽扣对数是**序数／计数**，不是尺寸也不是结构档位；本册 14 轴无「件数」轴，故不入轴，只作 JA-1 层次描述的历史注记",
+         matrix_link="未挂（登记层：不进任何格 basis，以免改动旧判）",
+         note="件数与纽扣对数同句。"),
+    dict(sentence_id="SP20-05", chapter="第六章 习俗·二·服饰", book_page="102", pdf_page="109",
+         category="族属", quant_value="", quant_unit="",
+         quote_zh="这里的妇女服饰还一直保持着本民族的传统装束……最突出的就是头上的装束和围腰的变化，根据她们的服饰打扮可以判断出女人的大概年龄。",
+         part_axis="头帕 HW-1／围腰 AP-2（年龄分档元陈述）",
+         qualifies_for_axis="no",
+         not_qualified_reason="是**分档原则**的陈述（头饰与围腰随年龄变），无任何具体档位词、无结构词、无量目；只可作 age-marital 的元证据，不进轴",
+         matrix_link="未挂（登记层）",
+         note="「本民族」为原句族属表述，未写「白族」二字，按原样记。"),
+    dict(sentence_id="SP20-06", chapter="第六章 习俗·二·服饰", book_page="103", pdf_page="110",
+         category="服饰", quant_value="", quant_unit="（无 cm，仅相对长度档）",
+         quote_zh="女性从老到少一律都系围腰，少女们喜欢把围腰盖至膝盖以上……围腰带子用漂白布缝制，在围带上及边脚上还要用白丝线，绣上花样，如福寿花、万字花、石榴花、蝴蝶花、蜜蜂采图案。中年妇女的围腰则过膝，色彩由暖色转向冷色……老年妇女的围腰更长，一直没过小腿，而且是黑色或兰色。",
+         part_axis="围腰 AP-2（量目：长；量法：以膝上／过膝／过小腿为界的三级相对档）",
+         qualifies_for_axis="yes",
+         not_qualified_reason="",
+         matrix_link="已挂：zhoucheng 围腰格 basis（v3 起，本册唯一「新证据所致升级」）",
+         note="「蜜蜂采」原句疑脱「花」字，照录。无 cm，只支撑 AP-2 的「长」一项，不支撑分口比——若量目型轴被加严到须有数值，本句为首个失效处。"),
+    dict(sentence_id="SP20-07", chapter="第六章 习俗·二·服饰", book_page="103", pdf_page="110",
+         category="数量", quant_value="几尺（未给数）", quant_unit="尺（长，unknown）",
+         quote_zh="然后用一条很宽的几尺长的束腰带，将腰部紧紧束起，再系上围腰。",
+         part_axis="围腰 AP-2（附带量目：束腰带长）",
+         qualifies_for_axis="no",
+         not_qualified_reason="只给「几尺」不给实数，量目值 = unknown；按纪律不折算、不猜值，故不入轴（可作围腰系法的结构补证）",
+         matrix_link="未挂（登记层）",
+         note="「很宽」为定性词，无数值。"),
+    dict(sentence_id="SP20-08", chapter="第六章 习俗·二·服饰", book_page="103", pdf_page="110",
+         category="服饰", quant_value="", quant_unit="",
+         quote_zh="结婚后的妇女则是另一种发式。他们把头发分成三瓣，盘在后脑上成为挽髻，梳成皇后头，绾以鬃子或缠以黑色包头帕。",
+         part_axis="头帕 HW-1（缠法：缠以黑色包头帕；婚况档）",
+         qualifies_for_axis="yes",
+         not_qualified_reason="",
+         matrix_link="未挂（登记层：周城头帕已可定，本句不足以改变判，仅作婚况档补证）",
+         note="婚后发式与黑色包头帕；「鬃子」待核。"),
+    dict(sentence_id="SP20-09", chapter="第六章 习俗·二·服饰", book_page="103", pdf_page="110",
+         category="服饰", quant_value="", quant_unit="",
+         quote_zh="解放前中青年妇女的坎肩上缝花边，裤脚上也缝花边四串，裤子一般是红、绿色，老年妇女的衣服、裤管都较大，颜色不鲜，一般为兰、黑色。现在妇女的裤子与汉族妇女一样。",
+         part_axis="下装 TR-1（裤色／老年裤管较大）；坎肩花边属邻接件（不入 JA 系列轴）",
+         qualifies_for_axis="partial",
+         not_qualified_reason="裤侧只到颜色与「裤管较大」相对词，无裤型结构词（无直筒／大裆／阔腿）；坎肩是邻接件，按 C-02 不得挂到上衣轴；末句「现在与汉族妇女一样」是时段下限，不作形制",
+         matrix_link="未挂（登记层）",
+         note="「解放前」给出时段下限；末句为当代同化说明，一并照录不改。"),
+    dict(sentence_id="SP20-10", chapter="第六章 习俗·二·服饰", book_page="103", pdf_page="110",
+         category="服饰", quant_value="", quant_unit="",
+         quote_zh="定婚的女孩或已经结了婚的妇女则在右边裤子上拴一串银的鱼骨，或三条、五条不限，左手腕戴一只玉镯，这些都标志着她们已有了人家或结了婚了。",
+         part_axis="饰件（银鱼骨／玉镯，婚否标记）",
+         qualifies_for_axis="no",
+         not_qualified_reason="饰件不是五册任一部件轴的对象；本册无「饰件」轴，且「三条、五条不限」是计数不是尺寸",
+         matrix_link="未挂（登记层）",
+         note="「银的鱼骨」即前文「腌鱼骨」银饰，原件此处无「制」字。"),
+    dict(sentence_id="SP20-11", chapter="第五章 第一节 物质生活·穿着方面", book_page="69", pdf_page="76",
+         category="服饰", quant_value="", quant_unit="",
+         quote_zh="穿着方面：过去，人们还需要穿相当数量的自制土布服装，现在，已绝大部份购置衣料和成衣……服装的质地也从过去的布质面料转为化纤、毛料等。在服装样式上也有所变化：男子已不单纯穿中山装，而是热衷于西服、猎装、花格衫、牛仔裤等。",
+         part_axis="（无对应轴：面料／购置变迁）",
+         qualifies_for_axis="no",
+         not_qualified_reason="全句是 1980 年代**现状变迁叙述**，无一件的形制结构词；面料在本册无轴（五册亦无材质轴），故不入轴",
+         matrix_link="未挂",
+         note="「穿着方面」为段首标目；同段后半转写男子样式变化，另起一行照录。"),
+    dict(sentence_id="SP20-12", chapter="第五章 第一节 物质生活·穿着方面", book_page="69", pdf_page="76",
+         category="数量", quant_value="3—4", quant_unit="倍（造价／同料汉装）",
+         quote_zh="据调查，一件白族女装的造价相当于同等面料汉族服装的三倍到四倍。与服装相应的头饰和手饰也更加丰富，价格也更昂贵。",
+         part_axis="（无对应轴：造价比值）",
+         qualifies_for_axis="no",
+         not_qualified_reason="是**比值**（造价比），不是任何部件的尺寸或结构；本册无经济量轴，不入轴",
+         matrix_link="未挂",
+         note="唯一「女装成本」定量，为比值不是尺数。"),
+    dict(sentence_id="SP20-13", chapter="第五章 第一节 物质生活·穿着方面", book_page="70", pdf_page="77",
+         category="数量", quant_value="2500—2800", quant_unit="元（一双玉手镯）",
+         quote_zh="周城妇女的一双玉手镯价格最贵的可达2500元—2800元……一般青年妇女都有时装，她们经常换着穿。",
+         part_axis="（无对应轴：饰件价格）",
+         qualifies_for_axis="no",
+         not_qualified_reason="价格不是形制；且所记为 1980 年代币值，与形制判断无关",
+         matrix_link="未挂",
+         note="1980 年代价格；同一段接「居住方面」，服饰段至此结束。"),
+    dict(sentence_id="SP20-14", chapter="第六章 习俗·一、婚姻", book_page="78", pdf_page="85",
+         category="服饰", quant_value="", quant_unit="",
+         quote_zh="饭后，给姑娘送一付名叫腌鱼骨的银首饰和玉镯及其它礼物。",
+         part_axis="饰件（订婚馈赠）",
+         qualifies_for_axis="no",
+         not_qualified_reason="是**礼俗场景**（送什么），不是穿戴形制；无结构词、无量目、无部位",
+         matrix_link="未挂",
+         note="订婚馈赠首饰原句；「一付」为原书写法。"),
+    dict(sentence_id="SP20-15", chapter="第六章 习俗·二·服饰", book_page="101—102", pdf_page="108—109",
+         category="族属", quant_value="", quant_unit="",
+         quote_zh="周城的白族男子的服饰大体与汉族相同",
+         part_axis="（判断句，无部件）",
+         qualifies_for_axis="no",
+         not_qualified_reason="族属判断句，无任何结构描述；且句意与 SP20-01 的男子全套民族装并存冲突，本册并列记、不裁",
+         matrix_link="未挂",
+         note="该句跨页断开，后半在书页 102 起句「衣对襟汗褂或中山装」；此处只录完整可见的前半句。"),
+]
+
+
+def rows_sp20():
+    out = []
+    for d in SP20:
+        r = dict(d)
+        r["village"] = "周城"
+        r["branch_id"] = "dali-zhoucheng"
+        r["level"] = "村"
+        r["evidence_grade"] = "A"
+        r["can_land_level"] = "L3 支系行 dali-zhoucheng（九支口径内；村志主语即村，是本批唯一地名层级本身就落村的源）"
+        out.append(r)
+    return out
+
 
 CONFLICT_COLS = ["conflict_id", "cross_volume", "topic", "parts_involved",
                  "side_a_claim", "side_a_value", "side_a_source",
@@ -648,19 +856,68 @@ def check():
     # 相邻矛盾格照旧保留（C-03）
     assert CELL[("apron", "diannan")][0] == S and CELL[("apron", "heqing")][0] == S
 
-    # C-07：鞋履列只有甸南可定（唯一有量目出处 SR21）；周城/凤羽/金华退回半
-    assert CELL[("shoes", "diannan")][0] == S
-    for b in ("zhoucheng", "fengyu", "jinhua"):
-        assert CELL[("shoes", b)][0] == H, b
+    # v4 轴型统一后：鞋履列 4 格可定（SH-1／SH-2 为枚举型轴，不要求量目；C-07 部件门槛已废止）
+    for b in ("diannan", "zhoucheng", "fengyu", "jinhua"):
+        assert CELL[("shoes", b)][0] == S, b
     # SP20-06：周城围腰因村级 A 级三级长度档升可定（新证据，非口径放宽）
     assert CELL[("apron", "zhoucheng")][0] == S
     assert "SP20-06" in CELL[("apron", "zhoucheng")][1]
+
+    # 轴型（v4）：4 量目型／10 枚举型，且必在允许取值内
+    tt = {a["axis_id"]: a["axis_type"] for a in ax}
+    assert set(tt.values()) == {"量目型", "枚举型"}, tt
+    assert sum(1 for v in tt.values() if v == "量目型") == 4, tt
+    assert sum(1 for v in tt.values() if v == "枚举型") == 10, tt
+    assert [k for k, v in tt.items() if v == "量目型"] == ["AP-2", "JA-4", "JA-5", "SH-3"], tt
+    for a in ax:
+        assert a["axis_type_reason"].strip(), a["axis_id"]
+
+    # 逐格支撑轴：可定格必填、非可定格必空；轴必须属本部件；含量目型必带量目与量法
+    part_axes = {}
+    for a in AXES:
+        part_axes.setdefault(a["part"], set()).add(a["axis_id"])
+    for r in mx:
+        for p in PARTS:
+            st = r[p[0] + "_state"]
+            keep = r[p[0] + "_keep_axis"]
+            if st == S:
+                assert keep.strip(), (r["branch_id"], p[0])
+                ids = re.findall(r"(AP-[12]|JA-[1-5]|HW-[12]|TR-[12]|SH-[123])", keep)
+                assert ids, (r["branch_id"], p[0], keep[:30])
+                for i in ids:
+                    assert i in part_axes[p[0]], (r["branch_id"], p[0], i)
+                if "量目型" in keep:
+                    assert "量目：" in keep and "量法：" in keep, (r["branch_id"], p[0])
+            else:
+                assert keep == "", (r["branch_id"], p[0], keep[:20])
+
+    # 掉格 0、回格 3（v4）：全表可定 26
+    assert counts == {S: 26, H: 28, N: 18, Z: 48}, counts
+    # 周城围腰：靠 AP-2（量目型）单独站住，必须写明量目与量法
+    kz = KEEP[("apron", "zhoucheng")]
+    assert "AP-2 量目型" in kz and "量法：" in kz
+    assert CELL[("apron", "zhoucheng")][0] == S
+
+    # 村志稿逐句登记（v4）：15 句、编号连续、全部落周城、全 A 级
+    sp = rows_sp20()
+    assert len(sp) == 15, len(sp)
+    assert [x["sentence_id"] for x in sp] == ["SP20-%02d" % i for i in range(1, 16)]
+    for x in sp:
+        assert x["village"] == "周城" and x["branch_id"] == "dali-zhoucheng"
+        assert x["evidence_grade"] == "A"
+        assert x["qualifies_for_axis"] in {"yes", "partial", "no"}, x
+        if x["qualifies_for_axis"] != "yes":
+            assert x["not_qualified_reason"].strip(), x["sentence_id"]
+    q = sum(1 for x in sp if x["qualifies_for_axis"] == "yes")
+    assert q == 3, q          # 01／06／08 够格
+    used = [x["sentence_id"] for x in sp if x["matrix_link"].startswith("已挂")]
+    assert sorted(used) == ["SP20-01", "SP20-02", "SP20-03", "SP20-06"], used
 
     cf = CONFLICTS
     assert len(cf) == 7
     assert sum(1 for c in cf if c["cross_volume"] == "yes") == 3
 
-    print("ASSERT-OK axes=14 parts=5 rows=24 cells=120 states=%s cross_conflicts=3" % counts)
+    print("ASSERT-OK axes=14 (量目型4/枚举型10) parts=5 rows=24 cells=120 states=%s cross_conflicts=3 drops=0 regains=3" % counts)
 
 
 if __name__ == "__main__":
@@ -673,10 +930,13 @@ if __name__ == "__main__":
         write_csv("branch-part-matrix.csv", MATRIX_COLS, rows_matrix())
     elif arg == "conflicts":
         write_csv("conflicts.csv", CONFLICT_COLS, CONFLICTS)
+    elif arg == "sp20":
+        write_csv("sp20-sentence-register.csv", SP20_COLS, rows_sp20())
     elif arg == "all":
         write_csv("part-axis-register.csv", AXIS_COLS, rows_axis())
         write_csv("branch-part-matrix.csv", MATRIX_COLS, rows_matrix())
         write_csv("conflicts.csv", CONFLICT_COLS, CONFLICTS)
+        write_csv("sp20-sentence-register.csv", SP20_COLS, rows_sp20())
         check()
     else:
         print("用法: axis|matrix|conflicts|all|--check")
