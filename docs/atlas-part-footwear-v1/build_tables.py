@@ -898,7 +898,7 @@ def counts_for(branch):
 
 def w(name, header, rows):
     with open(os.path.join(D, name), "w", encoding="utf-8", newline="") as f:
-        wr = csv.writer(f, quoting=csv.QUOTE_MINIMAL)
+        wr = csv.writer(f, quoting=csv.QUOTE_MINIMAL, lineterminator="\n")
         wr.writerow(header)
         for r in rows:
             wr.writerow(r)
