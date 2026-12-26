@@ -1,0 +1,15 @@
+label_id,frame_id,object_no,object_visible_zh,item_name_on_label,ethnicity,gender,age_group,branch,village,era,material,collection_place,label_position,label_legible,read_basis,unknown_fields,note
+L01,R02,左1,红地挑花上衣+多色竖条彩带+黑裤的女装人台,剑川县傈僳族女性服饰,傈僳族,女,unknown,unknown,unknown,现代,unknown,剑川县,人台足前地面，深绿底白字小牌,yes,4064×3048 原图 6 倍放大后逐字辨读：品名 / 年 代：现代 / 征集地：剑川县,支系、村名、年龄组、材质,征集地只到县，未写村；支系未标
+L02,R02,右1,灰蓝布挑花上衣+彩带的男装人台,剑川县傈僳族男性服饰,傈僳族,男,unknown,unknown,unknown,现代,unknown,剑川县,人台足前地面，深绿底白字小牌,yes,同帧原图放大辨读：品名 / 年 代：现代 / 征集地：剑川县,支系、村名、年龄组、材质,同上；男女两签体例一致
+L03,R01,左1,蓝地白条纹布包头+立领条纹衫+宽腿裤人台,unknown,unknown,男,unknown,unknown,unknown,unknown,unknown,unknown,柜底右侧深绿小牌,no,原图 4–8 倍放大后仅存字形轮廓，字高不足，无法辨读,全部字段,不得据头饰/裤型反推族属；若需族属须另找馆方展签照片
+L04,R01,左2,彩虹挑花头饰+浅蓝长裙人台,unknown,unknown,女,unknown,unknown,unknown,unknown,unknown,unknown,柜底右侧深绿小牌,no,同上,全部字段,同上
+L05,R01,左3,蓝布圆口帽+白布衫+黑地蓝边长裙人台,unknown,unknown,女,unknown,unknown,unknown,unknown,unknown,unknown,柜底右侧深绿小牌,no,同上,全部字段,同上
+L06,R01,右1,壁挂式白地红挑花长袍（含花环头饰、绣花鞋）,unknown,unknown,女,unknown,unknown,unknown,unknown,unknown,unknown,柜底右侧深绿小牌,no,同上,全部字段,壁挂展开，非穿戴；袖型与袍长可见
+L07,R03,左1,白蓝条纹头帕+红色羊皮坎肩+蓝布挑花长衫人台,unknown,unknown,女,unknown,unknown,unknown,unknown,unknown,unknown,画面外（柜底未见牌）,no,牌不在画面内,全部字段,羊皮坎肩为目视材质，展签未验
+L08,R03,右1,蓝布对襟长衫+羊皮褂+黑布帽人台,unknown,unknown,男,unknown,unknown,unknown,unknown,unknown,unknown,画面外（柜底未见牌）,no,牌不在画面内,全部字段,羊皮褂毛面朝外，属目视
+L09,R04,1组3件,壁挂抱裙/背带/围裙,unknown,unknown,unknown,婴幼儿,unknown,unknown,unknown,unknown,unknown,柜内右下深绿小牌（仅在 8 倍放大下可见 8–9 个字形）,no,"字高不足，放大后无法辨读，疑含""剑川县……服饰""字样但不得据此填字段",全部字段,婴童构件柜全柜疑仅 1 牌统摄，未逐件设签
+L10,R04,2组4件,肚兜/围兜 4 件,unknown,unknown,unknown,婴幼儿,unknown,unknown,unknown,unknown,unknown,同上,no,同上,全部字段,同上
+L11,R04,3组4件,白布婴儿衫 4 件,unknown,unknown,unknown,婴幼儿,unknown,unknown,unknown,unknown,unknown,同上,no,同上,全部字段,同上
+L12,R04,4组3件,童帽 3 件（黑布帽/虎头帽/蓝顶帽）,unknown,unknown,unknown,儿童,unknown,unknown,unknown,unknown,unknown,同上,no,同上,全部字段,虎头帽不得据形制定族属
+L13,R04,5组7-8双,绣花童鞋,unknown,unknown,unknown,婴幼儿,unknown,unknown,unknown,unknown,unknown,同上,no,同上,全部字段,按双计，存在遮挡
+L14,R04,6组1件,白地绣花方巾（婴戏纹）,unknown,unknown,unknown,婴幼儿,unknown,unknown,unknown,unknown,unknown,同上,no,同上,全部字段,纹样内容为目视描述
