@@ -1,0 +1,24 @@
+{
+ "1280": {
+  "viewport": 1280,
+  "scrollWidth": 1280,
+  "clientWidth": 1280,
+  "scrollHeight": 15913,
+  "overflowX": false,
+  "tables": 9,
+  "rows": 122,
+  "images": 0,
+  "brokenImages": 0
+ },
+ "390": {
+  "viewport": 390,
+  "scrollWidth": 390,
+  "clientWidth": 390,
+  "scrollHeight": 31404,
+  "overflowX": false,
+  "tables": 9,
+  "rows": 122,
+  "images": 0,
+  "brokenImages": 0
+ }
+}
