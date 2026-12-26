@@ -1,0 +1,21 @@
+﻿cluster_id,county,town,cells,villages,occasion_mix,private_domain_share,no_source_kinds,missing_material,note
+RC-01,大理市,挖色镇,24,光邑村 / 大城村 / 康廊村 / 挖色村 / 海印村,其他明注:5 丧葬/孝服:5 日常:4 劳作/工艺:4 婚礼/回门:3 祭仪/供物:2 火把节:1,29%,image_no_caption:12 structural_no_public:7 occasion_mismatch:3 no_image:2,图注写村籍（图多有、村籍无）,私域格占 7/24
+RC-02,大理市,大理镇,20,才村 / 河矣城 / 马久邑村 / 龙龛村,劳作/工艺:3 其他明注:3 丧葬/孝服:3 祭仪/供物:3 绕三灵:2 日常:2 婚礼/回门:2 其他节庆:1 表演/舞台:1,30%,image_no_caption:7 structural_no_public:6 no_image:4 occasion_mismatch:3,图注写村籍（图多有、村籍无）,私域格占 6/20
+RC-03,大理市,上关镇,19,上关村（江尾街） / 沙坪村 / 河尾村,日常:3 劳作/工艺:3 其他明注:3 丧葬/孝服:3 祭仪/供物:3 婚礼/回门:2 开海节:1 火把节:1,32%,occasion_mismatch:6 structural_no_public:6 no_image:4 image_no_caption:3,图注写村籍（图多有、村籍无）,私域格占 6/19
+RC-04,云龙县,诺邓镇,14,天池村 / 诺邓村,火把节:2 日常:2 其他明注:2 丧葬/孝服:2 祭仪/供物:2 婚礼/回门:2 赶街/集市:1 劳作/工艺:1,29%,image_no_caption:10 structural_no_public:4,图注写村籍（图多有、村籍无）,私域格占 4/14
+RC-05,剑川县,金华镇,11,三河村 / 桑岭村,丧葬/孝服:2 祭仪/供物:2 婚礼/回门:2 火把节:1 日常:1 赶街/集市:1 劳作/工艺:1 其他明注:1,36%,no_image:6 structural_no_public:4 image_no_caption:1,图片（村级现场影像）+ 图注写村,私域格占 4/11
+RC-06,大理市,双廊镇,11,大建旁村 / 长育村 / 青山村,劳作/工艺:3 其他明注:3 日常:2 丧葬/孝服:2 祭仪/供物:1,27%,no_image:3 image_no_caption:3 structural_no_public:3 occasion_mismatch:2,图注写村籍（图多有、村籍无）,私域格占 3/11
+RC-07,云龙县,长新乡,7,大达村,火把节:1 日常:1 劳作/工艺:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1 婚礼/回门:1,29%,occasion_mismatch:5 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/7
+RC-08,宾川县,大营镇,7,萂村 / 萂村（黑家邑）,劳作/工艺:2 其他明注:2 日常:1 丧葬/孝服:1 婚礼/回门:1,14%,no_image:4 image_no_caption:2 structural_no_public:1,图片（村级现场影像）+ 图注写村,私域格占 1/7
+RC-09,大理市,喜洲镇,6,城北村 / 桃源村,婚礼/回门:2 日常:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1,33%,image_no_caption:4 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/6
+RC-10,大理市,湾桥镇,5,古生村,其他节庆:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1 婚礼/回门:1,40%,image_no_caption:3 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/5
+RC-11,兰坪县,营盘镇,5,黄梅村,日常:1 劳作/工艺:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1,40%,image_no_caption:3 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/5
+RC-12,祥云县,禾甸镇,5,大营村（七宣）,日常:1 劳作/工艺:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1,40%,image_no_caption:3 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/5
+RC-13,鹤庆县,金墩乡,5,化龙村,日常:1 劳作/工艺:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1,40%,occasion_mismatch:3 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/5
+RC-14,宾川县,鸡足山镇,5,沙址村（白草龙/寺前）,日常:1 劳作/工艺:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1,40%,no_image:3 structural_no_public:2,图片（村级现场影像）+ 图注写村,私域格占 2/5
+RC-15,弥渡县,密祉镇,5,文盛街（大寺街）,日常:1 劳作/工艺:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1,40%,no_image:3 structural_no_public:2,图片（村级现场影像）+ 图注写村,私域格占 2/5
+RC-16,大理市,银桥镇,4,西城尾村,其他明注:1 丧葬/孝服:1 祭仪/供物:1 婚礼/回门:1,50%,image_no_caption:2 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/4
+RC-17,兰坪县,金顶街道,4,文兴社区,日常:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1,50%,image_no_caption:2 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/4
+RC-18,剑川县,弥沙乡,4,弥井村,日常:1 劳作/工艺:1 丧葬/孝服:1 祭仪/供物:1,50%,occasion_mismatch:2 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/4
+RC-19,鹤庆县,草海镇,4,新华村,日常:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1,50%,image_no_caption:2 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/4
+RC-20,剑川县,沙溪镇,4,石龙村,劳作/工艺:1 其他明注:1 丧葬/孝服:1 祭仪/供物:1,50%,occasion_mismatch:2 structural_no_public:2,图注写村籍（图多有、村籍无）,私域格占 2/4
