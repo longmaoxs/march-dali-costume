@@ -1,0 +1,12 @@
+{
+ "frames": 11,
+ "grades": {
+  "A": 0,
+  "B": 6,
+  "C": 5
+ },
+ "candidates": 214,
+ "excluded": 203,
+ "sha": 19980,
+ "dhash": 16657
+}
