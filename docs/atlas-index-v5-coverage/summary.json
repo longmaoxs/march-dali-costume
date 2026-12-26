@@ -1,0 +1,244 @@
+{
+  "built_from": {
+    "v4_records": "docs/atlas-index-v4-coverage/records-v4.csv",
+    "v4_locations": "docs/atlas-index-v4-coverage/locations-v4.csv",
+    "v4_gaps": "docs/atlas-index-v4-coverage/gaps-priority-v4.csv",
+    "v4_unreachable": "docs/atlas-index-v4-coverage/unreachable-gaps.csv",
+    "lit": "atlas-evidence-index/docs/atlas-branch-history/literature-by-branch.tsv"
+  },
+  "lanes_total": 44,
+  "lanes_image": 25,
+  "lanes_no_image": 19,
+  "records_total": 2456,
+  "records_v4": 1916,
+  "records_v4_counted": 1811,
+  "r20_rows": 540,
+  "r20_counted": 475,
+  "records_counted": 2286,
+  "records_not_counted": 170,
+  "dup": {
+    "sha": 17,
+    "url": 6,
+    "dhash": 5
+  },
+  "not_counted_source": 37,
+  "locations": 133,
+  "cells_total": 72352,
+  "cells_evidence": 480,
+  "cells_evidence_v4only": 312,
+  "cells_zero": 71872,
+  "fallback_distribution": {
+    "county": 891,
+    "village": 534,
+    "unattributed": 371,
+    "town": 446,
+    "site": 44
+  },
+  "fallback_r20": {
+    "county": 202,
+    "town": 88,
+    "village": 148,
+    "site": 29,
+    "unattributed": 8
+  },
+  "fallback_by_grade": {
+    "county": {
+      "C": 705,
+      "D": 23,
+      "B": 132,
+      "A": 31
+    },
+    "village": {
+      "C": 90,
+      "B": 225,
+      "A": 213,
+      "D": 6
+    },
+    "unattributed": {
+      "D": 343,
+      "B": 15,
+      "A": 7,
+      "C": 6
+    },
+    "town": {
+      "C": 325,
+      "D": 7,
+      "B": 89,
+      "A": 25
+    },
+    "site": {
+      "C": 5,
+      "D": 12,
+      "A": 6,
+      "B": 21
+    }
+  },
+  "rule_distribution": {
+    "R6": 799,
+    "R2": 49,
+    "R7": 371,
+    "R5": 446,
+    "R1": 485,
+    "R4": 41,
+    "R3": 3,
+    "R8": 92
+  },
+  "rule_r20": {
+    "R6": 110,
+    "R5": 88,
+    "R1": 148,
+    "R3": 3,
+    "R8": 92,
+    "R7": 8,
+    "R4": 26
+  },
+  "unattributed_counted": 371,
+  "unreachable_total": 252,
+  "unreachable_r20": 169,
+  "unreachable_by_category": {
+    "caption_no_village": 189,
+    "site_not_in_village": 25,
+    "visitor_only": 14,
+    "no_such_occasion": 24
+  },
+  "gaps_actionable": 590,
+  "gaps_unreachable": 176,
+  "gaps_tier": {
+    "P1": 3,
+    "P2": 288,
+    "P3": 47,
+    "P4": 252
+  },
+  "gaps_filled_by_r20": 21,
+  "gaps_new_actionable": 135,
+  "v4_reference": {
+    "records_total": 1916,
+    "records_counted": 1811,
+    "cells_total": 57664,
+    "cells_evidence": 312,
+    "locations": 106,
+    "gaps_actionable": 594,
+    "unreachable": 83,
+    "unattributed": 363
+  },
+  "delta": {
+    "records_total": 540,
+    "records_counted": 475,
+    "cells_total": 14688,
+    "cells_evidence": 168,
+    "locations": 27,
+    "unattributed": 8
+  },
+  "saturage": {
+    "fill": {
+      "county": [
+        167,
+        9792,
+        1.71
+      ],
+      "town": [
+        132,
+        20128,
+        0.66
+      ],
+      "village": [
+        176,
+        39712,
+        0.44
+      ],
+      "site": [
+        5,
+        2720,
+        0.18
+      ]
+    },
+    "fill_v4": {
+      "county": [
+        101,
+        9792,
+        1.03
+      ],
+      "town": [
+        94,
+        20128,
+        0.47
+      ],
+      "village": [
+        115,
+        39712,
+        0.29
+      ],
+      "site": [
+        2,
+        2720,
+        0.07
+      ]
+    },
+    "r20_cells": 204,
+    "attempts": 207,
+    "filled": 38,
+    "no_source": 169,
+    "no_source_rate": 81.6,
+    "county_new": {
+      "大理州（县级未落）": 17,
+      "剑川县": 53,
+      "宾川县": 16,
+      "大理市": 190,
+      "漾濞县": 1,
+      "云龙县": 8,
+      "洱源县": 51,
+      "兰坪县": 5,
+      "怒江州（州外）": 17,
+      "未注": 8,
+      "鹤庆县": 34,
+      "贵州白族（州外）": 16,
+      "桑植县（湖南·州外）": 25,
+      "楚雄州（州外）": 1,
+      "保山市（州外）": 1,
+      "红河州（州外）": 1,
+      "海外馆藏（州外）": 30,
+      "昆明市（州外）": 1
+    },
+    "county_cand": {
+      "大理州（县级未落）": 35.6,
+      "剑川县": 527.4,
+      "宾川县": 15.9,
+      "大理市": 904.5,
+      "漾濞县": 2.1,
+      "云龙县": 51.3,
+      "洱源县": 125.1,
+      "兰坪县": 7.5,
+      "怒江州（州外）": 25.5,
+      "未注": 64.1,
+      "鹤庆县": 308.2,
+      "贵州白族（州外）": 53.9,
+      "桑植县（湖南·州外）": 87.1,
+      "楚雄州（州外）": 1.4,
+      "保山市（州外）": 1.4,
+      "红河州（州外）": 1.4,
+      "海外馆藏（州外）": 52.4,
+      "昆明市（州外）": 1.4
+    },
+    "r20_level": {
+      "county": 202,
+      "town": 88,
+      "village": 148,
+      "site": 29,
+      "unattributed": 8
+    },
+    "r20_village_share": 31.2,
+    "age_known": 24,
+    "angle_known": 212,
+    "r20_total": 475,
+    "village_cells": [
+      176,
+      39712,
+      0.44
+    ],
+    "town_cells": [
+      132,
+      20128,
+      0.66
+    ]
+  }
+}
