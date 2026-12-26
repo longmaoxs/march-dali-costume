@@ -1,0 +1,21 @@
+{
+  "1280": {
+    "height": 8773,
+    "h_overflow": false,
+    "anchors": 0,
+    "scripts": 0,
+    "ext_assets": 0,
+    "h2": 8,
+    "tables": 7
+  },
+  "390": {
+    "height": 16900,
+    "h_overflow": false,
+    "anchors": 0,
+    "scripts": 0,
+    "ext_assets": 0,
+    "h2": 8,
+    "tables": 7,
+    "stitched_segments": 5
+  }
+}
