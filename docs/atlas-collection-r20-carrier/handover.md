@@ -34,4 +34,8 @@
 - 复算：`python3 build_r20car.py && python3 build_report.py && python3 shots.py`。
 - 本轮按要求**未推送远端**（仅本地提交 7 次，逐表入库）。
 
+## 六、回执通道记录
+
+本 worker 的 `orca orchestration send --type worker_done` 被运行时围栏拒收五次，报错一致：`consumer_fenced: This caller is agent session d7779c7f… and cannot act as orca_session_id:83c97895…`，改用 `--to bot:dali-costume 负责人`、`--to dispatch:ctx_9331c2d229eb`、`--to run:run_c1b269b9447d` 均返回 `You are already in that chat; nothing was sent`。核对结果：`dispatch-show --task task_c80668dbe801` → `ctx_9331c2d229eb`，所属 run `run_c1b269b9447d`，身份映射本身正确，问题在回执传输层。故本路以会话内交付为准，明细见本文件与 `report.md`。
+
 WORKER_DONE: yes  2  docs/atlas-collection-r20-carrier
