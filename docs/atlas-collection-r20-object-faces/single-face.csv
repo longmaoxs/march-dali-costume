@@ -1,0 +1,10 @@
+holder,object_name_zh,reg_no,reg_no_status,page_url,n_images,what_page_gives,why_insufficient,code
+云南省博物馆,白族女子套装（头饰／上衣／褂／裤／围腰）,无,页面无馆藏号,https://www.ynmuseum.org/html/ethnic/2020/2/25/dcc4ce33-6064-4efb-85e3-5835a2697ce8.html,1,1 张整组陈列照＋逐件尺寸文字,单图，只能定到「大理地区」，无号无背视,SINGLE_IMAGE_NO_REG
+云南省博物馆,白族绣花背被,无,页面无馆藏号,https://www.ynmuseum.org/html/ethnic/2020/2/25/1ddd934f-5751-41ba-8718-768f24def7a5.html,1,1 张整幅平铺图＋规格行,单图且平铺，无正/侧/背,SINGLE_IMAGE_NO_REG
+云南省博物馆,白族绣花香包,无,页面无馆藏号,https://www.ynmuseum.org/html/ethnic/2020/2/25/0b1aec05-0d02-4f64-8e3e-2e3572f417b2.html,1,1 张器物图,单图；小件本无三面,SINGLE_IMAGE_NO_REG
+云南省博物馆,白族扎染,无,页面无馆藏号,https://www.ynmuseum.org/html/ethnic/2020/2/19/a6abf4fc-563d-48ce-b41a-22fa0766d49e.html,1,1 张工艺说明配图,单图，且为工艺演示照，非藏品正视,SINGLE_IMAGE_NO_REG
+云南民族博物馆,白族女服（大理中老年五件套）,无,页面无馆藏号,https://www.ynnmuseum.cn/collection-1/show-43.html,1,1 张五件套合影＋「云南大理 棉、丝绒质」,单图合影，五件互叠，无法逐件判面,SINGLE_IMAGE_NO_REG
+云南民族博物馆,白族女服（兰坪勒墨人，麻、贝质）,无,页面无馆藏号,https://www.ynnmuseum.cn/collection-1/show-44.html,1,1 张九件合影＋产地质地,单图合影，同上,SINGLE_IMAGE_NO_REG
+V&A,彝族男子节日套装 FE.263:1 to 3-2018,FE.263:1 to 3-2018,有号,https://collections.vam.ac.uk/item/O1460569/,6,6 图：三件各正背平铺,多图但全为平铺，0 个严格面；且六图分属三件，单件同一性未逐件编号,MULTIVIEW_NO_FACE
+SMVK,白族扎染布 2012.02.0001,2012.02.0001,有号,https://samlingar.varldskulturmuseet.se/object/2403125,4,4 图：整幅平铺＋3 局部,多图但为织物平铺，无面可言,MULTIVIEW_NO_FACE
+SMVK,白族扎染布 2012.02.0002,2012.02.0002,有号,https://samlingar.varldskulturmuseet.se/object/2403126,5,5 图：整幅平铺＋4 局部,同上,MULTIVIEW_NO_FACE

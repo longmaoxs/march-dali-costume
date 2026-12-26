@@ -1,0 +1,28 @@
+{
+  "objects_with_multiview": 7,
+  "objects_bai": 6,
+  "objects_yi": 1,
+  "views_total": 34,
+  "views_counted_as_face": 12,
+  "distinct_strict_faces": 10,
+  "objects_ge2_strict_faces": 4,
+  "objects_lt2_strict_faces": 3,
+  "dims_objects": 4,
+  "dims_values": 18,
+  "museum_verdicts": {
+    "MULTIVIEW_YES": 2,
+    "BLOCKED": 2,
+    "NO_OBJECT": 1,
+    "UNREACHABLE": 4,
+    "NO_PUBLIC_DB": 1,
+    "NO_MULTIVIEW": 3,
+    "NO_API": 1
+  },
+  "museums_audited": 14,
+  "single_face_rows": 9,
+  "net_new_objects": 7,
+  "net_new_wearable": 5,
+  "strict": 0,
+  "publishable": 0,
+  "as_of": "2026-12-26"
+}

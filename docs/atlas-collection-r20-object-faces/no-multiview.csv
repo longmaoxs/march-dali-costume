@@ -1,0 +1,15 @@
+holder_cn,holder_en,site,reach,images_per_object,supports_multiview,verdict,evidence,note
+英国维多利亚与艾尔伯特博物馆,V&A,collections.vam.ac.uk + api.vam.ac.uk,ok,4–6,yes,MULTIVIEW_YES,API museumobject 返回 images[] 数组，逐张可下 IIIF 原图；FE.148/149/150/151/263 均有 4–6 张,本轮唯一产出≥2 严格面的馆
+瑞典世界文化博物馆,SMVK / Världskulturmuseerna,samlingar.varldskulturmuseet.se,ok,1–9,yes,MULTIVIEW_YES,新站 /api/object/{id} 返回 images[]；白族仅 2 件（2012.02.0001/0002），各 4/5 张，但全为平铺＋局部,会多图，但白族对象是织物，无面；Lisu 130 件多图但征集地是缅甸 Kambaiti，超范围
+大英博物馆,British Museum,britishmuseum.org/collection,blocked-403,—,unknown,BLOCKED,curl 与抓取工具均被合规/Cloudflare 拦截（403）,未绕，记为不可核实
+大都会艺术博物馆,The MET,collectionapi.metmuseum.org,ok,0–19,yes,NO_OBJECT,Open Access API v1.1 可用；q=Yunnan 21 条、q=Bai costume 12 条，逐条查 additionalImages：无白族/云南民族服饰，只有大理国甲胄（2014.592，6 图）与彝族漆皮甲片（2001.632）,有强的多视角机制，但本轮对象里没有服装
+布鲁克林博物馆,Brooklyn Museum,brooklynmuseum.org,timeout,—,unknown,UNREACHABLE,连接超时（000）,未绕
+里特贝格博物馆,Museum Rietberg,rietberg.ch,ok,—,no,NO_PUBLIC_DB,官网仅机构页，未提供公开在线藏品库入口（collection.rietberg.ch 证书不匹配）,其中国收藏以古玉/青铜为主，无白族服饰
+凯布朗利博物馆,Musée du quai Branly,collections.quaibranly.fr,timeout,—,unknown,UNREACHABLE,连接超时（000）,未绕
+荷兰世界博物馆（莱顿）,Wereldmuseum Leiden,collectie.wereldmuseum.nl,ok,1,no,NO_MULTIVIEW,记录页 HTML 内 imageproxy 仅一个 filename，无画廊/无多图切换；Yunnan 64 条以照片为主,结构上不提供多视角
+皮特河博物馆,Pitt Rivers Museum,prm.ox.ac.uk/collections-online,ok,—,unknown,NO_API,在线藏品库为前端应用（#/search），未取得可编程检索接口，本轮未逐件核,未绕；未验证到白族服饰
+云南省博物馆,Yunnan Provincial Museum,ynmuseum.org,ok,1,no,NO_MULTIVIEW,白族 4 件逐页核：每页只有 1 张藏品图（其余为页眉/二维码素材）,也无一页给馆藏号
+云南民族博物馆,Yunnan Nationalities Museum,ynnmuseum.cn,ok,1,no,NO_MULTIVIEW,服饰类 show-43/44/45/46 逐页核：每页 1 张藏品图，另 3 张为全站共用模板图,服饰页无尺寸栏、无馆藏号
+大理州博物馆,Dali Prefecture Museum,dlzbwg.com,blocked-403,—,unknown,BLOCKED,官网 Cloudflare 403,未绕；其藏品页结构未知
+贵州省博物馆／贵州省民族博物馆,Guizhou Provincial Museum,gzmzbwg.com,dns-fail,—,unknown,UNREACHABLE,域名不可解析（上一轮为「维护中」）,未绕
+广西民族博物馆,Guangxi Museum of Nationalities,gxmzbwg.com,dns-fail,—,unknown,UNREACHABLE,域名不可解析；未检索到公开在线藏品库,其藏品多以官微图说发布，非可检索库
