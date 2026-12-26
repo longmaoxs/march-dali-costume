@@ -1,0 +1,68 @@
+{
+  "report": "docs/atlas-texts-r20-near-miss/report/index.html",
+  "report_sha256": "aef6bf0f9cc8dcbdada4dc7eb4489fbfc300996868cada76b63c834ab92511c8",
+  "csv_rows": {
+    "near-miss.csv": 46,
+    "patched.csv": 46,
+    "false-missing.csv": 5,
+    "criterion3-after.csv": 2072,
+    "results/read-log.csv": 46,
+    "results/pages-manifest.csv": 37
+  },
+  "by_result": {
+    "补成": 1,
+    "通述": 2,
+    "仍缺": 31,
+    "未核": 8,
+    "假缺": 4
+  },
+  "missing_element": {
+    "材质": 37,
+    "颜色": 9
+  },
+  "verbatim_checked_rows": 37,
+  "verbatim_checked_segments": 55,
+  "verbatim_failed": [],
+  "viewports": {
+    "1280": {
+      "docScrollW": 1280,
+      "docClientW": 1280,
+      "wideEls": [],
+      "ext": [],
+      "scripts": 0,
+      "tables": 3,
+      "bodyRows": [
+        46,
+        5,
+        37
+      ],
+      "screenshot": "report/acceptance/report-1280.png",
+      "no_h_overflow": true,
+      "no_external": true
+    },
+    "390": {
+      "docScrollW": 390,
+      "docClientW": 390,
+      "wideEls": [
+        "TABLE.",
+        "THEAD.",
+        "TR.",
+        "TH.",
+        "TH."
+      ],
+      "ext": [],
+      "scripts": 0,
+      "tables": 3,
+      "bodyRows": [
+        46,
+        5,
+        37
+      ],
+      "screenshot": "report/acceptance/report-390.png",
+      "no_h_overflow": true,
+      "no_external": true
+    }
+  },
+  "fails": [],
+  "pass": true
+}
