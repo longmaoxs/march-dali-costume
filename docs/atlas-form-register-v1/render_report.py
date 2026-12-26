@@ -31,9 +31,11 @@ MX = load("branch-part-matrix.csv")
 CF = load("conflicts.csv")
 
 COUNTS = {}
+RC = {}
 for r in MX:
     for p, _ in PARTS:
         COUNTS[r[p + "_state"]] = COUNTS.get(r[p + "_state"], 0) + 1
+    RC[r["register"]] = RC.get(r["register"], 0) + 1
 
 
 def esc(s):
@@ -115,11 +117,12 @@ def matrix_table():
         cells = "".join(
             '<td class="st %s"><div>%s</div><div class="ref">%s</div></td>'
             % (cls[r[p + "_state"]], esc(r[p + "_state"]),
-               esc(refs(r[p + "_basis"])) or "（缺册）")
+               esc(refs(r[p + "_basis"])) or "（见下节 basis）")
             for p, _ in PARTS)
-        rows.append("<tr><th>%s<br><span style='font-weight:400;color:#5b5b66;font-size:11.5px'>%s</span></th>%s</tr>"
-                    % (esc(r["branch_zh"]), esc(r["group"]), cells))
-    return ('<table><thead><tr><th>支系</th>%s</tr></thead><tbody>%s</tbody></table>'
+        tag = "" if r["register"] == "九支合册" else " · 扩支"
+        rows.append("<tr><th>%s<br><span style='font-weight:400;color:#5b5b66;font-size:11.5px'>%s%s｜%s</span></th>%s</tr>"
+                    % (esc(r["branch_zh"]), esc(r["group"]), tag, esc(r["county"]), cells))
+    return ('<table><thead><tr><th>支系（口径｜县）</th>%s</tr></thead><tbody>%s</tbody></table>'
             % (head, "".join(rows)))
 
 
@@ -145,14 +148,16 @@ def axis_cards():
             '<div class="axis"><div class="hd">%s · %s <em>%s</em></div>'
             '<div class="def">%s</div>'
             '<div class="chips">%s</div>'
-            '<div class="kv"><i>有值支系</i> %s / 9　<i>量法</i> %s　<i>阻碍</i> %s</div>'
+            '<div class="kv"><i>有值支系（仅九支）</i> %s / 9　<i>量法</i> %s　<i>阻碍</i> %s</div>'
+            '<div class="kv"><i>口径</i> %s</div>'
             '<div class="kv"><i>上游叫法</i> %s</div>'
             '<div class="kv"><i>依据行号</i> %s</div>'
             '<div class="kv"><i>说明</i> %s</div></div>'
             % (esc(a["axis_id"]), esc(a["axis_zh"]), esc(a["part_zh"]),
                md(a["axis_definition"]), "".join(chips),
                esc(a["n_branch_with_value"]), esc(a["measure_noted"]),
-               esc(a["blockers"]), esc(a["upstream_axis_terms"]),
+               esc(a["blockers"]), esc(a.get("register_scope", "")),
+               esc(a["upstream_axis_terms"]),
                esc(a["evidence_refs"]), md(a["blocker_detail"])))
     return "".join(out)
 
@@ -187,38 +192,38 @@ HTML = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>五册形制进度表 · 部件×支系矩阵</title><style>%(css)s</style></head><body><div class="wrap">
 <h1>五册形制进度表 · 部件 × 支系矩阵</h1>
-<div class="sub">atlas-form-register-v1｜2026-12-26｜只整理不新采｜净新 0 幅｜strict 0 · publishable 0｜只用 evidence_grade</div>
+<div class="sub">atlas-form-register-v1（v2）｜2026-12-26｜只整理不新采｜净新 0 幅｜strict 0 · publishable 0｜只用 evidence_grade</div>
 <div class="rule"></div>
-<div class="meta"><b>一句话：</b>九支系 × 五部件＝45 格，四册已落盘的部分 36 格里有 <b>11 格可定</b>；
+<div class="meta"><b>一句话：</b>九支合册 9 行 ＋ 15 个扩支行 ＝ <b>24 行 × 5 部件 ＝ 120 格</b>，其中 <b>25 格可定</b>；
 可定的意思是"这句能引、换个人能复述"，<b>不是 ready（全库 ready 仍为 0）</b>，也<b>不是可画</b>。
-鞋履册未落盘，9 格记"缺册"，不代填。</div>
+鞋履册已于 2026-12-26 落盘，原 9 格"缺册"全部换成实判（可定 4／半 1／只有名 2／零 2）。</div>
 <div class="kpi">
-<div><b>%(c_a)s</b><span>可定（36 格中）</span></div>
+<div><b>%(c_a)s</b><span>可定（120 格中；九支 15＋扩支 10）</span></div>
 <div><b>%(c_b)s</b><span>半可定</span></div>
 <div><b>%(c_c)s</b><span>只有名无可核形</span></div>
 <div><b>%(c_d)s</b><span>零证据</span></div>
-<div><b>%(c_x)s</b><span>缺册（鞋履整列）</span></div>
-<div><b>12</b><span>轴（5 部件：2/5/2/2/1）</span></div>
+<div><b>14</b><span>轴（5 部件：2/5/2/2/3）</span></div>
+<div><b>%(c_r)s</b><span>行（九支 9｜扩支 15）</span></div>
 </div>
 
-<h2>一 · 支系 × 部件矩阵（45 格）</h2>
-<div class="note">每格只此四态＋一个缺册。依据见下节逐格 basis，全部可回到四册的行号。</div>
+<h2>一 · 支系 × 部件矩阵（24 行 · 120 格）</h2>
+<div class="note">每格只此四态（可定／半可定／只有名无可核形／零证据）。依据见下节逐格 basis，全部可回到五册的行号。支系名下小字：组｜口径｜县；非九支的行标"扩支"。</div>
 %(matrix)s
 
-<h2>二 · 逐格依据全文（45 格，可复核）</h2>
+<h2>二 · 逐格依据全文（120 格，可复核）</h2>
 <div class="note">表内每格下方小字是行号摘录；本节是同一依据的完整句子。</div>
 %(basis)s
 
-<h2>三 · 部件 × 轴登记（12 轴）</h2>
-<div class="note">九列是「该支系在这一轴有没有值」：文＝原文原句，物＝器物著录，照＝可判影像，—＝无。</div>
+<h2>三 · 部件 × 轴登记（14 轴）</h2>
+<div class="note">九列是「该九支系在这一轴有没有值」：文＝原文原句，物＝器物著录，照＝可判影像，—＝无。扩支 15 支的轴级依据不并入此表，逐格见上节 basis。</div>
 %(axes)s
 
-<h2>四 · 跨册冲突（3 处 + 1 处口径待核）</h2>
+<h2>四 · 冲突台账（6 条：跨册 3 ＋ 非跨册 3）</h2>
 %(conflicts)s
 
 <div class="foot">
 本页离线自包含：无外链、无 CDN、无图床、无脚本。<br>
-数据来源：part-axis-register.csv（12 行）／branch-part-matrix.csv（9 行 × 45 格）／conflicts.csv（4 行）。<br>
+数据来源：part-axis-register.csv（14 行）／branch-part-matrix.csv（24 行 × 120 格）／conflicts.csv（6 条）。<br>
 复现：python3 build_tables.py all → python3 render_report.py → python3 shoot.py
 </div>
 </div></body></html>
@@ -228,7 +233,7 @@ out = HTML % dict(css=CSS, matrix=matrix_table(), basis=matrix_basis(),
                   axes=axis_cards(), conflicts=conflict_cards(),
                   c_a=COUNTS.get("可定", 0), c_b=COUNTS.get("半可定", 0),
                   c_c=COUNTS.get("只有名无可核形", 0), c_d=COUNTS.get("零证据", 0),
-                  c_x=COUNTS.get("缺册", 0))
+                  c_r=len(MX))
 with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
     f.write(out)
 print("written report/index.html", len(out), "bytes")

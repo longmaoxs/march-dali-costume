@@ -1,7 +1,13 @@
 # -*- coding: utf-8 -*-
-"""五册形制进度表：按「部件×支系」把四册已落盘部件专档摊成矩阵。
+"""五册形制进度表：按「部件×支系」把五册部件专档摊成矩阵。
 
-数据即常量。只读上游四册的既有结论（人工摘录进常量），不自动跨册互证。
+v2（2026-12-26 第二轮）：
+  ① 九支合册口径不动，另把 15 个「有独立支系名的 L3」按 rule 扩进矩阵 → 24 行；
+  ② 鞋履册（jinhua-lane-academic/docs/atlas-part-footwear-v1）已落盘，9 格「缺册」换成实判，
+     鞋履轴由 1 轴扩为 3 轴（头形与翘／底结构／帮高与鞋口）；
+  ③ 新增 conflicts C-05（鞋履册船形 vs 翘头件名）与 C-06（本册判据与上游支系级状态词 7 处不一致）。
+
+数据即常量。只读上游各册的既有证据行（人工摘录进常量），不自动跨册互证。
 用法：
     python3 build_tables.py axis        # 只写 part-axis-register.csv
     python3 build_tables.py matrix      # 只写 branch-part-matrix.csv
@@ -11,6 +17,7 @@
 """
 import csv
 import os
+import re
 import sys
 
 D = os.path.dirname(os.path.abspath(__file__))
@@ -18,28 +25,53 @@ D = os.path.dirname(os.path.abspath(__file__))
 # ---------------------------------------------------------------- 九支系口径
 # 沿用 docs/atlas-branch-dossiers/README.md §二 九支系合册口径（不动上游）
 BRANCHES = [
-    ("yunlong", "云龙（含长新/关坪）", "G5 云龙山地", "yunlong-guanping; yunlong-heibupa; yunlong-baishi"),
-    ("diannan", "甸南（鹤庆·金墩）", "G2 鹤庆坝区（南）", "heqing-diannan"),
-    ("zhoucheng", "周城（大理）", "G1 洱海坝区", "dali-zhoucheng"),
-    ("xizhou", "喜洲（大理）", "G1 洱海坝区", "dali-xizhou"),
-    ("fengyu", "凤羽（洱源）", "G3 洱源坝区/高寒", "eryuan-fengyu"),
-    ("dengchuan", "邓川右所（洱源）", "G3 洱源坝区", "eryuan-dengchuan"),
-    ("heqing", "鹤庆（松桂六合，含甸北）", "G2 鹤庆坝区＋六合山区", "heqing-dianbei; heqing-liuhe"),
-    ("lanping", "兰坪（含拉玛/那马）", "G7 州外延伸（山区）", "lanping"),
-    ("jinhua", "金华（剑川）", "G4 剑川坝区", "jianchuan-jinhua"),
+    ("yunlong", "云龙（含长新/关坪）", "G5 云龙山地", "yunlong-guanping; yunlong-heibupa; yunlong-baishi", "云龙县"),
+    ("diannan", "甸南（鹤庆·金墩）", "G2 鹤庆坝区（南）", "heqing-diannan", "鹤庆县"),
+    ("zhoucheng", "周城（大理）", "G1 洱海坝区", "dali-zhoucheng", "大理市"),
+    ("xizhou", "喜洲（大理）", "G1 洱海坝区", "dali-xizhou", "大理市"),
+    ("fengyu", "凤羽（洱源）", "G3 洱源坝区/高寒", "eryuan-fengyu", "洱源县"),
+    ("dengchuan", "邓川右所（洱源）", "G3 洱源坝区", "eryuan-dengchuan", "洱源县"),
+    ("heqing", "鹤庆（松桂六合，含甸北）", "G2 鹤庆坝区＋六合山区", "heqing-dianbei; heqing-liuhe", "鹤庆县"),
+    ("lanping", "兰坪（含拉玛/那马）", "G7 州外延伸（山区）", "lanping", "兰坪县（州外）"),
+    ("jinhua", "金华（剑川）", "G4 剑川坝区", "jianchuan-jinhua", "剑川县"),
 ]
 BID = [b[0] for b in BRANCHES]
+
+# 扩支：五册 by-branch 里，除九支 12 行之外的 15 个有独立支系名的 L3 行。
+# 通层（dali-yunnan／yunlong-shandi／heqing-county／jianchuan-county）、
+# 地点行（dali-jiangwei-shaping／dali-taiyi／heqing-songgui-beiya）、
+# 域外参照与附录（taiyi-zheme／guizhou-ref／appendix-guizhou）一律不入矩阵，名单见 coverage-of-branches.md。
+EXTRA = [
+    ("jianchuan-sanhe", "剑川三河", "G4 剑川坝区", "jianchuan-sanhe", "剑川县"),
+    ("jianchuan-shaxi", "剑川沙溪（待考）", "G4 剑川坝区", "jianchuan-shaxi", "剑川县"),
+    ("eryuan-laping", "洱源腊坪", "G3 洱源（山地）", "eryuan-laping", "洱源县"),
+    ("eryuan-xishan-qiaohou", "洱源西山／乔后", "G3 洱源（山地）", "eryuan-xishan-qiaohou", "洱源县"),
+    ("dali-haidong", "大理海东", "G1 洱海坝区", "dali-haidong", "大理市"),
+    ("dali-wase", "大理挖色", "G1 洱海坝区", "dali-wase", "大理市"),
+    ("dali-yinqiao", "大理银桥／湾桥／凤仪（待考）", "G1 洱海坝区", "dali-yinqiao", "大理市"),
+    ("dali-shangguan", "大理上关／双廊", "G1 洱海坝区", "dali-shangguan", "大理市"),
+    ("binchuan", "宾川（含萂村）", "G6 宾川坝区", "binchuan", "宾川县"),
+    ("xiangyun", "祥云（禾甸／米甸）", "G6 州内其他", "xiangyun", "祥云县"),
+    ("midu", "弥渡", "G6 州内其他", "midu", "弥渡县"),
+    ("weishan", "巍山", "G6 州内其他", "weishan", "巍山县"),
+    ("yangbi", "漾濞", "G6 州内其他", "yangbi", "漾濞县"),
+    ("lijiang-jiuhe", "丽江九河", "G7 州外", "lijiang-jiuhe", "玉龙县（州外）"),
+    ("baoshan-ashizhai", "保山阿石寨", "G7 州外", "baoshan-ashizhai", "保山市隆阳区（州外）"),
+]
+XID = [b[0] for b in EXTRA]
 
 PARTS = [
     ("apron", "围腰", "jinhua-lane-academic/docs/atlas-part-apron-v1"),
     ("jacket", "上衣", "jinhua-lane-overseas/docs/atlas-part-jacket-v1"),
     ("headwrap", "头帕", "jinhua-lane-academic/docs/atlas-part-headwrap-v1"),
     ("trousers", "下装", "jinhua-lane-academic/docs/atlas-part-trousers-v1"),
-    ("shoes", "鞋履", "（缺册：atlas-part-shoes-v1 未落盘）"),
+    ("shoes", "鞋履", "jinhua-lane-academic/docs/atlas-part-footwear-v1"),
 ]
 
 # ------------------------------------------------------- 一 · 部件×轴登记表
 # value 取值：text / object / photo / text+photo / object+text / none
+# 九列只登记九支合册支；扩支 15 支的轴级有值不并入本表（见 register-rule.md §四·五）。
+REGISTER_SCOPE = "9 支合册（扩支 15 支不入本表，其逐格依据见 branch-part-matrix.csv 的 basis）"
 AXES = [
     dict(
         axis_id="AP-1", part="apron", axis_zh="外廓形",
@@ -140,7 +172,7 @@ AXES = [
         v={"heqing": "text", "zhoucheng": "text"},
         measure_noted="不适用（层数不入尺寸）",
         blockers="无证据;量法不明",
-        detail="甸北『24 纵子／365 圈』为象征数（EW01 系，两套说法并列）；周城青年/老年两档两形（EW25/EW26）。层数序列写得最细的是剑川三河『少幼单层／青少年双层／婚后八至十余层』（EW49–EW53），但**三河不在九支系口径内**，故不计入本矩阵。",
+        detail="甸北『24 纵子／365 圈』为象征数（EW01 系，两套说法并列）；周城青年/老年两档两形（EW25/EW26）。层数序列写得最细的是剑川三河『少幼单层／青少年双层／婚后八至十余层』（EW49–EW53），**三河不在九支系口径内**，本轮已按扩支规则收进矩阵（见 branch-part-matrix.csv），但不进本表九列。",
         refs="headwrap EW01,EW25,EW26,EW49–EW53; size-ranges SR21–SR24（缠后高/径全 unknown）",
     ),
     dict(
@@ -166,20 +198,43 @@ AXES = [
         refs="trousers size-ranges 束口行；gaps.md 缺口 1,3；by-branch:diannan/heqing",
     ),
     dict(
-        axis_id="SH-1", part="shoes", axis_zh="鞋头翘法",
-        definition="鞋头的上翘程度与形（翘尖／平头／勾头），以及鞋帮、鞋底的结构——本册**无法定义**，因部件册未落盘。",
-        upstream_terms="（无上游部件册可改写）",
-        upstream_files="（缺册）",
+        axis_id="SH-1", part="shoes", axis_zh="鞋头翘法（含头形）",
+        definition="鞋头的形（尖／圆／方／船形／凤头／兽面／分头）与上翘程度（高翅／微翘／平）。判据是原句有头形词或影像能辨鞋头。**「翘头」是结构轴取值，「船形」是型名，不互换；「圆口」是鞋口形，不入本轴。**",
+        upstream_terms="footwear-v1 variants V01 船形鞋（鞋头高翅）／V05 翘头平绣鞋／V07 凤头鞋／V08 分头鞋／V09 兽头童鞋",
+        upstream_files="footwear-v1/variants.csv、footwear-evidence.csv",
+        v={"diannan": "text", "fengyu": "photo"},
+        measure_noted="不适用（形制轴）",
+        blockers="仅描述;仅照片;支系未注",
+        detail="甸南『红色缎面绣花尖绑鞋』（FE03）＋『鞋似船形、三层牛皮底』（FE27/FE28）；凤羽『船形绣花鞋一对陈列：鞋头高翘成尖』（FE75，B 级逐帧）。全支系鞋长仍为 0（SR23/SR27）。**不得把「翘头」件直接算作船形鞋**（V05 note），见 conflicts.csv C-05。",
+        refs="footwear FE03,FE27,FE28,FE75; variants V01,V05,V07,V08; size-ranges SR23,SR27",
+    ),
+    dict(
+        axis_id="SH-2", part="shoes", axis_zh="鞋底结构",
+        definition="底的层数与材质（多层布底／千层底／三层牛皮／革底／平底／编结底）与底形。**层是层数不是厘米**；「鞋高」不是帮高，「鞋宽」不是鞋头宽。",
+        upstream_terms="footwear-v1 variants V01 布底／多层布底／甸南三层牛皮、V03 千层底、V05 多层布底（七／八层）、V12 编结底、V17 革底",
+        upstream_files="footwear-v1/variants.csv、size-ranges.csv（SR21）",
+        v={"diannan": "text", "zhoucheng": "text", "jinhua": "text", "lanping": "photo"},
+        measure_noted="部分（甸南三层为层数、金华千层底为形容，均不可折厘米；SR21 已把单位锁死在「层」）",
+        blockers="仅描述;仅照片;量法不明;支系未注",
+        detail="甸南『鞋底一般用三层牛皮制作』（FE27，A 级）；周城『布底绣花鞋』（FE07）；金华『千层底圆口绣花鞋』（FE20）；兰坪『白布鞋：白色鞋面、平底、无绣、鞋口低』（FE78）——但 FE78 拍摄地在泸水洛本卓（拉玛人、怒江州外），只作对照、不记到兰坪。**千层底与三层牛皮是底结构两极（多—少、布—皮），两侧都不可折厘米**（V03 note）。",
+        refs="footwear FE07,FE20,FE27,FE78; variants V03,V05,V17; size-ranges SR21,SR22",
+    ),
+    dict(
+        axis_id="SH-3", part="shoes", axis_zh="帮高与鞋口",
+        definition="鞋帮高（鞋口到鞋底）与鞋口形（敞口／低帮／剪刀口）。判据是原文有帮高值，或侧面影像能量鞋口到鞋底的距离。**「鞋高」是整高（含后跟护片），不得当帮高**；「靴」这一轴全库不成立。",
+        upstream_terms="footwear-v1 variants V13 靴（0 条）、V11 剪刀口、V01 低帮（敞口）",
+        upstream_files="footwear-v1/variants.csv、size-ranges.csv（SR29/SR30）",
         v={},
-        measure_noted="缺册",
-        blockers="无证据",
-        detail="鞋履部件册（atlas-part-shoes-v1）未落盘。库内只有 atlas-r20-torch/docs/atlas-texts-r20-shoes 一份**文本册**（shoe-forms/shoe-nouns/sizes），不是部件专档，按纪律不代填、不据它定义轴。",
-        refs="（缺册；仅记 atlas-r20-torch/docs/atlas-texts-r20-shoes 存在，不引用其数据）",
+        measure_noted="无（全库 0 条；SR29）",
+        blockers="无证据;量法不明",
+        detail="**全库鞋帮高 0 条**：CTCCC 第三值是「鞋高」（整高），不是帮高；照片又都无侧面（SR29）。靴（V13）之所以不能立，根在这里。唯一能替帮高的只有「敞口／低帮」两个定性词（FE78 系），不能读数。鞋跟高同样 0 条（SR30）。",
+        refs="footwear size-ranges SR16–SR20（鞋高≠帮高）、SR29、SR30；variants V11,V13",
     ),
 ]
 
 AXIS_COLS = (["axis_id", "part_id", "part_zh", "axis_no", "axis_zh", "axis_definition",
-              "axis_defined", "upstream_axis_terms", "upstream_files", "n_branch_with_value"]
+              "axis_defined", "upstream_axis_terms", "upstream_files", "n_branch_with_value",
+              "register_scope"]
              + ["v_" + b for b in BID]
              + ["measure_noted", "blockers", "blocker_detail", "evidence_refs"])
 
@@ -195,9 +250,10 @@ def rows_axis():
             "axis_id": a["axis_id"], "part_id": a["part"], "part_zh": part_zh,
             "axis_no": counter[a["part"]],
             "axis_zh": a["axis_zh"], "axis_definition": a["definition"],
-            "axis_defined": "yes" if a["part"] != "shoes" else "no",
+            "axis_defined": "yes",
             "upstream_axis_terms": a["upstream_terms"], "upstream_files": a["upstream_files"],
             "n_branch_with_value": sum(1 for b in BID if vals[b] != "none"),
+            "register_scope": REGISTER_SCOPE,
             "measure_noted": a["measure_noted"], "blockers": a["blockers"],
             "blocker_detail": a["detail"], "evidence_refs": a["refs"],
         }
@@ -214,7 +270,7 @@ N = "只有名无可核形"
 Z = "零证据"
 Q = "缺册"
 
-# 上面对照表按「元组顺序」不好读，改用显式字典，逐格给 state 与 basis。
+# 九支 × 四册（上一轮 36 格，逐格已写 basis 并验收；**本轮不动一格**，仅新增鞋履列）
 CELL = {
     ("apron", "yunlong"): (H, "关坪只有朵数/题材规矩，无一句写外廓（AE67–AE72）；黑布帕、白石各 0 条；云龙通层『等腰梯形』不得下沉（AE59–AE66）"),
     ("apron", "diannan"): (S, "上窄下宽＋长72/上口72/下口96＋镶边14或16，可引原句两稿（AE01–AE03）；图像仅 1 张群体低清"),
@@ -255,29 +311,139 @@ CELL = {
     ("trousers", "heqing"): (S, "甸北『宽腰大裆』（文献）＋『黑布宽腿裤』（照片），两词是否同版未注（TE01/TE33–TE36）；六合 0 条"),
     ("trousers", "lanping"): (Z, "0 条；馆藏百褶裙原注提到兰坪，但无征集卡，不据此记值"),
     ("trousers", "jinhua"): (N, "一条现代便服（浅蓝裤）、一条展示套（实穿待核），不能入传统裤计数（TE16/TE52–TE55）"),
+
+    # 鞋履（本轮新增：鞋履册已落盘）
+    ("shoes", "yunlong"): (Z, "三行全空：关坪 FE89 列「鞋」但鞋部不可判；黑布帕 FE33 绞腿槽位 src=unresolved（连穿不穿腿绑都无原文）；白石 0 条。通层「胶底绣花鞋」属 yunlong-shandi，不得下沉"),
+    ("shoes", "diannan"): (S, "FE03 红色缎面绣花尖绑鞋（B）；FE27 鞋底三层牛皮、鞋似船形（A）；FE28 船形三层牛皮底（B）。尖绑／鞋颜／三层牛皮三说并列不合并；全支鞋长 0（SR23）"),
+    ("shoes", "zhoucheng"): (S, "FE06 新娘绣花鞋（B）；FE07 新郎布底绣花鞋（B，SH-2 底材质有值）；FE08 老年分头鞋「形似小驳船」（B，名与喻不重合，不并入船形）。三名并存、零照零量（SR25）"),
+    ("shoes", "xizhou"): (Z, "0 条（周城属喜洲镇但支系另立，不得挪用）"),
+    ("shoes", "fengyu"): (S, "FE75（B 级逐帧）船形绣花鞋一对陈列：鞋头高翘成尖、鞋尾起立成尾扣、鞋口大敞、口沿缀银泡串（SH-1 有值）；FE12 只到绣色（C）；FE87 明写不作鞋证据。上游 by-branch 记『弱（只到绣色）』，不一致见 C-06"),
+    ("shoes", "dengchuan"): (N, "FE36（C）一帧里 1 只儿童绣花鞋＋8–9 只鞋垫：件数不可当双数、童鞋不入成人型谱"),
+    ("shoes", "heqing"): (N, "甸北 FE70 蹲姿只见鞋面（黑面有绣），鞋型与鞋底不可判；FE31 绑腿布属 legwear；六合 0 条"),
+    ("shoes", "lanping"): (H, "FE78（B）白布鞋多双：白面、平底、无绣、鞋口低——但拍摄地为泸水洛本卓（拉玛人、怒江州外），只能作对照、不记到兰坪"),
+    ("shoes", "jinhua"): (S, "FE20（B）千层底圆口绣花鞋（SH-2 底结构有专名）＋FE21 黑布鞋（C）；原为展签摘录、无鞋件近景；童鞋 FE71/FE72 单列不入成人型谱"),
 }
 
-STATE_COUNTS = {S: 0, H: 0, N: 0, Z: 0, Q: 0}
+# 扩支 15 支 × 5 部件（本轮新增 75 格）
+CELL_X = {
+    # 剑川三河
+    ("apron", "jianchuan-sanhe"): (H, "AE47–AE49『黑围腰＋蓝镶边＋淡蓝装饰＋前蓝后黑双飘带』系法最清楚，但无一句写外廓、无一分尺寸（腰带 2 米不属围腰）→ AP-1/AP-2 两轴皆无值"),
+    ("jacket", "jianchuan-sanhe"): (H, "J-034–J-036 内衣＋外衣、前短后长（JA-5 只到相对词档），领与袖型未写；PS-08 人台单面 3/4 侧"),
+    ("headwrap", "jianchuan-sanhe"): (S, "EW49/EW50/EW52/EW53 少幼单层兔耳／青少年双层环扎翻披／婚后八至十余层：缠法与层级两轴齐；层数是序数不入尺寸；中老年档缺老年原句"),
+    ("trousers", "jianchuan-sanhe"): (S, "TE17（B）『宽大的裤口和宽松的裤裆』TR-1 有值；TE43 群舞照只到前短后长下摆；TE18 落库说明误列「裙」而原句只有裤（skirt.md 记，不改上游）。上游 lower_state=半（因无数），不一致见 C-06"),
+    ("shoes", "jianchuan-sanhe"): (Z, "0 条（footwear by-branch：文0／照0／物0）"),
+    # 剑川沙溪
+    ("apron", "jianchuan-shaxi"): (H, "AE51 四人合影只记『下系围腰与绣花腰带』；j1_form=无、j3_image=弱（群体斜侧、肖像权 unknown）"),
+    ("jacket", "jianchuan-shaxi"): (H, "J-037–J-039 领褂＋右衽长袖、袖口有绣无道数（JA-1/JA-3 有值）；但支系本身标「待考」，归属缺硬要件"),
+    ("headwrap", "jianchuan-shaxi"): (S, "EW54 白语名「等尖等」：两块鱼形布缝合、两头两对钢丝绒球、挂纯银吉祥饰——缠法有结构词；无尺寸，E-P082 合影不可判"),
+    ("trousers", "jianchuan-shaxi"): (H, "TE19（矩阵 M03 行）只记『鞋裤／饰物全身』，衣物遮挡、远景不足定型；裤本身无句"),
+    ("shoes", "jianchuan-shaxi"): (H, "FE73 两女布鞋带绒球、绣面不可辨；FE83 仅露鞋尖／鞋跟（圆头、红色），C 级——头形可辨但不足以定鞋型"),
+    # 洱源腊坪
+    ("apron", "eryuan-laping"): (H, "AE58 一句展签『围腰＋护腰＋撑腰三级』，三级是否同物未定；无外廓、无尺寸"),
+    ("jacket", "eryuan-laping"): (H, "J-045 白色右衽上衣＋右衽比甲、领口滚黑边（JA-1 有值）；单句展签、零图零尺寸"),
+    ("headwrap", "eryuan-laping"): (N, "EW45 一句展签『头戴多层挑花带绒球包头』：层数、绒球数、底色全无 → 只有名"),
+    ("trousers", "eryuan-laping"): (N, "TE12『下身穿深色长裤』：只有颜色与「长裤」通名，无裤型结构词"),
+    ("shoes", "eryuan-laping"): (Z, "0 条（展签逐件列到「挑花飘带」就收尾，鞋省略；省缺不是否证）"),
+    # 洱源西山／乔后
+    ("apron", "eryuan-xishan-qiaohou"): (Z, "0 条（outfits 围腰槽位指向头巾来源 S003，实际无内容）"),
+    ("jacket", "eryuan-xishan-qiaohou"): (H, "J-046/J-047 右襟＋圆领＋长衣＋袖口花边四要素近齐，但单源二手汇编 C 级、零图"),
+    ("headwrap", "eryuan-xishan-qiaohou"): (S, "EW46/EW47『天蓝／浅绿底＋锯齿形彩线挑花边＋中间绣山花野草』三段布局可画，另『束发插银管再以黑布包头』；j1_form=有，尺寸与照片双空"),
+    ("trousers", "eryuan-xishan-qiaohou"): (H, "TE14（对照行，同时标 eryuan-xishan-qiaohou 与 baoshan-ashizhai）裤脚镶绣各色宽窄不同花边、有的束护腿：装饰位不是裤型、护腿属 legwear"),
+    ("shoes", "eryuan-xishan-qiaohou"): (N, "FE34 猪头／猫头童鞋（B，兽面工艺）＋FE51 制鞋工序：成人鞋 0，童鞋不入成人型谱"),
+    # 大理海东
+    ("apron", "dali-haidong"): (Z, "0 条（省博展签只存标题「海东老年赶会服」，正文缺）"),
+    ("jacket", "dali-haidong"): (Z, "0 条（只有 outfit 槽位 S006，无逐字原句）"),
+    ("headwrap", "dali-haidong"): (N, "EW31/EW32 鼓钉帽＋婚后挽髻罩网＋挑花帕＋老年蓝布帕外包黑宽檐帽，但 claims 全标「原句待补」不可引；E-L037 五名一物另有歧义"),
+    ("trousers", "dali-haidong"): (Z, "0 条（展签仅存标题，连裤还是裙都未注）"),
+    ("shoes", "dali-haidong"): (H, "FE22（A）鞋头高翅、以鞋体象木船得名，但句式为「盛行于大理海东、下关山区、洱源」的分布句；FE23 鸡冠／鱼型衍生无独立描述"),
+    # 大理挖色
+    ("apron", "dali-wase"): (Z, "0 条"),
+    ("jacket", "dali-wase"): (Z, "0 条（仅「挖色服饰」见于对比名单）"),
+    ("headwrap", "dali-wase"): (N, "EW35「凤点头」发式＋丝网罩＋绣花巾或黑布包头；条目自注「央视报道＋实拍，未取原文 URL」→ 不可引"),
+    ("trousers", "dali-wase"): (Z, "0 条"),
+    ("shoes", "dali-wase"): (H, "FE80（C）红色绣花鞋（多人），仅可辨色与平底，鞋头被护栏遮挡"),
+    # 大理银桥/湾桥/凤仪
+    ("apron", "dali-yinqiao"): (Z, "0 条（未查）"),
+    ("jacket", "dali-yinqiao"): (Z, "0 条（zero_evidence=yes；未查）"),
+    ("headwrap", "dali-yinqiao"): (Z, "0 条（j1_form=无（未查）；非「确认无」）"),
+    ("trousers", "dali-yinqiao"): (Z, "0 条（未查）"),
+    ("shoes", "dali-yinqiao"): (Z, "0 条（本册无鞋履证据）"),
+    # 大理上关/双廊
+    ("apron", "dali-shangguan"): (N, "AE42 展签一句『黑绣花镶边大围腰』：颜色＋镶边＋大小，无外廓句、无尺寸"),
+    ("jacket", "dali-shangguan"): (H, "J-061/J-062 蓝色右衽衬衣＋衽边花边；衣长 108／褂 61.5／摆 61 为 1950s 征集、村籍待核"),
+    ("headwrap", "dali-shangguan"): (N, "EW33/EW34 省博展签一句『头戴鱼尾帽』＋一条只证「老人头巾有绣」的踏访文字：帽名不是帕形"),
+    ("trousers", "dali-shangguan"): (S, "TE11（B）『下身穿绿色滚边阔腿裤，脚著绣花鞋』：TR-1 阔腿有值；上游 lower_state=未定（因一句），不一致见 C-06"),
+    ("shoes", "dali-shangguan"): (N, "FE09（B）『脚著绣花鞋』五字：品名，无结构"),
+    # 宾川
+    ("apron", "binchuan"): (H, "AE73/AE74 照片估算 40–46（人台摆拍，parts 未列 apron）；无文字描述、无量法"),
+    ("jacket", "binchuan"): (S, "J-052–J-054 绿色右衽长衣＋及肘短袖 7 段（JA-1/JA-3/JA-5），萂村另有『右衽斜襟短衣』；零厘米"),
+    ("headwrap", "binchuan"): (S, "EW80–EW83 新娘绣花勒子（缀红绿绒球、垂珠）＋节庆凤凰帽＋男子八角包头（白红金三色、前后饰金鸡孔雀）：三件不同物，性别列须分开"),
+    ("trousers", "binchuan"): (S, "TE23 绿色阔腿裤＋裤脚双五节芳草图案滚边（B）；TE24 萂村宽脚裤靛蓝／月白；TE42 省博人台照（C）"),
+    ("shoes", "binchuan"): (H, "FE11（B）『脚下常穿前端翘起的船形绣花鞋』头形与翘有值；FE69 人台照鞋头微翘；FE10 粉色缎面。上游记半（文—照最齐的一支），不一致见 C-06"),
+    # 祥云
+    ("apron", "xiangyun"): (Z, "0 条"),
+    ("jacket", "xiangyun"): (Z, "0 条（只有刺绣活动报道，无上衣）"),
+    ("headwrap", "xiangyun"): (Z, "0 条（未查到妇女头饰专文）"),
+    ("trousers", "xiangyun"): (Z, "0 条"),
+    ("shoes", "xiangyun"): (N, "FE15（C）「荷花绣鞋」与绣枕／帐沿／围腰并列在同一刺绣品目句里：鞋是绣品不是穿戴件"),
+    # 弥渡
+    ("apron", "midu"): (Z, "0 条"),
+    ("jacket", "midu"): (Z, "0 条（zero_evidence=yes）"),
+    ("headwrap", "midu"): (Z, "0 条（未查到妇女头饰专文）"),
+    ("trousers", "midu"): (Z, "0 条"),
+    ("shoes", "midu"): (Z, "0 条（本册无鞋履证据）"),
+    # 巍山
+    ("apron", "weishan"): (Z, "0 条"),
+    ("jacket", "weishan"): (Z, "0 条（zero_evidence=yes）"),
+    ("headwrap", "weishan"): (Z, "0 条（未查到妇女头饰专文）"),
+    ("trousers", "weishan"): (Z, "0 条"),
+    ("shoes", "weishan"): (Z, "0 条（本册无鞋履证据）"),
+    # 漾濞
+    ("apron", "yangbi"): (Z, "0 条"),
+    ("jacket", "yangbi"): (Z, "0 条（只有刺绣工艺与节庆，无上衣）"),
+    ("headwrap", "yangbi"): (Z, "0 条（未查到妇女头饰专文）"),
+    ("trousers", "yangbi"): (Z, "0 条"),
+    ("shoes", "yangbi"): (Z, "0 条（本册无鞋履证据）"),
+    # 丽江九河
+    ("apron", "lijiang-jiuhe"): (Z, "0 条（outfits 围腰槽位指向头饰来源）"),
+    ("jacket", "lijiang-jiuhe"): (Z, "0 条（zero_evidence=yes；库内九河材料全在头饰）"),
+    ("headwrap", "lijiang-jiuhe"): (S, "EW65/EW66 12 条彩布叠成头包、白线锁边、外覆深蓝挑花布、太阳穴贴太阳膏；未婚「册首巾／搿角子」、已婚「如㫃母尕椎」、13 岁成年礼（要述）；本支照片 0"),
+    ("trousers", "lijiang-jiuhe"): (Z, "0 条"),
+    ("shoes", "lijiang-jiuhe"): (Z, "0 条（本册无鞋履证据）"),
+    # 保山阿石寨
+    ("apron", "baoshan-ashizhai"): (H, "AE76 转述『青布、及地、三道海贝彩珠』：及地是长度档、彩珠是装饰，无外廓、无尺寸；州外"),
+    ("jacket", "baoshan-ashizhai"): (S, "J-063/J-064 对襟＋前齐腰后过膝＋臂套袖筒（JA-1/JA-3/JA-5 有值），C 级单句单源、零图零尺寸"),
+    ("headwrap", "baoshan-ashizhai"): (H, "EW68『用 7 米多的长白布或黑布作包头』：全库唯一米制体量，但白／黑两可、缠法未写；州外"),
+    ("trousers", "baoshan-ashizhai"): (H, "TE14（与洱源西山共用同句）裤脚镶绣花边＋束护腿：装饰位与 legwear，非裤型；单独引用会写成阿石寨本地记录"),
+    ("shoes", "baoshan-ashizhai"): (Z, "0 条（E-L046 一句只给「护腿」，legwear 不入鞋）"),
+}
+
+MATRIX_COLS = (["branch_id", "branch_zh", "branch_level", "group", "county",
+                "register", "core9_branch", "part_rows_in_volumes"]
+               + [c for p in PARTS for c in (p[0] + "_state", p[0] + "_basis")])
 
 
 def rows_matrix():
     out = []
-    for bid, zh, grp, keys in BRANCHES:
-        r = {"branch_id": bid, "branch_zh": zh, "group": grp, "part_rows_in_volumes": keys}
-        for pid, pzh, _ in PARTS:
-            if pid == "shoes":
-                st, basis = Q, "鞋履部件册未落盘（atlas-part-shoes-v1 缺）；不代填。库内 atlas-texts-r20-shoes 为文本册，非部件册"
-            else:
-                st, basis = CELL[(pid, bid)]
+    for bid, zh, grp, keys, county in BRANCHES:
+        r = {"branch_id": bid, "branch_zh": zh, "branch_level": "L3",
+             "group": grp, "county": county, "register": "九支合册",
+             "core9_branch": bid, "part_rows_in_volumes": keys}
+        for pid, _, _ in PARTS:
+            st, basis = CELL[(pid, bid)]
             r[pid + "_state"] = st
             r[pid + "_basis"] = basis
-            STATE_COUNTS[st] += 1
+        out.append(r)
+    for bid, zh, grp, keys, county in EXTRA:
+        r = {"branch_id": bid, "branch_zh": zh, "branch_level": "L3",
+             "group": grp, "county": county, "register": "扩支（单行支系）",
+             "core9_branch": "", "part_rows_in_volumes": keys}
+        for pid, _, _ in PARTS:
+            st, basis = CELL_X[(pid, bid)]
+            r[pid + "_state"] = st
+            r[pid + "_basis"] = basis
         out.append(r)
     return out
-
-
-MATRIX_COLS = (["branch_id", "branch_zh", "group", "part_rows_in_volumes"]
-               + [c for p in PARTS for c in (p[0] + "_state", p[0] + "_basis")])
 
 
 # ---------------------------------------------------------------- 三 · 冲突
@@ -293,12 +459,12 @@ CONFLICTS = [
         side_b_value="21.7 / 31.4 / 24.2（区间）",
         side_b_source="省博 2020 展 p07 单帧影像估算（600×900，R-A 面宽/口宽双锚）",
         same_object="上游判『不是同一件』：塔形高大于宽，影像宽 232 px > 高 208 px（比值 1.12）",
-        volume_owner="头帕册（邻接件登记，不入 V01–V05 帕类变体）；上衣册不涉冠",
+        volume_owner="头帕册（邻接件登记，不入 V01–V05 帕类变体）；上衣册不涉冠；鞋履册不涉",
         matrix_handling="周城头帕格记『可定』，但冠轴只到影像区间；40 cm 不得当周城冠尺寸使用，二者不互证、不平均、不替换",
         upstream_status="已写 docs/atlas-collection-r20-zhoucheng-crown/verdict.md §5 与 handover；本轮不改其 status",
         reproducible="可：grep 40 厘米 周城 → 只回 S-OBJ-ZC-05 一页；影像复算见 crown-dims.csv",
         settle_by="第二人独立复算 p07；或当代周城冠带尺实拍正/侧各一次；或省博该件藏品卡原件确认测量口径",
-        note="委托口径另给『弧冠 12—15』，本册在四册＋本仓 grep『弧冠』『12—15』均无命中（唯一命中是 V&A 角度不确定度 ±12–15°）。按可复核纪律，此处只登记可复现的对侧数值，不采用 12—15。"
+        note="委托口径另给『弧冠 12—15』，本册在五册＋本仓 grep『弧冠』『12—15』均无命中（唯一命中是 V&A 角度不确定度 ±12–15°）。按可复核纪律，此处只登记可复现的对侧数值，不采用 12—15。"
     ),
     dict(
         conflict_id="C-02", cross_volume="yes",
@@ -311,7 +477,7 @@ CONFLICTS = [
         side_b_value="（不存在的立领上衣）",
         side_b_source="同册 VL-02 note：『站领属本件，误挂到上衣会造出一个不存在的「立领上衣」』",
         same_object="同一件衣服的领，归属错位（不是两说对立）",
-        volume_owner="上衣册（vest-layer 专列）已纠；围腰册、头帕册不涉",
+        volume_owner="上衣册（vest-layer 专列）已纠；围腰册、头帕册、鞋履册不涉",
         matrix_handling="上衣·甸南的领式轴只取『方领』（上衣本体，J-001 系）；站领不入上衣领式轴，改记在坎肩件",
         upstream_status="上游已纠，本轮照抄，不重判",
         reproducible="可：vest-layer.csv 第 2–3 行；jacket-evidence.csv 无『立领』命中",
@@ -338,21 +504,57 @@ CONFLICTS = [
     ),
     dict(
         conflict_id="C-04", cross_volume="no",
-        topic="委托口径『弧冠 12—15』无可复现出处",
+        topic="委托口径『弧冠 12—15』无可复现出处（委托方已接受，此后不引用、不折中）",
         parts_involved="头帕（周城冠）",
-        side_a_claim="委托方给的『弧冠 12—15』",
-        side_a_value="12—15（单位未注）",
-        side_a_source="本轮任务书（非库内文件）",
+        side_a_claim="委托方给的『弧冠 12—15』（后经委托方确认：转述上游一句而未核出处）",
+        side_a_value="12—15（单位与量目均未注）",
+        side_a_source="2026-12-26 委托任务书（非库内文件）；同日委托方书面接受本册的『无可复现』判定",
         side_b_claim="库内可复现的弧面冠数值只有影像区间 21.7／31.4／24.2，文本侧只有 40／15 的塔形帽",
         side_b_value="21.7 / 31.4 / 24.2（区间）；40 / 15（另一件）",
         side_b_source="crown-dims.csv CD-01；verdict.md §3 表",
         same_object="无法判定：12—15 的量目（冠高？冠宽？冠围？）不明",
         volume_owner="头帕册／周城冠专项",
-        matrix_handling="不采用 12—15；矩阵只记可复现的影像区间，另在 README『口径待核』列出",
+        matrix_handling="不采用 12—15；矩阵只记可复现的影像区间。**委托方 2026-12-26 明确：此后只用 21.7／31.4／24.2 与 40／15，不再引用 12—15，也不允许与 40 折中。**",
         upstream_status="不涉及（上游无此数）",
         reproducible="否：grep -rn '弧冠' '12—15|12–15|12-15' 全仓无相关命中（唯一命中为 V&A 角度 ±12–15°）",
-        settle_by="请委托方给出 12—15 的出处文件与量目；否则本册按『无可复现』处理，不落数",
+        settle_by="已闭合：委托方接受本册判定，12—15 不再作为口径进入任何表",
         note="登记此条不为追责，只为让后来人不必再搜一遍；也防止有人把 12—15 与 40 折中成 26。"
+    ),
+    dict(
+        conflict_id="C-05", cross_volume="no",
+        topic="鞋履：船形（型名）对翘头（结构轴取值）——「翘头」件是否即船形鞋",
+        parts_involved="鞋履（同一部件，跨支系与跨馆藏）",
+        side_a_claim="「船形鞋」是一个型名：鞋头高翅＋鞋尾尾扣＋鞋帮全部刺绣，三项判据由 E-L026 一句一次给全（V01 立型）",
+        side_a_value="型名（V01，三项判据齐，底厚与帮高仍无量）",
+        side_a_source="footwear-v1 variants.csv V01；FE22/FE27/FE28/FE75",
+        side_b_claim="馆卡只写「翘头」的件（CTCCC 0011011000／0011131000／0011331000）：翘头是结构轴取值，不是型名",
+        side_b_value="翘头（圆钝微翘）／多层布底七—八层（V05 半立型）",
+        side_b_source="footwear-v1 variants.csv V05；size-ranges SR02–SR06、SR16–SR20",
+        same_object="不是同一判据层：一个是「型名」，一个是「结构取值」；同一件可以既有翘头又不叫船形",
+        volume_owner="鞋履册（V05 note 已写明「把『翘头』件直接算作船形鞋，是本册最要防的一步」）",
+        matrix_handling="鞋履格只用各支行自己的鞋本体句判 SH-1；**不把「翘头」馆藏件并入船形鞋，也不据「翘头」给某支系补形制**。馆藏件数值（SR02–SR06）支系未注，只进 L1 州域，不进任何支系格",
+        upstream_status="鞋履册已自警；本册只登记，不重判",
+        reproducible="可：variants.csv V01 与 V05 两行；SR02–SR06 支系一律『dali-yunnan（L1）』",
+        settle_by="若日后要合并，须先有一件同时有「船形」名与「翘头」量法注明的同件记录",
+        note="船形与凤头又是另一对（同轴「翘」不同量：高翅 vs 微翘，V07）——三个名不可互相顶替。"
+    ),
+    dict(
+        conflict_id="C-06", cross_volume="no",
+        topic="本册按证据行判定，与上游支系级状态词 7 处不一致（以证据行为准、不改上游、不互校）",
+        parts_involved="下装（2 处）／鞋履（5 处）",
+        side_a_claim="本册（按 register-rule §三 定义，从证据行判）",
+        side_a_value="三河下装=可定（TE17）；上关下装=可定（TE11）；周城鞋=可定（FE07 布底）；凤羽鞋=可定（FE75）；金华鞋=可定（FE20）；宾川鞋=半可定（FE11 是「常穿」句）；海东鞋=半可定（FE22 是分布句）",
+        side_a_source="本轮 branch-part-matrix.csv 对应格 basis",
+        side_b_claim="上游支系级状态词",
+        side_b_value="trousers by-branch：三河 lower_state=半／上关=未定；footwear by-branch：周城=半（三名并存）／凤羽=弱（只到绣色）／金华=半（新娘鞋有专名）／宾川=半（文—照最齐）／海东=半（判据齐但只到「盛行于」）",
+        side_b_source="trousers-v1/by-branch.csv、footwear-v1/by-branch.csv",
+        same_object="同一批证据行的两种表述层：证据行是原文级，by-branch 是摘要级",
+        volume_owner="下装册／鞋履册各自摘要行；本册只登记差异，不回写、不改 status",
+        matrix_handling="矩阵格一律以证据行（AE/J/EW/TE/FE）判并写进行号；by-branch 摘要词只作交叉核对，不一致处逐格在 basis 写明「上游记 X」",
+        upstream_status="不改；建议上游下一轮重跑 by-branch 摘要（本轮无权重跑）",
+        reproducible="可：逐条 grep 行号即可复核——TE17、TE11、FE07、FE75、FE20、FE11、FE22",
+        settle_by="上游 by-branch 重跑摘要；或本册下一轮按统一台阶重判旧 36 格（两者都不在本轮权限内）",
+        note="这不是争执对错：证据行没变，变的是「摘要一句话」与「矩阵一格」的判据粒度。列出来是为了让下一轮知道两套判据同时存在，别再拿摘要词当唯一依据。"
     ),
 ]
 
@@ -380,49 +582,59 @@ def write_csv(name, cols, rows, multivalue=()):
     print("written", name, len(rows), "rows")
 
 
+BADGE = re.compile(r"(AE[0-9]|J-[0-9]|EW[0-9]|TE[0-9]|FE[0-9]|SR[0-9]|VL-[0-9]|PS-[0-9]|R20OS-|E-[LEPM][0-9]|S-OBJ-)")
+
+
 def check():
     ax = rows_axis()
-    assert len(ax) == 12, len(ax)
+    assert len(ax) == 14, len(ax)
     assert [a["axis_id"] for a in ax] == ["AP-1", "AP-2", "JA-1", "JA-2", "JA-3", "JA-4",
-                                           "JA-5", "HW-1", "HW-2", "TR-1", "TR-2", "SH-1"]
-    # 每部件轴数
+                                           "JA-5", "HW-1", "HW-2", "TR-1", "TR-2",
+                                           "SH-1", "SH-2", "SH-3"]
     per = {}
     for a in ax:
         per[a["part_id"]] = per.get(a["part_id"], 0) + 1
-    assert per == {"apron": 2, "jacket": 5, "headwrap": 2, "trousers": 2, "shoes": 1}, per
-    # 每个 value 合法
+    assert per == {"apron": 2, "jacket": 5, "headwrap": 2, "trousers": 2, "shoes": 3}, per
     ok = {"text", "object", "photo", "text+photo", "object+text", "none"}
     for a in ax:
         for b in BID:
             assert a["v_" + b] in ok, (a["axis_id"], b, a["v_" + b])
-    # 有值支系数与列一致
-    for a in ax:
         n = sum(1 for b in BID if a["v_" + b] != "none")
         assert a["n_branch_with_value"] == n
-    # 缺册轴必须全 none
-    sh = [a for a in ax if a["part_id"] == "shoes"][0]
-    assert all(sh["v_" + b] == "none" for b in BID)
-    assert sh["axis_defined"] == "no"
+        assert a["axis_defined"] == "yes"
+    n = {a["axis_id"]: a["n_branch_with_value"] for a in ax}
+    assert n["SH-3"] == 0, n
+    assert n["SH-1"] >= 2 and n["SH-2"] >= 3, n
 
     mx = rows_matrix()
-    assert len(mx) == 9, len(mx)
+    assert len(mx) == 24, len(mx)
     assert len(mx[0]) == len(MATRIX_COLS)
-    # 45 格，且四态+缺册计数固定
-    cells = [(p[0], r["branch_id"]) for r in mx for p in PARTS]
-    assert len(cells) == 45
+    assert [r["branch_id"] for r in mx[:9]] == BID
+    assert [r["branch_id"] for r in mx[9:]] == XID
+    cells = 0
     counts = {}
-    for (pid, bid) in cells:
-        st = (Q if pid == "shoes" else CELL[(pid, bid)][0])
-        counts[st] = counts.get(st, 0) + 1
-    assert counts == {"可定": 11, "半可定": 10, "只有名无可核形": 7, "零证据": 8, "缺册": 9}, counts
-    # 四册 36 格必须无『缺册』
-    assert all(r[p[0] + "_state"] != Q for r in mx for p in PARTS if p[0] != "shoes")
+    for r in mx:
+        for p in PARTS:
+            st = r[p[0] + "_state"]
+            assert st in (S, H, N, Z), (r["branch_id"], p[0], st)
+            assert r[p[0] + "_basis"].strip(), (r["branch_id"], p[0])
+            counts[st] = counts.get(st, 0) + 1
+            cells += 1
+    assert cells == 120, cells
+    assert Q not in counts, counts
+    for r in mx:
+        for p in PARTS:
+            st, b = r[p[0] + "_state"], r[p[0] + "_basis"]
+            if st in (S, H):
+                assert BADGE.search(b), (r["branch_id"], p[0], st, b[:40])
+    # 相邻矛盾格照旧保留（C-03）
+    assert CELL[("apron", "diannan")][0] == S and CELL[("apron", "heqing")][0] == S
 
     cf = CONFLICTS
-    assert len(cf) == 4
+    assert len(cf) == 6
     assert sum(1 for c in cf if c["cross_volume"] == "yes") == 3
 
-    print("ASSERT-OK axes=12 parts=5 cells=45 states=%s cross_conflicts=3" % counts)
+    print("ASSERT-OK axes=14 parts=5 rows=24 cells=120 states=%s cross_conflicts=3" % counts)
 
 
 if __name__ == "__main__":
