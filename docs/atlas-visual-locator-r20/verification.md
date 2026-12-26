@@ -65,8 +65,8 @@ Q11 raw/taoyuan/i02.jpg   1080x1559 框 140,189,119,41 → 「周城村」→ �
 
 `report/index.html` 用本机 Chrome 无头渲染，整页截图：
 
-- 1280×900：`report/acceptance/report-1280.png`，`document.scrollWidth = 1280 = window.innerWidth`，无横向溢出；
-- 390×844：`report/acceptance/report-390.png`，`scrollWidth = 390 = innerWidth`，无横向溢出；三栏证据卡在 900px 以下折两栏、520px 以下单栏。
+- 1280×900：`report/acceptance/report-1280.jpg`，`document.scrollWidth = 1280 = window.innerWidth`，无横向溢出；
+- 390×844：`report/acceptance/report-390.jpg`，`scrollWidth = 390 = innerWidth`，无横向溢出；三栏证据卡在 900px 以下折两栏、520px 以下单栏。
 
 目视复核：标题、四枚指标卡、12 张证据卡（含 5 张现场裁图）、57 行台账、五条归因、边界段均正常显示，表格可横向滚动不撑破页面。
 
