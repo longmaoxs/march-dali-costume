@@ -5,14 +5,14 @@
 ## 方法
 
 - **1280**：`Google Chrome --headless=new --window-size=1280,9000 --hide-scrollbars --force-device-scale-factor=1 --screenshot`，再按内容包围盒裁掉底部空白（用背景色 `#faf8f4` 逐行扫描，取最后一个非背景行＋40px），得 `verification-1280.png`（**1280×4627**）。
-- **390**：Chrome headless 对 `--window-size=390` 会强制更大的最小布局宽度，故用 `_wrap390.html` 以 `<iframe width:390px>` 包裹同一页面，`onload` 时把 iframe 高度设为内部 `scrollHeight`，窗口取 390×14000、加 `--allow-file-access-from-files`（否则 `file://` 子文档不可读），截后按品红底 `#ff00ff` 定位内容边界裁切，得 `verification-390.png`（**390×6878**）。
+- **390**：Chrome headless 对 `--window-size=390` 会强制更大的最小布局宽度，故用 `_wrap390.html` 以 `<iframe width:390px>` 包裹同一页面，`onload` 时把 iframe 高度设为内部 `scrollHeight`，窗口取 390×14000、加 `--allow-file-access-from-files`（否则 `file://` 子文档不可读），截后按品红底 `#ff00ff` 定位内容边界裁切，得 `verification-390.png`（**390×6900**）。
 
 ## 结果
 
 | 视口 | 状态 | 检查项 |
 | --- | --- | --- |
 | 1280×4627 | 通过 | KPI 八卡一行自适应；3 张表均设 `colgroup` 百分比列宽、`table-layout:fixed`，无横向溢出、无单元格截断；长句在格内换行；层级、引文块、注记块正常 |
-| 390×6878 | 通过 | KPI 折为两列不溢出；3 张表在 `.scroll` 容器内横向滚动（表体 `min-width:820px`），**页面本身无横向溢出**（`body{overflow-x:hidden}`）；结论块、读图注记、缺口清单在 390 下完整可读 |
+| 390×6900 | 通过 | KPI 折为两列不溢出；3 张表在 `.scroll` 容器内横向滚动（表体 `min-width:820px`），**页面本身无横向溢出**（`body{overflow-x:hidden}`）；结论块、读图注记、缺口清单在 390 下完整可读 |
 
 ## 修过的问题
 

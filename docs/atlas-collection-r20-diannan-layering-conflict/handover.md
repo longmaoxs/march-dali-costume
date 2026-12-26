@@ -47,6 +47,6 @@
 - 只做净新记录，**入库图 0 幅**；`frames/` 6 张为核图工作副本，internal-only，不可分发。
 - `strict = 0`、`publishable = 0`，等级只用 `evidence_grade`（A 1／B 21／C 9）。
 - 未推送、未联系任何机构或作者、未登录、未绕墙；全部为公开页与库内快照的二次汇读。
-- 双视口验收见 `verification.md`（1280×4627 / 390×6878，均通过）。
+- 双视口验收见 `verification.md`（1280×4627 / 390×6900，均通过）。
 
 WORKER_DONE: yes  31  docs/atlas-collection-r20-diannan-layering-conflict
