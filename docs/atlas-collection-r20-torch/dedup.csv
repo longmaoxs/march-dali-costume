@@ -1,0 +1,3 @@
+cand_id,family_id,locality,occasion,pixel_size,near_distance,admitted,exclude_reason,record_id,sha_dhash
+C005,S01,剑川县（原文只标“剑川”）,节庆·火把节·器物（火把火头）,1000x750,19,no,与 atlas-index-v2b 历史账近重复（sha256 全等=True，dhash 汉明距=19）,,7871326060e8ca8c
+C025,S03,大理市喜洲镇周城村,节庆·火把节（儿童装）,400x600,17,no,与 atlas-index-v2b 历史账近重复（sha256 全等=True，dhash 汉明距=17）,,8c5c3da9d999c970
