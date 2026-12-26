@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R20 工匠口述原文台账</title>
+<style>
+:root{--ink:#1b2430;--sub:#5b6675;--line:#e2e6ec;--bg:#f6f7f9;--accent:#2b5c8a;--warn:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:15px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 64px}
+h1{font-size:22px;margin:0 0 6px;letter-spacing:.01em}
+.sub{color:var(--sub);font-size:13px;margin:0 0 20px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;padding:0;list-style:none}
+.stats li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px}
+.stats b{font-size:17px;color:var(--accent);margin-right:4px}
+h2{font-size:16px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h2 span{color:var(--sub);font-weight:400;font-size:13px;margin-left:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.q{margin:0 0 10px;font-size:15px;line-height:1.8}
+.q::before{content:"“";color:#b9c4d2;font-size:20px;margin-right:2px}
+.q::after{content:"”";color:#b9c4d2;font-size:20px;margin-left:2px}
+.who{font-size:13px;color:var(--ink);font-weight:600}
+.meta{font-size:12px;color:var(--sub);margin-top:2px}
+.tag{display:inline-block;font-size:11px;line-height:1.6;padding:1px 7px;border-radius:20px;
+ border:1px solid var(--line);color:var(--sub);margin-right:6px}
+.gA{border-color:#9dc0a0;color:#2f6b3a}.gB{border-color:#b9c4d2}.gC{border-color:#d9c3a3;color:#8a5a2b}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:13px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f0f3f7;font-weight:600;white-space:nowrap}
+.note{background:#fff;border:1px solid var(--line);border-left:3px solid var(--warn);
+ border-radius:8px;padding:12px 14px;font-size:13px;color:var(--sub)}
+@media (max-width:520px){
+ .wrap{padding:18px 14px 48px}
+ h1{font-size:19px}
+ .cards{grid-template-columns:1fr}
+ .card{padding:12px 13px}
+ .scroll table{min-width:660px}
+ .q{font-size:14.5px}
+}
+</style></head><body><div class="wrap">
+<h1>R20 工匠口述原文台账</h1>
+<p class='sub'>只收已公开发表的传承人口述；引号内为原文逐字照录；strict=0、publishable=0，仅用 evidence_grade。</p>
+<ul class='stats'>
+<li><b>74</b>条口述</li>
+<li><b>26</b>位说话人</li>
+<li><b>33</b>种出处</li>
+<li><b>17</b>条 A 级</li>
+</ul>
+<div class='note'>本页为 CSV 台账的只读预览，用于 1280 / 390 两档宽度核对排版；口径与判据以 voices.csv、review.csv、verification.md 为准。</div>
+<h2>六类分布</h2><div class='scroll'><table><thead><tr><th>类别</th><th>条数</th><th>说话人</th><th>级别构成</th><th>主要缺口</th></tr></thead><tbody>
+<tr><td>扎染</td><td>19</td><td>8</td><td>国家级9；州级2；市级2；省级3；非传承人3</td><td>缺当代“板蓝根发酵失败/靛缸失活”的抢救性口述；拆线时机的直接描述仅段银开2017年一处（未能在本次可核页面复核，暂未入表）。</td></tr>
+<tr><td>刺绣</td><td>28</td><td>10</td><td>县级3；市级2；省级20；非传承人3</td><td>凤羽布扎本轮只核到剑川布扎（同属布扎技艺），凤羽本地布扎传承人第一人称原文未取得。</td></tr>
+<tr><td>银饰</td><td>7</td><td>3</td><td>国家级4；省级3</td><td>“抽丝/拉丝”缺第一人称原文（仅学术论文有工序描述），錾刻与焊接有母炳林署名口述。</td></tr>
+<tr><td>缝制与量体</td><td>6</td><td>3</td><td>省级2；非传承人4</td><td>量体环节多为记者转述（“精准量体、定制版型”），缺裁缝本人逐字口述；工数仅张阿庆“两三天一套”为叙述、字勤飞为工价。</td></tr>
+<tr><td>穿戴规矩</td><td>7</td><td>7</td><td>国家级1；州级1；市级1；省级1；非传承人3</td><td>孝服等级（八尺/六尺、白孝/红孝/黄孝）仅有志书与论文叙述，未见具名说话人原文。</td></tr>
+<tr><td>忌讳与口彩</td><td>7</td><td>6</td><td>县级1；省级3；非传承人3</td><td>“不能穿什么”的明确禁忌语句稀缺，多为“寓意/辟邪”正向表述与数目规矩。</td></tr>
+</tbody></table></div>
+<h2>扎染<span>19 条 / 8 人</span></h2>
+<div class='cards'>
+<article class='card'>
+<p class='q'>板蓝根每年二三月下种，8月底、9月初收割，留下根，只割叶和茎，按比例加石灰、水，在松木缸里泡一周。泡制过程中每天要用染棒捣打，让水起泡，再沉淀、上架、去渣，反复几次，水分蒸发掉，蓝靛就做好了。手艺好的人100斤板蓝根能出30斤蓝靛，手艺差的也就出十五六斤。做得好的染料只要拿清水泡着，不脱水，可以用10多年。</p>
+<div class='who'>张仕绅　<span class='tag'>国家级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人（原周城民族扎染厂厂长）｜大理市喜洲镇周城村</div>
+<div class='meta'>张仕绅——最后一位用板蓝根染布的人｜贵州数字出版云村寨平台（人物志书稿）｜2016-12-01｜V001</div>
+</article>
+<article class='card'>
+<p class='q'>村里会弄板蓝根染料的，只有我一个人了。</p>
+<div class='who'>张仕绅　<span class='tag'>国家级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>张仕绅——最后一位用板蓝根染布的人｜贵州数字出版云村寨平台（人物志书稿）｜2016-12-01｜V002</div>
+</article>
+<article class='card'>
+<p class='q'>他们白天倒，我们就夜里去偷。把大粪扒开，拿桶装回来。</p>
+<div class='who'>张仕绅　<span class='tag'>国家级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>三代人的白族染坊：生死不离的扎染｜新浪财经（特稿，记者许伟明）｜2015-12-22｜V003</div>
+</article>
+<article class='card'>
+<p class='q'>毛毛虫、梅花、鱼……抓什么就扎什么，销路很好，一年的净利润最多可达140万。</p>
+<div class='who'>张仕绅　<span class='tag'>国家级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>三代人的白族染坊：生死不离的扎染｜新浪财经（特稿，记者许伟明）｜2015-12-22｜V004</div>
+</article>
+<article class='card'>
+<p class='q'>现在的扎染都用化学染料，不用植物染料，没意思了，我也老了。</p>
+<div class='who'>张仕绅　<span class='tag'>国家级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>张仕绅——最后一位用板蓝根染布的人｜贵州数字出版云村寨平台（人物志书稿）｜2016-12-01｜V005</div>
+</article>
+<article class='card'>
+<p class='q'>一件满意的作品经常需要花费几个月甚至更长时间才能完成，一步都不能错，不然颜色、层次就不对劲。</p>
+<div class='who'>段银开　<span class='tag'>国家级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人（璞真扎染博物馆）｜大理市喜洲镇周城村</div>
+<div class='meta'>白族扎染技艺国家级代表性传承人段银开——“染”出大理旅游好风景｜中国旅游报（人民日报客户端转载）｜2026-01-29｜V006</div>
+</article>
+<article class='card'>
+<p class='q'>创新很好，但不要丢了白族扎染千年手艺的根本，要坚持植物染，针法上要精进……</p>
+<div class='who'>段银开　<span class='tag'>国家级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>白族扎染技艺国家级代表性传承人段银开——“染”出大理旅游好风景｜中国旅游报（人民日报客户端转载）｜2026-01-29｜V007</div>
+</article>
+<article class='card'>
+<p class='q'>一直以来，我的生活和工作从来没有离开过扎染。</p>
+<div class='who'>段银开　<span class='tag'>国家级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>只此蓝白“长相守”｜大理融媒（稿源云岭先锋）｜2025-02-08｜V008</div>
+</article>
+<article class='card'>
+<p class='q'>扎染蓝白相间，就如同大理的洱海与苍山。希望通过我们的传承与努力，让更多人了解这一传承千年的传统技艺。</p>
+<div class='who'>段银开　<span class='tag'>国家级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>只此蓝白“长相守”｜大理融媒（稿源云岭先锋）｜2025-02-08｜V009</div>
+</article>
+<article class='card'>
+<p class='q'>白族扎染的花纹图案原本有2000多种，但为了迎合消费者喜好，市面上一度只剩17种图案。</p>
+<div class='who'>段树坤　<span class='tag'>省级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族扎染技艺省级代表性传承人（段氏扎染第十八代）｜大理市喜洲镇周城村</div>
+<div class='meta'>两代白族扎染传承人的“赋新”之路｜中国新闻网｜2020-07-13｜V010</div>
+</article>
+<article class='card'>
+<p class='q'>很多‘老外’拿着美金要买我们压箱底的扎染布，不少人不认识美金，都不敢接。</p>
+<div class='who'>段树坤　<span class='tag'>省级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族扎染技艺省级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>两代白族扎染传承人的“赋新”之路｜中国新闻网｜2020-07-13｜V011</div>
+</article>
+<article class='card'>
+<p class='q'>扎染是老祖宗留下的技艺，作为传承人，我们肩负着把这项技艺传承下去的责任。</p>
+<div class='who'>段树坤　<span class='tag'>省级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族扎染技艺省级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>扎染：蓝天白云在布面上起舞｜半月谈（中国青年网转载）｜2021-03-23｜V012</div>
+</article>
+<article class='card'>
+<p class='q'>老人们习惯靠经验创作，没有测试染料数据指标的技术，也没有系统总结过发酵时间等。不仅不好把控成品质量，也给传承带来了困难。</p>
+<div class='who'>张翰敏　<span class='tag'>州级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族扎染技艺州级代表性传承人（“蓝续”创始人）｜大理市喜洲镇周城村</div>
+<div class='meta'>扎染：蓝天白云在布面上起舞｜半月谈（中国青年网转载）｜2021-03-23｜V013</div>
+</article>
+<article class='card'>
+<p class='q'>扎染的意义是让我们思考人与自然怎么相处、人与人怎么相处、人与自己怎么相处。</p>
+<div class='who'>张翰敏　<span class='tag'>州级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族扎染技艺州级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>扎染：蓝天白云在布面上起舞｜半月谈（中国青年网转载）｜2021-03-23｜V014</div>
+</article>
+<article class='card'>
+<p class='q'>虽然染料不一样，但扎染的核心工艺扎花，这一技法没有变。</p>
+<div class='who'>张翔　<span class='tag'>市级（申报中）</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族扎染市级非遗申报人（张仕绅孙女）｜大理市喜洲镇周城村</div>
+<div class='meta'>张翔：将爷爷的扎染技艺用心传承下去｜大理白族自治州人民政府网（州文旅局）｜2020-11-19｜V015</div>
+</article>
+<article class='card'>
+<p class='q'>也不知道这样做对不对，但我一定努力将爷爷的扎染技艺用心传承下去，力争将过去出口时扎染上写的‘中国制造’，改写成‘中国创造’。</p>
+<div class='who'>张翔　<span class='tag'>市级（申报中）</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族扎染市级非遗申报人（张仕绅孙女）｜大理市喜洲镇周城村</div>
+<div class='meta'>张翔：将爷爷的扎染技艺用心传承下去｜大理白族自治州人民政府网（州文旅局）｜2020-11-19｜V016</div>
+</article>
+<article class='card'>
+<p class='q'>其实这些年，我们也培养了不少外面来学习的人，不知道为什么，离开了这里，就是没有能发展起来的。</p>
+<div class='who'>张人彪　<span class='tag'>非传承人（世家后人）</span><span class='tag gC'>C</span></div>
+<div class='meta'>原大理民族扎染厂厂长张仕绅长子（白族扎染世家）｜大理市喜洲镇周城村</div>
+<div class='meta'>白族扎染的“妈妈制造”：为爱守艺｜中国公益报道网｜2018-09-05｜V017</div>
+</article>
+<article class='card'>
+<p class='q'>摆着染缸和板蓝根染料桶，可能也只是作势营销而已。</p>
+<div class='who'>陈意辉　<span class='tag'>非传承人（染坊经营者）</span><span class='tag gB'>B</span></div>
+<div class='meta'>周城染坊经营者、张仕绅侄子（大学毕业返乡）｜大理市喜洲镇周城村</div>
+<div class='meta'>三代人的白族染坊：生死不离的扎染｜新浪财经（特稿，记者许伟明）｜2015-12-22｜V018</div>
+</article>
+<article class='card'>
+<p class='q'>弯弯的包头像洱海的新月，朴素雅致的绣花代表了上关的花，顶端洁白的缨须像苍山顶的白雪，耳际垂下的缨穗随风飘逸，这是下关的风。</p>
+<div class='who'>杨春燕　<span class='tag'>非传承人（合作社带头人）</span><span class='tag gC'>C</span></div>
+<div class='meta'>周城扎染合作社带头人（“妈妈制造”项目合作方）｜大理市喜洲镇周城村</div>
+<div class='meta'>白族扎染的“妈妈制造”：为爱守艺｜中国公益报道网｜2018-09-05｜V019</div>
+</article>
+</div>
+<h2>刺绣<span>28 条 / 10 人</span></h2>
+<div class='cards'>
+<article class='card'>
+<p class='q'>其他地区的白族妇女多数戴包头，但我们这边都戴‘盘盘帽’。</p>
+<div class='who'>杨文焕　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南白族刺绣云南省级代表性传承人（甸南新娘装制作技艺）｜鹤庆县金墩乡化龙村</div>
+<div class='meta'>雍容大气的鹤庆甸南白族服饰｜文旅头条｜2022-05-28｜V020</div>
+</article>
+<article class='card'>
+<p class='q'>这种帽子的帽口直径只有15厘米，所以戴帽的时候必须把头发盘起来，梳成发髻，再用长衣针把帽子固定在头上。</p>
+<div class='who'>杨文焕　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南白族刺绣云南省级代表性传承人｜鹤庆县金墩乡化龙村</div>
+<div class='meta'>雍容大气的鹤庆甸南白族服饰｜文旅头条｜2022-05-28｜V021</div>
+</article>
+<article class='card'>
+<p class='q'>我特别喜欢选择用丝线来绣制，因为绣出来的图案色彩更艳，更精致，但因为丝线很细，容易出现断裂和乱丝，所以现在使用棉线的人也很多，</p>
+<div class='who'>杨文焕　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南白族刺绣云南省级代表性传承人｜鹤庆县金墩乡化龙村</div>
+<div class='meta'>雍容大气的鹤庆甸南白族服饰｜文旅头条｜2022-05-28｜V022</div>
+</article>
+<article class='card'>
+<p class='q'>除新娘装之外，甸南白族日常服装的颜色经常根据年龄来进行搭配，年纪较长的多选择黑、蓝、灰的搭配组合，沉稳持重，而年纪较小的更喜欢搭配浅色，如红、蓝坎肩等，围腰上也会倾向于选择绿色、蓝色等浅色的滚边。</p>
+<div class='who'>杨文焕　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南白族刺绣云南省级代表性传承人｜鹤庆县金墩乡化龙村</div>
+<div class='meta'>雍容大气的鹤庆甸南白族服饰｜文旅头条｜2022-05-28｜V023</div>
+</article>
+<article class='card'>
+<p class='q'>新娘装是无论如何都要自己做的，由新郎家做好衣服后，送到新娘家完成剩下的刺绣部分。</p>
+<div class='who'>杨文焕　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南白族刺绣云南省级代表性传承人｜鹤庆县金墩乡化龙村</div>
+<div class='meta'>追风逐花 爱在大理｜鹤庆甸南，邂逅古老的白族新娘装｜云南网（腾讯新闻转载）｜2024-04-20｜V024</div>
+</article>
+<article class='card'>
+<p class='q'>新娘结婚当天穿的叫新娘装，结婚第二天回门穿的叫回门装，</p>
+<div class='who'>杨文焕　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南白族刺绣云南省级代表性传承人｜鹤庆县金墩乡化龙村</div>
+<div class='meta'>追风逐花 爱在大理｜鹤庆甸南，邂逅古老的白族新娘装｜云南网（腾讯新闻转载）｜2024-04-20｜V025</div>
+</article>
+<article class='card'>
+<p class='q'>这是按照鹤庆的非遗瓦猫做的布猫，这个瓶子寓意平平安安，葫芦寓意有福有禄……</p>
+<div class='who'>杨文焕　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南白族刺绣云南省级代表性传承人｜鹤庆县金墩乡化龙村</div>
+<div class='meta'>追风逐花 爱在大理｜鹤庆甸南，邂逅古老的白族新娘装｜云南网（腾讯新闻转载）｜2024-04-20｜V026</div>
+</article>
+<article class='card'>
+<p class='q'>传承不是原封不动封存，而是在保护中创新，让技艺活在当下。</p>
+<div class='who'>杨文焕　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南白族刺绣云南省级代表性传承人｜鹤庆县金墩乡化龙村</div>
+<div class='meta'>杨文焕：一针六十年，绣活白族魂｜云南网（稿源大理发布·筑乡人专栏）｜2026-09-15｜V027</div>
+</article>
+<article class='card'>
+<p class='q'>浅绿深绿薄荷绿，天青粉蓝月白绿，深紫浅紫深大红，金红白黄红水红……</p>
+<div class='who'>施达　<span class='tag'>县级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆县白族服饰（甸南白族刺绣）县级代表性传承人（00后“绣郎”）｜鹤庆县金墩乡邑头村</div>
+<div class='meta'>鹤庆“绣郎”施达——“00后”接过接力棒｜云南网（稿源大理日报）｜2024-01-15｜V028</div>
+</article>
+<article class='card'>
+<p class='q'>刚开始学习刺绣时，家人和朋友都不支持，大家觉得男生去学绣花是件很没出息的事情，学习之路上遇到了很大的阻力。但随着自己的坚持与努力，有更多的人通过精美的白族刺绣作品对我们民族和民族文化产生了兴趣、加深了了解，有更多的人通过刺绣摆脱了生活的窘境，开始增收致富，这些都让我觉得自己在做一件正确的事。</p>
+<div class='who'>施达　<span class='tag'>县级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆县白族服饰（甸南白族刺绣）县级代表性传承人｜鹤庆县金墩乡邑头村</div>
+<div class='meta'>鹤庆“绣郎”施达——“00后”接过接力棒｜云南网（稿源大理日报）｜2024-01-15｜V029</div>
+</article>
+<article class='card'>
+<p class='q'>这是一个我们甸南传统的儿童帽，这顶帽子中间是一个八卦，八卦太极旁边就是一个凤穿牡丹。凤穿牡丹完了之后，是一个葡萄，金桂、梅花、桃子，佛手、兰花，所以它是非常完美的一个图案聚集在这个帽子上面，也是寓意了非常完美的一个祝愿。</p>
+<div class='who'>施达　<span class='tag'>县级</span><span class='tag gC'>C</span></div>
+<div class='meta'>鹤庆县白族服饰（甸南白族刺绣）县级代表性传承人｜鹤庆县金墩乡邑头村</div>
+<div class='meta'>“00后”非遗传承人施达：让鹤庆甸南白族刺绣注入新生力量｜鹤庆融媒（网易号转载）｜2026-06-14｜V030</div>
+</article>
+<article class='card'>
+<p class='q'>刺绣不只是工艺品，它承载着挖色的历史文化、白族的历史文化。现在村里有200多名村民和我一起刺绣，大家不仅传承了技艺和文化，也增加了收入。</p>
+<div class='who'>李红桃　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣云南省级代表性传承人（挖色镇刺绣协会会长）｜大理市挖色镇</div>
+<div class='meta'>政协委员风采｜李红桃：助力白族刺绣产业发展｜大理融媒（腾讯新闻）｜2023-12-10｜V031</div>
+</article>
+<article class='card'>
+<p class='q'>绣的过程心情好坏都会体现在绣品上，所以每一件作品都独一无二</p>
+<div class='who'>李红桃　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣云南省级代表性传承人｜大理市挖色镇</div>
+<div class='meta'>这个洱海边的白族刺绣技艺传习所，托着“挖色绣娘”们的致富梦想｜大理非遗（搜狐号）｜2021-01-30｜V032</div>
+</article>
+<article class='card'>
+<p class='q'>方便自己，也方便其他人，大家聚到这里一起交流也方便</p>
+<div class='who'>李红桃　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣云南省级代表性传承人｜大理市挖色镇</div>
+<div class='meta'>这个洱海边的白族刺绣技艺传习所，托着“挖色绣娘”们的致富梦想｜大理非遗（搜狐号）｜2021-01-30｜V033</div>
+</article>
+<article class='card'>
+<p class='q'>我的奶奶、妈妈、姐姐都擅长刺绣，从小喜爱学习刺绣技艺，在这浓郁的刺绣文化氛围中，我耳濡目染，跟随长辈学习刺绣，勤学苦练，技艺渐精，十二岁就绣出了自己独特的刺绣作品，受到了家人和乡亲的好评。</p>
+<div class='who'>李红桃　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣云南省级代表性传承人（挖色镇妇联兼职副主席）｜大理市挖色镇</div>
+<div class='meta'>挖色镇的她力量，她故事（广播节目文稿）｜大理融媒（今日头条）｜2020-09-30｜V034</div>
+</article>
+<article class='card'>
+<p class='q'>白族刺绣会说话，每一种图案都有一种说法，挖色的白族刺绣根从传统，品类很多，仅仅帽子的种类就有九种。</p>
+<div class='who'>闫化兰　<span class='tag'>非传承人（高龄绣娘）</span><span class='tag gB'>B</span></div>
+<div class='meta'>挖色镇白族绣娘（82岁，为孙辈绣齐全套服饰）｜大理市挖色镇</div>
+<div class='meta'>大理白族刺绣：流动的风景 永远的乡愁｜中国文明网（稿源大理时讯数字报）｜2017-06-30｜V035</div>
+</article>
+<article class='card'>
+<p class='q'>我们挖色的妇女大部分都会绣花，而且绣得好。李红桃是其中绣得最好的一个，我们有哪里不会的都会咨询她，她也会很热心地教我们，教到我们听懂听明白为止。我们绣出的绣品还可以到街上销售，补贴家用。</p>
+<div class='who'>杨正芳　<span class='tag'>非传承人（村民）</span><span class='tag gB'>B</span></div>
+<div class='meta'>挖色村村民｜大理市挖色镇</div>
+<div class='meta'>政协委员风采｜李红桃：助力白族刺绣产业发展｜大理融媒（腾讯新闻）｜2023-12-10｜V036</div>
+</article>
+<article class='card'>
+<p class='q'>我从13岁就开始学习刺绣，打造这个展馆就是想要把我收集起来的刺绣摆出来让更多人看见。我们白族刺绣很多都是精品，像裹背、包头、围腰这些以前都是家家自己绣的，它承载着的既是白族的文化，也是家的情感。</p>
+<div class='who'>赵天鹅　<span class='tag'>市级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣市级代表性传承人（双廊绣缘合作社理事长）｜大理市双廊镇伙山村</div>
+<div class='meta'>免费开放！大理又添一非遗打卡点｜大理融媒（腾讯新闻/网易号）｜2026-08-11｜V037</div>
+</article>
+<article class='card'>
+<p class='q'>希望政府帮我们搭建销售的平台，帮我们尽力推广，毕竟我们白族的刺绣还是需要我们去传承，我们的刺绣也不赖，希望更多人能接受它。</p>
+<div class='who'>赵天鹅　<span class='tag'>市级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣市级代表性传承人（双廊绣缘合作社理事长）｜大理市双廊镇伙山村</div>
+<div class='meta'>期待！双廊倾力打造艺术小镇｜大理广播电视台（搜狐号）｜2019-09-01｜V038</div>
+</article>
+<article class='card'>
+<p class='q'>绣球寓意团圆、圆满，八卦寓意辟邪、保平安，猴子寓意机灵……各有各的寓意。</p>
+<div class='who'>赵怀珠　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族布扎云南省级代表性传承人（剑川）｜剑川县</div>
+<div class='meta'>“守”艺人｜赵怀珠：一双巧手，将布扎变成生活里的一景一物｜云南宣传网（学习强国云南平台）｜2023-11-21｜V039</div>
+</article>
+<article class='card'>
+<p class='q'>缝布扎要用艾草，五月端午割的艾草是最好的，放进布扎里，驱虫辟邪又清香。</p>
+<div class='who'>赵怀珠　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族布扎云南省级代表性传承人｜剑川县</div>
+<div class='meta'>“守”艺人｜赵怀珠：一双巧手，将布扎变成生活里的一景一物｜云南宣传网（学习强国云南平台）｜2023-11-21｜V040</div>
+</article>
+<article class='card'>
+<p class='q'>布扎剪了以后，要把它定形，缝好后塞入艾草，一边缝一边装，要凭手感，既不能松也不能紧……</p>
+<div class='who'>赵怀珠　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族布扎云南省级代表性传承人｜剑川县</div>
+<div class='meta'>“守”艺人｜赵怀珠：一双巧手，将布扎变成生活里的一景一物｜云南宣传网（学习强国云南平台）｜2023-11-21｜V041</div>
+</article>
+<article class='card'>
+<p class='q'>我现在年纪也大了，最想做的就是把手工艺传出去，不管是香包、猴子串还是以前不外传的太子帽系列，我都教出去，希望把老手艺留下来，让更多的妇女能够通过布扎得到收益。</p>
+<div class='who'>赵怀珠　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族布扎云南省级代表性传承人｜剑川县</div>
+<div class='meta'>大理守艺人——白族布扎及其传承人赵怀珠｜云南民族文化音像出版社｜2021-01-18｜V042</div>
+</article>
+<article class='card'>
+<p class='q'>小时候，我就对刺绣感兴趣。12岁时跟着我奶奶和姑姑学，之后我自己穿的衣服上的图案都是自己绣的。我一绣起花，就把操心烦恼的事情都忘记了。</p>
+<div class='who'>杨明祥　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣云南省级传承人（云龙关坪）｜云龙县关坪乡关坪村龙棚组</div>
+<div class='meta'>她们靠指尖技艺绣出“幸福花”｜云南网（稿源云龙县融媒体中心）｜2025-02-25｜V043</div>
+</article>
+<article class='card'>
+<p class='q'>单数绣花暗合白族‘崇阳尚奇’的古老哲学，三朵寓三阳开泰，七朵祈七星高照。</p>
+<div class='who'>杨明祥　<span class='tag'>省级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族刺绣云南省级传承人｜云龙县关坪乡关坪村龙棚组</div>
+<div class='meta'>云南云龙县：指尖绣出幸福花，致富路上甜蜜蜜｜中国农网（农民日报）｜2025-03-14｜V044</div>
+</article>
+<article class='card'>
+<p class='q'>不能让老手艺锁在箱底！</p>
+<div class='who'>杨明祥　<span class='tag'>省级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族刺绣云南省级传承人｜云龙县关坪乡关坪村龙棚组</div>
+<div class='meta'>云南云龙县：指尖绣出幸福花，致富路上甜蜜蜜｜中国农网（农民日报）｜2025-03-14｜V045</div>
+</article>
+<article class='card'>
+<p class='q'>以前我们就是农闲时候才做做刺绣补贴家用，现在我觉得可以把刺绣当成事业来做，把刺绣越做越好。</p>
+<div class='who'>杨文瑞　<span class='tag'>非传承人（绣娘）</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南刺绣传承群体成员（杨文焕之妹）｜鹤庆县金墩乡</div>
+<div class='meta'>传承创新 注入活力——大理大学艺术学院非遗“研培计划”回访【第二站】｜中国大理网（搜狐号）｜2018-08-24｜V046</div>
+</article>
+<article class='card'>
+<p class='q'>你走线时要注意，线要走直走平，花瓣要稍微再往外散开，这样才更好看……</p>
+<div class='who'>字勤飞　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣云南省级代表性传承人（云龙关坪）｜云龙县关坪乡新荣村</div>
+<div class='meta'>飞针走线下足绣花功 绣出民族团结进步花｜云南网｜2021-10-19｜V047</div>
+</article>
+</div>
+<h2>银饰<span>7 条 / 3 人</span></h2>
+<div class='cards'>
+<article class='card'>
+<p class='q'>任何手艺，要想做好，必须下苦功。将银锭用火炉加热，熔为银水，冷却后，用锤敲打成片。要敲打多少次？怕是10万次都不止。每一次敲打，都要把握好角度和力度，丝毫马虎不得。</p>
+<div class='who'>母炳林　<span class='tag'>国家级</span><span class='tag gA'>A</span></div>
+<div class='meta'>鹤庆银器锻制技艺国家级代表性传承人（新华村）｜鹤庆县草海镇新华村</div>
+<div class='meta'>【中国好手艺㉖】鹤庆银器（讲述人：母炳林）｜光明日报（光明网）｜2022-05-02｜V048</div>
+</article>
+<article class='card'>
+<p class='q'>錾刻，是银器初成其型后，用刻刀錾出花纹。如《论语》中所言，“工欲善其事，必先利其器”。齐备顺手的工具，是赋予银器“神韵”的关键。大到6米高的白族照壁，小到戒指，要用到不同尺寸的锤子、刻刀，我都是自己动手制作。</p>
+<div class='who'>母炳林　<span class='tag'>国家级</span><span class='tag gA'>A</span></div>
+<div class='meta'>鹤庆银器锻制技艺国家级代表性传承人｜鹤庆县草海镇新华村</div>
+<div class='meta'>【中国好手艺㉖】鹤庆银器（讲述人：母炳林）｜光明日报（光明网）｜2022-05-02｜V049</div>
+</article>
+<article class='card'>
+<p class='q'>以前，焊接全靠工匠用吹火筒人工加温。吹焊时，若银器受热不均，会前功尽弃。现在，以液化气加温，可以精准把握“火候”，焊接口也更平滑。</p>
+<div class='who'>母炳林　<span class='tag'>国家级</span><span class='tag gA'>A</span></div>
+<div class='meta'>鹤庆银器锻制技艺国家级代表性传承人｜鹤庆县草海镇新华村</div>
+<div class='meta'>【中国好手艺㉖】鹤庆银器（讲述人：母炳林）｜光明日报（光明网）｜2022-05-02｜V050</div>
+</article>
+<article class='card'>
+<p class='q'>2018年，我被评为第五批国家级非物质文化遗产传承人。如今，门下有200多名徒弟，还受邀在大学开设选修课呢。</p>
+<div class='who'>母炳林　<span class='tag'>国家级</span><span class='tag gA'>A</span></div>
+<div class='meta'>鹤庆银器锻制技艺国家级代表性传承人｜鹤庆县草海镇新华村</div>
+<div class='meta'>【中国好手艺㉖】鹤庆银器（讲述人：母炳林）｜光明日报（光明网）｜2022-05-02｜V051</div>
+</article>
+<article class='card'>
+<p class='q'>教会徒弟，饿不死师傅，我希望新华村的年轻匠人越来越多，把新华村的银器文化更好地传承下去，徒弟越多，师傅会更好过。</p>
+<div class='who'>寸光伟　<span class='tag'>省级</span><span class='tag gA'>A</span></div>
+<div class='meta'>鹤庆银器锻制技艺云南省级代表性传承人（新华村寸氏）｜鹤庆县草海镇新华村</div>
+<div class='meta'>鹤庆新华村：千年民艺传奇铸魂乡村振兴｜经济日报-中国经济网｜2018-10-19｜V052</div>
+</article>
+<article class='card'>
+<p class='q'>手工带着人的温度，代表着高品质。</p>
+<div class='who'>李福明　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆银器锻制技艺云南省级代表性传承人（“李小白”创始人）｜鹤庆县草海镇新华村</div>
+<div class='meta'>大理：“乡愁文化”绽放独特魅力｜云南文明网（稿源云南日报）｜2019-08-26｜V053</div>
+</article>
+<article class='card'>
+<p class='q'>在发展中传承、创新和总结。</p>
+<div class='who'>李福明　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆银器锻制技艺云南省级代表性传承人｜鹤庆县草海镇新华村</div>
+<div class='meta'>大理：“乡愁文化”绽放独特魅力｜云南文明网（稿源云南日报）｜2019-08-26｜V054</div>
+</article>
+</div>
+<h2>缝制与量体<span>6 条 / 3 人</span></h2>
+<div class='cards'>
+<article class='card'>
+<p class='q'>我们夫妻俩最开始在昆明经营，一直做高中档白族服饰定制，慢慢积累了手艺。</p>
+<div class='who'>王权松　<span class='tag'>非传承人（定制裁缝）</span><span class='tag gB'>B</span></div>
+<div class='meta'>洱源县牛街乡太平村民族服饰工作室负责人（裁缝，从业二十余年）｜洱源县牛街乡太平村</div>
+<div class='meta'>洱源这对“犟”夫妻，一针一线把白族盛装缝成了“抢手货”｜风花雪月网（大理州融媒体中心）｜2026-08-10｜V055</div>
+</article>
+<article class='card'>
+<p class='q'>以前总觉得手艺只是一门谋生的本事，现在觉得，这不仅是我们家的主要经济来源，更是我们白族的老文化、老味道。靠着这门缝纫手艺，我们在家就能稳定增收，不用外出奔波，既能照顾家庭，又能守住传统手艺。</p>
+<div class='who'>王权松　<span class='tag'>非传承人（定制裁缝）</span><span class='tag gB'>B</span></div>
+<div class='meta'>洱源县牛街乡太平村民族服饰工作室负责人｜洱源县牛街乡太平村</div>
+<div class='meta'>指尖传非遗 针线织富路！洱源夫妇缝出地道白族盛装｜大理妇女（搜狐号，稿源大理州妇联）｜2026-05-20｜V056</div>
+</article>
+<article class='card'>
+<p class='q'>做手工一点都马虎不得，要一针一线细细做，衣裳才好看，我心里才舒坦。</p>
+<div class='who'>张阿庆　<span class='tag'>非传承人（乡间裁缝）</span><span class='tag gB'>B</span></div>
+<div class='meta'>丽江玉龙县九河白族乡九河村手工服饰缝制者（65岁，17岁学艺）｜玉龙县九河白族乡九河村</div>
+<div class='meta'>针线传白韵 巧手缝华裳——张正根、张阿庆夫妇坚守手工服饰技艺｜丽江网（丽江市融媒体中心）｜2026-12-20｜V057</div>
+</article>
+<article class='card'>
+<p class='q'>只要身体还行，我们就会一直缝下去，认认真真做好每一件衣裳。不光是为了过日子，更希望把咱们白族的服饰文化好好传下去。</p>
+<div class='who'>张阿庆　<span class='tag'>非传承人（乡间裁缝）</span><span class='tag gB'>B</span></div>
+<div class='meta'>丽江玉龙县九河白族乡九河村手工服饰缝制者｜玉龙县九河白族乡九河村</div>
+<div class='meta'>针线传白韵 巧手缝华裳——张正根、张阿庆夫妇坚守手工服饰技艺｜丽江网（丽江市融媒体中心）｜2026-12-20｜V058</div>
+</article>
+<article class='card'>
+<p class='q'>2000年时，我带着自己绣好的围裙去三月街非遗展演，卖出60元一张，现在，一张围裙拿到关坪赶集时出售，已经可以卖到1000元一张，别人来订做的嫁妆整套可以卖到3000元，更有不少人找到家里来购买</p>
+<div class='who'>字勤飞　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣云南省级代表性传承人（云龙关坪）｜云龙县关坪乡新荣村</div>
+<div class='meta'>山地白族绣娘字勤飞｜春城晚报（昆明信息港转载）｜2019-02-13｜V059</div>
+</article>
+<article class='card'>
+<p class='q'>一双绣花鞋要100多元，一张精美的围腰要1000多元，一套精致绣花嫁妆要3000多元……我们邻里平时在一起绣花，不仅可以增加家里的收入，还可拉拉家常，促进家庭和谐、民族团结。</p>
+<div class='who'>字勤飞　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣云南省级代表性传承人｜云龙县关坪乡新荣村</div>
+<div class='meta'>飞针走线下足绣花功 绣出民族团结进步花｜云南网｜2021-10-19｜V060</div>
+</article>
+</div>
+<h2>穿戴规矩<span>7 条 / 7 人</span></h2>
+<div class='cards'>
+<article class='card'>
+<p class='q'>扎染对白族人而言，犹如贯穿一生的‘护身符’。该怎么形容这种关系呢？就像苍山洱海间的蓝天白云吧，总是相伴，无处不在。</p>
+<div class='who'>段银开　<span class='tag'>国家级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族扎染技艺国家级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>白族扎染技艺国家级代表性传承人段银开——“染”出大理旅游好风景｜中国旅游报（人民日报客户端转载）｜2026-01-29｜V061</div>
+</article>
+<article class='card'>
+<p class='q'>对于白族来说，扎染贯穿着我们的一生。比如孩子刚出生，外婆会送一块能将其包裹起来的扎染布，寓意健康成长。结婚时，我们也会收到扎染相关的礼物。亲人去世时，他们身穿的是扎染的素衣。</p>
+<div class='who'>张翰敏　<span class='tag'>州级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族扎染技艺州级代表性传承人｜大理市喜洲镇周城村</div>
+<div class='meta'>扎染：蓝天白云在布面上起舞｜半月谈（中国青年网转载）｜2021-03-23｜V062</div>
+</article>
+<article class='card'>
+<p class='q'>只要穿上自己的民族服装，就能认定你是哪里的人。</p>
+<div class='who'>杨文焕　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>鹤庆甸南白族刺绣云南省级代表性传承人｜鹤庆县金墩乡化龙村</div>
+<div class='meta'>追风逐花 爱在大理｜鹤庆甸南，邂逅古老的白族新娘装｜云南网（腾讯新闻转载）｜2024-04-20｜V063</div>
+</article>
+<article class='card'>
+<p class='q'>现在我们穿的是我们山地白族的新娘装，围腰上绣有太阳花，代表生活永远向阳，腰带上绣有两只小鸟，寓意成双成对。身上背的这个小包也是刺绣品，是用来装喜糖的。</p>
+<div class='who'>杨会芬　<span class='tag'>非传承人（村民）</span><span class='tag gB'>B</span></div>
+<div class='meta'>云龙县关坪乡关坪村委会元里场组村民、村民小组长｜云龙县关坪乡关坪村元里场组</div>
+<div class='meta'>她们靠指尖技艺绣出“幸福花”｜云南网（稿源云龙县融媒体中心）｜2025-02-25｜V064</div>
+</article>
+<article class='card'>
+<p class='q'>我从12岁开始穿白族刺绣服饰，那是妈妈亲手缝制的，人人都说好看，自己也学起了刺绣</p>
+<div class='who'>杨汝秀　<span class='tag'>非传承人（村民）</span><span class='tag gB'>B</span></div>
+<div class='meta'>云龙县关坪乡新荣村马水场村民（人称“卖花姑娘”）｜云龙县关坪乡新荣村马水场</div>
+<div class='meta'>这里，是云龙最后一个穿白族刺绣服饰的地方｜大理电视台（搜狐号）｜2019-01-09｜V065</div>
+</article>
+<article class='card'>
+<p class='q'>我们白族的服装，就是穿在身上的‘风花雪月’。</p>
+<div class='who'>刘绪书　<span class='tag'>非传承人（合作社负责人）</span><span class='tag gB'>B</span></div>
+<div class='meta'>大理云绣服装专业合作社昆明传习所负责人｜大理市（合作社），昆明传习所</div>
+<div class='meta'>大理：“乡愁文化”绽放独特魅力｜云南文明网（稿源云南日报）｜2019-08-26｜V066</div>
+</article>
+<article class='card'>
+<p class='q'>我从13岁就开始学习刺绣，打造这个展馆就是想要把我收集起来的刺绣摆出来让更多人看见。</p>
+<div class='who'>赵天鹅　<span class='tag'>市级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族刺绣市级代表性传承人｜大理市双廊镇伙山村</div>
+<div class='meta'>免费开放！大理又添一非遗打卡点｜大理融媒（腾讯新闻/网易号）｜2026-08-11｜V067</div>
+</article>
+</div>
+<h2>忌讳与口彩<span>7 条 / 6 人</span></h2>
+<div class='cards'>
+<article class='card'>
+<p class='q'>我手里拿的这个围腰，上面绣有牡丹花，代表花开富贵、吉祥如意。一般我们绣都是单朵花，大的绣三朵或者五朵、七朵，不绣双数。</p>
+<div class='who'>杨会芬　<span class='tag'>非传承人（村民）</span><span class='tag gB'>B</span></div>
+<div class='meta'>云龙县关坪乡关坪村委会元里场组村民、村民小组长｜云龙县关坪乡关坪村元里场组</div>
+<div class='meta'>她们靠指尖技艺绣出“幸福花”｜云南网（稿源云龙县融媒体中心）｜2025-02-25｜V068</div>
+</article>
+<article class='card'>
+<p class='q'>单数绣花暗合白族‘崇阳尚奇’的古老哲学，三朵寓三阳开泰，七朵祈七星高照。</p>
+<div class='who'>杨明祥　<span class='tag'>省级</span><span class='tag gA'>A</span></div>
+<div class='meta'>白族刺绣云南省级传承人｜云龙县关坪乡关坪村龙棚组</div>
+<div class='meta'>云南云龙县：指尖绣出幸福花，致富路上甜蜜蜜｜中国农网（农民日报）｜2025-03-14｜V069</div>
+</article>
+<article class='card'>
+<p class='q'>这是一个我们甸南传统的儿童帽，这顶帽子中间是一个八卦，八卦太极旁边就是一个凤穿牡丹。</p>
+<div class='who'>施达　<span class='tag'>县级</span><span class='tag gC'>C</span></div>
+<div class='meta'>鹤庆县白族服饰（甸南白族刺绣）县级代表性传承人｜鹤庆县金墩乡邑头村</div>
+<div class='meta'>“00后”非遗传承人施达：让鹤庆甸南白族刺绣注入新生力量｜鹤庆融媒（网易号转载）｜2026-06-14｜V070</div>
+</article>
+<article class='card'>
+<p class='q'>绣球寓意团圆、圆满，八卦寓意辟邪、保平安，猴子寓意机灵……各有各的寓意。</p>
+<div class='who'>赵怀珠　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族布扎云南省级代表性传承人｜剑川县</div>
+<div class='meta'>“守”艺人｜赵怀珠：一双巧手，将布扎变成生活里的一景一物｜云南宣传网（学习强国云南平台）｜2023-11-21｜V071</div>
+</article>
+<article class='card'>
+<p class='q'>我现在年纪也大了，最想做的就是把手工艺传出去，不管是香包、猴子串还是以前不外传的太子帽系列，我都教出去，希望把老手艺留下来，让更多的妇女能够通过布扎得到收益。</p>
+<div class='who'>赵怀珠　<span class='tag'>省级</span><span class='tag gB'>B</span></div>
+<div class='meta'>白族布扎云南省级代表性传承人｜剑川县</div>
+<div class='meta'>大理守艺人——白族布扎及其传承人赵怀珠｜云南民族文化音像出版社｜2021-01-18｜V072</div>
+</article>
+<article class='card'>
+<p class='q'>白族刺绣会说话，每一种图案都有一种说法，挖色的白族刺绣根从传统，品类很多，仅仅帽子的种类就有九种。</p>
+<div class='who'>闫化兰　<span class='tag'>非传承人（高龄绣娘）</span><span class='tag gB'>B</span></div>
+<div class='meta'>挖色镇白族绣娘（82岁）｜大理市挖色镇</div>
+<div class='meta'>大理白族刺绣：流动的风景 永远的乡愁｜中国文明网（稿源大理时讯数字报）｜2017-06-30｜V073</div>
+</article>
+<article class='card'>
+<p class='q'>弯弯的包头像洱海的新月，朴素雅致的绣花代表了上关的花，顶端洁白的缨须像苍山顶的白雪，耳际垂下的缨穗随风飘逸，这是下关的风。</p>
+<div class='who'>杨春燕　<span class='tag'>非传承人（合作社带头人）</span><span class='tag gC'>C</span></div>
+<div class='meta'>周城扎染合作社带头人｜大理市喜洲镇周城村</div>
+<div class='meta'>白族扎染的“妈妈制造”：为爱守艺｜中国公益报道网｜2018-09-05｜V074</div>
+</article>
+</div>
+</div></body></html>
