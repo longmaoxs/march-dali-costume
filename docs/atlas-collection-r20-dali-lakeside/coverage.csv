@@ -1,0 +1,17 @@
+cell_id,place,category,cell,images_added,filled,grades,status
+C-LS-01,挖色镇康廊村,daily,日常：村内铺子（铁匠铺、糕点坊）,2,yes,B/A,filled
+C-LS-02,挖色镇康廊村,daily,赶街：村内集市／街子,0,no,,open
+C-LS-03,大理镇才村,daily,日常：村口、铺子、公交、田间归家,0,no,,open
+C-LS-04,大理镇才村,daily,赶街：小邑庄菜市场,1,yes,A,filled
+C-LS-05,喜洲镇桃源村,daily,日常：村内劳作、村口,1,yes,A,filled
+C-LS-06,喜洲镇桃源村,daily,赶街：村内集市,0,no,,open
+C-LS-07,大理镇龙龛村,daily,日常：客事、田间,2,yes,B/C,filled
+C-LS-08,大理镇龙龛村,daily,赶街：村内集市,0,no,,open
+C-LS-09,银桥镇西城尾村,festival,其他节庆（春节年照／盛装）,0,no,,open
+C-LS-10,银桥镇西城尾村,performance,表演／舞台,0,no,,open
+C-LS-11,湾桥镇古生村,festival,其他节庆（戏台前舞狮）,1,yes,B,filled
+C-LS-12,湾桥镇古生村,performance,表演／舞台（文艺队演出）,1,yes,B,filled
+C-LS-13,挖色镇康廊村,staged_portrait,盛装出镜（单列，不入日常）,1,yes,B,filled
+C-LS-14,湾桥镇古生村,daily,日常：客事吃席,1,yes,A,filled
+C-LS-15,喜洲镇城北村,ritual,祭仪／供物（供桌、供品、执事着装）,0,no,,open
+C-LS-16,喜洲镇城北村,performance,表演／舞台（重阳文艺队）,1,yes,B,filled
