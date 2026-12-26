@@ -1,0 +1,10 @@
+family_id,name,url,publisher,media,author,published,shoot,capture_method,admitted_count,status_note
+U02,CGTN《A morning market alive with Dali people》,https://news.cgtn.com/news/2025-12-31/A-morning-market-alive-with-Dali-people-1JuEJ0dIegU/index.html,CGTN,CGTN,CGTN,2025-12-31,2025-12,curl 静态页 + og/img 直取,5,入册 5 幅
+U03,"中国网《在菜市场的烟火气中寻找""大理气质""》",http://yxzg.china.com.cn/2022-03/15/content_41904163.html,中国网 印象中国,中国网,中国网记者,2022-03-15,2022-03,curl 静态页 + 图源直取,3,入册 3 幅
+U05,"文旅头条《大理：多彩""非遗""进校园，魅力文化有传承》",http://m.wenlvnews.com/p/471800.html,文旅头条,文旅头条,文旅头条,2021-03-19,2021-03,curl 移动页 + 图源直取,5,入册 5 幅
+U06,网易号（大理融媒稿）《正阳华府已打卡！大理文明活动下一站到你家》,http://m.163.com/dy/article/LCT5DE3L0550AN9P.html,网易号,网易号（稿源：大理市融媒体中心）,大理市融媒体中心,2026-11-29,2026-11,curl 网易号静态页 + dingyue.ws.126.net 图源直取,5,入册 5 幅
+U10,人民网云南频道《大理各地群众载歌载舞欢度白族火把节》,http://yn.people.com.cn/n2/2023/0814/c372453-40530711.html,人民网云南频道,人民网,陈琳玲 摄（大理市融媒体中心）,2023-08-14,2023-08,curl 静态页 + NMediaFile 图源直取,1,入册 1 幅
+U12,"腾讯新闻（大理市融媒体中心）《大理""穿越级宫宴""邀你赴约》",http://news.qq.com/rain/a/20251113A060IZ00,腾讯新闻,腾讯新闻（稿源：大理市融媒体中心）,大理市融媒体中心,2025-11-13,2025-11,curl 静态页 + inews.gtimg.com 图源直取,4,入册 4 幅
+U14,大理文旅《〈去有风的地方〉剧中白族服饰和刺绣来自她的绣坊》,http://www.daliwenlv.com/p/6169.html,大理文旅,大理文旅（稿源：大理融媒）,大理融媒,2023-03-03,2023-02,curl 静态页 + 图源直取,9,入册 9 幅
+U15,开屏新闻《轻装上阵游大理！租赁经济点燃旅游新热潮》,https://www.ccwb.cn/content/202505/13/c747586.html,春城晚报-开屏新闻,开屏新闻,开屏新闻记者,2025-05-13,2025-05,curl 静态页 + 站点图源直取,1,入册 1 幅
+U19,云南法治网《大理南诏布衣推出5个旅游体验项目》,https://www.ynfzb.cn/zhoushi2016/DaLi2016/272302.shtml,云南法治网,云南法治网,周惠琼 等,2018-07-27,2018-07,curl 静态页 + 图源直取,2,入册 2 幅
