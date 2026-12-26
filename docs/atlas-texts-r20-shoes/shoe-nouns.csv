@@ -1,0 +1,32 @@
+nid,han,part,bai,bai_quote,bai_locator,region,evidence_grade,net_new,note
+N01,鞋,整鞋,ngeid,鞋,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid】,剑川（中部方言代表点）,A,0,已在 docs/atlas-texts-r20-bai-lexicon L056 收录，此处只作本册基准词，不重复计净新
+N02,鞋帮,部件,ngeid banl,鞋帮,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid banl】,剑川（中部方言代表点）,A,0,lexicon L065 已收
+N03,鞋底,部件,ngeid jix,鞋底,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid jix】,剑川（中部方言代表点）,A,0,lexicon L066 已收
+N04,鞋面,部件,ngeid mi* zit,鞋面,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid mi* zit】,剑川（中部方言代表点）,A,0,lexicon L067 已收
+N05,鞋里,部件,ngeid ket cet,鞋里,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid ket cet】,剑川（中部方言代表点）,A,1,鞋有专名「里」，说明鞋是分层结构件，不是一整块布
+N06,鞋跟,部件,ngeid go* zvnp dei*,鞋跟,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid go* zvnp dei*】,剑川（中部方言代表点）,A,1,与 E-L002「鞋跟上有鞋颜」互证：白语与汉文都单列鞋跟
+N07,鞋扣（一副）,部件,ngeid banp zix kai*,鞋扣 (一副),《白汉词典》印刷页 167（PDF 第 182 页）【ngeid banp zix kai*】,剑川（中部方言代表点）,A,1,量词 kai* 专用于「一副」鞋扣，与衣扣 niot zix 同构
+N08,鞋带儿（一根）,部件,ngeid vup yenp,鞋带儿(一根),《白汉词典》印刷页 167（PDF 第 182 页）【ngeid vup yenp】,剑川（中部方言代表点）,A,0,lexicon L068 已收
+N09,鞋楦,工具,ngeid kuil zix ded,鞋楦,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid kuil zix ded】,剑川（中部方言代表点）,A,1,★ 鞋楦是成形整形工具，与 V 表 kuil（抻大）同根；六步之「抻」由此落地
+N10,鞋样儿（纸剪）,工具/样板,ngeid yonp neid,鞋样儿(用纸剪出来的:Tit nel ngvl ～。 替个鞋样儿。,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid yonp neid]】,剑川（中部方言代表点）,A,1,★ 释义直注「用纸剪出来的」，例「替个鞋样儿」；纸样是制鞋链的枢纽件
+N11,沿鞋口的布条,部件,ngeid zvnd,沿鞋口的布条,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid zvnd】,剑川（中部方言代表点）,A,1,★ 鞋口有专名且有专料（沿条），与 guint（镶边）例句「在鞋口上镶边」互为工序—材料
+N12,鞋后跟上的绣花菱形鞋饰,部件/绣饰,ngeid bied,"起鞋技作用的,白族妇女鞋后跟上的绣花菱形鞋饰。",《白汉词典》印刷页 167（PDF 第 182 页）【ngeid bied】,剑川（中部方言代表点）,A,0,词典释义明写「白族妇女」；lexicon L064 已收，此处只用于定位绣花位置
+N13,各类鞋的总称,类别,ngeid zix gaip yvnx,鞋儿 (各类鞋的总称),《白汉词典》印刷页 167（PDF 第 182 页）【ngeid zix gaip yvnx】,剑川（中部方言代表点）,A,1,「鞋儿」是总称词，说明鞋在词汇层自成一类，不必依附衣
+N14,半截儿拖鞋,整鞋,ngeid zeip zix,半截儿拖鞋: Sal zaf ～.只有趿双半截儿拖鞋。,《白汉词典》印刷页 167（PDF 第 182 页）【ngeid zeip zix】,剑川（中部方言代表点）,A,1,与 sal（趿）配套：「只有趿双半截儿拖鞋」
+N15,木底雨鞋,整鞋,bainx jix ngeid,木底雨鞋,《白汉词典》印刷页 12（PDF 第 27 页）【bainx jix ngeid】,剑川（中部方言代表点）,A,0,lexicon L063 已收
+N16,皮鞋,整鞋,ge* ngeid,皮鞋,《白汉词典》印刷页 81（PDF 第 96 页）【ge* ngeid】,剑川（中部方言代表点）,A,0,lexicon L057 已收；ge*＝皮
+N17,和尚鞋（鞋面前部为鼻梁式）,整鞋,ded bol ngeid,和尚鞋(鞋面前部为鼻梁形),《白汉词典》印刷页 52（PDF 第 67 页）【ded bol ngeid】,剑川（中部方言代表点）,A,1,★ 以僧鞋为型的白语鞋名，说明鞋型命名取自形制而非族属；释义提到「鼻梁」，是鞋头结构的少数描述之一
+N18,带袢鞋,整鞋,pain* zit ngeid,带袢鞋,《白汉词典》印刷页 176（PDF 第 191 页）【pain* zit ngeid】,剑川（中部方言代表点）,A,1,★ 按系结方式命名的鞋（袢），与船形鞋「鞋尾留尾扣」可对读
+N19,绣花鞋,整鞋,qiai* hol ngeid,绣花鞋,《白汉词典》印刷页 184（PDF 第 199 页）【qiai* hol ngeid】,剑川（中部方言代表点）,A,0,lexicon L062 已收
+N20,绣花鞋（同义词）,整鞋,sat ngeid jinx,绣花鞋 (同义词为 qiai*hol ngei),《白汉词典》印刷页 197（PDF 第 212 页）【sat ngeid jinx】,剑川（中部方言代表点）,A,1,词典注「同义词为 qiai* hol ngeid」——绣花鞋有两套说法，绣（qiai*／sat）本身也有两套
+N21,补鞋匠,职业,bux ngeid yind,补鞋匠,《白汉词典》印刷页 28（PDF 第 43 页）【bux ngeid yind】,剑川（中部方言代表点）,A,1,★ 有专称的鞋匠（补鞋匠），说明修鞋是独立营生；词根 yind＝人
+N22,破鞋（一只）,状态,ngeid bap po*,破鞋 (一只),《白汉词典》印刷页 167（PDF 第 182 页）【ngeid bap po*】,剑川（中部方言代表点）,A,1,量词 po*＝只，专用于单只鞋
+N23,破草鞋,状态,cut gaip mox,①破草鞋；②令人厌恶而废弃的东西,《白汉词典》印刷页 40（PDF 第 55 页）【cut gaip mox】,剑川（中部方言代表点）,A,1,释义另注「令人厌恶而…」；与 gop ngeid bap 分属草鞋／布鞋两套说法
+N24,山茅草鞋,整鞋,cvt gaip mox,山茅草鞋,《白汉词典》印刷页 42（PDF 第 57 页）【cvt gaip mox】,剑川（中部方言代表点）,A,0,lexicon L061 已收
+N25,草鞋,整鞋,gaip,草鞋: G- jinx 一双草鞋; G- po*一只草鞋,《白汉词典》印刷页 78（PDF 第 93 页）【gaip】,剑川（中部方言代表点）,A,0,lexicon L058 已收
+N26,草鞋鞋带,部件,gaip vup,草鞋鞋带,《白汉词典》印刷页 78（PDF 第 93 页）【gaip vup】,剑川（中部方言代表点）,A,1,草鞋另有带（vup）与绳（hex）两件，说明草鞋也是编系结构
+N27,草鞋鞋绳,部件,gaip vup hex,草鞋鞋绳,《白汉词典》印刷页 78（PDF 第 93 页）【gaip vup hex】,剑川（中部方言代表点）,A,1,与 N26 并立，带／绳分称
+N28,裹腿布／绑腿,部件,ngeid zaid fvp,"裹腿布,绑腿",《白汉词典》印刷页 167（PDF 第 182 页）【ngeid zaid fvp】,剑川（中部方言代表点）,A,0,lexicon L054 已收；字面含 ngeid（鞋），疑指裹到脚踝的绑带
+N29,袼褙,材料,sei* beid,袼褙: Ngal dain*～zul ngeid.我们打袼褙做鞋。,《白汉词典》印刷页 197（PDF 第 212 页）【sei* beid】,剑川（中部方言代表点）,A,1,★ 释义下例「Ngal dain* sei* beid zul ngeid（我们打袼褙做鞋）」——一句里同时给出袼褙、打、做鞋三件事
+N30,鞋袜的总称,类别,val zix ngeid gaip,鞋袜的总称,《白汉词典》印刷页 221（PDF 第 236 页）【val zix ngeid gaip】,剑川（中部方言代表点）,A,0,lexicon L070 已收；注意顺序是「袜—鞋」
+N31,衣、袜、鞋屐的总称,类别,yil val ngeid gaip,衣着的总称 (衣袜鞋屐),《白汉词典》印刷页 247（PDF 第 262 页）【yil val ngeid gaip】,剑川（中部方言代表点）,A,1,★ 最高一级的总称把鞋并入「衣着」，与 N13「鞋儿」自成一类并存——白语自身就在两种归类之间摇摆，这正是「鞋文化」问题的词层证据
