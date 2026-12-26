@@ -1,0 +1,19 @@
+ref_id,record_id,branch,kind,object,cm_lo,cm_hi,u_ref,basis,ref_grade,n_targets
+R-IPD-E2001,E2-001,eryuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019：成年女性瞳距先验 60–65 mm，本库自设常数；该图瞳距 75 px、面宽约 165 px，比值 0.45 落在解剖合理区间,C,1
+R-IPD-E2002,E2-002,jianchuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；该图瞳距 92 px，面宽约 150 px，比值 0.61 偏高，已在 u_land 与注记中反映（双眼内外角判读）,C,1
+R-IPD-E2004,E2-004,jianchuan-county,R-A,瞳距（前一位）,6,6.5,0.05,同 v1 R-IPD-019；该图瞳距 82 px，面宽约 170 px，比值 0.48 落在解剖合理区间,C,1
+R-IPD-E2005,E2-005,jianchuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 64 px，面宽约 150 px，比值 0.43 落在解剖下限附近，端点 ±3 px 影响偏大,C,1
+R-IPD-E2006,E2-006,binchuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 97 px，面宽约 175 px，比值 0.55 处于解剖上限，判读按双眼中心取点,C,1
+R-IPD-E2007,E2-007,yunlong-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 65 px，面宽约 130 px，比值 0.50 落在解剖合理区间；男性同区间先验,C,1
+R-IPD-E2008,E2-008,eryuan-county,R-A,瞳距（右侧妇女）,6,6.5,0.05,同 v1 R-IPD-019；瞳距 80 px，面宽约 150 px，比值 0.53 处于解剖上限,C,1
+R-IPD-E2009,E2-009,eryuan-county,R-A,瞳距（左侧妇女）,6,6.5,0.05,同 v1 R-IPD-019；瞳距 70 px，面宽约 138 px，比值 0.51；帽檐在额前形成投影，瞳孔对比偏弱，已在注记中降档,C,1
+R-IPD-E2010,E2-010,jianchuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 109 px，面宽约 200 px，比值 0.55 处于解剖上限,C,1
+R-IPD-E2011,E2-011,jianchuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 89 px，面宽约 160 px，比值 0.56 偏高，按双眼内角取点,C,1
+R-IPD-E2012,E2-012,jianchuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 96 px，面宽约 175 px，比值 0.55,C,1
+R-IPD-E2013,E2-013,jianchuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 80 px，面宽约 160 px，比值 0.50,C,1
+R-IPD-E2014,E2-014,eryuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 167 px、面宽约 315 px，比值 0.53 落在解剖合理区间（0.42–0.55）,C,1
+R-IPD-E2015,E2-015,eryuan-county,R-A,瞳距（侧转后投影）,6,6.5,0.05,同 v1 R-IPD-019；面部侧转约 30°，瞳距已被透视压缩，比例尺偏小、目标宽度偏大，故 u_proj 取 0.12,C,1
+R-IPD-E2016,E2-016,binchuan-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距约 200 px、面宽约 330 px，比值 0.61 超出解剖上限，提示眼点取在虹膜外缘，按同口径保留但降档,C,1
+R-IPD-E2017,E2-017,heqing-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 125 px、面宽约 195 px，比值 0.64 偏高，端点取在瞳孔中心外侧，按同口径保留但降档,C,1
+R-IPD-E2018,E2-018,yunlong-county,R-A,瞳距,6,6.5,0.05,同 v1 R-IPD-019；瞳距 130 px、面宽约 245 px，比值 0.53 落在解剖合理区间,C,1
+R-ST-E2003,E2-003,heqing-county,R-E,含头饰身高（冠顶至鞋底）,146,162,0.05,滇西农村中老年女性含头饰身高先验 146–162 cm（同 v1 R-ST-046）；本库自设常数,C,2

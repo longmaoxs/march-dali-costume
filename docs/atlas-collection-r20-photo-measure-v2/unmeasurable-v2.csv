@@ -1,0 +1,12 @@
+record_id,branch,file,title,reason,note
+E2-U01,eryuan-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-011.jpg,洱源白族老人侧脸（抽旱烟）,SIDE_PROFILE,
+E2-U02,binchuan-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-026.jpg,宾川白族老年妇女低头剪花,NO_PUPIL,
+E2-U03,binchuan-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-029.jpg,宾川白族老年男性吸烟（纯侧脸）,SIDE_PROFILE,面部朝侧向约 80°，瞳距在投影中退化为单眼，无成对眼点可比，按口径不测宽度。
+E2-U04,jianchuan-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-037.jpg,剑川白族妇女半身（蓝罩衣、蓝色围腰）,SIDE_PROFILE,面部侧转约 70°，无成对眼点；围腰下摆出画，高度不可定标。
+E2-U05,heqing-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-008.jpg,鹤庆白族年轻妇女半身（红头绳盘发）,OBLIQUE_FACE,面部侧转约 40°，右眼被鼻梁遮挡，瞳距投影压缩超口径允许的 30°。
+E2-U06,jianchuan-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-057.jpg,剑川白族老年妇女近景（大笑眯眼）,NO_PUPIL,笑时双眼眯成缝，瞳孔不可辨，眼点读数不确定度超过面宽 15%。
+E2-U07,heqing-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-048.jpg,鹤庆白族妇女村道行走（全身远距）,NO_PUPIL,人物仅占画面高约 1/4，面部约 25 px，瞳孔不可辨，R-A 失效；两侧人物均同此。
+E2-U08,heqing-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-027.jpg,鹤庆白族妇女合掌半身像（黑帕白衣蓝褂）,ANATOMY_FAIL,头帕宽约 250 px、瞳距约 57 px，比值 4.4，远超解剖上限 2.9（帕宽/瞳距），提示黑帕端点吞入背景或眼点取在内眼角，判定解剖自检不通过。
+E2-U09,yunlong-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-006.jpg,云龙白族老年男性正面近景（长须、无头饰）,NO_TARGET_V2,新增理由类：画面中人物无头帕、无围腰、无袖口可测，R-A 已成立但五个目标部位全部缺位，故不入可测集。
+E2-U10,yunlong-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-003.jpg,云龙白族妇女半身（低头舀食物）,NO_PUPIL,低头约 40°，双眼视线朝下、上眼睑遮盖瞳孔，无成对眼点。
+E2-U11,yunlong-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-004.jpg,云龙白族老年男性正面（太阳镜、红呢帽）,NO_PUPIL,双眼被太阳镜完全遮盖，瞳距不可测。
