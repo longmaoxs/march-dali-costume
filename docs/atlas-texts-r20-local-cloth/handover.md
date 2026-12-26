@@ -42,4 +42,8 @@
 
 `sources.csv`、`local-cloth.csv`、`quota.csv`、`sales-series.csv`、`cloth-prices.csv`、`tailors.csv`、`README.md`、`report.md`、`verification.md`、`handover.md`、`make_tables.py`、`verify/`（check.py、report.html、shot-1280.png、shot-390.png、tables.json、linkcheck.csv、viewport.json）。
 
+## 上报异常（需协调者注意）
+
+本进程调用 `orca orchestration send --type worker_done` 两次均被拒：以 `orca_session_id:112c5ebe…` 发送报 `consumer_fenced`（运行时报「调用者实为 d7779c7f…」）；改用 `d7779c7f…` 或 `--to dispatch:ctx_7fc238cefbd8` 则报 `runtime_error: You are already in that chat; nothing was sent`。与 R19 多份 worker_done 被拒是同一类进程身份不匹配。本任务的完成状态以本文件末行 `WORKER_DONE` 与本目录 git 提交为准（6fb4169 等 7 个提交，已推送 origin/atlas-r20-film）。
+
 WORKER_DONE: yes  73  docs/atlas-texts-r20-local-cloth/
