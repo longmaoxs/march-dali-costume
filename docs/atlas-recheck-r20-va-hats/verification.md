@@ -43,7 +43,20 @@
 | D3 | 151 穿法 | `tucked inside`＋`secured with a pin` 有；固定对象未写 → 支持偏弱 |
 | D4 | 部位口径 | 四件均为 front／upper edge／top／lower edge／reverse 方位词，无结构部件 → 四项判 4/4 但降级注明 |
 
-## 5 · ④ 许可
+## 5 · 支系归属（⑥）
+
+| # | 检查 | 结果 |
+|---|---|---|
+| G1 | 村名出现位置 | 148/149/150 各 2 次，全部在 `<div class="object-page__summary">` 内；**不在任何 `<td>` 著录字段** |
+| G2 | Place of origin 字段性质 | 四页均 `data-field=placesOfOrigin` + `data-id=x29911` → 受控词条 `Yunnan (made)` |
+| G3 | Brief description 层级 | 四件均写 `Dali City`（151 为 `Dali City, Yunnan Province`），村名不进 Brief |
+| G4 | 151 村名计数 | 全页 `Zhou Cheng` **0 次** |
+| G5 | 叙述段句式比对 | 148/149/150 三句结构一致（`Originating from Zhou Cheng village in Dali, Yunnan province, this…`）→ 同模板，按独立性合并计 1 份 |
+| G6 | 反推检查 | 151 支系判定中未使用 148/149/150 的村名（`branch-origin.csv` BR-04 已注明禁止反推） |
+| G7 | 151 帧数 | 自数 6 帧（1201/1202/1203/1204/1205/7861），与页面 images 计数一致 |
+| G8 | 补读帧是否改面数 | 不改，仍 3 面（1204=0／1202=90／1203=180）；7861 不落任何立面 |
+
+## 6 · ④ 许可
 
 | # | 检查 | 结果 |
 |---|---|---|
@@ -54,18 +67,19 @@
 | E5 | `license_class` 断言 | 4/4 行 `internal-only`（脚本 `assert`） |
 | E6 | `publishable` 越界检查 | 全目录无任何表把 `publishable`／`strict` 置 1；用等号写法全文检索时，命中项均为禁止性表述，无一处为真值 |
 
-## 6 · 计分自检
+## 7 · 计分自检
 
 | 项 | 值 | 校验方式 |
 |---|---|---|
-| 矩阵行数 | 54 | 脚本 `assert` + `Counter` |
-| 支持／推翻／不可判 | 35 / 16 / 3 | 同上 |
+| 矩阵行数 | 66 | 脚本 `assert` + `Counter` |
+| 支持／推翻／不可判 | 40 / 22 / 4 | 同上 |
 | 帧表行数 | 20 | `assert len==20 and len(set(frames))==20` |
 | 尺寸表行数 | 18 | `assert len==18` |
 | 许可表行数 | 4 | `assert all(internal-only)` |
 | 第二源表行数 | 7 | `assert all(counts=='否')` |
+| 支系表行数 | 4 | `assert` 前三行均为「可落周城（叙述层）」、第四行为「只能落大理市」 |
 
-## 7 · 报告与双视口
+## 8 · 报告与双视口
 
 | # | 检查 | 结果 |
 |---|---|---|
@@ -74,7 +88,7 @@
 | F3 | 390 视口 | 整页截图 `report/viewport-390.png`；`overflow_x=0` |
 | F4 | 目视复核 | 两视口标题、指标卡、三态卡、表格均正常；窄屏表格横向滚动不撑破页面 |
 
-## 8 · 边界与残余风险
+## 9 · 边界与残余风险
 
 - **角度为目视估计**，不确定度 ±12–15°，只判带不判 ±10。没有同框参照、无转台刻度、无畸变校正 —— 这是本轮的硬边界，不在本轮解决。
 - **量的定义未著录**：Outer/Inner curve length 等五项无量法说明，作比尺反推时属 `inferred`。
