@@ -1,0 +1,92 @@
+{
+  "corpus_captions": 2105,
+  "baseline_reproduced": true,
+  "tier_before": {
+    "不合格": 2028,
+    "近合格（部位+另二项，缺一项）": 46,
+    "合格（四要素全）": 13,
+    "半合格（部位+材质+颜色）": 18
+  },
+  "tier_after": {
+    "不合格": 2015,
+    "近合格（部位+另二项，缺一项）": 43,
+    "合格（四要素全）": 18,
+    "半合格（部位+材质+颜色）": 29
+  },
+  "q4_before": 13,
+  "q4_after": 18,
+  "q4_delta": 5,
+  "half_before": 18,
+  "half_after": 29,
+  "near_before": 46,
+  "near_after": 43,
+  "fail_before": 2028,
+  "fail_after": 2015,
+  "q4_in_c3_before": 9,
+  "q4_in_c3_after": 14,
+  "new_qualified_ids": [
+    "CP0904",
+    "CP1657",
+    "CP1844",
+    "CP1868",
+    "CP1869"
+  ],
+  "lost_qualified_ids": [],
+  "new_half_ids": [
+    "CP0951",
+    "CP1482",
+    "CP1787",
+    "CP1799",
+    "CP1808",
+    "CP1809",
+    "CP1836",
+    "CP1920",
+    "CP1967",
+    "CP2102",
+    "CP2105"
+  ],
+  "material_word_newly_caught": 62,
+  "branches_in_c3": 56,
+  "branches_zero_to_qualified": 1,
+  "branches_with_q4_before": 6,
+  "branches_with_q4_after": 7,
+  "strict": 0,
+  "publishable": 0,
+  "net_new_images": 0,
+  "bu_occurrences_total": 96,
+  "bu_occurrences_excluded": 31,
+  "bu_occurrences_as_material": 65,
+  "bu_excluded_by_word": {
+    "布扎": 9,
+    "织布": 7,
+    "发布": 5,
+    "布朗": 2,
+    "公布": 2,
+    "布艺": 1,
+    "布依": 1,
+    "布满": 1,
+    "南诏布衣": 1,
+    "布鞋店": 1,
+    "密布": 1
+  },
+  "captions_with_bu_material": 62,
+  "captions_with_bu_material_before": 0,
+  "near_miss_patch": {
+    "ids": [
+      "CP0053"
+    ],
+    "q4_after_patch": 14,
+    "note": "CP0053 是抄录截短修复（补句），不属词表口径"
+  },
+  "q4_live_before": 14,
+  "parts_with_q4_before": 10,
+  "parts_with_q4_after": 12,
+  "parts_newly_covered": [
+    "part-09",
+    "part-21"
+  ],
+  "zero_parts_before_n": 27,
+  "zero_parts_after_n": 25,
+  "pos_drift_note": "before/after 的部件 id 取同一次判读（after_parts），只随四要素齐否变档",
+  "q4_live_after": 19
+}
