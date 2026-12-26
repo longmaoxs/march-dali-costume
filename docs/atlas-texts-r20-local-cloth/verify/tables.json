@@ -1,0 +1,43 @@
+{
+  "sources": 17,
+  "local-cloth.csv": {
+    "rows": 7,
+    "net_new": 0,
+    "dup": 7
+  },
+  "quota.csv": {
+    "rows": 8,
+    "net_new": 2,
+    "dup": 6
+  },
+  "sales-series.csv": {
+    "rows": 56,
+    "net_new": 56,
+    "dup": 0
+  },
+  "cloth-prices.csv": {
+    "rows": 9,
+    "net_new": 6,
+    "dup": 3
+  },
+  "tailors.csv": {
+    "rows": 11,
+    "net_new": 9,
+    "dup": 2
+  },
+  "missing_source_refs": [],
+  "local_yardage_zero": 6,
+  "local_yardage_nonzero": [
+    "LC20-07"
+  ],
+  "quota_local_numeric": [
+    "LQ20-01",
+    "LQ20-02"
+  ],
+  "quota_nonlocal": [
+    "LQ20-07",
+    "LQ20-08"
+  ],
+  "sales_years": 56,
+  "net_new_total": 73
+}

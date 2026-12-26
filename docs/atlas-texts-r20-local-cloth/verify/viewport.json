@@ -1,0 +1,22 @@
+[
+  {
+    "viewport": "1280x900",
+    "file": "shot-1280.png",
+    "scrollWidth": 1280,
+    "clientWidth": 1280,
+    "scrollHeight": 4595,
+    "tables": 5,
+    "tableOverflow": 0,
+    "overflow": false
+  },
+  {
+    "viewport": "390x844",
+    "file": "shot-390.png",
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "scrollHeight": 5622,
+    "tables": 5,
+    "tableOverflow": 5,
+    "overflow": false
+  }
+]
