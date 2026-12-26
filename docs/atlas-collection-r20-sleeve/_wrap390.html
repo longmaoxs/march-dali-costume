@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;background:#ff00ff}
+iframe{display:block;width:390px;border:0;height:100px}
+</style></head><body>
+<iframe id="f" src="report/index.html"></iframe>
+<script>
+document.getElementById('f').addEventListener('load', function () {
+  try { this.style.height = this.contentDocument.documentElement.scrollHeight + 'px'; }
+  catch (e) { this.style.height = '12000px'; }
+});
+</script>
+</body></html>

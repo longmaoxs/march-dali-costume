@@ -1,0 +1,18 @@
+{
+  "records_total": 50,
+  "sleeve_parts": 11,
+  "nomenclature": 16,
+  "ranges": 11,
+  "photo_frames": 12,
+  "photo_usable_yes": 4,
+  "photo_usable_limited": 4,
+  "photo_usable_no": 4,
+  "px_ok": 10,
+  "branches_yes": 5,
+  "branches_no": 1,
+  "branches_unknown": 3,
+  "strict_delta": 0,
+  "publishable_delta": 0,
+  "images_ingested": 0,
+  "new_sources": 2
+}
