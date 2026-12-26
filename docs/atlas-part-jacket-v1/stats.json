@@ -1,0 +1,35 @@
+{
+  "n_evidence": 84,
+  "n_sources_distinct": 48,
+  "n_variants": 35,
+  "n_axes": 5,
+  "n_profiles": 8,
+  "n_branches_total": 30,
+  "n_L3": 27,
+  "n_L3_with_jacket": 14,
+  "n_L3_zero": 13,
+  "zero_branches": [
+    "heqing-liuhe",
+    "eryuan-dengchuan",
+    "yunlong-heibupa",
+    "yunlong-baishi",
+    "dali-haidong",
+    "dali-wase",
+    "dali-yinqiao",
+    "lijiang-jiuhe",
+    "lanping",
+    "weishan",
+    "midu",
+    "xiangyun",
+    "yangbi"
+  ],
+  "n_vest_items": 21,
+  "n_sizes_rows": 30,
+  "readiness_counts": {
+    "接近": 2,
+    "不可定": 28
+  },
+  "net_new_images": 0,
+  "strict": 0,
+  "publishable": 0
+}
