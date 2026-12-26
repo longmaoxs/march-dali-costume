@@ -1,0 +1,83 @@
+{
+  "sources": 27,
+  "tables": {
+    "county-cloth.csv": {
+      "rows": 21,
+      "net_new": 21,
+      "dup": 0
+    },
+    "quota.csv": {
+      "rows": 2,
+      "net_new": 1,
+      "dup": 1
+    },
+    "sales.csv": {
+      "rows": 0,
+      "net_new": 0,
+      "dup": 0
+    },
+    "execution-layer.csv": {
+      "rows": 21,
+      "net_new": 21,
+      "dup": 0
+    },
+    "no-source.csv": {
+      "rows": 13,
+      "net_new": 13,
+      "dup": 0
+    }
+  },
+  "problems": [],
+  "quota_local_numeric": [],
+  "quota_nonlocal": [
+    "CQ20-01",
+    "CQ20-02"
+  ],
+  "cloth_by_county": {
+    "剑川": 4,
+    "洱源": 3,
+    "鹤庆": 6,
+    "云龙": 1,
+    "宾川": 4,
+    "兰坪": 3
+  },
+  "cloth_levels": {
+    "县（州）": 7,
+    "村": 3,
+    "县（府）": 1,
+    "县": 9,
+    "乡镇": 1
+  },
+  "exec_by_county": {
+    "剑川": 5,
+    "洱源": 1,
+    "鹤庆": 1,
+    "云龙": 2,
+    "宾川": 5,
+    "兰坪": 3
+  },
+  "exec_levels": {
+    "中央": 2,
+    "村": 1,
+    "省": 1,
+    "县": 2,
+    "乡镇": 15
+  },
+  "nosrc_by_county": {
+    "剑川": 2,
+    "洱源": 2,
+    "鹤庆": 2,
+    "云龙": 3,
+    "宾川": 2,
+    "兰坪": 2
+  },
+  "nosrc_categories": [
+    "土布",
+    "定量",
+    "销量"
+  ],
+  "counties_covered": true,
+  "strict": 0,
+  "publishable": 0,
+  "net_new_total": 56
+}

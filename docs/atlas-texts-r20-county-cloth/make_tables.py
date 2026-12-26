@@ -69,7 +69,7 @@ SOURCES = [
          author_publisher="云南省地方志编纂委员会办公室·云南数字方志馆（云南省图书馆藏本）", type="古籍影印（图像，无文本层）", year="清光绪",
          url="https://dfz.yn.gov.cn/portal/sj/record/main/literature/detail?id=b0316d1dbd1849fc97b0df8eb71d1904",
          locator_note="卷八（b0316d1d…）、卷十四至十八（c700f384…）、卷十九至二十（86d58985…）、卷二十一至二十三（271abb39…）、卷二十四至二十五（2034907e…）、卷二十六至三十（860adb51…）；平台仅开放逐页图像，无目录正文",
-         grade="A", status="image_only",
+         grade="A", status="image_only_spa404",
          used_for="鹤庆清代州志条目结构核验；正文未能逐页转录，故不据此立论"),
     dict(source_id="CC10", name="中央人民政府政务院关于实行棉布计划收购和计划供应的命令",
          author_publisher="政务院第 224 次政务会议通过；广东省人民政府公报转载", type="法规原文", year="1954",
@@ -99,79 +99,79 @@ SOURCES = [
          author_publisher="历史仓库（lscangku.com）书目页", type="书目信息（仅目录，正文付费未购）", year="2003",
          url="https://lscangku.com/book_detail?id=31362",
          locator_note="「第四章 日用消费品购销／第一节 棉针织品」「第二节 日用百货 五金交电」",
-         grade="C", status="toc_only",
+         grade="C", status="toc_only_403",
          used_for="证明兰坪县志确有「棉针织品」专节；正文未取得，不据此立论"),
     dict(source_id="CC15", name="剑川县供销合作社志目录",
          author_publisher="历史仓库（lscangku.com）书目页", type="书目信息（仅目录，正文付费未购）", year="1991",
          url="https://lscangku.com/book_detail?id=59619",
          locator_note="「第四章 对私营商业、手工业的社会主义改造／第一节 …二、统购统销后农村市场及私营商业状况」",
-         grade="C", status="toc_only",
+         grade="C", status="toc_only_403",
          used_for="剑川县级执行层章节存在性；正文未取得"),
     dict(source_id="CC16", name="洱源县志目录",
          author_publisher="历史仓库（lscangku.com）书目页", type="书目信息（仅目录，正文付费未购）", year="1996",
          url="https://lscangku.com/book_detail?id=25553",
          locator_note="「卷十八 商业」「卷十七 粮油」等卷目",
-         grade="C", status="toc_only",
+         grade="C", status="toc_only_403",
          used_for="洱源县志商业卷存在性；正文未取得"),
     dict(source_id="CC17", name="宾川县志目录",
          author_publisher="历史仓库（lscangku.com）书目页", type="书目信息（仅目录，正文付费未购）", year="1990 年代",
          url="https://www.lscangku.com/book_detail?id=13009",
          locator_note="「商业志／第二节 集体商业 一 供销合作社」「购进／销售」",
-         grade="C", status="toc_only",
+         grade="C", status="toc_only_403",
          used_for="宾川县志商业志章节结构；正文未取得"),
     dict(source_id="CC18", name="鹤庆县志目录",
          author_publisher="历史仓库（lscangku.com）书目页", type="书目信息（仅目录，正文付费未购）", year="1990 年代",
          url="https://lscangku.com/book_detail?id=49043",
          locator_note="「第十章 商业／第三节 商品购销」",
-         grade="C", status="toc_only",
+         grade="C", status="toc_only_403",
          used_for="鹤庆县志商业章结构；正文未取得"),
     dict(source_id="CC19", name="云龙县志（1992 版）著录信息",
          author_publisher="县志馆（xianzhiguan.com）书目页", type="书目信息（仅著录，正文付费未购）", year="1992",
          url="https://www.xianzhiguan.com/fangzhi/18241.html",
          locator_note="「XFZ40946.云龙县志 1992版.pdf」条",
-         grade="C", status="toc_only",
+         grade="C", status="toc_only_403",
          used_for="云龙县志 1992 版存在性与 ISBN 线索；正文未取得"),
     dict(source_id="CC20", name="剑川县马登供销社有限公司等基层社工商登记",
          author_publisher="企查查／水滴信用／启信宝（国家企业信用信息公示系统转载）", type="工商登记（转载）", year="2026",
          url="https://m.qcc.com/firm/0b0d87329ef08f9f7a71e20ca4236f34.html",
          locator_note="剑川：马登（qcc 0b0d8732…）、沙溪（shuidi 0ffc3d42…）、羊岑（shuidi 353dbf33…）、甸南（qcc ed4515f9…）、弥沙下登综合服务社（shuidi 2a0d7d7d…）",
-         grade="C", status="ok",
+         grade="C", status="ok_bot567",
          used_for="剑川 5 个乡镇基层社现营「针织品／针纺织品」；弥沙下登综合服务社营业期限起 1952-03-01"),
     dict(source_id="CC21", name="洱源供销东方商号物流配送有限公司等工商登记",
          author_publisher="企查查（国家企业信用信息公示系统转载）", type="工商登记（转载）", year="2026",
          url="https://m.qcc.com/firm/5889dfe2c9a36de390834ebdcfeb415d.html",
          locator_note="洱源县三营镇勋庄；另洱源县供销合作社联合社（g643fe73…）、凤羽训珍商店（fe3cb8e0…）",
-         grade="C", status="ok",
+         grade="C", status="ok_bot567",
          used_for="洱源乡镇层供销系统经营针织品的登记痕迹"),
     dict(source_id="CC22", name="鹤庆县松桂供销合作社工商登记",
          author_publisher="企查查（国家企业信用信息公示系统转载）", type="工商登记（转载）", year="2026",
          url="https://m.qcc.com/firm/d5d1f569b8486f9b22722eab76b9a1a5.html",
          locator_note="松桂镇；经营范围首列「百货、针纺织品」",
-         grade="C", status="ok",
+         grade="C", status="ok_bot567",
          used_for="鹤庆松桂镇基层社经营针纺织品（乡镇级）"),
     dict(source_id="CC23", name="云龙县供销合作社长新综合服务社等工商登记",
          author_publisher="企查查／启信宝（国家企业信用信息公示系统转载）", type="工商登记（转载）", year="2026",
          url="https://m.qcc.com/firm/2b008cad1dc5ce3dc2e1c222494cc44d.html",
          locator_note="长新乡（qcc 2b008cad…）、团结（qcc 9ed44a37…）、诺邓镇盛龙社有资产（qixin cf29414c…）",
-         grade="C", status="ok",
+         grade="C", status="ok_bot567",
          used_for="云龙县乡两级供销社经营针纺织品（乡镇级／县级公司）"),
     dict(source_id="CC24", name="宾川县古底、宾居、力角、大营、牛井供销社工商登记",
          author_publisher="启信宝／企查查／水滴信用（国家企业信用信息公示系统转载）", type="工商登记（转载）", year="2026",
          url="https://www.qixin.com/company/82665851-b40a-4ad2-8f39-55ee9d56e7db",
          locator_note="古底（qixin 82665851…）、宾居（qcc a9385cd2…）、力角（shuidi 00d92bca…）、大营（shuidi 7c021208…）、牛井（shuidi 29d47222…）",
-         grade="C", status="ok",
+         grade="C", status="ok_bot567",
          used_for="宾川 5 个乡镇基层社经营针纺织品；大营第一综合服务社曾用名「鞋帽门市部」"),
     dict(source_id="CC25", name="兰坪县金顶、石登、中排供销有限责任公司工商登记",
          author_publisher="爱企查／水滴信用（国家企业信用信息公示系统转载）", type="工商登记（转载）", year="2026",
          url="https://shuidi.cn/company-0fcb03f36099778916fc617472dfbbf8.html",
          locator_note="金顶镇文兴街、石登乡石登街、中排乡中排街，均 2004 年改制登记",
-         grade="C", status="ok",
+         grade="C", status="ok_bot567",
          used_for="兰坪三乡镇供销公司经营针纺织品（乡镇级）"),
     dict(source_id="CC26", name="中国居民供应票证（布票定量条目）",
          author_publisher="维基百科条目（转引中共中央 1969 年通知）", type="百科条目", year="2026",
          url="http://www.shturl.cc/3de9ac50ab0365ca056ec903cf40dfd7",
          locator_note="「其它票证」节：1969 年 3 月 4 日中共中央通知，人均棉布定量 16 尺 1 寸",
-         grade="C", status="non_local",
+         grade="C", status="link_dead",
          used_for="全国口径对照，不进本地列"),
     dict(source_id="CC27", name="宾川县大营镇宝丰寺村傈僳族火草布（传承人谷秀峰）",
          author_publisher="全国党媒信息公共平台／搜狐转载", type="新闻报道", year="2025",
@@ -577,10 +577,75 @@ def build_nosrc():
     write_csv("no-source.csv", NOSRC_COLS, NOSRC)
 
 
+TEMPLATE = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六县棉布台账 · atlas-texts-r20-county-cloth</title>
+<style>
+:root{--ink:#1c1c1e;--muted:#6b6b70;--line:#e3e0d8;--bg:#fbfaf7;--accent:#8c2f1e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:15px/1.7 -apple-system,"PingFang SC","Songti SC",serif;padding:26px 18px 56px}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:22px;margin:0 0 6px;letter-spacing:.02em}
+.sub{color:var(--muted);font-size:13px;margin-bottom:20px}
+h2{font-size:17px;margin:30px 0 12px;border-left:4px solid var(--accent);padding-left:9px}
+h3{font-size:13px;margin:20px 0 6px;color:#6b6b70;font-weight:600;letter-spacing:.04em}
+.kpi{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
+.kpi div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:112px}
+.kpi b{display:block;font-size:20px;line-height:1.2}
+.kpi span{color:var(--muted);font-size:12px}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:12.5px;table-layout:auto}
+@media (max-width:760px){table{min-width:820px}}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;word-break:break-word}
+thead th{background:#f4f1ea;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:#fdfcf9}
+td.c{text-align:center;white-space:nowrap}
+td.w{min-width:96px}
+td.long{min-width:210px;max-width:360px}
+.ev{margin-top:6px;padding-top:5px;border-top:1px dashed #e3e0d8;color:#8a8578;font-size:11.5px;line-height:1.55}
+.ev b{color:#5c574c;font-weight:600}
+.matrix th{background:#f4f1ea;white-space:nowrap}
+.note{color:var(--muted);font-size:12.5px;margin-top:8px}
+.hint{color:var(--muted);font-size:11.5px;margin:6px 0 0}
+footer{margin-top:34px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+</style></head><body><div class="wrap">
+<h1>六县棉布台账 · 剑川／洱源／鹤庆／云龙／宾川／兰坪</h1>
+<div class="sub">大理白族服饰图鉴 · 文本证据线 · R20 第三批 · 2026-12-26 · 只抄原文，省以上标非本地</div>
+<div class="kpi">
+  <div><b>@@CLOTH@@</b><span>县内布类记载</span></div>
+  <div><b>@@QUOTA@@</b><span>定量（本地 0）</span></div>
+  <div><b>@@SALES@@</b><span>销量（本地 0）</span></div>
+  <div><b>@@EXEC@@</b><span>执行层痕迹</span></div>
+  <div><b>@@NOSRC@@</b><span>no_source</span></div>
+  <div><b>@@TOTAL@@</b><span>合计条目</span></div>
+</div>
+<h2>一、六县 × 三类矩阵</h2>
+<div class="scroll"><table class="matrix"><thead><tr><th>县</th><th>布类记载</th><th>定量</th><th>销量</th><th>执行层</th><th>no_source</th></tr></thead>
+<tbody>@@MATRIX@@</tbody></table></div>
+<p class="note">定量与销量两列全为 0：六县均未取得本地尺数与销量原文，逐县记入 no-source.csv。手机端表格可横向滑动。</p>
+<h2>二、县内布类记载</h2>
+<p class="hint">原文逐字抄录；灰线下方为来源编号、卷次页码定位与证据等级。</p>
+@@T_CLOTH@@
+<h2>三、定量</h2>
+@@T_QUOTA@@
+<p class="note">本表只有两条，且均为非本地（全国／省），仅作时间坐标；省级一条与前批 LQ20-07 同一来源，计 0。</p>
+<h2>四、销量</h2>
+<div class="scroll"><table><thead><tr><th>县</th><th>棉布销售量</th></tr></thead><tbody>
+<tr><td>六县合计</td><td>0 条 —— sales.csv 为空表，原本要找的县级棉布销售量序列一条也未取得</td></tr>
+</tbody></table></div>
+<h2>五、执行层痕迹</h2>
+<p class="hint">中央与省级 3 条说明「定量权不在县」，乡镇 15 条是供销社实际卖布、发票的落点。</p>
+@@T_EXEC@@
+<h2>六、无源记录</h2>
+@@T_NOSRC@@
+<footer>strict = 0，publishable = 0；仅用 evidence_grade（A/B/C）。只抄原文，未推送、未联系机构、未登录、未绕墙、未购书。</footer>
+</div></body></html>"""
+
+
 def build_html():
-    """生成 verify/report.html：六县 × 三类的矩阵 + 全部表格。"""
+    """生成 verify/report.html：矩阵 + 四张可读表（证据行内嵌原文与定位）。"""
     import html as H
-    from collections import OrderedDict
 
     counties = ["剑川", "洱源", "鹤庆", "云龙", "宾川", "兰坪"]
     cloth_n = {c: sum(1 for r in CLOTH if r["county"] == c) for c in counties}
@@ -589,88 +654,72 @@ def build_html():
     quota_n = {c: sum(1 for r in QUOTA if r["scope"].startswith(c)) for c in counties}
     sales_n = {c: sum(1 for r in SALES if r["county"] == c) for c in counties}
 
-    def table(cols, rows, title):
-        out = ["<h3>%s</h3>" % H.escape(title), '<div class="scroll"><table>']
-        out.append("<thead><tr>" + "".join("<th>%s</th>" % H.escape(c) for c in cols) + "</tr></thead><tbody>")
+    def cell(v, cls=""):
+        raw = isinstance(v, tuple)
+        txt = v[1] if raw else H.escape(str(v or ""))
+        return '<td%s>%s</td>' % (' class="%s"' % cls if cls else "", txt)
+
+    def table(headers, rows, title, cls_map=None):
+        cls_map = cls_map or {}
+        out = ['<h3>%s</h3>' % H.escape(title), '<div class="scroll"><table>']
+        out.append("<thead><tr>" + "".join('<th>%s</th>' % H.escape(h) for h in headers) + "</tr></thead><tbody>")
         for r in rows:
-            out.append("<tr>" + "".join("<td>%s</td>" % H.escape(str(r.get(c, ""))) for c in cols) + "</tr>")
+            out.append("<tr>" + "".join(cell(v, cls_map.get(i, "")) for i, v in enumerate(r)) + "</tr>")
         out.append("</tbody></table></div>")
         return "\n".join(out)
 
-    rows = []
-    for c in counties:
-        rows.append("<tr><th>%s</th><td>%d</td><td>%d</td><td>%d</td><td>%d</td><td>%d</td></tr>"
-                    % (c, cloth_n[c], quota_n[c], sales_n[c], exec_n[c], nosrc_n[c]))
+    def ev(src, loc, grade):
+        return '<div class="ev"><b>%s</b> · %s · <i>%s</i></div>' % (
+            H.escape(src), H.escape(loc or "—"), H.escape(grade))
+
+    cloth_rows = [[r["county"], r["township"], r["village"], r["level"], r["period"], r["topic"],
+                   r["statement"], ("raw", H.escape(r["quote"]) + ev(
+                       r["source_id"], r["locator"], r["evidence_grade"]))]
+                  for r in CLOTH]
+    cloth_tbl = table(["县", "乡镇", "村", "层级", "年代", "事项", "记载", "原文与出处"],
+                      cloth_rows, "county-cloth.csv（21 条）",
+                      {0: "c", 3: "c", 5: "w", 6: "long", 7: "long"})
+
+    quota_rows = [[r["scope"], r["level"], r["period"], r["quota_value"] + " " + r["unit"],
+                   ("raw", H.escape(r["quote"]) + ev(
+                       r["source_id"], r["locator"], r["evidence_grade"])),
+                   r["is_local"], r["note"]] for r in QUOTA]
+    quota_tbl = table(["范围", "层级", "年代", "定量", "原文与出处", "本地", "备注"], quota_rows,
+                      "quota.csv（2 条，均为非本地）", {0: "long", 3: "c", 5: "c", 6: "long"})
+
+    exec_rows = [[r["county"], r["township"], r["level"], r["period"], r["mechanism"], r["actor"],
+                  r["statement"], ("raw", H.escape(r["quote"]) + ev(
+                      r["source_id"], r["locator"], r["evidence_grade"]))]
+                 for r in EXEC]
+    exec_tbl = table(["县", "乡镇", "层级", "年代", "机制", "主体", "说明", "原文与出处"], exec_rows,
+                     "execution-layer.csv（21 条）",
+                     {0: "c", 2: "c", 4: "w", 5: "w", 6: "long", 7: "long"})
+
+    ns_rows = [[r["county"], r["category"], r["what_sought"], r["entry_points_tried"], r["result"], r["note"]]
+               for r in NOSRC]
+    ns_tbl = table(["县", "类别", "要找什么", "试过的入口", "结果", "备注"], ns_rows,
+                   "no-source.csv（13 条）", {0: "c", 1: "c", 2: "long", 3: "long", 4: "c", 5: "long"})
+
+    mrows = ["<tr><th>%s</th><td>%d</td><td>%d</td><td>%d</td><td>%d</td><td>%d</td></tr>"
+             % (c, cloth_n[c], quota_n[c], sales_n[c], exec_n[c], nosrc_n[c]) for c in counties]
 
     total_rows = len(CLOTH) + len(QUOTA) + len(SALES) + len(EXEC) + len(NOSRC)
-    doc = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>六县棉布台账 · atlas-texts-r20-county-cloth</title>
-<style>
-:root{--ink:#1c1c1e;--muted:#6b6b70;--line:#e3e0d8;--bg:#fbfaf7;--accent:#8c2f1e}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);
- font:15px/1.7 -apple-system,"PingFang SC","Songti SC",serif;padding:28px 20px 60px}
-.wrap{max-width:1120px;margin:0 auto}
-h1{font-size:22px;margin:0 0 6px;letter-spacing:.02em}
-.sub{color:var(--muted);font-size:13px;margin-bottom:22px}
-h2{font-size:17px;margin:30px 0 8px;border-left:4px solid var(--accent);padding-left:9px}
-h3{font-size:14px;margin:22px 0 6px;color:#3a3a3c}
-.kpi{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px}
-.kpi div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:120px}
-.kpi b{display:block;font-size:20px;line-height:1.2}
-.kpi span{color:var(--muted);font-size:12px}
-.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
-table{border-collapse:collapse;width:100%;font-size:12.5px}
-th,td{border-bottom:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
-thead th{background:#f4f1ea;position:sticky;top:0;font-weight:600;white-space:nowrap}
-tbody tr:nth-child(even){background:#fdfcf9}
-td:nth-child(8),td:nth-child(9){min-width:220px}
-.matrix th{background:#f4f1ea}
-.note{color:var(--muted);font-size:12.5px;margin-top:8px}
-footer{margin-top:34px;color:var(--muted);font-size:12px;border-top:1px solid var(--line);padding-top:12px}
-</style></head><body><div class="wrap">
-<h1>六县棉布台账 · 剑川／洱源／鹤庆／云龙／宾川／兰坪</h1>
-<div class="sub">大理白族服饰图鉴 · 文本证据线 · R20 第三批 · 2026-12-26 · 只抄原文，省以上标非本地</div>
-<div class="kpi">
-  <div><b>%d</b><span>县内布类记载</span></div>
-  <div><b>%d</b><span>定量（本地 0）</span></div>
-  <div><b>%d</b><span>销量（本地 0）</span></div>
-  <div><b>%d</b><span>执行层痕迹</span></div>
-  <div><b>%d</b><span>no_source</span></div>
-  <div><b>%d</b><span>合计条目</span></div>
-</div>
-<h2>一、六县 × 三类矩阵</h2>
-<div class="scroll"><table class="matrix"><thead><tr><th>县</th><th>布类记载</th><th>定量</th><th>销量</th><th>执行层</th><th>no_source</th></tr></thead>
-<tbody>%s</tbody></table></div>
-<p class="note">定量与销量两列全为 0：六县均未取得本地尺数与销量原文，逐县记入 no-source.csv。</p>
-<h2>二、县内布类记载</h2>
-%s
-<h2>三、定量</h2>
-%s
-<p class="note">本表仅两条，均为非本地（全国／省），只作时间坐标。</p>
-<h2>四、销量</h2>
-%s
-<p class="note">sales.csv 为空表：六县棉布销售量原文均未取得。</p>
-<h2>五、执行层痕迹</h2>
-%s
-<h2>六、无源记录</h2>
-%s
-<footer>strict = 0，publishable = 0；仅用 evidence_grade（A/B/C）。不推送、不联系机构、不登录、不绕墙、不购书。</footer>
-</div></body></html>""" % (
-        len(CLOTH), len(QUOTA), len(SALES), len(EXEC), len(NOSRC), total_rows,
-        "\n".join(rows),
-        table(CLOTH_COLS, CLOTH, "county-cloth.csv"),
-        table(QUOTA_COLS, QUOTA, "quota.csv"),
-        table(SALES_COLS, SALES, "sales.csv（0 行）"),
-        table(EXEC_COLS, EXEC, "execution-layer.csv"),
-        table(NOSRC_COLS, NOSRC, "no-source.csv"),
-    )
+    doc = TEMPLATE
+    for k, v in {
+        "@@CLOTH@@": str(len(CLOTH)), "@@QUOTA@@": str(len(QUOTA)),
+        "@@SALES@@": str(len(SALES)), "@@EXEC@@": str(len(EXEC)),
+        "@@NOSRC@@": str(len(NOSRC)), "@@TOTAL@@": str(total_rows),
+        "@@MATRIX@@": "\n".join(mrows),
+        "@@T_CLOTH@@": cloth_tbl, "@@T_QUOTA@@": quota_tbl,
+        "@@T_EXEC@@": exec_tbl, "@@T_NOSRC@@": ns_tbl,
+    }.items():
+        doc = doc.replace(k, v)
+
     path = os.path.join(ROOT, "verify", "report.html")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(doc)
     print("verify/report.html  %d 字节" % len(doc.encode("utf-8")))
-
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "all"
