@@ -1,0 +1,7 @@
+source,url,reason,handling
+搜狐图片 CDN,https://www.sohu.com/a/414710360_115118,图片域名 403（防盗链）,仅取文字原文，图不取
+新浪博客图片,https://blog.sina.cn/dpool/blog/s/blog_4ee13f8d0102dzyy.html,图片域名 403,改从关注森林/漾濞融媒转载页取图
+今日头条 m 页,http://m.toutiao.com/group/6923144445798023687/,JS 壳页无 img,改用 isenlin.cn 同稿
+云南民族博物馆藏品页,https://www.ynnmuseum.cn/collection-6/show-228.html,图片下载截断（渐进式 JPEG）,放弃该馆图，不用残缺图
+r19-shaxi（背夫）,docs/atlas-collection-r19-shaxi/,构建时树内不存在该目录,以全线基线 sha/dhash/url 判重替代，待合并后复判
+r20-male-craft,docs/atlas-collection-r20-male-craft/,构建时树内不存在该目录,同上

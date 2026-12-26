@@ -1,0 +1,33 @@
+code,net_new,grade,subject,review_result,reviewer_note
+R20-AC-01,yes,A,尖底背篓（成批陈列）,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-02,yes,A,花篮背篓 + 双肩背带,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-03,yes,B,斗笠（集体佩戴）+ 背篓,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-04,yes,B,尖顶斗笠 + 背篓 + 黑布伞,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-05,yes,B,背篓成排交易,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-06,no,C,背篓（背在背上购物）,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-07,no,A,男用宽檐草帽,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-08,no,A,油纸伞（红面彩绘）+ 草帽（背挎）,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-09,no,A,折扇 + 彩带 + 斗笠,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-10,no,A,绣花挎包 + 童帽,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-11,no,B,素面蓝布围腰（劳动型）,DUPLICATE-EXCLUDED,dHash 命中基线
+R20-AC-12,no,A,围腰三式（系带结构）,DUPLICATE-EXCLUDED,dHash 命中基线
+R20-AC-13,no,A,围腰（三式·含系带）+ 领褂,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-14,no,A,围腰 + 腰带（正背两式）,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-15,no,A,荷包/口弦包 + 彩带 + 围腰,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-16,yes,B,皮口袋 + 短烟锅,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-17,yes,B,火镰打火,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-18,yes,B,短烟锅（随身型）,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-19,yes,B,斗笠 + 披毡（赶马人）,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-21,yes,B,黑布伞（集市群用）,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-22,yes,B,蓝白花布包头（头巾）,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-23,no,B,童帽（多式）+ 小围腰,DUPLICATE-EXCLUDED,dHash 命中基线
+R20-AC-24,no,A,绣花围腰（背面）+ 串珠腰饰,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-25,no,A,绣花围腰（整幅摊开）,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-26,yes,A,黄绸彩带（舞者手持）,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-27,yes,A,粉色折扇（大开扇）,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-28,yes,B,宽檐草帽（绕三灵群用）,PASS,形制/材质/使用方式与原文或画面相符
+R20-AC-29,no,A,杨柳枝 + 牛尾拂尘 + 红绸,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-30,no,A,方形绣花挎包,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-31,no,B,羊皮褂（羊毛外露）+ 斜挎绣包,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-32,no,B,杨柳枝 + 花束 + 宽檐草帽,DUPLICATE-EXCLUDED,sha 命中基线
+R20-AC-33,yes,B,草鞋（打制中）,PASS,形制/材质/使用方式与原文或画面相符
