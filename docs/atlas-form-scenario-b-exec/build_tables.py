@@ -12,12 +12,16 @@
   docs/atlas-recheck-r20-va-hats/{license.csv,verdict.md}
   01-evidence/photos/*.yaml                             （license_class 逐条统计）
 
-输出：
-  b-cell-matrix.csv  51 格（9 支系×5 部件；头饰列按具名形制分档展开为 15 格）
-  b-open-list.csv     4 格（能开画）
-  b-blocked.csv      47 格（过不了）
+输出（① 补挂后重算版，2026-12-26 第二轮）：
+  b-cell-matrix.csv  51 格 × 主算（c1_after，严格读法）＋ alt（alt_reading）
+  b-open-list.csv     4 格（能开画；主算）
+  b-blocked.csv      47 格（过不了；主算）
+  b-two-readings.csv 51 格，两套读法并列（主算 / alt）
+  b-alt-open-list.csv 4 格，alt 读法下的开画清单
 
 口径：B 案三级定义抄自 scenario-compare.csv 的 B 行与 proposal.md §3，一字不改。
+① 的取值不再由本脚本自判，逐格取 docs/atlas-frames-linkage-v1/one-frame-checklist.csv
+  的 c1_after（主算）与 alt_reading（alt 读法）；本脚本只做一致性断言。
 手记：本轮所有判定都挂在既有表的具体行上；挂不上的写「空白」，不写「大概」。
 """
 import argparse
@@ -28,6 +32,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 PROP = os.path.join(ROOT, "docs", "atlas-form-criteria-proposal")
+LINK = os.path.join(ROOT, "docs", "atlas-frames-linkage-v1")
+CHECKLIST = os.path.join(LINK, "one-frame-checklist.csv")
 
 BRANCHES = [
     ("yunlong", "云龙（含长新关坪）"),
@@ -294,16 +300,60 @@ cell(cell_id="b-jinhua-shoe", branch="jinhua", slot="shoe", part="鞋", variant=
      level="不可画", open="否", summary="三判据全空", upstream="G14")
 
 
-# ------------------------------------------------------- 开画格明细（草稿，供 b-open-list）
+# ------------------------------------------------- ① 补挂后的重算（2026-12-26 第二轮）
+# ① 不再由本脚本自判：逐格取 docs/atlas-frames-linkage-v1/one-frame-checklist.csv 的
+# c1_after（主算／严格读法）与 alt_reading（alt 读法）。本脚本只做一致性断言。
+#
+# 上面 cell(...) 里写的 c1 是**上一轮的判定**，在这里整体降级为 c1_prev（原判），
+# 不再参与算级别。这样"原判 → 新判"的差别逐格留痕，不许悄悄改数。
+C1_BASIS_NEW = {
+    "b-zhoucheng-head-crown":
+        "正 Z23-30（双人正向全身 641×962）／侧 Z23-27（侧向近景，冠侧珠串可见，手遮冠基）／背 Z23-26（双人背向 641×962，档内自注「仅见外轮廓」）三面在册；"
+        "但同件只到「同一新人同一场婚礼（Z23 组同组对读）」，未达缝线／破损／编号／同框尺任一；正背均全身级、冠细部不足 400 px 可测 → band。"
+        "原判所据「正面」是 Z23-25（双人正斜，不入 0±10 带），真 0° 正面是 Z23-30；原判引的 SP-G10 在 atlas-r20-faces，属记错仓",
+    "b-zhoucheng-top":
+        "正 Z23-30＋背 Z23-26（同人同场级，全身级）；全库无新娘红绣衣 90° 侧 → 正＋背两类有、缺侧；"
+        "另有三个器物号级正＋背对（CTCCC 006125／001124／001126，底边印器物号，硬同件）但都不是新娘变体，不能顶替",
+    "b-zhoucheng-trouser":
+        "旧判「无帧」不确：Z23-30（正面全身，红绣裤）＋Z23-26（背向，裤口＋后跟）双面在册；全身级、裤细部 <400 px、无严格侧 → band",
+    "b-zhoucheng-shoe":
+        "旧判「无帧」不确：Z23-12（脚部斜侧，两只红绣鞋，非 90°）＋Z23-30（正面鞋）＋Z23-26（后跟）三向在册；Z23-12 档内自注「鞋底与固定法未见」→ band",
+}
+
+
+def load_checklist():
+    with open(CHECKLIST, encoding="utf-8", newline="") as f:
+        return {r["cell_id"]: r for r in csv.DictReader(f)}
+
+
+def level_of(c1, c2, c3):
+    """B 案落地：三项全 pass=器物级；两 pass＋一 band=部件级；其余不可画。
+    整套级不在此算——它要求该支全部部件达部件级，本轮无一支满足。"""
+    v = (c1, c2, c3)
+    met, band = v.count("pass"), v.count("band")
+    if met == 3:
+        return "器物级"
+    if met == 2 and band == 1:
+        return "部件级"
+    return "不可画"
+
+
+
 OPEN = {
     "b-zhoucheng-head-crown": dict(
-        evidence="E-P004／E-P005／E-P060（周城冠正面近景与半身，internal-only）＋p07-bride-groom.jpg（省博展照 600×900，正面，本库无 yaml）＋SP-G10 背向帧（在上游 atlas-r20-faces，本库未挂帧号）＋crown-dims.csv CD-01（40×15，属另一件，只作划界）＋photo-estimate.csv PE-01…03",
-        missing="② 的第二人复算（G19）；① 的帧号未挂（faces_refs 为空）",
+        evidence="Z23-30 双人正向全身 641×962（**真 0° 正面**，build/atlas-zhoucheng-wedding）／Z23-27 侧向近景 641×962（冠侧珠串可见，手遮冠基）／Z23-26 双人背向 641×962（档内自注「仅见外轮廓」）——三面在册，同件只到「同一新人同一场婚礼」；"
+                 "另有 Z23-19 正向近景、Z23-22 斜侧近景标注 OBJ-Z23B-CROWN 同件＝same_object；E-P004／E-P005／E-P060（正面，internal-only）与 p07-bride-groom.jpg（600×900，② 的唯一影像底图）",
+        missing="① 的同件硬据（缝线／破损／编号／同框尺任一，现只有「同组对读」）＋冠细部可测帧（正背均全身级、冠细部 <400 px）；② 的第二人复算（G19）",
         source="单源（影像估算 u=17.4%）",
-        allow="正面与背面两面图（球堆叠关系、顶部收缩趋势、宽:高≈1.12 的相对比例）＋limits 写「侧面／斜侧无实拍，该面不出图」；图注必须写「估算、C 级、u=17.4%、待第二人复算」、单源 single_source",
-        forbid="绝对尺寸数值（21.7／31.4／24.2 不得作为定型值落笔）；冠围（未测，禁乘 π 反推）；绒球颗数（unknown）；40×15 那一件的塔形比例（不是同一顶）",
-        figure="四视图（器物级）→ 现素材只能出正／背两面，G1.8 完整卡面不出",
-        note="器物级唯一一格。① 的背面帧在另一仓、本库无 yaml；侧面与斜侧一帧都没有 → 四视图只能出两面（16-three-views 缺面不出图）。② 若被判为「单源不足」，这一格立刻回到不可画——见 b-criteria.md §5 拍板项"),
+        allow="部件级局部图：三面轮廓关系（正面冠体轮廓＋侧面厚度／珠串层位＋背向外轮廓）、"
+              "冠体与头部的位置关系、宽:高≈1.12 的相对比例；图注按 §5.4 写 composite 并逐帧列来源与角度带，另标 single_source 与 u=17.4%",
+        forbid="四视图全套（器物级图式已不适用：① 只是 band，B 的器物级不打折同件）；"
+               "绝对尺寸数值（21.7／31.4／24.2 不得作为定型值落笔）；冠围（未测，禁乘 π 反推）；"
+               "绒球颗数（unknown）；冠细部纹理的等距/对称推演（全身级、<400 px）；40×15 那一件的塔形比例（不是同一顶）；"
+               "把 Z23-25 当 0° 正面（它是正斜，不入 0±10 带）",
+        figure="局部有锚点图（partial_visible，部件级）——正／侧／背三帧只作轮廓与层位锚点，不出四视图卡面",
+        note="**① 补挂后由器物级降为部件级：器物级由 1 格变 0 格。** 原判 ① pass 所据的「正面」是 Z23-25（正斜，不入 0±10），真 0° 正面是 Z23-30；三面齐但同件只到「同一新人同一场婚礼」，够不上缝线／破损／编号／同框尺，且正背均为全身级、冠细部不足 400 px。"
+             "器物级零格不改变「能开 4 格」这个数，但改变了这 4 格能出什么图：四视图这一档没了"),
     "b-diannan-head-cap": dict(
         evidence="E-P001（侧面 F2，80–90°）／E-P002（正面 F1，25–40°），同篇春城晚报 2024-04-19，internal-only；E-P003 弃用（3/4 侧、带 HOLLY PHOTOGRAPHY 水印）；E-P059 群体全身低清（occlusion 0.35）；IC06 30/15/60",
         missing="① 同一顶帽的正＋侧两帧（G20）；② 与照片的绑定（现为「有数无绑定」）",
@@ -333,8 +383,15 @@ OPEN = {
 
 # ---------------------------------------------------------------- 输出
 MATRIX_COLS = ["cell_id", "branch_id", "branch_cn", "part_slot", "part_cn", "variant",
-               "c1", "c1_basis", "c2", "c2_basis", "c2_source", "c3", "c3_basis",
-               "met", "band", "level", "open", "summary", "upstream"]
+               "c1_prev", "c1", "c1_change", "c1_basis", "c1_basis_src",
+               "c2", "c2_basis", "c2_source", "c3", "c3_basis",
+               "met", "band", "level", "open",
+               "c1_alt", "level_alt", "open_alt",
+               "summary", "upstream"]
+
+TWO_COLS = ["cell_id", "branch_id", "branch_cn", "part_slot", "part_cn", "variant",
+            "c1_strict", "level_strict", "open_strict",
+            "c1_alt", "level_alt", "open_alt", "change", "alt_driver", "reading_gap"]
 
 OPEN_COLS = ["cell_id", "branch_id", "branch_cn", "part_slot", "part_cn", "variant", "level",
              "source_class", "evidence_rows", "missing_item", "figure_type",
@@ -369,14 +426,17 @@ FIX = {
     "b-zhoucheng-head-scarf": ("①", "②③ 齐；① 缺正面锚点（E-P045/046 斜侧、E-P047 背面，无正面、无严格侧）",
                                "补一张正面头帕近景，① 即由空白变区间，本格转部件级", "能补·一次拍摄",
                                "B 与 C 的分水岭就在这一格：C 认「44×15 可作区间」故开，B 不认"),
-    "b-zhoucheng-top": ("①③", "② 是全库仅两处「真双源」之一（IC22，tier 2＋）；① 背面只见大轮廓、无严格侧；③ 缺面料词",
-                        "补一条带面料的逐部件文本＋一张侧身帧", "能补·文本＋拍摄",
-                        "② 再硬也开不了：这一格证明「真双源」不是瓶颈，①③ 才是"),
+    "b-zhoucheng-top": ("③", "② 是全库仅两处「真双源」之一（IC22，tier 2＋）；① 由 blank 升为 band（正 Z23-30＋背 Z23-26，同人同场级，无 90° 侧）；③ 缺面料词，仍为空白",
+                        "补一条带面料词的逐部件文本（② 与 ① 已经够到 band，缺的是 ③）＋一张侧身帧",
+                        "能补·文本＋拍摄",
+                        "① 升 band 后本格仍不开：B 要求「两项齐＋第三项有区间」，这里是 ① band ＋ ② pass ＋ ③ 空白，第三项不是区间。② 再硬也开不了"),
     "b-zhoucheng-apron": ("①③", "② 是另一处「真双源」（IC08，三源 tier 2＋，46–98 量级区间）；① 无围腰本体帧；③ 缺面料词",
                           "补围腰本体正＋侧帧＋一条面料文本", "能补·拍摄＋文本",
                           "同上。两个真双源格都被 ①③ 卡死，是本轮最该写进拍板材料的一句"),
-    "b-zhoucheng-trouser": ("①②③", "裤／鞋均无 cm、无面料词、无帧（G18）", "实量＋补图＋补文", "能补·出门实量", "三空"),
-    "b-zhoucheng-shoe": ("①②③", "同上", "同上", "能补·出门实量", "三空"),
+    "b-zhoucheng-trouser": ("②③", "旧判「无帧」不确：① 现为 band（Z23-30 正面全身红绣裤＋Z23-26 背向裤口，无严格侧、裤细部 <400 px）；② 无 cm、③ 无面料词（G18）",
+                            "裤长实量＋一张侧身帧＋一条逐部件文本", "能补·出门实量", "① 从空白变区间，但 ②③ 双空——按 B 判据「两项齐」还差两项"),
+    "b-zhoucheng-shoe": ("②③", "旧判「无帧」不确：① 现为 band（Z23-12 脚部斜侧两只红绣鞋＋Z23-30 正面＋Z23-26 后跟，鞋底与固定法档内自注未见）；② 无 cm、③ 无文",
+                         "鞋通长实量＋鞋底与固定法补拍＋一条逐部件文本", "能补·出门实量", "同上：① 有了区间，②③ 仍双空"),
 
     "b-xizhou-head": ("①②③", "零张支系专属实拍；R20-002 那句与周城共用，按独立性只计 1 份且已归周城",
                       "补 1 组同场次正＋侧（G10）＋喜洲专属逐部件文本", "能补·出门拍摄", "先补图，再谈口径"),
@@ -428,18 +488,33 @@ FIX = {
 
 
 def build():
+    chk = load_checklist()
+    ids = {c["cell_id"] for c in C}
+    assert set(chk) == ids, "上游 checklist 与本表 cell_id 不一致：%s" % (set(chk) ^ ids)
+
+    for c in C:
+        r = chk[c["cell_id"]]
+        c["c1_prev"] = c["c1"]                      # 上一轮的判定，留痕
+        c["c1"] = r["c1_after"]                     # 主算：严格读法
+        # alt：上游 alt_reading 里写明「→ pass」的才改读法，其余与主算同
+        c["c1_alt"] = "pass" if "→ pass" in r["alt_reading"] else c["c1"]
+        c["c1_change"] = r["change"]
+        if c["cell_id"] in C1_BASIS_NEW:
+            c["c1_basis"] = C1_BASIS_NEW[c["cell_id"]]
+        c["c1_basis_src"] = ("one-frame-checklist.csv（c1_after＋basis）"
+                             if c["cell_id"] in C1_BASIS_NEW else "one-frame-checklist.csv（c1_after）")
+        c["c1_upstream_note"] = r["note"]
+
     for c in C:
         c.setdefault("c2_src", "—")
         bcn = dict(BRANCHES)[c["branch"]]
         c["branch_cn"] = bcn
         c["met"] = sum(1 for k in ("c1", "c2", "c3") if c[k] == "pass")
         c["band"] = sum(1 for k in ("c1", "c2", "c3") if c[k] == "band")
-        # B 判据落地：器物级三过；部件级两过 + 第三项 band；其余不可画
-        if c["level"] in ("器物级", "部件级", "整套级"):
-            c["open"] = "是"
-        else:
-            assert c["met"] + c["band"] < 3 or c["met"] < 2, c["cell_id"]
-            c["open"] = "否"
+        c["level"] = level_of(c["c1"], c["c2"], c["c3"])
+        c["open"] = "是" if c["level"] in ("器物级", "部件级", "整套级") else "否"
+        c["level_alt"] = level_of(c["c1_alt"], c["c2"], c["c3"])
+        c["open_alt"] = "是" if c["level_alt"] in ("器物级", "部件级", "整套级") else "否"
 
     for c in C:
         c["branch_id"] = c.pop("branch")
@@ -466,7 +541,7 @@ def build():
             part_slot=c["part_slot"], part_cn=c["part_cn"], variant=c["variant"], level=c["level"],
             source_class=d["source"], evidence_rows=d["evidence"], missing_item=d["missing"],
             figure_type=d["figure"], draw_allowed=d["allow"], draw_forbidden=d["forbid"],
-            landscape_risk="许可门：本格全部底图 internal-only，只能画、不能印（见 b-license-gate.md）",
+            landscape_risk="许可门：本格全部底图 internal-only 或授权未核，只能画、不能印（见 b-license-gate.md）",
             note=d["note"]))
     with open(os.path.join(HERE, "b-open-list.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=OPEN_COLS, extrasaction="ignore")
@@ -477,8 +552,10 @@ def build():
     for c in rows:
         if c["open"] == "是":
             continue
-        blocked_at, stuck, fix, feas, note = FIX[c["cell_id"]]
+        stuck, fix, feas, note = FIX[c["cell_id"]][1:]
         failed = "+".join(k for k in ("c1", "c2", "c3") if c[k] != "pass")
+        blocked_at = "+".join("%s%s" % (lab, "(band)" if c[v] == "band" else "")
+                              for lab, v in zip("①②③", ("c1", "c2", "c3")) if c[v] != "pass")
         blocked_rows.append(dict(
             cell_id=c["cell_id"], branch_id=c["branch_id"], branch_cn=c["branch_cn"],
             part_slot=c["part_slot"], part_cn=c["part_cn"], variant=c["variant"],
@@ -489,10 +566,58 @@ def build():
         w.writeheader()
         w.writerows(blocked_rows)
 
-    return rows, open_rows, blocked_rows
+    # ---- 两套读法并列（51 格全表，不筛）
+    two = []
+    for c in rows:
+        gap = "—"
+        if c["level"] != c["level_alt"]:
+            gap = "%s → %s" % (c["level"], c["level_alt"])
+        elif c["c1"] != c["c1_alt"]:
+            gap = "① %s → %s，级别不变" % (c["c1"], c["c1_alt"])
+        two.append(dict(
+            cell_id=c["cell_id"], branch_id=c["branch_id"], branch_cn=c["branch_cn"],
+            part_slot=c["part_slot"], part_cn=c["part_cn"], variant=c["variant"],
+            c1_strict=c["c1"], level_strict=c["level"], open_strict=c["open"],
+            c1_alt=c["c1_alt"], level_alt=c["level_alt"], open_alt=c["open_alt"],
+            change=c["c1_change"],
+            alt_driver=chk[c["cell_id"]]["alt_reading"] or "（上游未给另一种读法）",
+            reading_gap=gap))
+    with open(os.path.join(HERE, "b-two-readings.csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=TWO_COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(two)
+
+    alt_rows = []
+    ALT_TEXT = {
+        "b-zhoucheng-head-crown": dict(
+            figure="四视图（器物级；alt 读法下 ① 按 pass 计，但仍缺斜侧一帧 → G1.8 卡面不齐）",
+            allow="四视图框架内可出正／侧／背三视图（Z23-30／Z23-27／Z23-26），斜侧缺帧不出；"
+                  "可画冠体轮廓、层位与宽:高相对比例；图注写 single_source 与 u=17.4%",
+            forbid="绝对尺寸数值（21.7／31.4／24.2 不作定型值）；冠围反推；绒球颗数（unknown）；"
+                   "冠细部纹理的等距/对称推演（全身级、<400 px）；40×15 那件的塔形比例；把 Z23-25 当 0° 正面"),
+    }
+    for c in rows:
+        if c["open_alt"] != "是":
+            continue
+        d = dict(OPEN[c["cell_id"]])
+        d.update(ALT_TEXT.get(c["cell_id"], {}))
+        alt_rows.append(dict(
+            cell_id=c["cell_id"], branch_id=c["branch_id"], branch_cn=c["branch_cn"],
+            part_slot=c["part_slot"], part_cn=c["part_cn"], variant=c["variant"], level=c["level_alt"],
+            source_class=d["source"], evidence_rows=d["evidence"], missing_item=d["missing"],
+            figure_type=d["figure"],
+            draw_allowed=d["allow"], draw_forbidden=d["forbid"],
+            landscape_risk="许可门：本格全部底图 internal-only 或授权未核，只能画、不能印（见 b-license-gate.md）",
+            note="alt 读法：" + (chk[c["cell_id"]]["alt_reading"] or "（同主算）") + "｜" + d["note"]))
+    with open(os.path.join(HERE, "b-alt-open-list.csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=OPEN_COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(alt_rows)
+
+    return rows, open_rows, blocked_rows, two, alt_rows
 
 
-def check(rows, open_rows, blocked_rows):
+def check(rows, open_rows, blocked_rows, two, alt_rows):
     errs = []
 
     def need(cond, msg):
@@ -514,14 +639,33 @@ def check(rows, open_rows, blocked_rows):
         need(len([r for r in rows if r["branch_id"] == b and r["part_slot"] != "head"]) == 4,
              "%s 非头饰格≠4" % b)
 
-    # 3 开画格：3 支 4 格；器物级 1、部件级 3、整套级 0
+    # 3 开画格：3 支 4 格；**器物级 0**、部件级 4、整套级 0
     need(len(open_rows) == 4, "开画格数 %d≠4" % len(open_rows))
     need(len({r["branch_id"] for r in open_rows}) == 3, "开画支数≠3")
     need(sorted({r["branch_id"] for r in open_rows}) == ["diannan", "heqing", "zhoucheng"], "开画支系不是周城/甸南/鹤庆")
-    need(sum(1 for r in open_rows if r["level"] == "器物级") == 1, "器物级≠1")
-    need(sum(1 for r in open_rows if r["level"] == "部件级") == 3, "部件级≠3")
+    need(sum(1 for r in open_rows if r["level"] == "器物级") == 0, "器物级≠0（① 补挂后周城冠已降 band）")
+    need(sum(1 for r in open_rows if r["level"] == "部件级") == 4, "部件级≠4")
     need(sum(1 for r in rows if r["level"] == "整套级") == 0, "整套级≠0")
     need(sum(1 for r in blocked_rows) == 47, "卡住格数≠47")
+
+    # 3b ① 取值：pass 0 / band 7 / blank 44，且逐格等于上游 c1_after
+    need(len([r for r in rows if r["c1"] == "pass"]) == 0, "① pass≠0")
+    need(len([r for r in rows if r["c1"] == "band"]) == 7, "① band≠7")
+    need(len([r for r in rows if r["c1"] == "blank"]) == 44, "① blank≠44")
+    chk = load_checklist()
+    for r in rows:
+        need(r["c1"] == chk[r["cell_id"]]["c1_after"], "%s 的 ① 与上游 c1_after 不一致" % r["cell_id"])
+    changed = sorted(r["cell_id"] for r in rows if r["c1_prev"] != r["c1"])
+    need(changed == ["b-zhoucheng-head-crown", "b-zhoucheng-shoe", "b-zhoucheng-top", "b-zhoucheng-trouser"],
+         "① 变动格集合异常：%s" % changed)
+
+    # 3c alt 读法：器物级 1（周城冠）、部件级 3，开画仍 4 格
+    need(len(alt_rows) == 4, "alt 开画格 %d≠4" % len(alt_rows))
+    need(sum(1 for r in alt_rows if r["level"] == "器物级") == 1, "alt 器物级≠1")
+    need(sum(1 for r in alt_rows if r["level"] == "部件级") == 3, "alt 部件级≠3")
+    need([r["cell_id"] for r in alt_rows if r["level"] == "器物级"] == ["b-zhoucheng-head-crown"],
+         "alt 器物级不是周城冠")
+    need(len(two) == 51, "两套读法表行数≠51")
 
     # 4 与上一轮 by-branch-verdict 对齐
     with open(os.path.join(PROP, "by-branch-verdict.csv"), encoding="utf-8", newline="") as f:
@@ -555,11 +699,9 @@ def check(rows, open_rows, blocked_rows):
         need(r["fix_feasibility"] in feas_ok, "%s 可行性取值不在册：%s" % (r["cell_id"], r["fix_feasibility"]))
         need(bool(r["stuck_on_evidence"].strip()), "%s 缺「卡在哪条证据」" % r["cell_id"])
 
-    # 8 分母关系：13 个③部件格未变；净新 0
+    # 8 分母关系：②③ 本轮未动；净新 0
     need(len([r for r in rows if r["c3"] == "pass"]) == 16, "③ 通过格 %d≠16" % len([r for r in rows if r["c3"] == "pass"]))
     need(len([r for r in rows if r["c2"] != "blank"]) == 11, "② 有数格 %d≠11" % len([r for r in rows if r["c2"] != "blank"]))
-    need(len([r for r in rows if r["c1"] == "pass"]) == 1, "① 通过格 %d≠1" % len([r for r in rows if r["c1"] == "pass"]))
-    need(len([r for r in rows if r["c1"] == "band"]) == 3, "① 区间格 %d≠3" % len([r for r in rows if r["c1"] == "band"]))
 
     return errs
 
@@ -568,16 +710,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="写完再跑断言")
     a = ap.parse_args()
-    rows, op, bl = build()
-    print("OK b-cell-matrix %d 行 / b-open-list %d 行 / b-blocked %d 行" % (len(rows), len(op), len(bl)))
+    rows, op, bl, two, alt = build()
+    print("OK b-cell-matrix %d 行 / b-open-list %d 行 / b-blocked %d 行 / b-two-readings %d 行 / b-alt-open-list %d 行"
+          % (len(rows), len(op), len(bl), len(two), len(alt)))
     if a.check:
-        errs = check(rows, op, bl)
+        errs = check(rows, op, bl, two, alt)
         if errs:
             print("FAIL")
             for e in errs:
                 print("  -", e)
             return 1
-        print("OK 8 组断言全过：51 格 / 4 开画 / 47 卡住 / 3 支 / 单源 4 真双源 0 / 整套级 0")
+        print("OK 断言全过：51 格 / ① 0-7-44 / 主算开 4 格(器物级 0·部件级 4) / alt 开 4 格(器物级 1) / "
+              "卡 47 / 3 支 / 单源 4 真双源 0 / 整套级 0")
     return 0
 
 
