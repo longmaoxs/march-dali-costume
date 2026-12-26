@@ -1,0 +1,26 @@
+ledger_record_id,lane,round,county,fallback_level,placement_rule,cell_key,grade,counted_now,image_id,audit_id,ethnic_flag,flag_verdict,evidence_grade,flag_basis,flag_source,counted_after,action
+r20-smvk:SM01,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3721,EA07,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3721.jpg,0,撤下计入
+r20-smvk:SM02,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3722,EA08,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3722.jpg,0,撤下计入
+r20-smvk:SM03,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3723,EA09,ambiguous,两属皆像,A,①③,docs/atlas-ethnic-flag-r20/ 1935.50.3723.jpg,1,保留计入+打标
+r20-smvk:SM04,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3734,EA18,ambiguous,两属皆像,A,①③,docs/atlas-ethnic-flag-r20/ 1935.50.3734.jpg,1,保留计入+打标
+r20-smvk:SM07,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3753,EA33,ambiguous,两属皆像,A,①③,docs/atlas-ethnic-flag-r20/ 1935.50.3753.jpg,1,保留计入+打标
+r20-smvk:SM09,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3761,EA40,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3761.jpg,0,撤下计入
+r20-smvk:SM10,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3843,EA66,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3843.jpg,0,撤下计入
+r20-smvk:SM11,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3844,EA67,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3844.jpg,0,撤下计入
+r20-smvk:SM12,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3845,EA68,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3845.jpg,0,撤下计入
+r20-smvk:SM13,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3846,EA69,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3846.jpg,0,撤下计入
+r20-smvk:SM14,r20-smvk,R20,海外馆藏（州外）,county,R8,海外馆藏（州外）||| ‖ 展览/陈列 ‖ 未标 ‖ 未注,B,1,1935.50.3847,EA70,unknown,无法判,B,无,docs/atlas-ethnic-flag-r20/ 1935.50.3847.jpg,1,保留计入+打标
+AC8-0ef6fdf4b30ff49b-e3b0c4,v4-base,overseas-r8,未注,unattributed,R7,未注||| ‖ 未注 ‖ 未标 ‖ 正面,D,1,1935.50.3723,EA09,ambiguous,两属皆像,A,①③,docs/atlas-ethnic-flag-r20/ 1935.50.3723.jpg,1,保留计入+打标
+AC8-472790ede17563a4-e3b0c4,v4-base,overseas-r8,未注,unattributed,R7,未注||| ‖ 未注 ‖ 未标 ‖ 正面,D,1,1935.50.3763,EA42,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3763.jpg,0,撤下计入
+AC8-ab73e0031829f71e-e3b0c4,v4-base,overseas-r8,未注,unattributed,R7,未注||| ‖ 未注 ‖ 未标 ‖ 正面,D,1,1935.50.3756,EA35,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3756.jpg,0,撤下计入
+R9-S-096,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3731,EA15,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3731.jpg,0,原本未计入，仅打标
+R9-S-097,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3843,EA66,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3843.jpg,0,原本未计入，仅打标
+R9-S-101,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3845,EA68,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3845.jpg,0,原本未计入，仅打标
+R9-S-102,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3840,EA63,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3840.jpg,0,原本未计入，仅打标
+R9-S-103,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3847,EA70,unknown,无法判,B,无,docs/atlas-ethnic-flag-r20/ 1935.50.3847.jpg,0,原本未计入，仅打标
+R9-S-105,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3761,EA40,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3761.jpg,0,原本未计入，仅打标
+R9-S-106,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3721,EA07,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3721.jpg,0,原本未计入，仅打标
+R9-S-107,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3722,EA08,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3722.jpg,0,原本未计入，仅打标
+R9-S-116,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3733,EA17,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3733.jpg,0,原本未计入，仅打标
+R9-S-117,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3752,EA32,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3752.jpg,0,原本未计入，仅打标
+R9-S-120,v4-base,overseas-r9,海外馆藏（州外）,county,R6,海外馆藏（州外）||| ‖ 未注 ‖ 未标 ‖ 未注,D,0,1935.50.3758,EA37,non_bai,可判非白族,A,①,docs/atlas-ethnic-flag-r20/ 1935.50.3758.jpg,0,原本未计入，仅打标
