@@ -145,7 +145,7 @@ def axis_cards():
             chips.append('<span class="chip %s"><b>%s</b> %s</span>'
                          % ("on" if v != "none" else "off", esc(BZH[b]), esc(VALUE_ZH[v])))
         out.append(
-            '<div class="axis"><div class="hd">%s · %s <em>%s</em></div>'
+            '<div class="axis"><div class="hd">%s · %s <em>%s</em> <span class="pill">%s</span></div>'
             '<div class="def">%s</div>'
             '<div class="chips">%s</div>'
             '<div class="kv"><i>有值支系（仅九支）</i> %s / 9　<i>量法</i> %s　<i>阻碍</i> %s</div>'
@@ -154,6 +154,7 @@ def axis_cards():
             '<div class="kv"><i>依据行号</i> %s</div>'
             '<div class="kv"><i>说明</i> %s</div></div>'
             % (esc(a["axis_id"]), esc(a["axis_zh"]), esc(a["part_zh"]),
+               esc(a.get("axis_type", "")),
                md(a["axis_definition"]), "".join(chips),
                esc(a["n_branch_with_value"]), esc(a["measure_noted"]),
                esc(a["blockers"]), esc(a.get("register_scope", "")),
@@ -192,13 +193,13 @@ HTML = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>五册形制进度表 · 部件×支系矩阵</title><style>%(css)s</style></head><body><div class="wrap">
 <h1>五册形制进度表 · 部件 × 支系矩阵</h1>
-<div class="sub">atlas-form-register-v1（v3）｜2026-12-26｜只整理不新采｜净新 0 幅｜strict 0 · publishable 0｜只用 evidence_grade</div>
+<div class="sub">atlas-form-register-v1（v4）｜2026-12-26｜只整理不新采｜净新 0 幅｜strict 0 · publishable 0｜只用 evidence_grade</div>
 <div class="rule"></div>
 <div class="meta"><b>一句话：</b>九支合册 9 行 ＋ 15 个扩支行 ＝ <b>24 行 × 5 部件 ＝ 120 格</b>，其中 <b>%(c_a)s 格可定</b>；
 可定的意思是"这句能引、换个人能复述"，<b>不是 ready（全库 ready 仍为 0）</b>，也<b>不是可画</b>。
-鞋履册已落盘、原 9 格"缺册"已换实判；v3 按委托加设**鞋履量目门槛**（C-07），该列只甸南 1 格可定（1／8／5／10）。另接入第六源周城村志稿（`SP20-*`，A 级），**周城围腰**因三级长度档升可定——这是新证据，不是口径放宽。</div>
+v4 把「可定」的过关条件按**轴型**钉死：14 轴 = 4 量目型（须写清量目名与量法）＋10 枚举型（只须可引结构描述）。重算结果：**掉格 0 格**、**回格 3 格**（鞋履 周城／凤羽／金华，撤掉 v3 的部件门槛所致，非新证据），全表可定 26。第六源周城村志稿 15 句已逐句登记（够格 3／部分 3／不够格 9）。</div>
 <div class="kpi">
-<div><b>%(c_a)s</b><span>可定（120 格中；九支 13＋扩支 10）</span></div>
+<div><b>%(c_a)s</b><span>可定（120 格中；九支 16＋扩支 10）</span></div>
 <div><b>%(c_b)s</b><span>半可定</span></div>
 <div><b>%(c_c)s</b><span>只有名无可核形</span></div>
 <div><b>%(c_d)s</b><span>零证据</span></div>
