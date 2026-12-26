@@ -1,0 +1,316 @@
+audit_id,v1_file,v1_row,field,ref_token,ref_type,resolved_to,verdict,branch,cid,detail
+A001,branch-components.csv,jinhua/C01,image_basis,SP-G01/R1,sameperson_candidate,candidates.csv:SP-G01/R1,真,jinhua,C01,branch=jianchuan-jinhua｜正面立像（展厅玻璃柜旁）
+A002,branch-components.csv,jinhua/C01,image_basis,SP-G01/R2,sameperson_candidate,candidates.csv:SP-G01/R2,真,jinhua,C01,branch=jianchuan-jinhua｜俯身侧背约45°
+A003,branch-components.csv,jinhua/C01,image_basis,SP-G02,sameperson_group,sameperson-ledger.csv:G02,真,jinhua,C01,branch=jianchuan-jinhua｜suspected
+A004,branch-components.csv,jinhua/C01,image_basis,SP-G03,sameperson_group,sameperson-ledger.csv:G03,真,jinhua,C01,branch=jianchuan-jinhua｜rejected
+A005,branch-components.csv,jinhua/C02,image_basis,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,jinhua,C02,branch=jianchuan-jinhua｜verified
+A006,branch-components.csv,jinhua/C02,image_basis,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,jinhua,C02,branch=jianchuan-jinhua｜verified
+A007,branch-components.csv,jinhua/C02,image_basis,SP-G05,sameperson_group,sameperson-ledger.csv:G05,真,jinhua,C02,branch=jianchuan-jinhua｜verified
+A008,branch-components.csv,jinhua/C03,image_basis,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,jinhua,C03,branch=jianchuan-jinhua｜verified
+A009,branch-components.csv,jinhua/C03,image_basis,SP-G05,sameperson_group,sameperson-ledger.csv:G05,真,jinhua,C03,branch=jianchuan-jinhua｜verified
+A010,branch-components.csv,jinhua/C03,image_basis,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,jinhua,C03,branch=jianchuan-jinhua｜verified
+A011,branch-components.csv,jinhua/C04,image_basis,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,jinhua,C04,branch=jianchuan-jinhua｜verified
+A012,branch-components.csv,jinhua/C05,image_basis,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,jinhua,C05,branch=jianchuan-jinhua｜verified
+A013,branch-components.csv,jinhua/C10,image_basis,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,jinhua,C10,branch=jianchuan-jinhua｜verified
+A014,branch-components.csv,jinhua/C11,image_basis,SP-G01/R2,sameperson_candidate,candidates.csv:SP-G01/R2,真,jinhua,C11,branch=jianchuan-jinhua｜俯身侧背约45°
+A015,branch-components.csv,diannan/C01,image_basis,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,diannan,C01,branch=heqing-diannan｜suspected
+A016,branch-components.csv,diannan/C01,text_basis,TX16-28,passage,passages.csv:TX16-28,假,diannan,C01,TX16-28 原文只列类名「帽」；「圆形平顶＋葵花饰」出自 E-L001／E-L013，不在本条
+A017,branch-components.csv,diannan/C02,image_basis,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,diannan,C02,branch=heqing-diannan｜suspected
+A018,branch-components.csv,diannan/C02,text_basis,TX16-28,passage,passages.csv:TX16-28,假,diannan,C02,TX16-28 原文只写「上衣」；衬衣／长衣／坎肩三层分解出自 E-L002／E-L013，不在本条
+A019,branch-components.csv,diannan/C03,image_basis,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,diannan,C03,branch=heqing-diannan｜suspected
+A020,branch-components.csv,diannan/C04,text_basis,TX16-28,passage,passages.csv:TX16-28,假,diannan,C04,TX16-28 原文只写「围腰、方巾」；「黑色」「大」「绣花」与 72×96 均出自 E-L013
+A021,branch-components.csv,diannan/C07,text_basis,TX16-28,passage,passages.csv:TX16-28,假,diannan,C07,TX16-28 原文只写「裤子、扎脚带」；「宽腰大裆」出自 E-L002／E-L013
+A022,branch-components.csv,diannan/C08,text_basis,TX16-28,passage,passages.csv:TX16-28,假,diannan,C08,TX16-28 原文只写「绣花鞋」；「船形」出自 E-L026／E-M002，本条无「船形」二字
+A023,branch-components.csv,diannan/C10,image_basis,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,diannan,C10,branch=heqing-diannan｜suspected
+A024,branch-components.csv,diannan/C10,text_basis,TX16-28,passage,passages.csv:TX16-28,真,diannan,C10,grade C｜鹤庆甸南（新娘）
+A025,branch-components.csv,zhoucheng/C01,image_basis,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,zhoucheng,C01,branch=dali-zhoucheng｜verified(reference)
+A026,branch-components.csv,zhoucheng/C01,image_basis,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,zhoucheng,C01,branch=dali-zhoucheng｜verified(reference)
+A027,branch-components.csv,zhoucheng/C02,image_basis,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,zhoucheng,C02,branch=dali-zhoucheng｜verified(reference)
+A028,branch-components.csv,zhoucheng/C02,image_basis,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,zhoucheng,C02,branch=dali-zhoucheng｜verified(reference)
+A029,branch-components.csv,zhoucheng/C11,image_basis,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,zhoucheng,C11,branch=dali-zhoucheng｜verified(reference)
+A030,branch-components.csv,zhoucheng/C11,image_basis,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,zhoucheng,C11,branch=dali-zhoucheng｜verified(reference)
+A031,branch-components.csv,xizhou/C08,text_basis,TX16-10,passage,passages.csv:TX16-10,真,xizhou,C08,grade C｜喜洲
+A032,branch-components.csv,xizhou/C08,text_basis,M10,matrix_cell,age-marriage-matrix.csv:M10,真,xizhou,C08,喜洲
+A033,branch-components.csv,xizhou/C08,conflict_ids,X-XZ-01,v1_conflict,v1 branch-components/README 冲突表,真,xizhou,C08,v1 自定义冲突号，仅本档内可解析
+A034,branch-components.csv,fengyu/C01,image_basis,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,fengyu,C01,branch=eryuan-fengyu｜suspected
+A035,branch-components.csv,fengyu/C01,text_basis,TX16-27,passage,passages.csv:TX16-27,真,fengyu,C01,grade D｜凤羽／西山·乔后／邓川·右所／洱源牛街
+A036,branch-components.csv,fengyu/C01,conflict_ids,X-FY-01,v1_conflict,v1 branch-components/README 冲突表,真,fengyu,C01,v1 自定义冲突号，仅本档内可解析
+A037,branch-components.csv,fengyu/C02,image_basis,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,fengyu,C02,branch=eryuan-fengyu｜suspected
+A038,branch-components.csv,fengyu/C03,image_basis,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,fengyu,C03,branch=eryuan-fengyu｜suspected
+A039,branch-components.csv,fengyu/C04,image_basis,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,fengyu,C04,branch=eryuan-fengyu｜suspected
+A040,branch-components.csv,fengyu/C10,image_basis,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,fengyu,C10,branch=eryuan-fengyu｜suspected
+A041,branch-components.csv,dengchuan-yousuo/C01,text_basis,TX16-27,passage,passages.csv:TX16-27,真,dengchuan-yousuo,C01,grade D｜凤羽／西山·乔后／邓川·右所／洱源牛街
+A042,branch-components.csv,yunlong/C01,image_basis,R11-YL,round11_label,（见 detail）,假,yunlong,C01,R11 云龙池 5 幅中「头饰可见」的 2 幅是男子宽檐彩帽（AC11-e77cdf3162c31e51）与老人灰毡帽（AC11-5d12e5b3f8695e6e），与女性「菱形大包头」不是同一形制；且该池原文「未逐图注村籍」
+A043,branch-components.csv,yunlong/C01,text_basis,TX16-29,passage,passages.csv:TX16-29,假,yunlong,C01,TX16-29 原文只有「菱形大包头／右顶端插花」；「串珠飘带」见 E-L022（云龙山区少女服），「缨须」库内无原文，两句被写进了同一条引用
+A044,branch-components.csv,yunlong/C01,conflict_ids,X-YL-01,v1_conflict,v1 branch-components/README 冲突表,真,yunlong,C01,v1 自定义冲突号，仅本档内可解析
+A045,branch-components.csv,yunlong/C02,image_basis,R11-YL,round11_label,,缺链,yunlong,C02,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A046,branch-components.csv,yunlong/C02,text_basis,TX16-29,passage,passages.csv:TX16-29,真,yunlong,C02,grade C｜云龙（山区）
+A047,branch-components.csv,yunlong/C03,image_basis,R11-YL,round11_label,,缺链,yunlong,C03,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A048,branch-components.csv,yunlong/C03,text_basis,TX16-29,passage,passages.csv:TX16-29,真,yunlong,C03,grade C｜云龙（山区）
+A049,branch-components.csv,yunlong/C04,text_basis,TX16-29,passage,passages.csv:TX16-29,真,yunlong,C04,grade C｜云龙（山区）
+A050,branch-components.csv,yunlong/C05,text_basis,TX16-29,passage,passages.csv:TX16-29,真,yunlong,C05,grade C｜云龙（山区）
+A051,branch-components.csv,yunlong/C06,image_basis,R11-YL,round11_label,,缺链,yunlong,C06,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A052,branch-components.csv,yunlong/C07,text_basis,TX16-29,passage,passages.csv:TX16-29,真,yunlong,C07,grade C｜云龙（山区）
+A053,branch-components.csv,yunlong/C08,text_basis,TX16-29,passage,passages.csv:TX16-29,真,yunlong,C08,grade C｜云龙（山区）
+A054,branch-components.csv,yunlong/C09,text_basis,TX16-29,passage,passages.csv:TX16-29,真,yunlong,C09,grade C｜云龙（山区）
+A055,branch-components.csv,yunlong/C10,conflict_ids,X-YL-02,v1_conflict,v1 branch-components/README 冲突表,真,yunlong,C10,v1 自定义冲突号，仅本档内可解析
+A056,branch-components.csv,yunlong/C12,text_basis,E-01,errata,errata.csv:E-01,真,yunlong,C12,支系 yunlong-heibupa｜撤回
+A057,branch-components.csv,yunlong/C12,text_basis,N-002,negative,01-evidence/negative/N-002.yaml,真,yunlong,C12,阴性档案在册
+A058,branch-components.csv,yunlong/C12,conflict_ids,X-YL-03,v1_conflict,v1 branch-components/README 冲突表,真,yunlong,C12,v1 自定义冲突号，仅本档内可解析
+A059,branch-components.csv,heqing/C01,text_basis,TX16-03,passage,passages.csv:TX16-03,真,heqing,C01,grade B｜鹤庆（府总）
+A060,branch-components.csv,heqing/C01,text_basis,E-01,errata,errata.csv:E-01,真,heqing,C01,支系 yunlong-heibupa｜撤回
+A061,branch-components.csv,heqing/C01,conflict_ids,X-HQ-01,v1_conflict,v1 branch-components/README 冲突表,真,heqing,C01,v1 自定义冲突号，仅本档内可解析
+A062,branch-components.csv,lanping/C01,image_basis,R11-LP,round11_label,,缺链,lanping,C01,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A063,branch-components.csv,lanping/C02,image_basis,R11-LP,round11_label,,缺链,lanping,C02,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A064,branch-components.csv,lanping/C03,image_basis,R11-LP,round11_label,,缺链,lanping,C03,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A065,branch-components.csv,lanping/C12,text_basis,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,lanping,C12,文件在册
+A066,branch-components.csv,lanping/C12,conflict_ids,X-LP-01,v1_conflict,v1 branch-components/README 冲突表,真,lanping,C12,v1 自定义冲突号，仅本档内可解析
+A067,branch-yunlong.md,L4,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A068,branch-yunlong.md,L4,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A069,branch-yunlong.md,L19,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A070,branch-yunlong.md,L32,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A071,branch-yunlong.md,L38,line,R11-YL,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A072,branch-yunlong.md,L38,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A073,branch-yunlong.md,L39,line,R11-YL,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A074,branch-yunlong.md,L39,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A075,branch-yunlong.md,L40,line,R11-YL,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A076,branch-yunlong.md,L46,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A077,branch-yunlong.md,L47,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A078,branch-yunlong.md,L48,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A079,branch-yunlong.md,L49,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A080,branch-yunlong.md,L50,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A081,branch-yunlong.md,L54,line,X-YL-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A082,branch-yunlong.md,L57,line,head-yunlong-heibupa,card,atlas-collection/02-form/components/head/head-yunlong-heibupa.yaml,真,,,旧卡在册（旧值，已由 E-01…E-09 勘误）
+A083,branch-yunlong.md,L57,line,errata.csv,file,atlas-evidence-index/docs/atlas-ledger-errata/errata.csv,真,,,文件在册
+A084,branch-yunlong.md,L57,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A085,branch-yunlong.md,L57,line,E-08,errata,errata.csv:E-08,真,,,支系 yunlong-heibupa｜撤回
+A086,branch-yunlong.md,L57,line,E-L010,evidence,01-evidence/literature/E-L010.yaml,真,,,编号在册
+A087,branch-yunlong.md,L57,line,E-L009,evidence,01-evidence/literature/E-L009.yaml,真,,,编号在册
+A088,branch-yunlong.md,L59,line,SRC-13,source,sources.csv:SRC-13,真,,,媒体专题（网易号·大理文旅融媒）
+A089,branch-yunlong.md,L59,line,SRC-14,source,sources.csv:SRC-14,真,,,媒体专题（腾讯新闻·大理融媒）
+A090,branch-yunlong.md,L59,line,N-002,negative,01-evidence/negative/N-002.yaml,真,,,阴性档案在册
+A091,branch-yunlong.md,L60,line,errata.csv,file,atlas-evidence-index/docs/atlas-ledger-errata/errata.csv,真,,,文件在册
+A092,branch-yunlong.md,L60,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A093,branch-yunlong.md,L60,line,E-08,errata,errata.csv:E-08,真,,,支系 yunlong-heibupa｜撤回
+A094,branch-yunlong.md,L64,line,X-YL-02,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A095,branch-yunlong.md,L67,line,errata.csv,file,atlas-evidence-index/docs/atlas-ledger-errata/errata.csv,真,,,文件在册
+A096,branch-yunlong.md,L67,line,E-09,errata,errata.csv:E-09,真,,,支系 yunlong-heibupa｜撤回
+A097,branch-yunlong.md,L67,line,E-L010,evidence,01-evidence/literature/E-L010.yaml,真,,,编号在册
+A098,branch-yunlong.md,L69,line,E-09,errata,errata.csv:E-09,真,,,支系 yunlong-heibupa｜撤回
+A099,branch-yunlong.md,L70,line,errata.csv,file,atlas-evidence-index/docs/atlas-ledger-errata/errata.csv,真,,,文件在册
+A100,branch-yunlong.md,L70,line,E-09,errata,errata.csv:E-09,真,,,支系 yunlong-heibupa｜撤回
+A101,branch-yunlong.md,L74,line,X-YL-03,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A102,branch-yunlong.md,L77,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A103,branch-yunlong.md,L79,line,N-002,negative,01-evidence/negative/N-002.yaml,真,,,阴性档案在册
+A104,branch-yunlong.md,L80,line,errata.csv,file,atlas-evidence-index/docs/atlas-ledger-errata/errata.csv,真,,,文件在册
+A105,branch-yunlong.md,L80,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A106,branch-yunlong.md,L90,line,M29,matrix_cell,age-marriage-matrix.csv:M29,真,,,云龙（山区）
+A107,branch-yunlong.md,L92,line,G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A108,branch-yunlong.md,L100,line,R11-YL,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A109,branch-yunlong.md,L111,line,M29,matrix_cell,age-marriage-matrix.csv:M29,真,,,云龙（山区）
+A110,branch-yunlong.md,L112,line,X-YL-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A111,branch-yunlong.md,L113,line,X-YL-02,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A112,branch-yunlong.md,L114,line,X-YL-03,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A113,branch-yunlong.md,L115,line,R11-YL,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A114,branch-yunlong.md,L115,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A115,branch-yunlong.md,L116,line,R11-YL,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A116,branch-yunlong.md,L116,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A117,branch-yunlong.md,L117,line,R11-YL,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A118,branch-yunlong.md,L117,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A119,branch-yunlong.md,L118,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A120,branch-yunlong.md,L119,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A121,branch-yunlong.md,L120,line,R11-YL,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A122,branch-yunlong.md,L121,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A123,branch-yunlong.md,L122,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A124,branch-yunlong.md,L123,line,TX16-29,passage,passages.csv:TX16-29,真,,,grade C｜云龙（山区）
+A125,branch-yunlong.md,L125,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A126,branch-yunlong.md,L125,line,N-002,negative,01-evidence/negative/N-002.yaml,真,,,阴性档案在册
+A127,branch-diannan.md,L4,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A128,branch-diannan.md,L4,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A129,branch-diannan.md,L19,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A130,branch-diannan.md,L24,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A131,branch-diannan.md,L32,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A132,branch-diannan.md,L38,line,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A133,branch-diannan.md,L38,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A134,branch-diannan.md,L39,line,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A135,branch-diannan.md,L39,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A136,branch-diannan.md,L40,line,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A137,branch-diannan.md,L41,line,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A138,branch-diannan.md,L41,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A139,branch-diannan.md,L47,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A140,branch-diannan.md,L48,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A141,branch-diannan.md,L49,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A142,branch-diannan.md,L61,line,M28,matrix_cell,age-marriage-matrix.csv:M28,真,,,鹤庆甸南（新娘）
+A143,branch-diannan.md,L63,line,G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A144,branch-diannan.md,L71,line,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A145,branch-diannan.md,L82,line,M28,matrix_cell,age-marriage-matrix.csv:M28,真,,,鹤庆甸南（新娘）
+A146,branch-diannan.md,L83,line,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A147,branch-diannan.md,L83,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A148,branch-diannan.md,L84,line,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A149,branch-diannan.md,L84,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A150,branch-diannan.md,L85,line,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A151,branch-diannan.md,L86,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A152,branch-diannan.md,L87,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A153,branch-diannan.md,L88,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A154,branch-diannan.md,L89,line,SP-G08,sameperson_group,sameperson-ledger.csv:G08,真,,,branch=heqing-diannan｜suspected
+A155,branch-diannan.md,L89,line,TX16-28,passage,passages.csv:TX16-28,真,,,grade C｜鹤庆甸南（新娘）
+A156,branch-zhoucheng.md,L4,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A157,branch-zhoucheng.md,L4,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A158,branch-zhoucheng.md,L19,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A159,branch-zhoucheng.md,L32,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A160,branch-zhoucheng.md,L38,line,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,,,branch=dali-zhoucheng｜verified(reference)
+A161,branch-zhoucheng.md,L38,line,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,,,branch=dali-zhoucheng｜verified(reference)
+A162,branch-zhoucheng.md,L39,line,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,,,branch=dali-zhoucheng｜verified(reference)
+A163,branch-zhoucheng.md,L39,line,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,,,branch=dali-zhoucheng｜verified(reference)
+A164,branch-zhoucheng.md,L40,line,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,,,branch=dali-zhoucheng｜verified(reference)
+A165,branch-zhoucheng.md,L40,line,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,,,branch=dali-zhoucheng｜verified(reference)
+A166,branch-zhoucheng.md,L56,line,G10,sameperson_group,sameperson-ledger.csv:G10,真,,,branch=dali-zhoucheng｜verified(reference)
+A167,branch-zhoucheng.md,L56,line,G11,sameperson_group,sameperson-ledger.csv:G11,真,,,branch=dali-zhoucheng｜verified(reference)
+A168,branch-zhoucheng.md,L64,line,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,,,branch=dali-zhoucheng｜verified(reference)
+A169,branch-zhoucheng.md,L64,line,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,,,branch=dali-zhoucheng｜verified(reference)
+A170,branch-zhoucheng.md,L75,line,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,,,branch=dali-zhoucheng｜verified(reference)
+A171,branch-zhoucheng.md,L75,line,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,,,branch=dali-zhoucheng｜verified(reference)
+A172,branch-zhoucheng.md,L76,line,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,,,branch=dali-zhoucheng｜verified(reference)
+A173,branch-zhoucheng.md,L76,line,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,,,branch=dali-zhoucheng｜verified(reference)
+A174,branch-zhoucheng.md,L77,line,SP-G10,sameperson_group,sameperson-ledger.csv:G10,真,,,branch=dali-zhoucheng｜verified(reference)
+A175,branch-zhoucheng.md,L77,line,SP-G11,sameperson_group,sameperson-ledger.csv:G11,真,,,branch=dali-zhoucheng｜verified(reference)
+A176,branch-xizhou.md,L4,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A177,branch-xizhou.md,L4,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A178,branch-xizhou.md,L19,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A179,branch-xizhou.md,L32,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A180,branch-xizhou.md,L44,line,X-XZ-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A181,branch-xizhou.md,L47,line,TX16-10,passage,passages.csv:TX16-10,真,,,grade C｜喜洲
+A182,branch-xizhou.md,L47,line,M10,matrix_cell,age-marriage-matrix.csv:M10,真,,,喜洲
+A183,branch-xizhou.md,L47,line,M11,matrix_cell,age-marriage-matrix.csv:M11,真,,,喜洲
+A184,branch-xizhou.md,L50,line,TX16-12,passage,passages.csv:TX16-12,真,,,grade A｜大理（洱海坝区·未定村）
+A185,branch-xizhou.md,L50,line,M07,matrix_cell,age-marriage-matrix.csv:M07,真,,,Min-kia（大理平原东岸）
+A186,branch-xizhou.md,L50,line,M08,matrix_cell,age-marriage-matrix.csv:M08,真,,,Min-kia（大理平原东岸）
+A187,branch-xizhou.md,L50,line,TX16-06,passage,passages.csv:TX16-06,真,,,grade B｜跨府泛称（白人／民家）
+A188,branch-xizhou.md,L50,line,M03,matrix_cell,age-marriage-matrix.csv:M03,真,,,白人／民家子
+A189,branch-xizhou.md,L51,line,TX16-12,passage,passages.csv:TX16-12,真,,,grade A｜大理（洱海坝区·未定村）
+A190,branch-xizhou.md,L51,line,TX16-06,passage,passages.csv:TX16-06,真,,,grade B｜跨府泛称（白人／民家）
+A191,branch-xizhou.md,L60,line,M10,matrix_cell,age-marriage-matrix.csv:M10,真,,,喜洲
+A192,branch-xizhou.md,L61,line,M11,matrix_cell,age-marriage-matrix.csv:M11,真,,,喜洲
+A193,branch-xizhou.md,L82,line,M10,matrix_cell,age-marriage-matrix.csv:M10,真,,,喜洲
+A194,branch-xizhou.md,L83,line,M11,matrix_cell,age-marriage-matrix.csv:M11,真,,,喜洲
+A195,branch-xizhou.md,L84,line,X-XZ-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A196,branch-xizhou.md,L85,line,TX16-10,passage,passages.csv:TX16-10,真,,,grade C｜喜洲
+A197,branch-xizhou.md,L85,line,M10,matrix_cell,age-marriage-matrix.csv:M10,真,,,喜洲
+A198,branch-fengyu.md,L4,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A199,branch-fengyu.md,L4,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A200,branch-fengyu.md,L19,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A201,branch-fengyu.md,L22,line,TX16-27,passage,passages.csv:TX16-27,真,,,grade D｜凤羽／西山·乔后／邓川·右所／洱源牛街
+A202,branch-fengyu.md,L32,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A203,branch-fengyu.md,L38,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A204,branch-fengyu.md,L39,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A205,branch-fengyu.md,L40,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A206,branch-fengyu.md,L41,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A207,branch-fengyu.md,L49,line,X-FY-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A208,branch-fengyu.md,L51,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A209,branch-fengyu.md,L52,line,G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A210,branch-fengyu.md,L55,line,TX16-27,passage,passages.csv:TX16-27,真,,,grade D｜凤羽／西山·乔后／邓川·右所／洱源牛街
+A211,branch-fengyu.md,L55,line,TX16-23,passage,passages.csv:TX16-23,真,,,grade C｜大理／洱源（泛称）
+A212,branch-fengyu.md,L65,line,M23,matrix_cell,age-marriage-matrix.csv:M23,真,,,凤羽
+A213,branch-fengyu.md,L67,line,M23,matrix_cell,age-marriage-matrix.csv:M23,真,,,凤羽
+A214,branch-fengyu.md,L75,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A215,branch-fengyu.md,L86,line,M23,matrix_cell,age-marriage-matrix.csv:M23,真,,,凤羽
+A216,branch-fengyu.md,L87,line,X-FY-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A217,branch-fengyu.md,L88,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A218,branch-fengyu.md,L88,line,TX16-27,passage,passages.csv:TX16-27,真,,,grade D｜凤羽／西山·乔后／邓川·右所／洱源牛街
+A219,branch-fengyu.md,L89,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A220,branch-fengyu.md,L90,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A221,branch-fengyu.md,L91,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A222,branch-fengyu.md,L92,line,SP-G07,sameperson_group,sameperson-ledger.csv:G07,真,,,branch=eryuan-fengyu｜suspected
+A223,branch-dengchuan-yousuo.md,L4,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A224,branch-dengchuan-yousuo.md,L4,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A225,branch-dengchuan-yousuo.md,L19,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A226,branch-dengchuan-yousuo.md,L32,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A227,branch-dengchuan-yousuo.md,L42,line,TX16-27,passage,passages.csv:TX16-27,真,,,grade D｜凤羽／西山·乔后／邓川·右所／洱源牛街
+A228,branch-dengchuan-yousuo.md,L54,line,M25,matrix_cell,age-marriage-matrix.csv:M25,真,,,邓川／右所
+A229,branch-dengchuan-yousuo.md,L56,line,M25,matrix_cell,age-marriage-matrix.csv:M25,真,,,邓川／右所
+A230,branch-dengchuan-yousuo.md,L75,line,M25,matrix_cell,age-marriage-matrix.csv:M25,真,,,邓川／右所
+A231,branch-dengchuan-yousuo.md,L76,line,TX16-27,passage,passages.csv:TX16-27,真,,,grade D｜凤羽／西山·乔后／邓川·右所／洱源牛街
+A232,branch-heqing.md,L4,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A233,branch-heqing.md,L4,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A234,branch-heqing.md,L19,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A235,branch-heqing.md,L32,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A236,branch-heqing.md,L44,line,X-HQ-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A237,branch-heqing.md,L47,line,errata.csv,file,atlas-evidence-index/docs/atlas-ledger-errata/errata.csv,真,,,文件在册
+A238,branch-heqing.md,L47,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A239,branch-heqing.md,L47,line,E-02,errata,errata.csv:E-02,真,,,支系 yunlong-heibupa｜撤回
+A240,branch-heqing.md,L50,line,errata.csv,file,atlas-evidence-index/docs/atlas-ledger-errata/errata.csv,真,,,文件在册
+A241,branch-heqing.md,L50,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A242,branch-heqing.md,L50,line,SRC-16,source,sources.csv:SRC-16,真,,,网络综述（中国文物网）
+A243,branch-heqing.md,L52,line,TX16-03,passage,passages.csv:TX16-03,真,,,grade B｜鹤庆（府总）
+A244,branch-heqing.md,L60,line,M16,matrix_cell,age-marriage-matrix.csv:M16,真,,,鹤庆府（含剑川州）
+A245,branch-heqing.md,L61,line,M17,matrix_cell,age-marriage-matrix.csv:M17,真,,,鹤庆甸北
+A246,branch-heqing.md,L62,line,M18,matrix_cell,age-marriage-matrix.csv:M18,真,,,鹤庆甸北
+A247,branch-heqing.md,L64,line,M16,matrix_cell,age-marriage-matrix.csv:M16,真,,,鹤庆府（含剑川州）
+A248,branch-heqing.md,L64,line,M17,matrix_cell,age-marriage-matrix.csv:M17,真,,,鹤庆甸北
+A249,branch-heqing.md,L64,line,M18,matrix_cell,age-marriage-matrix.csv:M18,真,,,鹤庆甸北
+A250,branch-heqing.md,L83,line,M16,matrix_cell,age-marriage-matrix.csv:M16,真,,,鹤庆府（含剑川州）
+A251,branch-heqing.md,L84,line,M17,matrix_cell,age-marriage-matrix.csv:M17,真,,,鹤庆甸北
+A252,branch-heqing.md,L85,line,M18,matrix_cell,age-marriage-matrix.csv:M18,真,,,鹤庆甸北
+A253,branch-heqing.md,L86,line,X-HQ-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A254,branch-heqing.md,L87,line,TX16-03,passage,passages.csv:TX16-03,真,,,grade B｜鹤庆（府总）
+A255,branch-heqing.md,L87,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A256,branch-lanping.md,L4,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A257,branch-lanping.md,L4,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A258,branch-lanping.md,L19,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A259,branch-lanping.md,L32,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A260,branch-lanping.md,L38,line,R11-LP,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A261,branch-lanping.md,L39,line,R11-LP,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A262,branch-lanping.md,L40,line,R11-LP,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A263,branch-lanping.md,L48,line,X-LP-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A264,branch-lanping.md,L51,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A265,branch-lanping.md,L51,line,localities.csv,file,,缺链,,,仓库无此文件名
+A266,branch-lanping.md,L54,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A267,branch-lanping.md,L72,line,R11-LP,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A268,branch-lanping.md,L83,line,X-LP-01,v1_conflict,v1 branch-components/README 冲突表,真,,,v1 自定义冲突号，仅本档内可解析
+A269,branch-lanping.md,L84,line,R11-LP,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A270,branch-lanping.md,L85,line,R11-LP,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A271,branch-lanping.md,L86,line,R11-LP,round11_label,,缺链,,,仓库无 R11-XX 编号体系（round11 用 serial/item_no），该标签无法定位到具体记录
+A272,branch-lanping.md,L87,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A273,branch-jinhua.md,L4,line,records-v3,file,atlas-index-r2/docs/atlas-index-v3-coverage/records-v3.csv,真,,,文件在册
+A274,branch-jinhua.md,L4,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A275,branch-jinhua.md,L19,line,gaps-priority,file,atlas-index-r2/docs/atlas-index-v3-coverage/gaps-priority.csv,真,,,文件在册
+A276,branch-jinhua.md,L32,line,E-01,errata,errata.csv:E-01,真,,,支系 yunlong-heibupa｜撤回
+A277,branch-jinhua.md,L38,line,SP-G01/R1,sameperson_candidate,candidates.csv:SP-G01/R1,真,,,branch=jianchuan-jinhua｜正面立像（展厅玻璃柜旁）
+A278,branch-jinhua.md,L38,line,SP-G01/R2,sameperson_candidate,candidates.csv:SP-G01/R2,真,,,branch=jianchuan-jinhua｜俯身侧背约45°
+A279,branch-jinhua.md,L38,line,SP-G02,sameperson_group,sameperson-ledger.csv:G02,真,,,branch=jianchuan-jinhua｜suspected
+A280,branch-jinhua.md,L38,line,SP-G03,sameperson_group,sameperson-ledger.csv:G03,真,,,branch=jianchuan-jinhua｜rejected
+A281,branch-jinhua.md,L39,line,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A282,branch-jinhua.md,L39,line,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,,,branch=jianchuan-jinhua｜verified
+A283,branch-jinhua.md,L39,line,SP-G05,sameperson_group,sameperson-ledger.csv:G05,真,,,branch=jianchuan-jinhua｜verified
+A284,branch-jinhua.md,L40,line,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A285,branch-jinhua.md,L40,line,SP-G05,sameperson_group,sameperson-ledger.csv:G05,真,,,branch=jianchuan-jinhua｜verified
+A286,branch-jinhua.md,L40,line,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,,,branch=jianchuan-jinhua｜verified
+A287,branch-jinhua.md,L41,line,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A288,branch-jinhua.md,L42,line,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,,,branch=jianchuan-jinhua｜verified
+A289,branch-jinhua.md,L43,line,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A290,branch-jinhua.md,L44,line,SP-G01/R2,sameperson_candidate,candidates.csv:SP-G01/R2,真,,,branch=jianchuan-jinhua｜俯身侧背约45°
+A291,branch-jinhua.md,L58,line,C-01,ledger_conflict,conflicts.csv:C-01,真,,,勘误台账冲突条
+A292,branch-jinhua.md,L59,line,C-02,ledger_conflict,conflicts.csv:C-02,真,,,勘误台账冲突条
+A293,branch-jinhua.md,L59,line,E-L004,evidence,01-evidence/literature/E-L004.yaml,真,,,编号在册
+A294,branch-jinhua.md,L67,line,G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A295,branch-jinhua.md,L75,line,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A296,branch-jinhua.md,L75,line,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,,,branch=jianchuan-jinhua｜verified
+A297,branch-jinhua.md,L75,line,SP-G05,sameperson_group,sameperson-ledger.csv:G05,真,,,branch=jianchuan-jinhua｜verified
+A298,branch-jinhua.md,L75,line,SP-G01/R1,sameperson_candidate,candidates.csv:SP-G01/R1,真,,,branch=jianchuan-jinhua｜正面立像（展厅玻璃柜旁）
+A299,branch-jinhua.md,L75,line,SP-G01/R2,sameperson_candidate,candidates.csv:SP-G01/R2,真,,,branch=jianchuan-jinhua｜俯身侧背约45°
+A300,branch-jinhua.md,L75,line,SP-G02,sameperson_group,sameperson-ledger.csv:G02,真,,,branch=jianchuan-jinhua｜suspected
+A301,branch-jinhua.md,L75,line,SP-G03,sameperson_group,sameperson-ledger.csv:G03,真,,,branch=jianchuan-jinhua｜rejected
+A302,branch-jinhua.md,L86,line,SP-G01/R1,sameperson_candidate,candidates.csv:SP-G01/R1,真,,,branch=jianchuan-jinhua｜正面立像（展厅玻璃柜旁）
+A303,branch-jinhua.md,L86,line,SP-G01/R2,sameperson_candidate,candidates.csv:SP-G01/R2,真,,,branch=jianchuan-jinhua｜俯身侧背约45°
+A304,branch-jinhua.md,L86,line,SP-G02,sameperson_group,sameperson-ledger.csv:G02,真,,,branch=jianchuan-jinhua｜suspected
+A305,branch-jinhua.md,L86,line,SP-G03,sameperson_group,sameperson-ledger.csv:G03,真,,,branch=jianchuan-jinhua｜rejected
+A306,branch-jinhua.md,L87,line,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A307,branch-jinhua.md,L87,line,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,,,branch=jianchuan-jinhua｜verified
+A308,branch-jinhua.md,L87,line,SP-G05,sameperson_group,sameperson-ledger.csv:G05,真,,,branch=jianchuan-jinhua｜verified
+A309,branch-jinhua.md,L88,line,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A310,branch-jinhua.md,L88,line,SP-G05,sameperson_group,sameperson-ledger.csv:G05,真,,,branch=jianchuan-jinhua｜verified
+A311,branch-jinhua.md,L88,line,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,,,branch=jianchuan-jinhua｜verified
+A312,branch-jinhua.md,L89,line,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A313,branch-jinhua.md,L90,line,SP-G04,sameperson_group,sameperson-ledger.csv:G04,真,,,branch=jianchuan-jinhua｜verified
+A314,branch-jinhua.md,L91,line,SP-G01,sameperson_group,sameperson-ledger.csv:G01,真,,,branch=jianchuan-jinhua｜verified
+A315,branch-jinhua.md,L92,line,SP-G01/R2,sameperson_candidate,candidates.csv:SP-G01/R2,真,,,branch=jianchuan-jinhua｜俯身侧背约45°
