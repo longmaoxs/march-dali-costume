@@ -1,0 +1,7 @@
+gap_id,cell_id,place,category,prior_count,images_added,filled,status,reason_if_zero
+G20-01,C20-03,大理古城街巷／公交站／学校门口,daily,0,0,no,zero-this-round,城区街巷的“非节庆日常”这一格仍未取到图：公开图文里古城街巷照多为游客／旅拍，本地居民正脸日常穿着照极少；学校门口、公交站属隐私敏感场景，公开报道不提供
+G20-02,C20-08,凤仪镇 春醮会巡游,performance,0,0,no,zero-this-round,本轮抓到的云南网、人民网、腾讯三处春醮会图，SHA 与基线全同（已在 r18／r19 入库），净新 0；按“只计净新”不入册
+G20-03,C20-13,下关金星村,daily,0,0,no,zero-this-round,金星村为下关城郊社区，公开页有村务与活动文字，但无带村名的服饰图；不以邻村图充本村
+G20-04,C20-14,太和村（大理镇）,daily,0,0,no,zero-this-round,太和村相关公开图文多为古村落建筑与旅拍，未见村名可核的日常着装照
+G20-05,C20-15,凤仪镇街区日常,daily,0,0,no,zero-this-round,凤仪仅见节庆（春醮会）与“三下乡”演出图文，街区日常着装照为 0
+G20-06,C20-16,满江街道非节庆日常,daily,0,0,no,zero-this-round,满江仅见火把节与普法演出，非节庆日常为 0
