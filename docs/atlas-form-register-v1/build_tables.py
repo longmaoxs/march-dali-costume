@@ -403,7 +403,7 @@ CELL_X = {
     # 宾川
     ("apron", "binchuan"): (H, "AE73/AE74 照片估算 40–46（人台摆拍，parts 未列 apron）；无文字描述、无量法"),
     ("jacket", "binchuan"): (S, "J-052–J-054 绿色右衽长衣＋及肘短袖 7 段（JA-1/JA-3/JA-5），萂村另有『右衽斜襟短衣』；零厘米"),
-    ("headwrap", "binchuan"): (S, "EW80–EW83 新娘绣花勒子（缀红绿绒球、垂珠）＋节庆凤凰帽＋男子八角包头（白红金三色、前后饰金鸡孔雀）：三件不同物，性别列须分开"),
+    ("headwrap", "binchuan"): (N, "**v4 裁决（2026-12-26 晚，按原句定、不按名定）：只有名，无结构描述——名不是形。**逐句 grep `headwrap-evidence.csv` 四行：`EW80`「头戴绣花勒子（另有缀红绿绒球、垂珠的描述，原句待补）」＝型名＋饰件，结构原句待补；`EW81`「头戴标志性的『凤凰帽』」＝型名（上游 note 明写「结构未写」）；`EW82`「头戴精心绣制的八角包头，以白、红、金（黄）三色为主调……前后均饰有动物纹样，多为金鸡、孔雀等瑞禽」＝型名＋色彩＋绣制工艺＋饰件（「八角」是名里的平面形状，不是缠法）；`EW83` 是照片观测（J3，不是 J1）。**全支无一句写『绕／缠／裹／扎／叠／层数』**，HW-1 缠法／HW-2 层级两轴皆无取值 → 降为只有名无可核形。三件不同物（新娘勒子／节庆凤凰帽／男子八角包头）、性别列须分开，此点照旧；照片仍只作 J3 不作形制依据"),
     ("trousers", "binchuan"): (S, "TE23 绿色阔腿裤＋裤脚双五节芳草图案滚边（B）；TE24 萂村宽脚裤靛蓝／月白；TE42 省博人台照（C）"),
     ("shoes", "binchuan"): (H, "FE11（B）『脚下常穿前端翘起的船形绣花鞋』头形与翘有值；FE69 人台照鞋头微翘；FE10 粉色缎面。上游记半（文—照最齐的一支），不一致见 C-06"),
     # 祥云
@@ -468,7 +468,6 @@ KEEP = {
     ("headwrap", "eryuan-xishan-qiaohou"): "HW-1 枚举型（束发插银管再以黑布包头 EW46/EW47）",
     ("trousers", "dali-shangguan"): "TR-1 枚举型（绿色滚边阔腿裤 TE11）",
     ("jacket", "binchuan"): "JA-1 枚举型（右衽 J-052–J-054）；JA-3 枚举型（及肘短袖 J-052）",
-    ("headwrap", "binchuan"): "HW-1 枚举型（勒子／凤凰帽／八角包头三型分列 EW80–EW83；无绕折词，属型名档位，本册按弱支撑记）",
     ("trousers", "binchuan"): "TR-1 枚举型（绿色阔腿裤＋裤脚滚边 TE23）",
     ("headwrap", "lijiang-jiuhe"): "HW-1 枚举型（12 条彩布叠成头包 EW65/EW66）",
     ("jacket", "baoshan-ashizhai"): "JA-1 枚举型（对襟 J-063/J-064）；JA-3 枚举型（臂套袖筒）",
@@ -892,8 +891,12 @@ def check():
                 assert keep == "", (r["branch_id"], p[0], keep[:20])
 
     # 掉格 0、回格 3（v4）：全表可定 26
-    assert counts == {S: 26, H: 28, N: 18, Z: 48}, counts
-    # 周城围腰：靠 AP-2（量目型）单独站住，必须写明量目与量法
+    # v4.1 裁决：宾川头帕按原句降「只有名无可核形」（无缠法／层数结构词，照片是 J3 不是 J1）
+    assert CELL_X[("headwrap", "binchuan")][0] == N, CELL_X[("headwrap", "binchuan")]
+    assert "名不是形" in CELL_X[("headwrap", "binchuan")][1]
+    assert ("headwrap", "binchuan") not in KEEP
+    assert counts == {S: 25, H: 28, N: 19, Z: 48}, counts
+    # 周城围腰：靠 AP-2（量目型）单独站住，必须写明量目与量法（相对参照亦合规，不要求 cm）
     kz = KEEP[("apron", "zhoucheng")]
     assert "AP-2 量目型" in kz and "量法：" in kz
     assert CELL[("apron", "zhoucheng")][0] == S
@@ -917,7 +920,7 @@ def check():
     assert len(cf) == 7
     assert sum(1 for c in cf if c["cross_volume"] == "yes") == 3
 
-    print("ASSERT-OK axes=14 (量目型4/枚举型10) parts=5 rows=24 cells=120 states=%s cross_conflicts=3 drops=0 regains=3" % counts)
+    print("ASSERT-OK axes=14 (量目型4/枚举型10) parts=5 rows=24 cells=120 states=%s cross_conflicts=3 drops=0 regains=3 regrade=1(binchuan-headwrap N)" % counts)
 
 
 if __name__ == "__main__":
