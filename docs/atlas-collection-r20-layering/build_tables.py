@@ -128,7 +128,7 @@ for i, r in enumerate(L, 1):
             r[k] = "na"
 
 with open(os.path.join(HERE, "layers.csv"), "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=FIELDS, quoting=csv.QUOTE_ALL)
+    w = csv.DictWriter(f, fieldnames=FIELDS, quoting=csv.QUOTE_ALL, lineterminator="\n")
     w.writeheader()
     for r in L:
         w.writerow({k: r[k] for k in FIELDS})
@@ -179,7 +179,7 @@ cnt("yunlong", "云龙县", "飘带条数", 1, "一条", "条", "红色绣花飘
 CF = ["count_id", "branch_id", "county", "metric", "value_num", "value_text", "unit", "object",
       "quote_id", "src_id", "published", "grade", "net_new", "note"]
 with open(os.path.join(HERE, "counts.csv"), "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=CF, quoting=csv.QUOTE_ALL)
+    w = csv.DictWriter(f, fieldnames=CF, quoting=csv.QUOTE_ALL, lineterminator="\n")
     w.writeheader()
     for i, r in enumerate(C, 1):
         r["count_id"] = "R20CT-%03d" % i
@@ -218,7 +218,7 @@ for (county, bname, bid), cnt_ in rows.items():
     matrix.append(out)
 
 with open(os.path.join(HERE, "layer-matrix.csv"), "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, fieldnames=MF, quoting=csv.QUOTE_ALL)
+    w = csv.DictWriter(f, fieldnames=MF, quoting=csv.QUOTE_ALL, lineterminator="\n")
     w.writeheader()
     for r in matrix:
         w.writerow(r)
