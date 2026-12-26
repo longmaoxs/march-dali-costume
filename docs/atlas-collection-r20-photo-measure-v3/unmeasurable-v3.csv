@@ -1,0 +1,77 @@
+record_id,branch,file,title,reason,note
+E3-U001,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/zhongguo_baizu_wenhua_12.jpg,孔夫子旧书网翻拍书页（页内为一张全身女子像）,REPRO_PAGE,整张是对出版物书页的翻拍，页内图像受纸张弯曲与眩光影响，比例尺与透视均不可控；探针把页内小图的人脸当成主体，ipd 533 为误报。
+E3-U002,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/zhongguo_baizu_wenhua_02.jpg,《中国白族服饰文化》书封（孔夫子旧书网翻拍）,REPRO_PAGE,画面为书封，无人物主体；探针把封面色块当成人脸。
+E3-U003,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/hpc-fc01-03.jpg,民国时期黑白全身照（包巾女子，底片自带椭圆晕影）,NO_PUPIL,画面 759×1020，脸部宽约 65 px、瞳距不足 30 px，银盐颗粒下瞳孔边界不可分离；历史影像同时无法排除后期修版。
+E3-U004,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-04.jpg,餐馆内多人用餐（白族村落日常）,NO_TARGET_V2,画面主体是餐桌与室内场景，人物均为坐姿日常着装，五个目标部位一个都不在可量状态；探针命中的是墙面和手部肤色。
+E3-U005,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-zhaishu/wb-zhaishu-01.jpg,村中寺观与石雕像（本主庙外景）,NO_PERSON,建筑与石像外景，画面无穿戴目标的人物。
+E3-U006,unattributed,atlas-collection/evidence/cache/atlas-collection-round10/candidates/bc-yihua26-15.jpg,宾川白族妇女坐姿教孩子剪纸（戴绣花圈冠）,NO_PUPIL,低头约 35° 看手上纸张，双眼闭合；冠体虽完整在画内，但无同图参照可定标。
+E3-U007,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-56.jpg,青年女子侧脸特写（绣花冠与白发流苏）,SIDE_PROFILE,接近 85° 纯侧脸，瞳距被透视压缩到不可用；六类参照全部失效。
+E3-U008,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/zhongguo_baizu_wenhua_14.jpg,画册跨页翻拍（两幅全身服饰图）,REPRO_PAGE,书页翻拍，页内两幅图为印刷品；书脊弯曲使两侧比例尺不一致，不能作参照。
+E3-U009,unattributed,atlas-collection/evidence/cache/atlas-collection-round6/originals/dlrb-ywh-01.jpg,《大理日报》整版扫描（含郑家庄绣娘报道）,REPRO_PAGE,报纸版面扫描件，页内小图为印刷网点；探针把版面中的人物小图当主体。
+E3-U010,jianchuan-county,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-043.jpg,剑川专辑第43幅：男子持龙头三弦演唱（戴眼镜）,NO_TARGET_V2,参照侧双眼被镜片反光与眯眼遮挡；且男性日常着装，五个目标部位（头帕/围腰/袖长/裤脚/背被）一个都不在画面。
+E3-U011,unattributed,atlas-texts-r8/evidence/cache/atlas-texts-r8/raw/garnier_atlas/plates_hi/p102.jpg,装裱画页：山间行旅人群（工笔/水彩画）,NOT_PHOTO,绘画作品，非摄影；不存在可换算的真实比例。
+E3-U012,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-39.jpg,老妇侧低头上坡（黑布高冠头帕）,NO_PUPIL,头前倾约 40°、视线向下，双眼几乎闭合；头帕虽完整但缺参照定标。
+E3-U013,unattributed,atlas-collection/evidence/cache/atlas-collection-round9/originals/bc-hecun26-23.jpg,绕三灵/节庆执花帽男子正面全身,NO_TARGET_V2,参照成立（正面、瞳心可辨），但花帽与彩绣裤不属五个目标部位，围腰、头帕均无；按 v2 新增类判不可测。
+E3-U014,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-19.jpg,树下手持手机拍照的男子（侧背）,NO_TARGET_V2,背侧机位、面部不可见，且为现代休闲装，无目标部位。
+E3-U015,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r9/originals/Achang_woman_brocade_dress_detail_-_Yunnan_Nationalities_Museum_-_DSC04293.JPG.jpg,阿昌族织锦上衣与围腰局部（省博展柜）,CROP_NO_REF,只拍衣身局部，无人物、无同图参照，且属展陈成衣（R-C 无同图穿戴对象，按 §二 判无参照）。
+E3-U016,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031306.jpg,古籍风俗插图（清代刊本页）,NOT_PHOTO,版画插图，非摄影。
+E3-U017,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_n/baimiao_03.jpg,孔夫子旧书网：手持书册侧面,REPRO_PAGE,纸本书册与持书的手，画面无人物主体。
+E3-U018,jianchuan-county,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-hongli-xz/hongli-xz-03.jpg,两位盛装妇女坐于石阶（一戴墨镜、一掩口笑）,NO_PUPIL,左侧戴墨镜；右侧掩口低头笑，双眼闭合。两人瞳心均不可读。
+E3-U019,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/baimiao_09.jpg,服饰白描图册翻拍（发型与帽式线描）,NOT_PHOTO,线描图册，非摄影。
+E3-U020,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/baizu_tun_an8_06.jpg,书页翻拍：围腰绣片纹样,REPRO_PAGE,书页翻拍，且只有纹样局部，无穿戴对象。
+E3-U021,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/zhongguo_baizu_wenhua2_07.jpg,墙上装裱的人物海报翻拍（黑衣白裤女子）,REPRO_PAGE,印刷海报的翻拍，纸面反光与墙面倾斜使比例尺不可控；不作为测量对象。
+E3-U022,unattributed,atlas-collection/archive/legacy/rejected/2026-11-30-textonly/09-01-heqing-dianbei-married.png,鹤庆甸北已婚妇女水彩画像,NOT_PHOTO,水彩绘画（原文件位于 legacy/rejected 目录），非摄影；画面虽正面清晰，但比例来自画者取舍。
+E3-U023,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/zhongguo_baizu_wenhua_15.jpg,画册跨页翻拍（两位盛装女子全身像）,REPRO_PAGE,书页翻拍，页内图为印刷品，书脊弯曲造成两页比例尺不同。
+E3-U024,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/baimiao_10.jpg,白描图册翻拍（女子立像与坐像线描）,NOT_PHOTO,线描图册，非摄影。
+E3-U025,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/baimiao_12.jpg,白描图册翻拍（头饰与冠式线描）,NOT_PHOTO,线描图册，非摄影。
+E3-U026,unattributed,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/dlzbwg_63/img03.png,红衣女子全身正面（彩色绒球高冠）,NO_PUPIL,面部仅约 40 px 宽且戴深色墨镜，瞳心不可读；冠体虽完整但无参照。
+E3-U027,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-01.jpg,古镇街道与行人（正午强光）,NO_PERSON,街景为主，画面中行人均为背侧或过小，无可测主体。
+E3-U028,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031308.jpg,古籍风俗插图（黑猡猡/男子劳作图）,NOT_PHOTO,版画插图，非摄影。
+E3-U029,unattributed,jinhua-atlas-pilot/build/jinhua-branch/batch-03/shanghai-002-original.jpg,博物馆人台（缠头巾男装，无刻度）,NO_REF_MANNEQUIN,人台本体无刻度、展签未给该件尺寸，不能作 R-F/R-C 参照；人台比例亦非真人。
+E3-U030,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/ia_hi/n31_w1600.jpg,石印图版：盛装女子全身（带图版边框）,NOT_PHOTO,印刷图版（石印/珂罗版），非摄影。
+E3-U031,unattributed,atlas-collection/evidence/cache/atlas-collection/originals/4f9dc391d25f6501f42f113ba4c221004bf73cf6844d43cc9e0391aead8d8b3d.jpg,古宅前一对男女（女穿白族盛装，背对镜头）,NO_PUPIL,女子背身，男子侧背；两人面部均不可用，且人物仅占画面高约 1/5，低于主体门槛。
+E3-U032,unattributed,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/dlzbwg_65/img04.png,盛装女子半身正面（黑冠+彩绣袖+绿围腰）,NO_PUPIL,画面 541×775，脸部约 140 px 宽、瞳距约 55 px，瞳孔直径仅 5–6 px，边缘与睫毛不可分离；按判读定义判不可读，不硬取。
+E3-U033,unattributed,jinhua-atlas-pilot/build/jinhua-branch/batch-07-merge/imgs/E-PJ036.jpg,节庆人群（彩色绒球头饰群像，背面为主）,NO_PUPIL,人群中多为背侧与遮挡，正面者面部仅 20–30 px，瞳孔不可读。
+E3-U034,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/zhongguo_baizu_wenhua_16.jpg,画册页翻拍（人台/模特着装图，标注有服饰说明）,REPRO_PAGE,书页翻拍；页内为无头人台，既无人脸参照也无人台刻度。
+E3-U035,unattributed,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/03.jpg,蒸汽笼屉中的米糕（喜洲早点）,NO_PERSON,食物特写，画面无人物；探针命中的是暖色食物区。
+E3-U036,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-26.jpg,银饰（围腰挂片）正面特写,NO_PERSON,器物特写，无穿戴者，亦无同图尺寸标注。
+E3-U037,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/baimiao_08.jpg,白描图册翻拍（冠式与发式线描）,NOT_PHOTO,线描图册，非摄影。
+E3-U038,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/baimiao_17.jpg,白描图册翻拍（男子白布包头线描）,NOT_PHOTO,线描图册，非摄影。
+E3-U039,unattributed,atlas-collection-r7/build/atlas-collection-r13-heqing/images/originals/sh-06.jpg,湿地游船（船工与游客，逆光）,NO_PUPIL,人物位于画面中部且逆光，面部仅 40–50 px，瞳心不可读。
+E3-U040,unattributed,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h029.jpg,火把节村道燃火把（多人，背侧为主）,NO_PUPIL,人物多为背面或侧身，且被火光与烟尘遮挡，无可用正脸。
+E3-U041,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/hpc-fc01-21.jpg,民国黑白全身照（银饰圈冠少女，立于院中）,NO_PUPIL,画面 671×1020，脸部约 70 px 宽、瞳距约 33 px；银盐影像中瞳孔与睫毛糊成一体，不可读。
+E3-U042,unattributed,atlas-collection/evidence/cache/atlas-collection-round10/candidates/bc-yihua26-07.jpg,宾川白族妇女低头为孩子剪纸（绣花圈冠）,NO_PUPIL,低头约 40°，双眼闭合；圈冠完整但无同图参照。
+E3-U043,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_n/baizu_tun_an10_01.jpg,孔夫子旧书网：手持册页背面（铃印）,REPRO_PAGE,纸本册页，无人物主体。
+E3-U044,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031307.jpg,古籍风俗插图（爨子/背婴图）,NOT_PHOTO,版画插图，非摄影。
+E3-U045,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r9/originals/Achang_brocade_-_Yunnan_Provincial_Museum_-_DSC02006.JPG.jpg,织锦背带/织带实物（省博展柜）,NO_PERSON,器物特写，无穿戴者；展签未给该件尺寸，R-C 亦不成立。
+E3-U046,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r9/originals/Achang_woman_brocade_dress_detail_-_Yunnan_Nationalities_Museum_-_DSC04292.JPG.jpg,阿昌族女上衣与围腰（展陈人台局部，无头）,NO_REF_MANNEQUIN,只有半身人台与衣件，既无面部参照也无人台刻度。
+E3-U047,unattributed,jinhua-atlas-pilot/build/jinhua-branch/batch-07-social/imgs/661c03eb000000001a00f159/14.webp,门内暗光下的盛装女子（低头，蓝冠）,NO_PUPIL,处于门内阴影、面部占画面极小且低头闭目，瞳心不可读。
+E3-U048,unattributed,jinhua-atlas-pilot/build/jinhua-branch/batch-07-social/imgs/6922f686000000001b0300bb/00.webp,穿黑色小袄的橘白长毛猫（木地板上）,NO_PERSON,画面为猫，探针把猫脸当成人脸（ipd 63 为误报）。
+E3-U049,unattributed,jinhua-atlas-pilot/build/jinhua-branch/batch-07-social/imgs/6922f686000000001b0300bb/07.webp,竹筐中的小南瓜（丰收晒秋）,NO_PERSON,静物，画面无人物。
+E3-U050,unattributed,jinhua-atlas-pilot/build/jinhua-branch/batch-07-social/imgs/69d3183600000000220038b8/13.webp,村中服饰铺内景（挂满头饰与布料）,NO_PERSON,店铺内景与货架，画面无穿戴者。
+E3-U051,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/ia_hi/n4_w1600.jpg,图版：绿袍女子全身像（带图版边框）,NOT_PHOTO,印刷图版，非摄影。
+E3-U052,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/dali_baizu_fushi2_00.jpg,《大理白族服饰》画册封面（翻拍）,REPRO_PAGE,书封翻拍，无人物主体。
+E3-U053,unattributed,jinhua-atlas-pilot/build/jinhua-branch/batch-03/shanghai-003-original.jpg,博物馆人台（蓝衣缠头女装，无刻度）,NO_REF_MANNEQUIN,人台无刻度、展签未给尺寸；人台面宽亦非真人比例。
+E3-U054,unattributed,jinhua-atlas-pilot/build/jinhua-branch/batch-07-social/imgs/6811eee1000000001201fbcf/00.webp,男子抱鼓侧身（洞经/仪式场合）,SIDE_PROFILE,侧身约 70°，画质低、面部糊，瞳距被压缩不可用。
+E3-U055,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/ia_hi/n10_w1600.jpg,图版：盛装女子全身（带图版边框）,NOT_PHOTO,印刷图版，非摄影。
+E3-U056,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/screening/commons-girl-dali.jpg,白族小女孩正面近景（日常毛衣）,NO_TARGET_V2,参照成立（正面、瞳心清晰），但画面只有孩童面部与毛衣，五个目标部位一个都不在。
+E3-U057,unattributed,atlas-collection/evidence/cache/atlas-collection-round4/originals/tencent-bride-07.jpg,黄花丛中盛装女子（黑冠，垂目）,NO_PUPIL,眼睑下垂至闭合、视线朝下，瞳心不可读。
+E3-U058,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-03.jpg,村中小吃摊（一碗饵丝的近景）,NO_PERSON,以食物为主体，人物在背景且不可用。
+E3-U059,unattributed,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/08.jpg,墙上的蓑衣与斗笠（实物展示）,NO_PERSON,器物挂墙，无穿戴者；蓑衣、斗笠均无同图尺寸标注。
+E3-U060,unattributed,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-40.jpg,婚礼主题九宫格拼图（多张照片拼版）,REPRO_PAGE,多张照片拼版输出，每格比例尺与清晰度不一致，不能当单张照片测量。
+E3-U061,unattributed,jinhua-atlas-pilot/build/jinhua-branch/batch-07-social/imgs/69d3183600000000220038b8/10.webp,木雕作坊内景（案上木马与工具）,NO_PERSON,室内静物与建筑，画面无人物。
+E3-U062,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-12.jpg,林间四位游客合影（现代休闲装、草帽、墨镜）,NO_TARGET_V2,现代着装游客，非民族服饰；无目标部位，且两人戴墨镜。
+E3-U063,unattributed,atlas-collection-r7/build/atlas-tier-a-supplement/originals/qq-baizu-xia/48.jpg,白底头饰实物照（黑绒冠+银泡+绒球）,NO_REF_MANNEQUIN,实物白底翻拍，无穿戴者；无同图标尺，按 §二 判无参照。
+E3-U064,unattributed,atlas-collection/evidence/cache/atlas-collection-round8/originals/dlrm-shida-05.jpg,门楼红灯笼下两位盛装妇女相对而立,SIDE_PROFILE,两人面对面，均为约 80° 侧脸；瞳距被压缩，不成立。
+E3-U065,unattributed,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0032632.jpg,古籍风俗插图（骑马人物图）,NOT_PHOTO,版画插图，非摄影。
+E3-U066,jianchuan-county,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-hongli-xz/hongli-xz-05.jpg,古街六人合影（四位盛装妇女，两人戴墨镜）,NO_PUPIL,人脸约 120–150 px、瞳孔 4–6 px，边缘不可分离；其中两人戴墨镜、一人眯眼；且相邻者衣身相互遮挡，袖与裤脚不完整。
+E3-U067,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-pinky/wb-pinky-07.jpg,夜间牌楼两联（长曝光建筑）,NO_PERSON,建筑夜景，无人物主体。
+E3-U068,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-02.jpg,两碗饵丝近景（村中小吃）,NO_PERSON,食物特写，无人物。
+E3-U069,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-05.jpg,村口集市摊位（遮阳棚、货筐）,NO_PERSON,集市环境，人物在远处且背身，无可测主体。
+E3-U070,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/baizu_tun_an_26.jpg,书页翻拍：绣带与围腰纹样局部,REPRO_PAGE,书页翻拍，无穿戴对象。
+E3-U071,unattributed,atlas-texts-r8/evidence/cache/atlas-texts-r8/raw/garnier_atlas/plates_hi/p094.jpg,图版：庭院人群（带图版边框的西文图版）,NOT_PHOTO,印刷图版，非摄影。
+E3-U072,unattributed,atlas-collection/evidence/cache/atlas-collection-round10/candidates/wang-2026-04.jpg,庭院中作画的老年妇女（小帽+绣花围腰）,NO_PUPIL,画面 666×999，脸部约 55 px 宽、瞳距约 24 px；瞳孔不可分离。
+E3-U073,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/baimiao_07.jpg,白描图册翻拍（冠式与服饰线描）,NOT_PHOTO,线描图册，非摄影。
+E3-U074,unattributed,atlas-archive-r8/evidence/cache/atlas-bookplates/kfz_b/dali_baizu_fushi2_04.jpg,画册内页翻拍（白族服饰文字与彩图）,REPRO_PAGE,书页文字与插图翻拍，无穿戴对象。
+E3-U075,unattributed,atlas-collection/evidence/cache/atlas-collection-round4/originals/clzg-diannan-wedding-13.jpg,婚礼现场（新娘着盛装与其夫合影，手持花束）,NO_PUPIL,新娘脸部约 45 px 宽、瞳距约 22 px，且花束遮住围腰上缘；夜间闪光灯下高光溢出。
+E3-U076,unattributed,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-pinky/wb-pinky-05.jpg,夜间古楼（长曝光建筑）,NO_PERSON,建筑夜景，画面中人物仅为剪影，无可测主体。
