@@ -889,6 +889,8 @@ def build():
     # aliases with ids
     alias_rows = []
     for i, (pid, text, atype, area, ref, loc, quote, qstatus, note) in enumerate(A, start=1):
+        if qstatus == "库内词表（无原文）" and not note.strip():
+            note = "库内词表用语，库内无原文出处，不得当文献引"
         alias_rows.append([f"a{i:03d}", pid, text, atype, area, ref, loc, quote, qstatus, note])
 
     conflict_rows = []
@@ -933,7 +935,9 @@ def build():
         th = "".join(f"<th>{html.escape(h)}</th>" for h in header)
         trs = []
         for r in rows:
-            tds = "".join(f"<td>{html.escape(str(c))}</td>" for c in r)
+            tds = "".join(
+                f'<td data-label="{html.escape(h)}">{html.escape(str(c))}</td>'
+                for h, c in zip(header, r))
             trs.append(f"<tr>{tds}</tr>")
         return (f"<section><h2>{html.escape(title)}"
                 f"<span class=\"n\">（{len(rows)} 行）</span></h2>"
@@ -972,6 +976,21 @@ th,td{{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;verti
 th{{background:#f2f2ee;position:sticky;top:0;white-space:nowrap}}
 td:nth-child(2){{white-space:nowrap}}
 tr:last-child td{{border-bottom:0}}
+@media (max-width: 720px){{
+  body{{padding:16px 10px 48px}}
+  .wrap{{border:0;background:transparent;overflow:visible}}
+  table{{display:block;min-width:0;width:100%;font-size:13px}}
+  tbody{{display:block}}
+  thead{{display:none}}
+  tbody tr{{display:block;background:#fff;border:1px solid var(--line);border-radius:6px;
+    padding:8px 10px;margin-bottom:10px}}
+  tbody td{{display:block;border-bottom:1px dashed #e6e6e0;padding:5px 0;white-space:normal;
+    overflow-wrap:anywhere;word-break:break-word}}
+  tbody td:last-child{{border-bottom:0}}
+  tbody td:nth-child(2){{white-space:normal}}
+  tbody td::before{{content:attr(data-label);display:block;color:var(--mute);font-size:11px;
+    line-height:1.5;margin-bottom:2px;letter-spacing:.02em}}
+}}
 </style></head>
 <body>
 <h1>atlas-form-terminology · 术语与部件清单</h1>

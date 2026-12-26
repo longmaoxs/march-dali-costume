@@ -1,0 +1,44 @@
+{
+  "record_id": "FG-yunlong-guanping-part-19-001",
+  "part_id": "part-19",
+  "standard_name": "长围腰",
+  "alias_used_in_source": "宽长大围腰",
+  "alias_id": "a086",
+  "branch_id": "yunlong-guanping",
+  "occasion": "daily",
+  "identity": "girl",
+  "garment_layer": "na",
+  "source_ids": ["E-L022"],
+  "conflict_ids": ["C01", "C02"],
+  "era_window": "2010后",
+  "recorded_at": "2026-12-26",
+  "faces": {
+    "front": {"present": false, "angle_deg": null, "source_id": null, "distance": null, "garment_key": null},
+    "side": {"present": false, "angle_deg": null, "source_id": null, "distance": null, "garment_key": null},
+    "back": {"present": false, "angle_deg": null, "source_id": null, "distance": null, "garment_key": null},
+    "near_face": []
+  },
+  "measure": {
+    "scale_type": "none",
+    "scale_value": null,
+    "scale_unit": null,
+    "scale_source_id": null,
+    "measure_points": [],
+    "values": null,
+    "tolerance_cm": 0.5,
+    "pixel_to_cm": false,
+    "holder": null
+  },
+  "text": {
+    "source_id": "E-L022",
+    "locator": "云龙山区少女服（逐件）",
+    "quote": "腰系黑色宽长大围腰，围腰的下摆绣大朵的牡丹花和美丽的山茶花",
+    "part_scope": "逐部件",
+    "mentions_alias_id": "a086",
+    "era_window": "2010后",
+    "era_basis": "民族文化资源网转载大理州政府稿",
+    "image_era_window": "2010后",
+    "overlap_years": 16,
+    "contemporaneous": true
+  }
+}

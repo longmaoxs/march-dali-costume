@@ -1,0 +1,44 @@
+{
+  "record_id": "FG-heqing-diannan-part-04-001",
+  "part_id": "part-04",
+  "standard_name": "盘盘帽",
+  "alias_used_in_source": "帽（甸南新娘装十件之一）",
+  "alias_id": "a030",
+  "branch_id": "heqing-diannan",
+  "occasion": "wedding",
+  "identity": "young",
+  "garment_layer": "na",
+  "source_ids": ["E-L001", "E-L013", "E-P001"],
+  "conflict_ids": ["C06", "C07"],
+  "era_window": "2010后",
+  "recorded_at": "2026-12-26",
+  "faces": {
+    "front": {"present": true, "angle_deg": 4, "source_id": "E-P001", "distance": "half", "garment_key": "heqing-diannan-bride-head-A"},
+    "side": {"present": false, "angle_deg": 88, "source_id": "E-P002", "distance": "half", "garment_key": "heqing-diannan-bride-head-A"},
+    "back": {"present": false, "angle_deg": null, "source_id": null, "distance": null, "garment_key": null},
+    "near_face": [{"label": "45°侧背", "angle_deg": 45, "counts_as_face": false}]
+  },
+  "measure": {
+    "scale_type": "institution_record",
+    "scale_value": 30,
+    "scale_unit": "cm",
+    "scale_source_id": "E-L013",
+    "measure_points": ["帽檐径", "帽口径", "褶数"],
+    "values": [30, 15, 60],
+    "tolerance_cm": 0.5,
+    "pixel_to_cm": false,
+    "holder": "鹤庆县政府门户（县政府发布，非馆藏实测）"
+  },
+  "text": {
+    "source_id": "E-L001",
+    "locator": "第二节「帽子」",
+    "quote": "帽檐径约三十厘米",
+    "part_scope": "逐部件",
+    "mentions_alias_id": "a030",
+    "era_window": "2010后",
+    "era_basis": "县政府门户",
+    "image_era_window": "2010后",
+    "overlap_years": 16,
+    "contemporaneous": true
+  }
+}
