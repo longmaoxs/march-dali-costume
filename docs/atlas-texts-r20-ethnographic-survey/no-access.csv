@@ -16,3 +16,4 @@ NA14,ES01–ES11,Internet Archive,https://archive.org/advancedsearch.php,000 连
 NA15,ES01–ES11,HathiTrust,https://babel.hathitrust.org/cgi/ls,000 连接超时,墙/网络,本机网络不可达
 NA16,ES01–ES11,Google Books API,https://www.googleapis.com/books/v1/volumes,000 连接被拒,墙/网络,本机网络不可达；即便可达也多为 snippet 视图
 NA17,ES04,各馆 OPAC（四辑）,多个 OPAC 检索,只回书目元数据,只有目录,四辑完整篇目页本轮未落库
+NA18,ES01–ES11,中国民族图书馆 / 民族文化宫 公开页,https://www.neac.gov.cn/ ; www.mzlib.cn(000) ; www.minwang.com.cn(200),neac 200(门户页 2.6KB)；mzlib 域名 000；minwang 200 为资讯站,无,未定位到该馆公开的数字阅览入口；官网为门户/资讯，不提供丛刊全文

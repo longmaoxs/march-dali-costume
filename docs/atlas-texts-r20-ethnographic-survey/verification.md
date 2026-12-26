@@ -10,7 +10,7 @@
 | `by-county-section.csv` | 26 | 13 | ✔ `sec_id` | `source_id` → survey-sources ✔ |
 | `passages.csv` | **0** | 19 | —（无行） | — |
 | `vs-modern.csv` | 7 | 11 | ✔ `cmp_id` | `vintage_side_ref` 内 `BSxx` → by-county-section ✔（7 行共 11 处引用全部命中） |
-| `no-access.csv` | 17 | 7 | ✔ `na_id` | `source_id` → survey-sources ✔（含 `ES01–ES04` 区间展开后逐个核） |
+| `no-access.csv` | 18 | 7 | ✔ `na_id` | `source_id` → survey-sources ✔（含 `ES01–ES04` 区间展开后逐个核） |
 
 五个 CSV 全部 `CRLF = 0`、文件末有换行、UTF-8。
 
@@ -59,15 +59,15 @@ archive.org / hathitrust / googleapis                                     000 ×
 ## 5. 双视口验收（1280 / 390）
 
 ```
-1280: tables=5 images=0 broken=0 small=0 scrollWidth=1280 clientWidth=1280 height=5666
- 390: tables=5 images=0 broken=0 small=0 scrollWidth=390  clientWidth=390  height=10949
+1280: tables=5 images=0 broken=0 small=0 scrollWidth=1280 clientWidth=1280 height=5705
+ 390: tables=5 images=0 broken=0 small=0 scrollWidth=390  clientWidth=390  height=11166
 PASS 1280/390
 ```
 
 - 横向溢出：两档 `scrollWidth == clientWidth`，页面本身不撑破。
 - 宽表（15 列）在 390 档由容器横滑承载；已裁 390 顶部 1500px 目视，标题、KPI、表头均正常，无重叠、无截字。
 - 本页无图片元素，故“图片最小宽度 ≥400px”一条不适用（`images=0`）。
-- 截图：`qc/report-1280.png`（1280×5666）、`qc/report-390.png`（390×10949）、目视裁剪 `qc/crop-1280-top.png`、`qc/crop-390-top.png`。
+- 截图：`qc/report-1280.png`（1280×5705）、`qc/report-390.png`（390×11166）、目视裁剪 `qc/crop-1280-top.png`、`qc/crop-390-top.png`。
 - 浏览器：本机 Google Chrome（Playwright `channel="chrome"`，headless）。
 
 ## 6. 原件哈希（前 16 位）
@@ -75,8 +75,8 @@ PASS 1280/390
 ```
 b3ad30ef5733cc8f  309067  raw/dfz_bookinfo_new100182.json
 88be2b6ce29043ca   71190  raw/dfz_read_new100182.json
-35e73d9906ff03f9    3527  raw/probe-log.txt
-bcd47f23cb578414   20882  report.html（构建产物，随 CSV 变化）
+05ae29775167b6ca   4048  raw/probe-log.txt
+810581d949bb1b87   21054  report.html（构建产物，随 CSV 变化）
 ```
 
 ## 7. 与上游的关系
