@@ -1,0 +1,19 @@
+dim_id,obj_id,reg_no,label_raw,value_raw,value_num,unit_as_printed,qualifier_raw,qualifier_attached_to_in_page,upstream_value,upstream_qualifier,upstream_qualifier_attached_to,match,source_url,multi_source,evidence_grade,note
+D-148-1,R20VA-001,FE.148-2025,Outer curve length,55cm,55,cm,,—,55,（approx.）,外弧长（错）,qualifier 推翻,https://collections.vam.ac.uk/item/O1807536/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,原文该条无 approx.；upstream 把 approx. 挂到这里，须改回厚度
+D-148-2,R20VA-001,FE.148-2025,Inner curve length,41cm,41,cm,,—,41,,,一致,https://collections.vam.ac.uk/item/O1807536/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-148-3,R20VA-001,FE.148-2025,Height,15cm,15,cm,,—,15,,,一致,https://collections.vam.ac.uk/item/O1807536/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-148-4,R20VA-001,FE.148-2025,Thickness,5cm,5,cm,(approx.),厚度 5cm 本条之后（同 li 内）,5,,—,qualifier 推翻,https://collections.vam.ac.uk/item/O1807536/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,approx. 实挂此处；厚度是唯一带约数的量，引用时须标约
+D-148-5,R20VA-001,FE.148-2025,Fringe length,69cm,69,cm,,—,69,,,一致,https://collections.vam.ac.uk/item/O1807536/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-149-1,R20VA-002,FE.149-2025,Outer curve length,54cm,54,cm,,—,54,,,一致,https://collections.vam.ac.uk/item/O1807537/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-149-2,R20VA-002,FE.149-2025,Thickness,8cm,8,cm,,—,8,,,一致,https://collections.vam.ac.uk/item/O1807537/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,四件最厚
+D-149-3,R20VA-002,FE.149-2025,Height,12cm,12,cm,,—,12,,,一致,https://collections.vam.ac.uk/item/O1807537/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-149-4,R20VA-002,FE.149-2025,Fringe length,20cm,20,cm,,—,20,,,一致,https://collections.vam.ac.uk/item/O1807537/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-150-1,R20VA-003,FE.150-2025,Outer curve length,51cm,51,cm,,—,51,,,一致,https://collections.vam.ac.uk/item/O1807538/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,四件最短
+D-150-2,R20VA-003,FE.150-2025,Inner curve length,36cm,36,cm,,—,36,,,一致,https://collections.vam.ac.uk/item/O1807538/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-150-3,R20VA-003,FE.150-2025,Thickness,6cm,6,cm,,—,6,,,一致,https://collections.vam.ac.uk/item/O1807538/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-150-4,R20VA-003,FE.150-2025,Height,12cm,12,cm,,—,12,,,一致,https://collections.vam.ac.uk/item/O1807538/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-150-5,R20VA-003,FE.150-2025,Fringe length,20cm,20,cm,,—,20,,,一致,https://collections.vam.ac.uk/item/O1807538/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-151-1,R20VA-004,"FE.151:1, 2-2025",Outer curve length,56cm,56,cm,,—,56,,,一致,https://collections.vam.ac.uk/item/O1807539/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,四件最长
+D-151-2,R20VA-004,"FE.151:1, 2-2025",Inner curve length,37.5cm,37.5,cm,,—,37.5,,,一致,https://collections.vam.ac.uk/item/O1807539/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-151-3,R20VA-004,"FE.151:1, 2-2025",Height,14cm,14,cm,,—,14,,,一致,https://collections.vam.ac.uk/item/O1807539/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,
+D-151-4,R20VA-004,"FE.151:1, 2-2025",Thickness,5.5cm,5.5,cm,,—,5.5,,,一致,https://collections.vam.ac.uk/item/O1807539/,单源（V&A 藏品页；第二源见 second-source-log.csv）,A,

@@ -1,0 +1,8 @@
+try_id,target,channel,query_or_url,result,counts_as_second_source,note
+SS-01,制作者本人／作坊（Duan Piyong / 段批用）,通用检索（中英双语）,"""Piyong Duan"" / ""段批用"" 周城 白族 头饰",无命中：检索无返回,否,制作者名仅见于 V&A 著录，网页无可核身份页、无工作室资料
+SS-02,V&A 2025 年度入藏公报／新闻稿,机构公开页与媒体报道,V&A 2025 acquisitions report / Dimensions 展报道,命中 6 篇（chinaculture、CGTN、China Daily、wwconemedia 等）,否,全部讲 Dimensions 展的当代工艺（陶瓷/玻璃/纤维），**未提白族头饰**，无尺寸
+SS-03,展览图录／论文引用这四件,学术与图录检索,V&A Bai headdress FE.148-2025 等登录号,无命中,否,登录号在公开网页零命中；图录是否有纸本收录，本轮无法证伪，记『未获』
+SS-04,云南／大理方面对同批入藏的报道,地方媒体与政府页,周城 白族 头饰 V&A 入藏 / 大理 白族服饰 博物馆 收藏,命中大理州政府《白族服饰》、云南网周城专题等,否,均为形制与文化描述，无一件给出这四件的尺寸；周城头饰量值的公开报道本轮未获
+SS-05,聚合站镜像（Europeana / Google Arts 等）,聚合检索,V&A O1807536 镜像,未见独立镜像,否,即便有镜像，数据源自 V&A 同一记录，按 01-evidence『共享同一原始来源合并计 1 份』，不计第二源
+SS-06,V&A 画像 API／JSON 记录,同机构另一出口,collections.vam.ac.uk item JSON,可得，字段与页面同源,否,同源，不计第二源；仅可作字段一致性交叉校验
+SS-07,馆内量测表／Condition report,馆方未公开,—,未公开、不可得,否,需书面申请，本轮不联系机构
