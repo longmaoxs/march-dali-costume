@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v5 缺口关格判定 · 766 行逐行归类</title>
+<style>
+:root{--ink:#1d232b;--sub:#5d6b7a;--line:#dfe4ea;--bg:#fbfaf7;--card:#fff;
+--e1:#2f6f4f;--e2:#2c5d8a;--e3:#8a4b2c;--e4:#6b3f7a;--e0:#8a7a2c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:48px 24px 72px}
+h1{font-size:30px;line-height:1.35;margin:0 0 8px;letter-spacing:-.02em}
+.lede{color:var(--sub);margin:0 0 28px}
+h2{font-size:20px;margin:44px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+h3{font-size:16px;margin:26px 0 8px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px;
+border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:12px 0}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:#f2f4f6;font-weight:600;font-size:13px}
+tbody th{font-weight:600;background:#fafbfc}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+td.q{color:var(--sub);font-size:13px}
+.kpi{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0 8px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px}
+.kpi b{display:block;font-size:26px;line-height:1.2}
+.kpi span{color:var(--sub);font-size:12px}
+.cE1{color:var(--e1);font-weight:700}.cE2{color:var(--e2);font-weight:700}
+.cE3{color:var(--e3);font-weight:700}.cE4{color:var(--e4);font-weight:700}
+.cE0{color:var(--e0);font-weight:700}
+.note{background:#fff8e8;border-left:4px solid #c9a227;padding:14px 16px;border-radius:0 6px 6px 0;margin:16px 0}
+ul{padding-left:22px}li{margin:6px 0}
+code{background:#eef1f4;padding:1px 5px;border-radius:4px;font-size:13px}
+@media(max-width:720px){.wrap{padding:28px 14px 48px}.kpi{grid-template-columns:repeat(3,1fr);gap:8px}
+.kpi div{padding:10px}.kpi b{font-size:22px}.kpi span{font-size:11px}
+h1{font-size:22px}table{font-size:12.5px}th,td{padding:6px 7px}}
+</style></head><body><div class="wrap">
+<h1>v5 缺口关格判定：766 行逐行归入 E1–E4</h1>
+<p class="lede">atlas-index-v5-closure · 只判定不采集 · 每行都带可核判据</p>
+
+<div class="kpi">
+<div><b>766</b><span>判定行数</span></div>
+<div><b>596</b><span>建议关格</span></div>
+<div><b>169</b><span>留观（E1 ≥40）</span></div>
+<div><b>64</b><span>其中实务可采</span></div>
+<div><b>1</b><span>待核（E0）</span></div>
+</div>
+
+<h2>四类含义与对数</h2>
+<table><thead><tr><th>类</th><th>含义</th><th>格数</th><th>建议</th></tr></thead><tbody>
+<tr><td class="cE1">E1</td><td>图源没有：场合真实存在、也有公开图文，但没有一条影像落到该村</td><td class="n">440</td><td>≥40 留观 169／其余关格</td></tr>
+<tr><td class="cE2">E2</td><td>原文只到乡镇／县：图注与正文的行政层级停在镇或县，村名从未出现</td><td class="n">221</td><td>关格</td></tr>
+<tr><td class="cE3">E3</td><td>活动本身不可归村：跨户／跨村互助组织或流动路线，天然没有单一“村”归属</td><td class="n">52</td><td>关格</td></tr>
+<tr><td class="cE4">E4</td><td>场地不在村域：活动办在该村之外（会场地、县城广场、湖上、对岸田块）</td><td class="n">52</td><td>关格</td></tr>
+<tr><td class="cE0">E0</td><td>未判：现有判据不足，写明还差什么信息才能判</td><td class="n">1</td><td>待核</td></tr>
+</tbody></table>
+<p>判据强度：A 逐行证据 102 格 · B 场合先例／台账 579 格 · C 场合默认 85 格。
+A 是人在具体格上判过的原话，B 是同场合其他村的原文＋活动组织方式原文依据，C 是仅有的场合级默认值，建议抽检后再执行。</p>
+
+<h2>县 × 类</h2>
+<table><thead><tr><th>县</th><th>E1</th><th>E2</th><th>E3</th><th>E4</th><th>E0</th><th>合计</th></tr></thead><tbody><tr><th>大理市</th><td>131</td><td>97</td><td>27</td><td>24</td><td>1</td><td>280</td></tr><tr><th>洱源县</th><td>119</td><td>8</td><td>12</td><td>1</td><td></td><td>140</td></tr><tr><th>剑川县</th><td>45</td><td>34</td><td>9</td><td>6</td><td></td><td>94</td></tr><tr><th>兰坪县</th><td>39</td><td>23</td><td></td><td>7</td><td></td><td>69</td></tr><tr><th>鹤庆县</th><td>23</td><td>13</td><td>4</td><td>4</td><td></td><td>44</td></tr><tr><th>云龙县</th><td>26</td><td>10</td><td></td><td>3</td><td></td><td>39</td></tr><tr><th>宾川县</th><td>21</td><td>14</td><td></td><td>2</td><td></td><td>37</td></tr><tr><th>祥云县</th><td>12</td><td>8</td><td></td><td>2</td><td></td><td>22</td></tr><tr><th>漾濞县</th><td>12</td><td>7</td><td></td><td>2</td><td></td><td>21</td></tr><tr><th>弥渡县</th><td>12</td><td>7</td><td></td><td>1</td><td></td><td>20</td></tr></tbody></table>
+
+<h2>场合 × 类</h2>
+<table><thead><tr><th>场合</th><th>E1</th><th>E2</th><th>E3</th><th>E4</th><th>E0</th><th>合计</th><th>关格</th></tr></thead><tbody><tr><th>丧葬/孝服</th><td>69</td><td>3</td><td></td><td></td><td></td><td>72</td><td>41</td></tr><tr><th>其他明注</th><td>65</td><td>5</td><td></td><td></td><td></td><td>70</td><td>39</td></tr><tr><th>火把节</th><td>15</td><td>54</td><td></td><td></td><td></td><td>69</td><td>63</td></tr><tr><th>婚礼/回门</th><td>67</td><td>2</td><td></td><td></td><td></td><td>69</td><td>52</td></tr><tr><th>祭仪/供物</th><td>64</td><td>4</td><td></td><td></td><td></td><td>68</td><td>42</td></tr><tr><th>赶街/集市</th><td>12</td><td>4</td><td></td><td>48</td><td></td><td>64</td><td>62</td></tr><tr><th>本主节/接本主</th><td>12</td><td>46</td><td>1</td><td></td><td>1</td><td>60</td><td>59</td></tr><tr><th>其他节庆</th><td>12</td><td>48</td><td></td><td></td><td></td><td>60</td><td>58</td></tr><tr><th>日常</th><td>59</td><td></td><td></td><td></td><td></td><td>59</td><td>34</td></tr><tr><th>劳作/工艺</th><td>53</td><td>5</td><td></td><td></td><td></td><td>58</td><td>33</td></tr><tr><th>表演/舞台</th><td>9</td><td>44</td><td></td><td></td><td></td><td>53</td><td>52</td></tr><tr><th>栽秧会/开秧门</th><td></td><td></td><td>50</td><td></td><td></td><td>50</td><td>50</td></tr><tr><th>开海节</th><td>1</td><td>6</td><td></td><td>4</td><td></td><td>11</td><td>10</td></tr><tr><th>绕三灵</th><td>2</td><td></td><td>1</td><td></td><td></td><td>3</td><td>1</td></tr></tbody></table>
+
+<h2>每类抽三例（按分值降序）</h2>
+<table><thead><tr><th>类</th><th>县镇村</th><th>场合</th><th>分</th><th>建议</th><th>判据原话</th></tr></thead>
+<tbody><tr><td class='cE1'>E1</td><td>大理市大理镇河矣城（洱海神祠）</td><td>绕三灵</td><td class='n'>60</td><td>留观</td><td class='q'>村籍已由保护点挂牌锁定（“喜洲镇金河村委会河矣城自然村”）；R21 已出 1 帧 C 级（R21-002），本账未并——属账未并，不是无源</td></tr><tr><td class='cE1'>E1</td><td>大理市大理镇马久邑（绕三灵站点）</td><td>绕三灵</td><td class='n'>60</td><td>留观</td><td class='q'>2026 年大理市活动通知只列了两个点位：庆洞（6/8）、河矣城（6/9）——没有马久邑条目（TP-16）；该村有影像的场合是端午“接本主”，场合不同不可充用</td></tr><tr><td class='cE1'>E1</td><td>大理市上关镇沙坪村</td><td>开海节</td><td class='n'>58</td><td>留观</td><td class='q'>沙坪在罗时江入湖口，公开稿为治水与巡护（S09），无开海节作业图</td></tr><tr><td class='cE2'>E2</td><td>大理市挖色镇挖色村</td><td>开海节</td><td class='n'>58</td><td>关格</td><td class='q'>开海仪式场地即挖色码头，疑在本村，但原文只写“挖色码头”（S03），按规则不落村</td></tr><tr><td class='cE2'>E2</td><td>大理市大理镇马久邑村</td><td>火把节</td><td class='n'>57</td><td>关格</td><td class='q'>火把节通用稿只到州/镇</td></tr><tr><td class='cE2'>E2</td><td>大理市喜洲镇城北村</td><td>本主节/接本主</td><td class='n'>55</td><td>关格</td><td class='q'>喜洲本主节稿只写喜洲镇；城北村本主庙在文中有，但无图注落村</td></tr><tr><td class='cE3'>E3</td><td>大理市喜洲镇喜洲（绕三灵站点）</td><td>绕三灵</td><td class='n'>60</td><td>关格</td><td class='q'>绕三灵在喜洲是途经点，第二天队伍“经喜洲折向南行”到河矣城，不在喜洲祭祀停留（TP-15）；原文最高只到“喜洲街”，没有任何原文把站点定到该村</td></tr><tr><td class='cE3'>E3</td><td>大理市大理镇马久邑村</td><td>栽秧会/开秧门</td><td class='n'>57</td><td>关格</td><td class='q'>“栽秧会”既是一种临时性的劳动互助组织……几十户人家或整个村庄的劳动力自愿组合起来，以换工的方式进行集体栽插，称为“秧会”。每个“秧会”推选出一名“秧官”</td></tr><tr><td class='cE3'>E3</td><td>剑川县金华镇桑岭村</td><td>栽秧会/开秧门</td><td class='n'>55</td><td>关格</td><td class='q'>“栽秧会”既是一种临时性的劳动互助组织……几十户人家或整个村庄的劳动力自愿组合起来，以换工的方式进行集体栽插，称为“秧会”。每个“秧会”推选出一名“秧官”</td></tr><tr><td class='cE4'>E4</td><td>大理市挖色镇大城村</td><td>开海节</td><td class='n'>58</td><td>关格</td><td class='q'>开海仪式在挖色码头小广场（S03），渔民稿点名海印村（S04）；大城村在镇中心东 3 公里，非湖岸作业点</td></tr><tr><td class='cE4'>E4</td><td>大理市大理镇马久邑村</td><td>赶街/集市</td><td class='n'>56</td><td>关格</td><td class='q'>村内无独立街场；赶街需到喜洲/大理古城</td></tr><tr><td class='cE4'>E4</td><td>大理市上关镇河尾村</td><td>赶街/集市</td><td class='n'>54</td><td>关格</td><td class='q'>江尾街为集市所在（镇级），河尾村内无街场原文</td></tr><tr><td class='cE0'>E0</td><td>大理市挖色镇康廊村</td><td>本主节/接本主</td><td class='n'>42</td><td>待核</td><td class='q'>镇级稿明载“康廊村……不过本主节，只庆祝本主生日”（L16-03），本主类图像天然缺位</td></tr></tbody></table>
+
+<h2>关格后剩余可采量</h2>
+<p>名义留观 169 格，其中私域／明注类 105 格（婚礼、丧葬、祭仪、其他明注）在公开网络上结构性缺位，
+扣除后 <strong>实务可采 64 格</strong>，集中在「日常」与「劳作/工艺」两类，主要落在
+大理市33 格、洱源县0 格、剑川县7 格、兰坪县3 格、鹤庆县3 格。</p>
+
+<h2>关格不等于该村没有服饰实物</h2>
+<div class="note">关格的准确含义是「公开网络图源这条路到此为止」：按现有公开可核页面、图注层级与活动组织方式，
+再派人在网上搜同类页面，边际收益为零。它不说明该村没有白族服饰、没有老人留着旧衣、没有村史馆藏。
+文字与实物渠道（地方志与村志服饰段落、非遗与传承人名录、村史馆实物与老照片、村民自摄与口述）另算，不在这 766 格的判据射程内。</div>
+
+<h2>本轮不做什么</h2>
+<ul>
+<li>不采集、不入册：净新 0 幅，strict 0、publishable 0，只做判定。</li>
+<li>不 push、不联系任何机构，只用公开可核页面。</li>
+<li>不改 v5 源账（<code>docs/atlas-index-v5-coverage/</code> 一字未动）。</li>
+</ul>
+</div></body></html>
