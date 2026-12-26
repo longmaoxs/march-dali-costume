@@ -115,6 +115,26 @@
 | `verification-1280.png`、`verification-390.png` | 双视口验收截图 |
 | `verification.md` | 验收记录 |
 | `handover.md` | 交接与 WORKER_DONE |
+| `ERRATA.md` | 口径勘误 3 条（ERR-01／02／03）＋总则＋reader note＋逐条影响面 |
+| `changed-cells.csv` | 被改单元格逐格登记（2 处，均为 `note` 末尾追加） |
+| `impact.csv` | 24 行：每条勘误 × 每张下游表，标明是否被当作层数统计 |
+| `report/errata.html` | 勘误复核页（1280／390 双视口，`verification-errata-*.png`） |
+
+## 九、勘误（引用本目录前先读 `ERRATA.md`）
+
+**本库层数口径已固定为“穿在身上、由内到外可数出的衣层”；部件数、件数、道数、袖段数一律不折算为层数。** 该总则写在 `ERRATA.md` §零，是引用层的唯一依据。
+
+据此对三条记录出勘误（详见 `ERRATA.md`，逐条给原值、更正读法、依据章节、复核日期与影响面）：
+
+| 勘误 | 记录 | 字段 | 原值 | 更正读法 | 影响（本目录） |
+| --- | --- | --- | --- | --- | --- |
+| ERR-01 | R20LY-002 | `upper_total` | 6 | 「4 件衬衫 ＋ 2 件比甲」的**件数相加**，原文无层数、无“六层”二字 | §一 的 6 层一档、§二 新娘最高档、“差 6 倍”、`layer-matrix` n_6layer、`photo-check` 两行 “不一致” |
+| ERR-02 | R20LY-003 | `upper_total` | 3 | **可选配色方案（三色长衣）**，非层数 | §一 的 3 层一档、§二 新娘媒体行、`layer-matrix` 甸南 n_3layer |
+| ERR-03 | R20LY-002 | `c_vest` | 2 | 保留 2（原文如此），加注**影像侧只见 1 件黑缎比甲**，红色疑为滚边／内衬 | 经 `upper_total` 间接进 n_6layer |
+
+处置原则：**只增不改**。`layers.csv` 数值单元格一行未动，仅在 `R20LY-002`／`R20LY-003` 两行的 `note` 列末尾追加“见 ERRATA ERR-0x”，改动逐格登记在 `changed-cells.csv`；本目录其余表（`counts.csv`、`layer-matrix.csv`、`stats.json`、`report/index.html`、`photo-check.csv`）保留上一轮快照，未重算，勘误只在本 README 与本表之外点名。下游表逐项影响见 `impact.csv`（24 行）。
+
+按勘误重算的口径（仅核对，不改表）：6 层档归零、3 层档由 6 条降为 5 条，全库可称“层数观测”的记录为 23 条，最高档 4 层（周城男装“三滴水”）。复核页：`report/errata.html`。
 
 ## 边界
 
