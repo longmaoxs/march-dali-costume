@@ -69,5 +69,6 @@ $ git status --short docs/atlas-index-v5-coverage docs/atlas-index-v4-coverage \
 | --- | --- | --- | --- |
 | `records-v5.csv` 的 `record_id` 不唯一 | 11 个 ID、22 行（R16-001..010 等，同名 ID 落在不同村） | 若按 record_id 建字典会错配，矩阵会算错 | v6 用「位置对齐（round+lane+落位四重校验）＋ `row_uid`」；已在 build_v6.py 的 `check_join` 里断言 |
 | RB05 有 14 件审计判白族可用但 v5 `counted=0` | 14 件 / 1 个县外格 | 若采信会虚增 14 条 | 列而不计，见 recovered-cells.csv `admitted=no` |
+| `records-v6.csv` 有 2456 行，三栏只有 2286 条 | 170 行 | 直接对 `ethnic_bucket` 求和会与三栏对不上 | 这 170 行标 `不计入`（其中 57 行审计给过判定，原文留在 `audit_note`、`audit_bucket`）；另有 14 件 RB05 标 `白族可用（列而不计）`。如此列求和恰为 761+879 / 354 / 292，已由 build_v6.py 断言 |
 | closure 标题写 767，表里 766 行 | 1 | 引用时会差 1 | 本目录统一按 766；README §7 已注明 |
 | v5 `unreach_category` 对 R20 新增行是"按场合默认值" | 169 行 | 不能当逐行判据 | 本版不做新的不可达判定，只沿用 closure 的逐行结论 |

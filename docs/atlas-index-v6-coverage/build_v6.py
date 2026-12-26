@@ -129,11 +129,16 @@ def build() -> dict:
         hit = net_by_uid.get(row["row_uid"])
         if hit:
             a, b = hit
+            _bkt = b["bucket_after"]
+            if b["counted_bai_after"] != "1" and _bkt.startswith(BAI):
+                # 审计判白族、但因 dup_of/源账不计而未重复计入：列而不计
+                _bkt = _bkt + "（列而不计）"
             row.update(dict(
                 ethnic_tier=b["ethnic_tier"],
                 ethnic_tier_label=b["ethnic_tier_label"],
                 ethnic_basis=b["bucket_note"],
-                ethnic_bucket=b["bucket_after"],
+                audit_bucket=b["bucket_after"],
+                ethnic_bucket=_bkt,
                 counted_bai=b["counted_bai_after"],
                 matrix_state=b["matrix_after"],
                 readmitted_1947="yes" if (b["counted_bai_after"] == "1"
@@ -159,9 +164,10 @@ def build() -> dict:
                     break
             row.update(dict(
                 ethnic_tier=tier, ethnic_tier_label="", ethnic_basis="",
-                ethnic_bucket=verdict or "不计入",
+                audit_bucket="", ethnic_bucket="不计入",
                 counted_bai="0", matrix_state="不入格", readmitted_1947="no",
-                audit_note=note,
+                audit_note=(f"审计逐行判为「{verdict}」，但该条 v5 counted=0，不进三栏；" + note)
+                if verdict else note,
             ))
 
     # --- 单元格账
@@ -724,7 +730,7 @@ REC_FIELDS = [
     "sha256", "image_key", "dhash", "asset_state", "dedup_basis", "dup_of",
     "branch_id", "kind",
     "ethnic_tier", "ethnic_tier_label", "ethnic_basis", "ethnic_bucket",
-    "counted_bai", "matrix_state", "readmitted_1947", "audit_note",
+    "counted_bai", "matrix_state", "readmitted_1947", "audit_bucket", "audit_note",
 ]
 
 
@@ -800,6 +806,13 @@ def run_checks(res: dict) -> list[str]:
     eq("归零格", s["cells_zeroed"], 54)
     eq("缩小格", s["cells_shrunk"], 45)
     eq("三栏合计", sum(s["bucket"].values()), 2286)
+    # records-v6 的 ethnic_bucket 列求和必须等于三栏（列即可核）
+    bc = collections.Counter(r["ethnic_bucket"] for r in res["rec_v6"])
+    eq("records-v6 白族可用(明写)", bc.get(BAI, 0), 761)
+    eq("records-v6 白族可用(推定)", bc.get(BAI + "（推定）", 0), 879)
+    eq("records-v6 工艺参照", bc.get(REF, 0), 354)
+    eq("records-v6 他族或未注", bc.get(OTHER, 0), 292)
+    eq("records-v6 不计入", bc.get("不计入", 0), 170)
     eq("工艺参照", s["bucket"]["工艺参照"], 354)
     eq("他族或未注", s["bucket"]["他族或未注"], 292)
     eq("总记录", s["records_total"], 2456)
