@@ -452,8 +452,8 @@ def main():
     for r in raw:
         if not r.get("ok"):
             dedup_rows.append([r["cid"], r["family_id"], "", "", "", "", "", "", "", "",
-                               "", "", "", "", "no", "download_fail", "0", "none",
-                               f"取图失败：{r.get('error', '')}", "exclude", "", "", "", ""])
+                               "", "", "", "", "no", "no", "download_fail", "exclude", "",
+                               "", "", f"取图失败：{r.get('error', '')}"])
             continue
         idx[r["family_id"]] = idx.get(r["family_id"], 0) + 1
         if r["cid"] in admitted:
