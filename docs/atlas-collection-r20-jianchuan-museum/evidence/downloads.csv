@@ -1,0 +1,7 @@
+source_id,page_url,retrieval_channel,files_retrieved,note
+S01,http://m.toutiao.com/group/7644048728143217171/,web_fetch+curl(aka.doubaocdn.com/l/),5,"4 帧 1080×608 经搜索代理取回；同稿 9 张在头条 CDN 只放出 640×360"
+S02,https://finance.sina.com.cn/wm/2026-06-12/doc-iniceptf3306503.shtml,curl(n.sinaimg.cn),13,"全部 1080×608，其中服饰 4 帧"
+S03,https://mp.weixin.qq.com/s/tciGmhHEvsZVU1wEFJqE7g,curl(mmbiz.qpic.cn /0 原图),17,"最高 3840×2160；mmbiz 是唯一稳定高清源"
+S04,http://www.jianchuan.gov.cn/jcxrmzf/c102087/pc/content/2064606064328888320/content_2064606064328888320.html,web_fetch,"0","13 张图为木雕馆/庭院/讲解员，无服饰柜内景"
+S08,http://m.toutiao.com/group/7645721911237886499/,curl(aka.doubaocdn.com/l/),2,"4064×3048 原件含 EXIF（HONOR REP-AN00 / 2026-05-28 09:38）；其余 12 帧仅得 896 缩略"
+S09,https://m.weibo.cn/detail/5303226417023357,curl,"0","sinaimg 需登录态签名；web_fetch 被合规拦截，未绕行"
