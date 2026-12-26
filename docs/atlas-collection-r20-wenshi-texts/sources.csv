@@ -1,0 +1,19 @@
+src_id,name,type,url,access_level,what_it_gave
+L01,历史仓库 lscangku（书目＋付费 PDF）,书目站/付费,https://lscangku.com/,目次全文公开，PDF ￥10,第5辑、洱源3辑、洱源1/2辑、中共剑川地方史料选编1辑
+L02,县志查询网 xianzhi.cm,目录清单,http://www.xianzhi.cm/m/news/xiazai/564.html,只列文件名，无直链（WAF）,云南文史资料 PDF 目录（含剑川5辑、洱源3辑）
+L03,县志馆 xianzhiguan.com,代寻（付费）,https://www.xianzhiguan.com/fangzhi/14939.html,资源编号清单,洱源文史资料 1/2/3辑
+W01,孔夫子旧书网 商品页,旧书网扫描页,https://book.kongfz.com/744054/9621812897/,13 张实拍，1 张内页,剑川文史资料选编 3/4/5 合售
+W02,孔夫子旧书网 商品页,旧书网扫描页,https://mbook.kongfz.com/901378/10601413752/,仅封面,剑川文史资料选编 第一辑，1988，￥30
+W03,孔夫子旧书网 商品页,旧书网扫描页,https://mbook.kongfz.com/261367/10013936038/,仅封面,剑川文史资料选编 第七辑，2004-04，255 页
+W04,孔夫子旧书网 商品页,旧书网扫描页,https://mbook.kongfz.com/10067/10184166606/,仅封面,洱源文史资料 第五辑，2003-01
+W05,孔夫子旧书网 上新动态,旧书网,https://t.kongfz.com/p/feed/new/63193968,合售信息,洱源文史资料 1—5 合售 ￥150（serein0418）
+L04,云冈学文献知识库（山西大学）,公开学术 PDF,https://ygx.sxu.edu.cn/db/期刊/dlwh/dlwh2005/0505pdf/050537.pdf,全文可读,《大理文化》2005(5)：王建华、张文《宋伯胤与石钟山石窟》
+L05,人民网·党史学习教育,公开报道,http://dangshi.people.com.cn/n1/2016/1104/c85037-28834055.html,全文可读,转引第5辑第3—4页，证页码
+L06,中央党史和文献研究院,公开文章,https://www.dswxyjy.org.cn/n1/2019/0228/c423725-30939940.html,全文可读,同 L05 同文，计 1 份
+L07,淘书团（中国图书网）,书目页,http://t.bookschina.com/tuan/13969,篇名可读,《宋伯胤文集·民族调查卷》收《石钟山：情思最牵念的地方——剑川石窟调查日记》
+L08,孔夫子旧书网 商品页,旧书网,https://mbook.kongfz.com/471550/10739341779/,仅封面与版本项,《中国画研究》1982年第2期（人民美术出版社，324 页）
+L09,王树村工艺美术史论文目录（转载）,篇目表,http://www.shturl.cc/097b6f48a50c65ca842e095d7a0d4bbf,篇目可读,《云南白族绘画考察记》出处：中国画研究，1982.02
+L10,识典古籍,古籍全文库,https://www.shidianguji.com/,检索无命中,不收 1990 年代内部印行文史资料
+L11,云南古籍数字图书馆,省馆古籍平台,https://msq.ynlib.cn/,仅旧方志,2025-12 发布旧方志 120 部
+L12,中国国家图书馆·古籍保护网,发布通告,https://www.nlc.cn/pcab/xctg/bd/20260104_2650321.shtml,可读,云南 120 部旧方志发布说明（无文史资料）
+L13,archive.org,开放图书馆,https://archive.org/advancedsearch.php,无命中,—
