@@ -39,3 +39,38 @@ E-L004／E-L012（头巾四类与剑川四档层数）、E-L011（九河 12 条�
 
 strict 0 / publishable 0；仅 `evidence_grade`（B 20、C 5）。
 WORKER_DONE: yes  58  docs/atlas-collection-r20-layering
+
+---
+
+## 追加交接：ERRATA 轮（2026-12-26）
+
+**一句话**：上一轮最刺眼的那条「6 层」被正式登记为勘误——它不是层数，是「4 件衬衫＋2 件比甲」的件数相加；同时把「3 层」登记为可选配色、把「2 件比甲」标注为影像只坐实 1 件。**历史 CSV 一个数值没动**，只往两行 `note` 末尾加了指向。
+
+### 新增文件
+
+| 文件 | 内容 |
+| --- | --- |
+| `ERRATA.md` | 顶部总则（层数＝由内到外可数出的衣层；部件数／件数／道数／袖段数一律不折算）＋ reader note；ERR-01／02／03 三条，每条给原记录 id、原值、更正读法、依据文件与章节、复核日期，并逐条列影响面 |
+| `impact.csv` | 24 行：每条勘误 × 每张下游表，列「是否被当作层数统计」 |
+| `changed-cells.csv` | 2 个单元格：`layers.csv` 的 `R20LY-002`／`R20LY-003` 的 `note` 列末尾追加，改前改后逐字记录 |
+| `report/errata.html` | 勘误复核页（1280／390 双视口），截图 `verification-errata-1280.png`、`verification-errata-390.png` |
+| `build_errata.py` | 生成上述四件；`apply_note_marks()` 幂等，可重复执行 |
+| `errata-stats.json` | 计数快照（勘误 3、影响面 24 行、改动单元格 2、数值改动 0、净新幅数 0） |
+
+### 影响面点名结果（要点）
+
+- **被当成层数统计的有 4 处**：`layer-matrix.csv` 的甸南 `n_6layer=1` 与 `n_3layer=2`、`stats.json` 的 `upper_total_dist["6"]=1`／`["3"]=6`、`report/index.html` 的 KPI 分布与明细表、`photo-check.csv` 两行 `text_layers=6`。
+- **没被当成层数**：`counts.csv` 无一条由这两个值派生（甸南 14 条全是道数／条数／块数／层数中的帽、云肩、鞋底、围腰把手）；`02-form/`／`01-evidence/` 只引用「四件衬衫」的原文表述，不引用 6，绘图契约还明写禁止把四件衬衫画成四层——绘图侧未受污染。
+- 上一路 `atlas-collection-r20-diannan-layering-conflict/` 已把 6 读作推算值，本轮勘误即其 §附记第 2 条的回填。
+
+### 三条交接建议
+
+1. **`total_basis` 列仍是「原文件数」**，R20LY-002 的 6 实为相加。回填该列需重跑 `build_tables.py`，会整表重写并冲掉 `note` 标记；重跑后请再跑一次 `build_errata.py` 重打标记。本轮刻意不动，等下一轮统一处理更稳妥。
+2. **`stats.json`／`layer-matrix.csv` 未重算**。若下游要引用层数分布，请用 `ERRATA.md` §三 的口径（6 层归零、3 层降为 5、可称层数观测 23 条、最高档 4 层），而不是直接读旧的 `upper_total_dist`。
+3. **本库再无「6 层」记录**。今后任何文稿写「甸南新娘上衣六层」都属把件数当层数；正确表述是「四件衬衫、两件比甲（件数）＋衣层 3 层（衬衣＋长衣＋比甲），袖口多层由活动袖套与 11 道花边形成」。
+
+### 合规
+
+不推送、不联系任何机构、不登录、不绕墙；未采集、未新增任何图片（净新幅数 0）；strict 0 / publishable 0，仅用 `evidence_grade`；只读库内既有原文快照与上一路判定文件。
+
+WORKER_DONE: yes  0  docs/atlas-collection-r20-layering
