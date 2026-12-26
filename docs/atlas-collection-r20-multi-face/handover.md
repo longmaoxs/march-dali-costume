@@ -43,4 +43,17 @@
 - `strict=0`、`publishable=0`；只用 `evidence_grade`（A／B／C）。
 - 平放器物未冒充穿戴侧面；45°／3/4／俯视一律记 `near_face` 或结构面。
 
+## 六 回报通道异常（需调度方知悉）
+
+本 pane 的 CLI 身份被解析成协调者会话 `d7779c7f`，而 Dispatch 的 assignee 是 `9a05d8cd`／`structworker_8103d6e5`。三次尝试均被拒：
+
+| 写法 | 返回 |
+| --- | --- |
+| `--from orca_session_id:9a05d8cd…` | `consumer_fenced`：caller 是 `d7779c7f`，不能以 `9a05d8cd` 行动 |
+| 省略 `--from`（默认发给协调者） | `runtime_error: You are already in that chat` |
+| `--to dispatch:…` / `--to run:run_c1b269b9447d` | 同上，仍未发出 |
+
+`task-update --note` 同样被拒（`Coordinators cannot set worker progress notes`）。
+**代码与文档工作已完成并推送**，只是 `worker_done` 信号发不出去 —— 若协调方看到「Worker stopped without reporting」，请按本文件与 `report.html` 收口，不必重跑。
+
 WORKER_DONE: yes  10  docs/atlas-collection-r20-multi-face
