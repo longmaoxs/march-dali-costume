@@ -1,0 +1,39 @@
+{
+ "layer_records": 25,
+ "count_records": 33,
+ "branches_layer": 16,
+ "branch_groups": 17,
+ "counties_layer": 6,
+ "metric_types": 29,
+ "matrix_rows": 17,
+ "matrix_cells": 85,
+ "matrix_zeros": 62,
+ "matrix_zero_ratio": 0.7294,
+ "upper_total_dist": {
+  "2": 14,
+  "3": 6,
+  "1": 3,
+  "6": 1,
+  "4": 1
+ },
+ "grades": {
+  "B": 20,
+  "C": 5
+ },
+ "sources": [
+  "EL017",
+  "EL021",
+  "EL027",
+  "EL028",
+  "EL046",
+  "S004",
+  "S018G",
+  "S018N",
+  "S020",
+  "S026",
+  "S035"
+ ],
+ "strict_delta": 0,
+ "publishable_delta": 0,
+ "net_new": 58
+}
