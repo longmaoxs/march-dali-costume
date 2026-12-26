@@ -1,0 +1,12 @@
+ev_id,file,bytes,sha256,dhash64,width,height,in_v2b,in_textile,min_dhash_to_baseline,net_new,counted_net
+SV01,M01_qilin_baijiasuo.png,52357,4feea9554960ace997e27bd634a30cd77f86c5800889b769a709c00bf36969f2,0c4d0d4d4d4d4d0c,582,440,no,no,13,yes,1
+SV02,M02_jinyu_baijiasuo.png,55769,eabd8d60c1c474a93a9314f53567647e46045eed6db9858434f897974ffa0d63,4c4c4c4e4c4c4e4e,550,416,no,no,8,yes,1
+SV03,M03_yinzhenxiantong_gualian.png,83018,25e31d3f3ed46c69b43577aa377a34b084227e02036eac9be139a960511a6f1c,080d8d8d9d8d0d0d,596,450,no,no,15,yes,1
+SV04,M04_hulu_sizhong_gualian.png,67904,d6d20246df0120f803b99db81297f27d4077dcdb2aed6034fe2bcaadb7886080,0c4c4c4c4c4c4c0c,568,430,no,no,8,yes,1
+SV05,M05_zhutong_yinxiangquan.png,92355,6913a8f55b05de02aaa51170495f0c9cceaa194b45a65079cddffd02312fc3e7,4d4d4d4d4e0e4d4d,598,452,no,no,13,yes,1
+SV06,M06_yintoucha.png,115683,cf3da09ea8722dc22984cba6d3c20df1aeed2c8b67f1346fc61afeca61ee695d,048c9c8c9c9c9e96,624,472,no,no,12,yes,1
+SV07,M07_hudie_falang_gualian.png,69692,7abbdf446ab72401035446f906224b810167d83e5e12dc706fab304f5ba6d2ec,4d4d4d4d4d4d4d4d,550,416,no,no,10,yes,1
+SV08,M08_taiyangwen_gualian.png,100798,f3c2b7d66cf0e4bf1f1df6427008ef6e58a4c80ec2de05cbaa6c958e7e2d409b,4d4d4d4d4d4d4d4d,554,418,no,no,10,yes,1
+SV09,M10_xinhua_yinhu.jpg,22862,b98fbb59851e86a281e408228425cc331d9953cb5d076b07e09797b0496acea8,e0e171f430313104,640,355,no,no,14,yes,1
+SV10,C02_diannan_sanxu.jpeg,120878,b895ade598296df4dd5dc77ec981b419150cde15607b1abb4691293892f94745,8303ee5492daccc8,800,800,no,no,17,yes,1
+SV11,C04_diannan_sanxu2.jpeg,185425,97680288a9919ea3b6dfec23e67177527db3161c67073237cd30e3dd866ac473,d9577599b6766880,800,1205,no,no,19,yes,1

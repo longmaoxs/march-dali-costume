@@ -1,0 +1,12 @@
+row_id,ev_id,sha_hit_baseline,dhash_min_baseline,dhash_nearest_id,dhash_nearest_set,verdict,counted
+DD01,SV01,none,13,AC7-9a444baac3a4a297-f24387,v2b,net_new,1
+DD02,SV02,none,8,AC3-be18377ca18cf9b6-e3b0c4,v2b,net_new,1
+DD03,SV03,none,15,AC7-9a444baac3a4a297-f24387,v2b,net_new,1
+DD04,SV04,none,8,AC9-642240668427c450-aa693a,v2b,net_new,1
+DD05,SV05,none,13,AC8-c23f18dccfce21f9-f24387,v2b,net_new,1
+DD06,SV06,none,12,xi-07,v2b,net_new,1
+DD07,SV07,none,10,AC7-9a444baac3a4a297-f24387,v2b,net_new,1
+DD08,SV08,none,10,AC7-9a444baac3a4a297-f24387,v2b,net_new,1
+DD09,SV09,none,14,AC3-480f965b77c1df23-e3b0c4,v2b,net_new,1
+DD10,SV10,none,17,TAS-16,v2b,net_new,1
+DD11,SV11,none,19,AC11-96274502c572f80c-8ec287,v2b,net_new,1
