@@ -1,0 +1,691 @@
+no,relpath,w,h,ipd_est,album,branch_meta,caption
+1,atlas-archive-r8/evidence/cache/atlas-collection-archive/originals/wl721779-07.jpeg,800,1066,21,,,
+2,atlas-archive-r8/evidence/cache/atlas-collection-archive/originals/wl721779-09.jpeg,800,1066,10,,,
+3,atlas-archive-r8/evidence/cache/atlas-collection-archive/qa/RMPL2024.jpg,1080,1158,11,,,
+4,atlas-archive-r8/evidence/cache/atlas-collection-archive/qa/WL721779.jpg,1080,1158,11,,,
+5,atlas-archive-r8/evidence/cache/atlas-collection-archive/qa/YNMINZU2020.jpg,1080,1158,22,,,
+6,atlas-collection-r7/build/atlas-collection-r13-heqing/images/originals/jg-05.jpg,478,745,11,,,
+7,atlas-collection-r7/build/atlas-collection-r13-heqing/images/originals/jg-06.jpg,438,744,7,,,
+8,atlas-collection-r7/build/atlas-collection-r13-heqing/images/originals/jg-07.jpg,492,745,7,,,
+9,atlas-collection-r7/build/atlas-collection-r13-heqing/images/originals/jg-11.jpg,483,745,14,,,
+10,atlas-collection-r7/build/atlas-collection-r13-heqing/images/originals/sh-06.jpg,1030,1880,72,,,
+11,atlas-collection-r7/build/atlas-collection-r13-heqing/images/originals/sh-12.jpg,1080,1427,14,,,
+12,atlas-collection-r7/build/atlas-tier-a-supplement/originals/en-people-diannan/00.jpg,650,945,14,,,
+13,atlas-collection-r7/build/atlas-tier-a-supplement/originals/en-people-diannan/07.jpg,650,981,24,,,
+14,atlas-collection-r7/build/atlas-tier-a-supplement/originals/qq-baizu-xia/13.jpg,640,921,9,,,
+15,atlas-collection-r7/build/atlas-tier-a-supplement/originals/qq-baizu-xia/48.jpg,1000,1431,55,,,
+16,atlas-collection-r7/build/atlas-tier-a-supplement/originals/qq-baizu-xia/49.jpg,1000,1291,44,,,
+17,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/02.jpg,1080,1348,26,,,
+18,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/03.jpg,1080,1759,77,,,
+19,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/04.jpg,1080,1379,20,,,
+20,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/06.jpg,1080,1386,13,,,
+21,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/07.jpg,1080,1441,14,,,
+22,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/16.jpg,1080,1439,14,,,
+23,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/17.jpg,1080,1620,16,,,
+24,atlas-collection-r7/build/atlas-tier-a-supplement/originals/sohu-laowujian/18.jpg,1080,1440,21,,,
+25,atlas-collection-r7/build/atlas-tier-a-supplement/originals/tencent-canger/IMG_00.jpg,1268,1268,12,,,
+26,atlas-collection-r7/build/atlas-tier-a-supplement/originals/tencent-canger/IMG_05.jpg,1366,1821,18,,,
+27,atlas-collection-r7/build/atlas-tier-a-supplement/originals/tencent-canger/IMG_12.jpg,1268,1903,18,,,
+28,atlas-collection-r7/build/atlas-tier-a-supplement/originals/tencent-canger/IMG_17.jpg,993,1490,14,,,
+29,atlas-collection-r7/build/atlas-tier-a-supplement/selected/TAS-02.jpg,1080,1958,19,,,
+30,atlas-collection-r7/build/atlas-tier-a-supplement/selected/TAS-18.jpg,1067,1235,12,,,
+31,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/dlzbwg_63/img02.png,479,683,10,,,
+32,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/dlzbwg_63/img08.png,423,536,31,,,
+33,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/dlzbwg_65/img05.png,512,763,7,,,
+34,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/dlzbwg_65/img08.png,545,568,7,,,
+35,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/wx-ynmuseum/img09.jpg,1080,1620,16,,,
+36,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/wx-ynmuseum/img10.jpg,1080,1620,16,,,
+37,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/wx-ynmuseum/img13.jpg,1080,1620,23,,,
+38,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/wx-ynmuseum/img18.jpg,1080,1620,16,,,
+39,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/wx-ynmuseum/img19.jpg,1080,1620,39,,,
+40,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/wx-ynmuseum/img22.jpg,1080,1620,16,,,
+41,atlas-collection-r7/evidence/cache/atlas-collection-round7/originals/wx-ynmuseum/img23.jpg,1080,1620,39,,,
+42,atlas-collection-r7/evidence/cache/atlas-collection-round7/qa/borderline.jpg,660,1038,10,,,
+43,atlas-collection-r7/evidence/cache/atlas-collection-round7/qa/wx_ynmuseum_contact.jpg,1300,1410,14,,,
+44,atlas-collection-r7/evidence/cache/atlas-collection-round7/qa/ynn_contact.jpg,1260,1768,17,,,
+45,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g04-n1-closeup.jpg,530,530,7,,,
+46,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g05-n2-closeup.jpg,674,674,17,,,
+47,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g06-r1-profile.jpg,496,700,7,,,
+48,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g06-r2-profile-prop.jpg,493,700,7,,,
+49,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g06-r3-front-down.jpg,577,700,7,,,
+50,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g08-r1-bride-1.jpg,733,1100,21,,,
+51,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g08-r2-bride-2.jpg,733,1100,16,,,
+52,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g09-r1-composite-083.jpg,778,1100,11,,,
+53,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g10-r1-couple-front.jpg,641,962,23,,,
+54,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g10-r3-couple-full.jpg,641,962,23,,,
+55,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g11-r1-couple-full.jpg,1080,1080,10,,,
+56,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g11-r3-crown.jpg,733,1100,11,,,
+57,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/assets/g11-r4-enter-door.jpg,733,1100,16,,,
+58,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/originals/ym0_05.png,674,674,7,,,
+59,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/originals/ym0_06.png,674,674,7,,,
+60,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/originals/ym0_07.png,674,674,27,,,
+61,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/originals/ym0_11.png,530,530,7,,,
+62,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/originals/ym1_06.png,674,674,17,,,
+63,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/originals/ym1_08.png,674,674,17,,,
+64,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/originals/ym1_12.png,674,674,24,,,
+65,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/originals/ym1_15.png,674,674,10,,,
+66,atlas-collection-r7/evidence/cache/atlas-sameperson-angles/qa/contact-zhoucheng.jpg,1080,1314,13,,,
+67,atlas-collection/02-form/measure/heqing-dianbei/E-P012-grid.png,600,900,17,,,
+68,atlas-collection/02-form/measure/heqing-dianbei/b_dianbei_front-grid.png,1330,1773,34,,,
+69,atlas-collection/04-package/assets/hero/heqing-dianbei-girl-hero.jpg,1330,1446,14,,,
+70,atlas-collection/archive/legacy/cards-v0/03-heqing-diannan.png,2160,2880,28,,,
+71,atlas-collection/archive/legacy/cards-v0/06-yunlong-heibupa.png,2160,2880,28,,,
+72,atlas-collection/archive/legacy/heads/01-01-zhoucheng.png,1200,1200,12,,,
+73,atlas-collection/archive/legacy/heads/02-02-jianchuan-sanhe.png,1200,1200,12,,,
+74,atlas-collection/archive/legacy/heads/03-03-heqing-diannan.png,1200,1200,12,,,
+75,atlas-collection/archive/legacy/heads/04-04-eryuan-fengyu.png,1200,1200,12,,,
+76,atlas-collection/archive/legacy/heads/05-05-dali-haidong.png,1200,1200,12,,,
+77,atlas-collection/archive/legacy/heads/06-06-yunlong-heibupa.png,1200,1200,23,,,
+78,atlas-collection/archive/legacy/heads/10-03-heqing-diannan-girl.png,1200,1200,12,,,
+79,atlas-collection/archive/legacy/paper/b_diannan.jpg,960,1200,12,,,
+80,atlas-collection/archive/legacy/paper/b_yunlong.jpg,960,1200,17,,,
+81,atlas-collection/archive/legacy/paper/p_diannan_bride.jpg,720,720,10,,,
+82,atlas-collection/archive/legacy/paper/p_diannan_girl.jpg,720,720,7,,,
+83,atlas-collection/archive/legacy/paper/p_diannan_old.jpg,720,720,38,,,
+84,atlas-collection/archive/legacy/paper/p_diannan_wife.jpg,720,720,7,,,
+85,atlas-collection/archive/legacy/paper/p_fengyu_bride.jpg,720,720,7,,,
+86,atlas-collection/archive/legacy/paper/p_fengyu_girl.jpg,720,720,7,,,
+87,atlas-collection/archive/legacy/paper/p_fengyu_old.jpg,720,720,14,,,
+88,atlas-collection/archive/legacy/paper/p_haidong_bride.jpg,720,720,10,,,
+89,atlas-collection/archive/legacy/paper/p_haidong_girl.jpg,720,720,7,,,
+90,atlas-collection/archive/legacy/paper/p_haidong_wife.jpg,720,720,7,,,
+91,atlas-collection/archive/legacy/paper/p_sanhe_bride.jpg,720,720,7,,,
+92,atlas-collection/archive/legacy/paper/p_sanhe_girl.jpg,720,720,7,,,
+93,atlas-collection/archive/legacy/paper/p_sanhe_old.jpg,720,720,10,,,
+94,atlas-collection/archive/legacy/paper/p_yunlong_bride.jpg,720,720,7,,,
+95,atlas-collection/archive/legacy/paper/p_yunlong_girl.jpg,720,720,10,,,
+96,atlas-collection/archive/legacy/paper/p_yunlong_old.jpg,720,720,7,,,
+97,atlas-collection/archive/legacy/paper/p_yunlong_wife.jpg,720,720,7,,,
+98,atlas-collection/archive/legacy/paper/p_zhoucheng_bride.jpg,720,720,7,,,
+99,atlas-collection/archive/legacy/paper/p_zhoucheng_girl.jpg,720,720,7,,,
+100,atlas-collection/archive/legacy/paper/p_zhoucheng_wife.jpg,720,720,7,,,
+101,atlas-collection/archive/legacy/rejected/2026-11-30-textonly/07-01-heqing-dianbei-girl.png,1200,1200,17,,,
+102,atlas-collection/archive/legacy/rejected/2026-11-30-textonly/07-heqing-dianbei-textonly.png,2160,2880,28,,,
+103,atlas-collection/archive/legacy/rejected/2026-11-30-textonly/08-01-heqing-dianbei-bride.png,1200,1200,12,,,
+104,atlas-collection/archive/legacy/rejected/2026-11-30-textonly/p_dianbei_girl.jpg,1330,1773,17,,,
+105,atlas-collection/archive/legacy/rejected/2026-11-30-textonly/p_dianbei_married.jpg,1330,1773,34,,,
+106,atlas-collection/evidence/cache/atlas-binchuan-wase/b0-33-qa.jpg,670,1000,24,,,
+107,atlas-collection/evidence/cache/atlas-binchuan-wase/dedup-review-1.jpg,720,1120,11,,,
+108,atlas-collection/evidence/cache/atlas-binchuan-wase/dedup-review-2.jpg,720,1120,11,,,
+109,atlas-collection/evidence/cache/atlas-binchuan-wase/dedup-review-3.jpg,720,1120,11,,,
+110,atlas-collection/evidence/cache/atlas-binchuan-wase/dedup-review-4.jpg,720,1120,11,,,
+111,atlas-collection/evidence/cache/atlas-binchuan-wase/originals/w17-01.jpg,672,673,7,,,
+112,atlas-collection/evidence/cache/atlas-collection-round10/candidates/bc-yihua26-07.jpg,1280,1920,65,,,
+113,atlas-collection/evidence/cache/atlas-collection-round10/candidates/bc-yihua26-15.jpg,3872,5808,168,,,
+114,atlas-collection/evidence/cache/atlas-collection-round10/candidates/bc28-48.jpg,2558,3408,33,,,
+115,atlas-collection/evidence/cache/atlas-collection-round10/candidates/lmf-extra-15.jpg,1080,1440,35,,,
+116,atlas-collection/evidence/cache/atlas-collection-round10/candidates/shida-dali-2024-13.jpg,1080,1361,26,,,
+117,atlas-collection/evidence/cache/atlas-collection-round10/candidates/wang-2026-02.jpg,666,888,9,,,
+118,atlas-collection/evidence/cache/atlas-collection-round10/candidates/wang-2026-04.jpg,666,999,53,,,
+119,atlas-collection/evidence/cache/atlas-collection-round10/candidates/wang-2026-05.jpg,664,666,7,,,
+120,atlas-collection/evidence/cache/atlas-collection-round10/candidates/wang-2026-06.jpg,666,888,9,,,
+121,atlas-collection/evidence/cache/atlas-collection-round10/candidates/yihua-ylwh-2026-02.jpeg,682,1024,15,,,
+122,atlas-collection/evidence/cache/atlas-collection-round10/candidates/zhaobatuan-2017-01.jpg,1080,1440,21,,,
+123,atlas-collection/evidence/cache/atlas-collection-round10/qa/contact-shida.jpg,1200,1250,12,,,
+124,atlas-collection/evidence/cache/atlas-collection-round10/qa/contact-yunlong.jpg,1200,1440,21,,,
+125,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-004.jpg,475,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第4幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第4幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第4幅；原
+126,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-008.jpg,588,650,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第8幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第8幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第8幅；原
+127,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-010.jpg,523,700,27,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第10幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第10幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第10
+128,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-013.jpg,509,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第13幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第13幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第13
+129,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-015.jpg,518,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第15幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第15幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第15
+130,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-017.jpg,488,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第17幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第17幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第17
+131,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-019.jpg,661,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第19幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第19幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第19
+132,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-022.jpg,480,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第22幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第22幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第22
+133,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-026.jpg,496,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第26幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第26幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第26
+134,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-027.jpg,478,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第27幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第27幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第27
+135,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-028.jpg,494,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第28幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第28幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第28
+136,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-031.jpg,493,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第31幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第31幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第31
+137,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-033.jpg,529,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第33幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第33幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第33
+138,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-035.jpg,495,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第35幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第35幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第35
+139,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-036.jpg,577,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第36幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第36幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第36
+140,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-037.jpg,541,700,41,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第37幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第37幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第37
+141,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-038.jpg,467,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第38幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第38幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第38
+142,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-041.jpg,479,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第41幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第41幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第41
+143,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-042.jpg,489,700,17,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第42幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第42幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第42
+144,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-043.jpg,497,700,13,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第43幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第43幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第43
+145,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-044.jpg,491,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第44幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第44幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第44
+146,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-045.jpg,617,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第45幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第45幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第45
+147,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-046.jpg,520,700,13,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第46幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第46幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第46
+148,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-048.jpg,513,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第48幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第48幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第48
+149,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-050.jpg,483,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第50幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第50幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第50
+150,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-051.jpg,502,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第51幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第51幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第51
+151,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-052.jpg,514,700,17,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第52幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第52幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第52
+152,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-053.jpg,504,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第53幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第53幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第53
+153,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-054.jpg,488,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第54幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第54幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第54
+154,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-055.jpg,551,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第55幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第55幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第55
+155,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-056.jpg,512,700,20,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第56幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第56幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第56
+156,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-057.jpg,488,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第57幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第57幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第57
+157,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-058.jpg,479,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第58幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第58幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第58
+158,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-063.jpg,498,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第63幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第63幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第63
+159,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-065.jpg,473,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第65幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第65幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第65
+160,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-066.jpg,494,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第66幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第66幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第66
+161,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-068.jpg,494,700,17,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第68幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第68幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第68
+162,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-069.jpg,487,700,14,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第69幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第69幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第69
+163,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-071.jpg,517,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第71幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第71幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第71
+164,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-072.jpg,507,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第72幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第72幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第72
+165,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-073.jpg,501,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第73幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第73幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第73
+166,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-076.jpg,580,650,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第76幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第76幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第76
+167,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-077.jpg,513,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第77幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第77幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第77
+168,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-078.jpg,490,700,13,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第78幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第78幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第78
+169,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-079.jpg,501,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第79幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第79幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第79
+170,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-081.jpg,700,1036,20,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第81幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第81幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第81
+171,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-085.jpg,494,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第85幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第85幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第85
+172,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-088.jpg,465,700,10,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第88幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第88幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第88
+173,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-091.jpg,484,700,14,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第91幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第91幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第91
+174,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-094.jpg,469,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第94幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第94幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第94
+175,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-096.jpg,465,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第96幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第96幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第96
+176,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-097.jpg,533,700,7,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第97幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第97幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第97
+177,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gy100-100.jpg,456,700,20,大理白族/洱源白族（专辑合辑）,,《白子白孙·白族人像100幅·大理、洱源专辑》第100幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第100幅；原文仅编号1–100，无逐图人物题注 《白子白孙·白族人像100幅·大理、洱源专辑》第
+178,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-002.jpg,575,750,22,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第2幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第2幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第2幅；原文无逐图题注（仅专辑题名）
+179,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-004.jpg,526,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第4幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第4幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第4幅；原文无逐图题注（仅专辑题名）
+180,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-008.jpg,522,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第8幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第8幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第8幅；原文无逐图题注（仅专辑题名）
+181,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-009.jpg,502,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第9幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第9幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第9幅；原文无逐图题注（仅专辑题名）
+182,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-010.jpg,634,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第10幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第10幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第10幅；原文无逐图题注（仅专辑题名）
+183,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-013.jpg,576,750,18,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第13幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第13幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第13幅；原文无逐图题注（仅专辑题名）
+184,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-016.jpg,550,750,11,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第16幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第16幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第16幅；原文无逐图题注（仅专辑题名）
+185,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-017.jpg,515,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第17幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第17幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第17幅；原文无逐图题注（仅专辑题名）
+186,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-020.jpg,552,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第20幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第20幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第20幅；原文无逐图题注（仅专辑题名）
+187,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-023.jpg,513,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第23幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第23幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第23幅；原文无逐图题注（仅专辑题名）
+188,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-024.jpg,504,750,11,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第24幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第24幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第24幅；原文无逐图题注（仅专辑题名）
+189,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-026.jpg,666,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第26幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第26幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第26幅；原文无逐图题注（仅专辑题名）
+190,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-027.jpg,502,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第27幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第27幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第27幅；原文无逐图题注（仅专辑题名）
+191,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-028.jpg,701,750,18,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第28幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第28幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第28幅；原文无逐图题注（仅专辑题名）
+192,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-029.jpg,527,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第29幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第29幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第29幅；原文无逐图题注（仅专辑题名）
+193,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-032.jpg,499,750,14,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第32幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第32幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第32幅；原文无逐图题注（仅专辑题名）
+194,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-035.jpg,519,750,18,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第35幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第35幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第35幅；原文无逐图题注（仅专辑题名）
+195,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-036.jpg,502,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第36幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第36幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第36幅；原文无逐图题注（仅专辑题名）
+196,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-037.jpg,513,750,7,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第37幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第37幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第37幅；原文无逐图题注（仅专辑题名）
+197,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-038.jpg,572,750,11,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第38幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第38幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第38幅；原文无逐图题注（仅专辑题名）
+198,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-042.jpg,734,750,15,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第42幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第42幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第42幅；原文无逐图题注（仅专辑题名）
+199,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-044.jpg,499,750,11,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第44幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第44幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第44幅；原文无逐图题注（仅专辑题名）
+200,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-048.jpg,625,750,26,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第48幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第48幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第48幅；原文无逐图题注（仅专辑题名）
+201,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-054.jpg,499,750,29,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第54幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第54幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第54幅；原文无逐图题注（仅专辑题名）
+202,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-061.jpg,603,750,18,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第61幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第61幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第61幅；原文无逐图题注（仅专辑题名）
+203,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyhq-066.jpg,540,750,11,白子白孙·白族人像70幅·鹤庆专辑,,《白子白孙·白族人像70幅·鹤庆专辑》第66幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第66幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像70幅·鹤庆专辑》第66幅；原文无逐图题注（仅专辑题名）
+204,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-004.jpg,593,750,11,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第4幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第4幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第4幅；原文无逐图题注（仅专辑题名）
+205,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-007.jpg,550,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第7幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第7幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第7幅；原文无逐图题注（仅专辑题名）
+206,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-008.jpg,612,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第8幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第8幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第8幅；原文无逐图题注（仅专辑题名）
+207,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-021.jpg,543,700,20,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第21幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第21幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第21幅；原文无逐图题注（仅专辑题名）
+208,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-022.jpg,539,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第22幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第22幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第22幅；原文无逐图题注（仅专辑题名）
+209,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-023.jpg,530,750,29,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第23幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第23幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第23幅；原文无逐图题注（仅专辑题名）
+210,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-024.jpg,531,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第24幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第24幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第24幅；原文无逐图题注（仅专辑题名）
+211,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-025.jpg,542,750,11,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第25幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第25幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第25幅；原文无逐图题注（仅专辑题名）
+212,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-026.jpg,493,704,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第26幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第26幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第26幅；原文无逐图题注（仅专辑题名）
+213,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-030.jpg,531,750,11,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第30幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第30幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第30幅；原文无逐图题注（仅专辑题名）
+214,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-031.jpg,532,750,18,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第31幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第31幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第31幅；原文无逐图题注（仅专辑题名）
+215,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-032.jpg,513,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第32幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第32幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第32幅；原文无逐图题注（仅专辑题名）
+216,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-034.jpg,502,750,11,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第34幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第34幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第34幅；原文无逐图题注（仅专辑题名）
+217,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-038.jpg,537,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第38幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第38幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第38幅；原文无逐图题注（仅专辑题名）
+218,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-039.jpg,586,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第39幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第39幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第39幅；原文无逐图题注（仅专辑题名）
+219,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-041.jpg,539,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第41幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第41幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第41幅；原文无逐图题注（仅专辑题名）
+220,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-044.jpg,521,750,15,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第44幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第44幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第44幅；原文无逐图题注（仅专辑题名）
+221,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-046.jpg,502,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第46幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第46幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第46幅；原文无逐图题注（仅专辑题名）
+222,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-048.jpg,646,750,18,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第48幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第48幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第48幅；原文无逐图题注（仅专辑题名）
+223,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-049.jpg,517,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第49幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第49幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第49幅；原文无逐图题注（仅专辑题名）
+224,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-051.jpg,502,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第51幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第51幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第51幅；原文无逐图题注（仅专辑题名）
+225,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-052.jpg,570,750,29,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第52幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第52幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第52幅；原文无逐图题注（仅专辑题名）
+226,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-053.jpg,535,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第53幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第53幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第53幅；原文无逐图题注（仅专辑题名）
+227,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-055.jpg,535,750,18,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第55幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第55幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第55幅；原文无逐图题注（仅专辑题名）
+228,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-056.jpg,610,700,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第56幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第56幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第56幅；原文无逐图题注（仅专辑题名）
+229,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-057.jpg,495,750,7,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第57幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第57幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第57幅；原文无逐图题注（仅专辑题名）
+230,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyjc-059.jpg,613,700,14,白子白孙·白族人像60幅·剑川专辑,,《白子白孙·白族人像60幅·剑川专辑》第59幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第59幅；原文无逐图题注（仅专辑题名） 《白子白孙·白族人像60幅·剑川专辑》第59幅；原文无逐图题注（仅专辑题名）
+231,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-002.jpg,604,800,8,大理白族,,《白族人像60幅》大理白族第2幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第2幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第2幅（原文按地区分组，无逐图人物题注）
+232,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-003.jpg,605,800,8,大理白族,,《白族人像60幅》大理白族第3幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第3幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第3幅（原文按地区分组，无逐图人物题注）
+233,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-004.jpg,603,800,15,大理白族,,《白族人像60幅》大理白族第4幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第4幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第4幅（原文按地区分组，无逐图人物题注）
+234,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-005.jpg,604,800,15,大理白族,,《白族人像60幅》大理白族第5幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第5幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第5幅（原文按地区分组，无逐图人物题注）
+235,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-006.jpg,600,800,8,大理白族,,《白族人像60幅》大理白族第6幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第6幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第6幅（原文按地区分组，无逐图人物题注）
+236,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-007.jpg,601,800,12,大理白族,,《白族人像60幅》大理白族第7幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第7幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第7幅（原文按地区分组，无逐图人物题注）
+237,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-008.jpg,602,800,27,大理白族,,《白族人像60幅》大理白族第8幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第8幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》大理白族第8幅（原文按地区分组，无逐图人物题注）
+238,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-010.jpg,604,800,42,洱源白族,,《白族人像60幅》洱源白族第10幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第10幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第10幅（原文按地区分组，无逐图人物题注）
+239,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-011.jpg,602,800,39,洱源白族,,《白族人像60幅》洱源白族第11幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第11幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第11幅（原文按地区分组，无逐图人物题注）
+240,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-012.jpg,604,800,8,洱源白族,,《白族人像60幅》洱源白族第12幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第12幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第12幅（原文按地区分组，无逐图人物题注）
+241,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-013.jpg,602,800,12,洱源白族,,《白族人像60幅》洱源白族第13幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第13幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第13幅（原文按地区分组，无逐图人物题注）
+242,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-015.jpg,602,800,16,洱源白族,,《白族人像60幅》洱源白族第15幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第15幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第15幅（原文按地区分组，无逐图人物题注）
+243,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-016.jpg,601,800,12,洱源白族,,《白族人像60幅》洱源白族第16幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第16幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第16幅（原文按地区分组，无逐图人物题注）
+244,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-017.jpg,600,800,19,洱源白族,,《白族人像60幅》洱源白族第17幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第17幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第17幅（原文按地区分组，无逐图人物题注）
+245,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-018.jpg,600,800,8,洱源白族,,《白族人像60幅》洱源白族第18幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第18幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第18幅（原文按地区分组，无逐图人物题注）
+246,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-019.jpg,604,800,23,洱源白族,,《白族人像60幅》洱源白族第19幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第19幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第19幅（原文按地区分组，无逐图人物题注）
+247,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-020.jpg,602,800,16,洱源白族,,《白族人像60幅》洱源白族第20幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第20幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第20幅（原文按地区分组，无逐图人物题注）
+248,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-021.jpg,599,800,12,洱源白族,,《白族人像60幅》洱源白族第21幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第21幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》洱源白族第21幅（原文按地区分组，无逐图人物题注）
+249,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-024.jpg,603,800,8,宾川白族,,《白族人像60幅》宾川白族第24幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第24幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第24幅（原文按地区分组，无逐图人物题注）
+250,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-025.jpg,603,800,35,宾川白族,,《白族人像60幅》宾川白族第25幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第25幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第25幅（原文按地区分组，无逐图人物题注）
+251,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-026.jpg,599,800,8,宾川白族,,《白族人像60幅》宾川白族第26幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第26幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第26幅（原文按地区分组，无逐图人物题注）
+252,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-028.jpg,603,800,27,宾川白族,,《白族人像60幅》宾川白族第28幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第28幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第28幅（原文按地区分组，无逐图人物题注）
+253,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-029.jpg,601,800,19,宾川白族,,《白族人像60幅》宾川白族第29幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第29幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》宾川白族第29幅（原文按地区分组，无逐图人物题注）
+254,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-031.jpg,604,800,15,剑川白族,,《白族人像60幅》剑川白族第31幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第31幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第31幅（原文按地区分组，无逐图人物题注）
+255,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-032.jpg,602,800,12,剑川白族,,《白族人像60幅》剑川白族第32幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第32幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第32幅（原文按地区分组，无逐图人物题注）
+256,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-033.jpg,597,800,8,剑川白族,,《白族人像60幅》剑川白族第33幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第33幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第33幅（原文按地区分组，无逐图人物题注）
+257,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-035.jpg,547,800,8,剑川白族,,《白族人像60幅》剑川白族第35幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第35幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第35幅（原文按地区分组，无逐图人物题注）
+258,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-036.jpg,600,800,16,剑川白族,,《白族人像60幅》剑川白族第36幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第36幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第36幅（原文按地区分组，无逐图人物题注）
+259,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-037.jpg,603,800,8,剑川白族,,《白族人像60幅》剑川白族第37幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第37幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第37幅（原文按地区分组，无逐图人物题注）
+260,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-038.jpg,597,800,12,剑川白族,,《白族人像60幅》剑川白族第38幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第38幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第38幅（原文按地区分组，无逐图人物题注）
+261,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-039.jpg,601,800,8,剑川白族,,《白族人像60幅》剑川白族第39幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第39幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第39幅（原文按地区分组，无逐图人物题注）
+262,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-040.jpg,600,800,12,剑川白族,,《白族人像60幅》剑川白族第40幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第40幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第40幅（原文按地区分组，无逐图人物题注）
+263,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-041.jpg,568,800,8,剑川白族,,《白族人像60幅》剑川白族第41幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第41幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》剑川白族第41幅（原文按地区分组，无逐图人物题注）
+264,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-042.jpg,690,917,49,云龙白族,,《白族人像60幅》云龙白族第42幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第42幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第42幅（原文按地区分组，无逐图人物题注）
+265,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-046.jpg,602,800,8,云龙白族,,《白族人像60幅》云龙白族第46幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第46幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第46幅（原文按地区分组，无逐图人物题注）
+266,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-048.jpg,603,800,19,云龙白族,,《白族人像60幅》云龙白族第48幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第48幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第48幅（原文按地区分组，无逐图人物题注）
+267,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-049.jpg,599,800,12,云龙白族,,《白族人像60幅》云龙白族第49幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第49幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第49幅（原文按地区分组，无逐图人物题注）
+268,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-050.jpg,600,800,12,云龙白族,,《白族人像60幅》云龙白族第50幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第50幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》云龙白族第50幅（原文按地区分组，无逐图人物题注）
+269,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-052.jpg,604,800,15,鹤庆白族,,《白族人像60幅》鹤庆白族第52幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》鹤庆白族第52幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》鹤庆白族第52幅（原文按地区分组，无逐图人物题注）
+270,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-053.jpg,604,800,12,鹤庆白族,,《白族人像60幅》鹤庆白族第53幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》鹤庆白族第53幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》鹤庆白族第53幅（原文按地区分组，无逐图人物题注）
+271,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-054.jpg,604,800,8,鹤庆白族,,《白族人像60幅》鹤庆白族第54幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》鹤庆白族第54幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》鹤庆白族第54幅（原文按地区分组，无逐图人物题注）
+272,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gys60-059.jpg,601,800,16,鹤庆白族,,《白族人像60幅》鹤庆白族第59幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》鹤庆白族第59幅（原文按地区分组，无逐图人物题注） 《白族人像60幅》鹤庆白族第59幅（原文按地区分组，无逐图人物题注）
+273,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-003.jpg,604,800,15,大理白族,,白族人像60幅（上）第3幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第3幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第3幅：大理白族；原文无逐图人物题注
+274,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-004.jpg,605,800,8,大理白族,,白族人像60幅（上）第4幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第4幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第4幅：大理白族；原文无逐图人物题注
+275,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-005.jpg,603,800,15,大理白族,,白族人像60幅（上）第5幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第5幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第5幅：大理白族；原文无逐图人物题注
+276,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-006.jpg,604,800,8,大理白族,,白族人像60幅（上）第6幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第6幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第6幅：大理白族；原文无逐图人物题注
+277,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-007.jpg,600,800,16,大理白族,,白族人像60幅（上）第7幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第7幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第7幅：大理白族；原文无逐图人物题注
+278,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-008.jpg,601,800,12,大理白族,,白族人像60幅（上）第8幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第8幅：大理白族；原文无逐图人物题注 白族人像60幅（上）第8幅：大理白族；原文无逐图人物题注
+279,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-011.jpg,604,800,42,洱源白族,,白族人像60幅（上）第11幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第11幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第11幅：洱源白族；原文无逐图人物题注
+280,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-012.jpg,602,800,39,洱源白族,,白族人像60幅（上）第12幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第12幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第12幅：洱源白族；原文无逐图人物题注
+281,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-013.jpg,604,800,8,洱源白族,,白族人像60幅（上）第13幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第13幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第13幅：洱源白族；原文无逐图人物题注
+282,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-014.jpg,602,800,12,洱源白族,,白族人像60幅（上）第14幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第14幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第14幅：洱源白族；原文无逐图人物题注
+283,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-016.jpg,602,800,12,洱源白族,,白族人像60幅（上）第16幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第16幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第16幅：洱源白族；原文无逐图人物题注
+284,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-017.jpg,601,800,8,洱源白族,,白族人像60幅（上）第17幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第17幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第17幅：洱源白族；原文无逐图人物题注
+285,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-018.jpg,600,800,19,洱源白族,,白族人像60幅（上）第18幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第18幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第18幅：洱源白族；原文无逐图人物题注
+286,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-019.jpg,600,800,8,洱源白族,,白族人像60幅（上）第19幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第19幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第19幅：洱源白族；原文无逐图人物题注
+287,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-020.jpg,604,800,12,洱源白族,,白族人像60幅（上）第20幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第20幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第20幅：洱源白族；原文无逐图人物题注
+288,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-021.jpg,602,800,12,洱源白族,,白族人像60幅（上）第21幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第21幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第21幅：洱源白族；原文无逐图人物题注
+289,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-022.jpg,599,800,12,洱源白族,,白族人像60幅（上）第22幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第22幅：洱源白族；原文无逐图人物题注 白族人像60幅（上）第22幅：洱源白族；原文无逐图人物题注
+290,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-025.jpg,603,800,8,宾川白族,,白族人像60幅（上）第25幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第25幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第25幅：宾川白族；原文无逐图人物题注
+291,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-026.jpg,603,800,35,宾川白族,,白族人像60幅（上）第26幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第26幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第26幅：宾川白族；原文无逐图人物题注
+292,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-027.jpg,599,800,8,宾川白族,,白族人像60幅（上）第27幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第27幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第27幅：宾川白族；原文无逐图人物题注
+293,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-029.jpg,603,800,38,宾川白族,,白族人像60幅（上）第29幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第29幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第29幅：宾川白族；原文无逐图人物题注
+294,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyshang-030.jpg,601,800,23,宾川白族,,白族人像60幅（上）第30幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第30幅：宾川白族；原文无逐图人物题注 白族人像60幅（上）第30幅：宾川白族；原文无逐图人物题注
+295,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-002.jpg,604,800,15,剑川白族,,白族人像60幅（下）第2幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第2幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第2幅：剑川白族；原文无逐图人物题注
+296,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-003.jpg,602,800,12,剑川白族,,白族人像60幅（下）第3幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第3幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第3幅：剑川白族；原文无逐图人物题注
+297,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-004.jpg,597,800,8,剑川白族,,白族人像60幅（下）第4幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第4幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第4幅：剑川白族；原文无逐图人物题注
+298,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-005.jpg,653,800,8,剑川白族,,白族人像60幅（下）第5幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第5幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第5幅：剑川白族；原文无逐图人物题注
+299,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-007.jpg,600,800,12,剑川白族,,白族人像60幅（下）第7幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第7幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第7幅：剑川白族；原文无逐图人物题注
+300,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-008.jpg,603,800,8,剑川白族,,白族人像60幅（下）第8幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第8幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第8幅：剑川白族；原文无逐图人物题注
+301,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-009.jpg,597,800,12,剑川白族,,白族人像60幅（下）第9幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第9幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第9幅：剑川白族；原文无逐图人物题注
+302,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-010.jpg,601,800,8,剑川白族,,白族人像60幅（下）第10幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第10幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第10幅：剑川白族；原文无逐图人物题注
+303,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-011.jpg,600,800,8,剑川白族,,白族人像60幅（下）第11幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第11幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第11幅：剑川白族；原文无逐图人物题注
+304,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-012.jpg,568,800,8,剑川白族,,白族人像60幅（下）第12幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第12幅：剑川白族；原文无逐图人物题注 白族人像60幅（下）第12幅：剑川白族；原文无逐图人物题注
+305,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-013.jpg,752,1000,19,云龙白族,,白族人像60幅（下）第13幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第13幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第13幅：云龙白族；原文无逐图人物题注
+306,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-016.jpg,603,800,31,云龙白族,,白族人像60幅（下）第16幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第16幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第16幅：云龙白族；原文无逐图人物题注
+307,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-017.jpg,602,800,16,云龙白族,,白族人像60幅（下）第17幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第17幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第17幅：云龙白族；原文无逐图人物题注
+308,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-019.jpg,603,800,8,云龙白族,,白族人像60幅（下）第19幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第19幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第19幅：云龙白族；原文无逐图人物题注
+309,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-020.jpg,599,800,31,云龙白族,,白族人像60幅（下）第20幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第20幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第20幅：云龙白族；原文无逐图人物题注
+310,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-021.jpg,600,800,12,云龙白族,,白族人像60幅（下）第21幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第21幅：云龙白族；原文无逐图人物题注 白族人像60幅（下）第21幅：云龙白族；原文无逐图人物题注
+311,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-023.jpg,604,800,8,鹤庆白族,,白族人像60幅（下）第23幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第23幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第23幅：鹤庆白族；原文无逐图人物题注
+312,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-024.jpg,604,800,19,鹤庆白族,,白族人像60幅（下）第24幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第24幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第24幅：鹤庆白族；原文无逐图人物题注
+313,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-025.jpg,604,800,8,鹤庆白族,,白族人像60幅（下）第25幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第25幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第25幅：鹤庆白族；原文无逐图人物题注
+314,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-026.jpg,600,800,8,鹤庆白族,,白族人像60幅（下）第26幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第26幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第26幅：鹤庆白族；原文无逐图人物题注
+315,atlas-collection/evidence/cache/atlas-collection-round11/candidates/gyx-030.jpg,601,800,19,鹤庆白族,,白族人像60幅（下）第30幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第30幅：鹤庆白族；原文无逐图人物题注 白族人像60幅（下）第30幅：鹤庆白族；原文无逐图人物题注
+316,atlas-collection/evidence/cache/atlas-collection-round11/candidates/ping-2026-09.jpg,806,1154,11,大理州70年,,平念荣作品配图夜拍（原文仅两幅有图题《蝴蝶泉边》《蓝韵飞花》，其余无逐图图注） 平念荣作品配图夜拍（原文仅两幅有图题《蝴蝶泉边》《蓝韵飞花》，其余无逐图图注）
+317,atlas-collection/evidence/cache/atlas-collection-round11/candidates/ping-2026-10.jpg,1080,1544,15,大理州70年,,平念荣作品配图舞台盛装（原文仅两幅有图题《蝴蝶泉边》《蓝韵飞花》，其余无逐图图注） 平念荣作品配图舞台盛装（原文仅两幅有图题《蝴蝶泉边》《蓝韵飞花》，其余无逐图图注）
+318,atlas-collection/evidence/cache/atlas-collection-round11/candidates/ping-2026-23.jpg,951,1131,11,大理州70年,,平念荣作品配图树下两人（原文仅两幅有图题《蝴蝶泉边》《蓝韵飞花》，其余无逐图图注） 平念荣作品配图树下两人（原文仅两幅有图题《蝴蝶泉边》《蓝韵飞花》，其余无逐图图注）
+319,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-dipe23-033.jpg,1653,2337,23,白族的诗,,乔崎《白族的诗》展陈作品第4幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第4幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第4幅（公众号原文未逐图人物题注；按文章图位提取）
+320,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-dipe23-034.jpg,1653,2337,46,白族的诗,,乔崎《白族的诗》展陈作品第5幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第5幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第5幅（公众号原文未逐图人物题注；按文章图位提取）
+321,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-dipe23-036.jpg,1653,2337,23,白族的诗,,乔崎《白族的诗》展陈作品第7幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第7幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第7幅（公众号原文未逐图人物题注；按文章图位提取）
+322,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-dipe23-037.jpg,1653,2337,23,白族的诗,,乔崎《白族的诗》展陈作品第8幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第8幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第8幅（公众号原文未逐图人物题注；按文章图位提取）
+323,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-dipe23-038.jpg,1653,2337,46,白族的诗,,乔崎《白族的诗》展陈作品第9幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第9幅（公众号原文未逐图人物题注；按文章图位提取） 乔崎《白族的诗》展陈作品第9幅（公众号原文未逐图人物题注；按文章图位提取）
+324,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-lude-019.jpg,1031,1549,45,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》,,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第19图（公众号原文未逐图题注；按文章图位提取） 路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第19图（公众号原文未逐图题注；按文章图位提取） 路德《传统与
+325,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-lude-022.jpg,1653,2337,23,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》,,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第22图（公众号原文未逐图题注；按文章图位提取） 路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第22图（公众号原文未逐图题注；按文章图位提取） 路德《传统与
+326,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-lude-023.jpg,1280,1726,17,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》,,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第23图（公众号原文未逐图题注；按文章图位提取） 路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第23图（公众号原文未逐图题注；按文章图位提取） 路德《传统与
+327,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-lude-024.jpg,1280,1715,17,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》,,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第24图（公众号原文未逐图题注；按文章图位提取） 路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第24图（公众号原文未逐图题注；按文章图位提取） 路德《传统与
+328,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-lude-025.jpg,1280,1712,33,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》,,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第25图（公众号原文未逐图题注；按文章图位提取） 路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第25图（公众号原文未逐图题注；按文章图位提取） 路德《传统与
+329,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-lude-026.jpg,1280,1710,25,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》,,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第26图（公众号原文未逐图题注；按文章图位提取） 路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第26图（公众号原文未逐图题注；按文章图位提取） 路德《传统与
+330,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-lude-027.jpg,1280,1715,33,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》,,路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第27图（公众号原文未逐图题注；按文章图位提取） 路德《传统与变迁——一个外国人追寻大理的非物质文化遗产》展陈作品第27图（公众号原文未逐图题注；按文章图位提取） 路德《传统与
+331,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-zxl-082.jpg,1500,2000,19,张孝雷《大理的白族服饰》,,张孝雷《大理的白族服饰》展陈作品第82图（公众号原文未逐图题注；按文章图位提取） 张孝雷《大理的白族服饰》展陈作品第82图（公众号原文未逐图题注；按文章图位提取） 张孝雷《大理的白族服饰》展陈作品第82图（公众号原文未逐图题注；按文章图位提
+332,atlas-collection/evidence/cache/atlas-collection-round11/candidates/wx-zxl-083.jpg,1653,2337,23,张孝雷《大理的白族服饰》,,张孝雷《大理的白族服饰》展陈作品第83图（公众号原文未逐图题注；按文章图位提取） 张孝雷《大理的白族服饰》展陈作品第83图（公众号原文未逐图题注；按文章图位提取） 张孝雷《大理的白族服饰》展陈作品第83图（公众号原文未逐图题注；按文章图位提
+333,atlas-collection/evidence/cache/atlas-collection-round11/candidates/xitek-05.jpg,540,960,9,中国白族百村百人,,色影无忌访谈页配图（项目/展览现场或展示板；无逐图题注） 色影无忌访谈页配图（项目/展览现场或展示板；无逐图题注）
+334,atlas-collection/evidence/cache/atlas-collection-round11/candidates/zhaoyu-2026-01.jpg,768,919,18,镜中归途,,赵渝摄影作品（页面图位第1幅；页面仅列图题：白族吹吹腔/白族妇女头像/大理古城南门/小双娘/大理银桥/经纬里的苍洱时光） 赵渝摄影作品（页面图位第1幅；页面仅列图题：白族吹吹腔/白族妇女头像/大理古城南门/小双娘/大理银桥/经纬里的苍洱时光
+335,atlas-collection/evidence/cache/atlas-collection-round11/candidates/zhaoyu-2026-02.jpg,693,1024,10,镜中归途,,赵渝摄影作品（页面图位第2幅；页面仅列图题：白族吹吹腔/白族妇女头像/大理古城南门/小双娘/大理银桥/经纬里的苍洱时光） 赵渝摄影作品（页面图位第2幅；页面仅列图题：白族吹吹腔/白族妇女头像/大理古城南门/小双娘/大理银桥/经纬里的苍洱时光
+336,atlas-collection/evidence/cache/atlas-collection-round11/qa/test-wx-640.jpg,1080,1527,15,,,
+337,atlas-collection/evidence/cache/atlas-collection-round12/candidates/bc-yey-sanyuejie/bc-yey-sanyuejie-010.jpg,2000,2666,39,,,
+338,atlas-collection/evidence/cache/atlas-collection-round12/candidates/dali-fushi2/dali-fushi2-012.jpg,1000,1740,25,,,
+339,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-liuyi/jc-liuyi-010.jpg,608,608,17,,,
+340,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-liuyi/jc-liuyi-011.jpg,608,608,7,,,
+341,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-liuyi/jc-liuyi-012.jpg,608,608,13,,,
+342,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-liuyi/jc-liuyi-014.jpg,608,608,13,,,
+343,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-liuyi/jc-liuyi-017.jpg,720,720,10,,,
+344,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-liuyi/jc-liuyi-041.jpg,720,720,10,,,
+345,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-001.jpg,1280,1405,14,,,
+346,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-002.jpg,1280,1538,15,,,
+347,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-003.jpg,1280,1707,17,,,
+348,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-008.jpg,1280,1588,15,,,
+349,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-009.jpg,1280,1649,16,,,
+350,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-011.jpg,1280,1772,34,,,
+351,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-012.jpg,1280,1678,41,,,
+352,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-014.jpg,1280,1519,15,,,
+353,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-015.jpg,1280,1372,40,,,
+354,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-019.jpg,1280,1505,15,,,
+355,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-021.jpg,1280,1725,17,,,
+356,atlas-collection/evidence/cache/atlas-collection-round12/candidates/jc-yishujie/jc-yishujie-022.jpg,1280,1443,21,,,
+357,atlas-collection/evidence/cache/atlas-collection-round12/candidates/wedding-baiqiao/wedding-baiqiao-002.jpg,1080,1439,14,,,
+358,atlas-collection/evidence/cache/atlas-collection-round12/candidates/wedding-baiqiao/wedding-baiqiao-038.jpg,949,1125,11,,,
+359,atlas-collection/evidence/cache/atlas-collection-round12/candidates/wedding-jianchuan-meipian/wedding-jianchuan-meipian-001.jpg,1500,2000,29,,,
+360,atlas-collection/evidence/cache/atlas-collection-round12/candidates/wedding-jianchuan-meipian/wedding-jianchuan-meipian-005.jpg,1500,2000,19,,,
+361,atlas-collection/evidence/cache/atlas-collection-round12/candidates/wedding-jianchuan-meipian/wedding-jianchuan-meipian-006.jpg,1500,2000,19,,,
+362,atlas-collection/evidence/cache/atlas-collection-round12/candidates/wedding-jianchuan-meipian/wedding-jianchuan-meipian-010.jpg,1500,2000,19,,,
+363,atlas-collection/evidence/cache/atlas-collection-round12/candidates/wedding-jianchuan-meipian/wedding-jianchuan-meipian-011.jpg,1500,2000,19,,,
+364,atlas-collection/evidence/cache/atlas-collection-round12/candidates/wedding-jianchuan-meipian/wedding-jianchuan-meipian-024.jpg,1500,2000,19,,,
+365,atlas-collection/evidence/cache/atlas-collection-round12/candidates/wedding-jianchuan-meipian/wedding-jianchuan-meipian-030.jpg,1500,2000,19,,,
+366,atlas-collection/evidence/cache/atlas-collection-round12/originals/heijiayi/AC12-F06-020.jpg,1280,1732,17,,,
+367,atlas-collection/evidence/cache/atlas-collection-round12/originals/wedding-baiqiao/AC12-F01-003.jpg,1080,1620,16,,,
+368,atlas-collection/evidence/cache/atlas-collection-round12/originals/wedding-baiqiao/AC12-F01-006.jpg,1080,1080,10,,,
+369,atlas-collection/evidence/cache/atlas-collection-round12/originals/wedding-baiqiao/AC12-F01-020.jpg,993,1490,14,,,
+370,atlas-collection/evidence/cache/atlas-collection-round12/originals/wedding-jianchuan-meipian/AC12-F02-029.jpg,1500,2000,19,,,
+371,atlas-collection/evidence/cache/atlas-collection-round12/qa/contact-jc-liuyi.jpg,1650,3150,31,,,
+372,atlas-collection/evidence/cache/atlas-collection-round12/qa/contact-wedding-jianchuan-meipian.jpg,1650,2100,20,,,
+373,atlas-collection/evidence/cache/atlas-collection-round12/qa/crop-w1280.png,1280,1400,13,,,
+374,atlas-collection/evidence/cache/atlas-collection-round13/candidates/F01/F01-007.jpg,523,677,8,,,
+375,atlas-collection/evidence/cache/atlas-collection-round2/originals/a945851df4dce4842808b7ddaf0be007b3b0d854a6ffbda6660084ed5735ff0a.jpg,682,1024,25,,,
+376,atlas-collection/evidence/cache/atlas-collection-round2/originals/bcc5efa1efd4fed2c3af30ac478f758c290c52f21203837ca7bd6e6d9b1b751f.png,832,1248,12,,,
+377,atlas-collection/evidence/cache/atlas-collection-round2/public/class-verified-page.png,935,1290,12,,,
+378,atlas-collection/evidence/cache/atlas-collection-round2/public/classpage-1.png,668,920,9,,,
+379,atlas-collection/evidence/cache/atlas-collection-round2/public/pdf-verification-board.png,1400,1510,15,,,
+380,atlas-collection/evidence/cache/atlas-collection-round3/originals/0011850000-01.jpg,678,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0011850000｜黑底牡丹花紋背扇｜multiple｜53.0×42.6×0.0 cm 黑底牡丹花紋背扇
+381,atlas-collection/evidence/cache/atlas-collection-round3/originals/0011860000-01.jpg,678,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0011860000｜黑底蝴蝶花紋背扇｜multiple｜55.0×30.2×0.0 cm 黑底蝴蝶花紋背扇
+382,atlas-collection/evidence/cache/atlas-collection-round3/originals/0011880000-01.jpg,678,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0011880000｜綠面梅花紋背扇｜multiple｜36.0×20.5×0.0 cm 綠面梅花紋背扇
+383,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012270000-01.jpg,679,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012270000｜鴛鴦花紋繡花背包｜flat-front｜20.5×21.8×0.0 cm 鴛鴦花紋繡花背包
+384,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012300000-01.jpg,679,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012300000｜花紋繡花背包｜flat-front｜18.4×18.3×0.0 cm 花紋繡花背包
+385,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012310000-01.jpg,679,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012310000｜花紋繡花背包｜flat-front｜21.6×18.5×0.0 cm 花紋繡花背包
+386,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012980000-01.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012980000｜附銀童帽｜multiple｜50.5×0.0×13.3 cm 附銀童帽
+387,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012980000-02.jpg,683,1024,15,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012980000｜附銀童帽｜multiple｜50.5×0.0×13.3 cm 附銀童帽
+388,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012980000-03.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012980000｜附銀童帽｜multiple｜50.5×0.0×13.3 cm 附銀童帽
+389,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012980000-04.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012980000｜附銀童帽｜multiple｜50.5×0.0×13.3 cm 附銀童帽
+390,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012980000-05.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012980000｜附銀童帽｜multiple｜50.5×0.0×13.3 cm 附銀童帽
+391,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012990000-01.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012990000｜附銀童帽｜multiple｜48.0×0.0×9.3 cm 附銀童帽
+392,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012990000-02.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012990000｜附銀童帽｜multiple｜48.0×0.0×9.3 cm 附銀童帽
+393,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012990000-03.jpg,683,1024,15,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012990000｜附銀童帽｜multiple｜48.0×0.0×9.3 cm 附銀童帽
+394,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012990000-04.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012990000｜附銀童帽｜multiple｜48.0×0.0×9.3 cm 附銀童帽
+395,atlas-collection/evidence/cache/atlas-collection-round3/originals/0012990000-05.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0012990000｜附銀童帽｜multiple｜48.0×0.0×9.3 cm 附銀童帽
+396,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013000000-01.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013000000｜附銀童帽｜multiple｜47.6×0.0×12.5 cm 附銀童帽
+397,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013000000-03.jpg,683,1024,15,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013000000｜附銀童帽｜multiple｜47.6×0.0×12.5 cm 附銀童帽
+398,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013010000-01.jpg,683,1024,15,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013010000｜附銀童帽｜multiple｜48.2×0.0×16.0 cm 附銀童帽
+399,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013020000-01.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013020000｜附銀童帽｜multiple｜44.0×0.0×20.0 cm 附銀童帽
+400,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013020000-02.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013020000｜附銀童帽｜multiple｜44.0×0.0×20.0 cm 附銀童帽
+401,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013020000-03.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013020000｜附銀童帽｜multiple｜44.0×0.0×20.0 cm 附銀童帽
+402,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013020000-04.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013020000｜附銀童帽｜multiple｜44.0×0.0×20.0 cm 附銀童帽
+403,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013030000-01.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013030000｜魚形附銀童帽｜multiple｜47.2×0.0×11.0 cm 魚形附銀童帽
+404,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013030000-02.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013030000｜魚形附銀童帽｜multiple｜47.2×0.0×11.0 cm 魚形附銀童帽
+405,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013030000-04.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013030000｜魚形附銀童帽｜multiple｜47.2×0.0×11.0 cm 魚形附銀童帽
+406,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013040000-01.jpg,683,1024,15,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013040000｜魚形附銀童帽｜multiple｜47.5×0.0×11.2 cm 魚形附銀童帽
+407,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013040000-02.jpg,683,1024,15,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013040000｜魚形附銀童帽｜multiple｜47.5×0.0×11.2 cm 魚形附銀童帽
+408,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013040000-03.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013040000｜魚形附銀童帽｜multiple｜47.5×0.0×11.2 cm 魚形附銀童帽
+409,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013040000-04.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013040000｜魚形附銀童帽｜multiple｜47.5×0.0×11.2 cm 魚形附銀童帽
+410,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013050000-02.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013050000｜魚形附銀童帽｜multiple｜49.0×0.0×11.5 cm 魚形附銀童帽
+411,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013050000-03.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013050000｜魚形附銀童帽｜multiple｜49.0×0.0×11.5 cm 魚形附銀童帽
+412,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013050000-04.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013050000｜魚形附銀童帽｜multiple｜49.0×0.0×11.5 cm 魚形附銀童帽
+413,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013050000-05.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013050000｜魚形附銀童帽｜multiple｜49.0×0.0×11.5 cm 魚形附銀童帽
+414,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013060000-01.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013060000｜附銀童帽｜multiple｜43.3×0.0×17.0 cm 附銀童帽
+415,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013060000-02.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013060000｜附銀童帽｜multiple｜43.3×0.0×17.0 cm 附銀童帽
+416,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013060000-03.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013060000｜附銀童帽｜multiple｜43.3×0.0×17.0 cm 附銀童帽
+417,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013070000-01.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013070000｜附銀童帽｜multiple｜56.4×0.0×18.0 cm 附銀童帽
+418,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013070000-04.jpg,683,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013070000｜附銀童帽｜multiple｜56.4×0.0×18.0 cm 附銀童帽
+419,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013800000-01.jpg,679,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013800000｜繡花片｜flat-front｜10.0×10.0×0.0 cm 繡花片
+420,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013830000-01.jpg,679,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013830000｜繡花片｜flat-front｜10.2×9.5×0.0 cm 繡花片
+421,atlas-collection/evidence/cache/atlas-collection-round3/originals/0013840000-01.jpg,679,1024,10,,云南省（馆卡使用地；州与支系未证）,辅仁馆藏 0013840000｜繡花片｜flat-front｜10.1×9.4×0.0 cm 繡花片
+422,atlas-collection/evidence/cache/atlas-collection-round3/qa/furen-2.jpg,1740,2268,22,,,
+423,atlas-collection/evidence/cache/atlas-collection-round3/qa/furen-5.jpg,1740,2268,22,,,
+424,atlas-collection/evidence/cache/atlas-collection-round3/qa/maiyuan-1.jpg,1600,2124,21,,,
+425,atlas-collection/evidence/cache/atlas-collection-round3/qa/newweb-1.jpg,1600,2124,21,,,
+426,atlas-collection/evidence/cache/atlas-collection-round3/qa/web-focus1.jpg,1680,1816,17,,,
+427,atlas-collection/evidence/cache/atlas-collection-round3/qa/web-focus2.jpg,1680,2724,39,,,
+428,atlas-collection/evidence/cache/atlas-collection-round4/originals/bc-funeral-10.jpg,1080,1620,23,,,图片 图片 图片
+429,atlas-collection/evidence/cache/atlas-collection-round4/originals/clzg-diannan-wedding-09.jpg,800,1067,10,,,
+430,atlas-collection/evidence/cache/atlas-collection-round4/originals/clzg-diannan-wedding-10.jpg,800,1067,36,,,
+431,atlas-collection/evidence/cache/atlas-collection-round4/originals/clzg-diannan-wedding-13.jpg,800,1067,52,,,
+432,atlas-collection/evidence/cache/atlas-collection-round4/originals/clzg-diannan-wedding-16.jpg,800,1067,10,,,
+433,atlas-collection/evidence/cache/atlas-collection-round4/originals/clzg-diannan-wedding-17.jpg,800,1067,10,,,
+434,atlas-collection/evidence/cache/atlas-collection-round4/originals/clzg-diannan-wedding-18.jpg,800,1067,16,,,
+435,atlas-collection/evidence/cache/atlas-collection-round4/originals/eryuan-meilin-yntv-03.jpg,506,671,7,,,
+436,atlas-collection/evidence/cache/atlas-collection-round4/originals/gusheng-cnap-03.jpg,500,666,7,,,白族传统扎染手工艺制作 白族传统扎染手工艺制作 白族传统扎染手工艺制作
+437,atlas-collection/evidence/cache/atlas-collection-round4/originals/tencent-bride-07.jpg,1000,1500,58,,,
+438,atlas-collection/evidence/cache/atlas-collection-round4/originals/tencent-bride-09.jpg,1000,1500,22,,,
+439,atlas-collection/evidence/cache/atlas-collection-round4/originals/tencent-bride-13.jpg,1000,1276,12,,,
+440,atlas-collection/evidence/cache/atlas-collection-round4/originals/tencent-bride-35.jpg,872,1366,20,,,
+441,atlas-collection/evidence/cache/atlas-collection-round4/originals/yndaily-shuanglang-03.jpg,1080,1311,13,,,
+442,atlas-collection/evidence/cache/atlas-collection-round4/originals/yunnan-changxin-01.jpg,1080,1080,21,,,
+443,atlas-collection/evidence/cache/atlas-collection-round4/originals/yunnan-changxin-04.jpg,1080,1080,21,,,
+444,atlas-collection/evidence/cache/atlas-collection-round4/originals/yunnan-changxin-05.jpg,1080,1080,10,,,
+445,atlas-collection/evidence/cache/atlas-collection-round5/originals/bc-papercut-21.jpg,1280,1920,37,,,
+446,atlas-collection/evidence/cache/atlas-collection-round5/originals/bc-papercut-25.jpg,1280,1302,13,,,
+447,atlas-collection/evidence/cache/atlas-collection-round5/originals/fy-cnwomen-02.png,800,1422,34,,,
+448,atlas-collection/evidence/cache/atlas-collection-round5/originals/yyfan-2018-04.jpg,1080,1620,23,,,
+449,atlas-collection/evidence/cache/atlas-collection-round5/originals/yyfan-2018-05.jpg,1080,1620,16,,,
+450,atlas-collection/evidence/cache/atlas-collection-round5/originals/yyfan-2018-09.jpg,1066,1600,15,,,
+451,atlas-collection/evidence/cache/atlas-collection-round5/qa/bc_cun31_contact.jpg,1600,1750,17,,,
+452,atlas-collection/evidence/cache/atlas-collection-round5/qa/clzg18_contact.jpg,1440,1500,14,,,
+453,atlas-collection/evidence/cache/atlas-collection-round6/originals/pa-wbx-02.jpg,556,850,8,,,
+454,atlas-collection/evidence/cache/atlas-collection-round6/originals/yd-wbx-03.jpg,1400,1867,18,,,
+455,atlas-collection/evidence/cache/atlas-collection-round6/originals/yd-wbx-05.jpg,1400,1867,18,,,
+456,atlas-collection/evidence/cache/atlas-collection-round6/originals/ys-04.jpg,600,600,13,,,
+457,atlas-collection/evidence/cache/atlas-collection-round6/originals/ywh-01.jpg,1080,1920,28,,,
+458,atlas-collection/evidence/cache/atlas-collection-round6/originals/ywh-04.jpg,1080,1920,19,,,
+459,atlas-collection/evidence/cache/atlas-collection-round6/originals/ywh25-01.jpg,2160,2880,28,,,
+460,atlas-collection/evidence/cache/atlas-collection-round6/originals/ywh25-03.jpg,2000,3000,43,,,
+461,atlas-collection/evidence/cache/atlas-collection-round6/originals/ywh25-04.jpg,2160,2880,28,,,
+462,atlas-collection/evidence/cache/atlas-collection-round6/qa/selected-27.jpg,1600,1632,16,,,
+463,atlas-collection/evidence/cache/atlas-collection-round8/originals/dlrm-shida-03.png,945,2048,20,,,
+464,atlas-collection/evidence/cache/atlas-collection-round8/originals/dlrm-shida-04.jpg,1080,1619,23,,,
+465,atlas-collection/evidence/cache/atlas-collection-round8/originals/dlrm-shida-05.jpg,1080,1619,55,,,
+466,atlas-collection/evidence/cache/atlas-collection-round8/originals/dlrm-shida-11.jpg,1080,1620,31,,,
+467,atlas-collection/evidence/cache/atlas-collection-round8/originals/dlrm-shida-13.png,453,672,17,,,
+468,atlas-collection/evidence/cache/atlas-collection-round8/originals/dlrm-zh-07.jpg,1080,1440,42,,,
+469,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-01.jpg,1080,1620,31,,,
+470,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-02.jpg,1080,1620,39,,,
+471,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-03.jpg,1080,1620,23,,,
+472,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-04.jpg,1080,1620,16,,,
+473,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-05.jpg,1080,1620,16,,,
+474,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-06.jpg,1080,1620,16,,,
+475,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-08.jpg,1080,1619,16,,,
+476,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-09.jpg,1080,1620,16,,,
+477,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-12.jpg,1080,1620,23,,,
+478,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg11-15.jpg,1080,1620,16,,,
+479,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg12-06.png,412,617,7,,,
+480,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg12-14.png,426,640,7,,,
+481,atlas-collection/evidence/cache/atlas-collection-round8/originals/fg12-17.png,411,615,14,,,
+482,atlas-collection/evidence/cache/atlas-collection-round8/originals/grandma-04.jpg,953,1694,25,,,
+483,atlas-collection/evidence/cache/atlas-collection-round8/originals/hunsu-01.jpg,1471,2029,20,,,
+484,atlas-collection/evidence/cache/atlas-collection-round8/originals/minwang-02.png,530,922,13,,,
+485,atlas-collection/evidence/cache/atlas-collection-round8/originals/minwang-07.png,542,813,8,,,
+486,atlas-collection/evidence/cache/atlas-collection-round8/originals/njzyf-01.png,673,777,8,,,
+487,atlas-collection/evidence/cache/atlas-collection-round8/originals/people-dn-01.jpg,650,945,9,,,
+488,atlas-collection/evidence/cache/atlas-collection-round8/originals/people-dn-08.jpg,650,981,24,,,
+489,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-08.jpg,1280,1783,17,,,
+490,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-12.jpg,1280,1920,37,,,
+491,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-16.jpg,1280,1920,28,,,
+492,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-24.jpg,1003,1280,12,,,
+493,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-28.jpg,1280,1920,46,,,
+494,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-32.jpg,1280,1920,19,,,
+495,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-40.jpg,3889,5833,56,,,
+496,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-44.jpg,1280,1920,19,,,
+497,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-56.jpg,1280,1615,16,,,
+498,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-68.jpg,872,1366,20,,,
+499,atlas-collection/evidence/cache/atlas-collection-round8/originals/qqbride26-72.jpg,1280,1920,19,,,
+500,atlas-collection/evidence/cache/atlas-collection-round8/originals/wenlv-02.jpg,800,800,35,,,
+501,atlas-collection/evidence/cache/atlas-collection-round8/originals/wenlv-03.jpg,800,1205,12,,,
+502,atlas-collection/evidence/cache/atlas-collection-round8/originals/wenlv-04.jpg,800,1205,17,,,
+503,atlas-collection/evidence/cache/atlas-collection-round8/originals/ywstable-17.jpg,666,1184,11,,,
+504,atlas-collection/evidence/cache/atlas-collection-round8/originals/zaizi-01.jpg,1400,2126,41,,,
+505,atlas-collection/evidence/cache/atlas-collection-round8/originals/zaizi-05.jpg,1279,1706,17,,,
+506,atlas-collection/evidence/cache/atlas-collection-round8/originals/zaizi-10.jpg,1280,1920,19,,,
+507,atlas-collection/evidence/cache/atlas-collection-round8/originals/zaizi-11.jpg,1400,1869,36,,,
+508,atlas-collection/evidence/cache/atlas-collection-round8/originals/zaizi-12.jpg,1164,2093,41,,,
+509,atlas-collection/evidence/cache/atlas-collection-round8/originals/zhanlan-03.png,557,871,8,,,
+510,atlas-collection/evidence/cache/atlas-collection-round8/originals/zhanlan-05.png,560,880,13,,,
+511,atlas-collection/evidence/cache/atlas-collection-round8/originals/zhanlan-07.png,574,888,17,,,
+512,atlas-collection/evidence/cache/atlas-collection-round9/originals/bc-hecun26-23.jpg,7104,9616,140,,,
+513,atlas-collection/evidence/cache/atlas-collection-round9/originals/bc-tongmao25-04.jpg,1080,1439,14,,,
+514,atlas-collection/evidence/cache/atlas-collection-round9/originals/bc-tongmao25-13.jpg,1080,1439,14,,,
+515,atlas-collection/evidence/cache/atlas-collection-round9/originals/bc-wedding25-10.jpg,608,608,13,,,
+516,atlas-collection/evidence/cache/atlas-collection-round9/originals/bc-wedding25-17.jpg,608,608,17,,,
+517,atlas-collection/evidence/cache/atlas-collection-round9/originals/bc-wedding25-21.jpg,608,608,7,,,
+518,atlas-collection/evidence/cache/atlas-collection-round9/originals/cssn-heqing-wedding-03.jpg,1166,1734,17,,,
+519,atlas-collection/evidence/cache/atlas-collection-round9/originals/heqing-diannan2020-04.jpg,600,900,13,,,
+520,atlas-collection/evidence/cache/atlas-collection-round9/originals/heqing-diannan2020-05.jpg,600,636,7,,,
+521,atlas-collection/evidence/cache/atlas-collection-round9/originals/heqing-diannan2020-06.jpg,600,667,7,,,
+522,atlas-collection/evidence/cache/atlas-collection-round9/originals/netease-fire26-21.jpg,1080,1440,14,,,
+523,atlas-collection/evidence/cache/atlas-collection-round9/originals/netease-fire26-37.jpg,788,1048,10,,,
+524,atlas-collection/evidence/cache/atlas-collection-round9/originals/netease-fire26-41.jpg,858,1137,22,,,
+525,atlas-collection/evidence/cache/atlas-collection-round9/originals/netease-fire26-45.jpg,713,948,9,,,
+526,atlas-collection/evidence/cache/atlas-collection-round9/originals/netease-fire26-47.jpg,959,1284,25,,,
+527,atlas-collection/evidence/cache/atlas-collection-round9/originals/netease-fire26-69.jpg,1080,1440,14,,,
+528,atlas-collection/evidence/cache/atlas-collection-round9/originals/netease-fire26-83.jpg,640,853,21,,,
+529,atlas-collection/evidence/cache/atlas-collection-round9/originals/netease-fire26-86.jpg,531,710,10,,,
+530,atlas-collection/evidence/cache/atlas-collection-round9/originals/netease-fire26-91.jpg,760,926,9,,,
+531,atlas-collection/evidence/cache/atlas-collection-round9/originals/qq-shuanglang-08.jpg,853,900,17,,,
+532,atlas-collection/evidence/cache/atlas-collection-round9/originals/yundaily-shibao-08.jpg,1400,2104,30,,,
+533,atlas-collection/evidence/cache/atlas-collection-round9/qa/contact-bc-detail.jpg,1224,1512,15,,,
+534,atlas-collection/evidence/cache/atlas-collection-round9/qa/contact-bc-hecun26.jpg,1232,2016,20,,,
+535,atlas-collection/evidence/cache/atlas-collection-round9/qa/contact-bc-tongmao25.jpg,1232,1728,17,,,
+536,atlas-collection/evidence/cache/atlas-collection-round9/qa/contact-bc-wedding25.jpg,1272,1876,18,,,
+537,atlas-collection/evidence/cache/atlas-collection-round9/qa/contact-eryuan-zaoyang.jpg,860,1800,44,,,
+538,atlas-collection/evidence/cache/atlas-collection-round9/qa/contact-heqing-zc.jpg,1110,1170,11,,,
+539,atlas-collection/evidence/cache/atlas-collection-round9/qa/contact-xinhua-dalidiary.jpg,1110,1170,17,,,
+540,atlas-collection/evidence/cache/atlas-collection/originals/0149f12be9b4fe8e03792ac1ee8a458073431b4a09a9dd242ab89b51d8d9b652.jpg,800,800,8,,,
+541,atlas-collection/evidence/cache/atlas-collection/originals/03e98583c72f19e2a627754b82bd34bdf6a30166e3d4b3087dd49b6130f1bf25.jpg,800,800,19,,,
+542,atlas-collection/evidence/cache/atlas-collection/originals/0c26911bcb6342a29b012f429f2c3414cea350df36f74ba080a9d9ce95061438.png,673,1010,10,,,
+543,atlas-collection/evidence/cache/atlas-collection/originals/0c8b4214c4fe9d0ecf088b453d1583952301687a8f5ce79cf198f09ba77d3052.jpg,1080,1439,14,,,
+544,atlas-collection/evidence/cache/atlas-collection/originals/0cd89dd2f46a0e511e4191debedd060edeec5fc56ad8dcb406293bde6ff953ba.png,675,1013,10,,,
+545,atlas-collection/evidence/cache/atlas-collection/originals/0f1b579e5420078a725837e33303845aa71bffacb20b1a4b7364f3e4a46103a0.jpg,800,800,8,,,
+546,atlas-collection/evidence/cache/atlas-collection/originals/126a56494b2d35ea0fcff612e396a439cac9cdef7a1dc55ecc232eaf7ebf7c79.jpg,1600,2400,23,,,
+547,atlas-collection/evidence/cache/atlas-collection/originals/3021f4eceffb29318192ef505549f31c9bccfa83892b0b8319255cae3e777b40.jpg,800,800,23,,,
+548,atlas-collection/evidence/cache/atlas-collection/originals/3147dc85b314d18760927e53eec9b859a1d1256580306d730859873911c77211.jpg,489,738,7,,,
+549,atlas-collection/evidence/cache/atlas-collection/originals/32b2e99b3d01aed33e87fcb28e27fa5882aef9917ab07935766c8f53bd925170.jpg,800,800,8,,,
+550,atlas-collection/evidence/cache/atlas-collection/originals/39de288cb9c9493c0013454e92343cdc04ddecae0314db9752b33f5bfdd2ab09.jpg,800,800,19,,,
+551,atlas-collection/evidence/cache/atlas-collection/originals/3f11590782e7e18ef2aeabb8818ad688ac239b8ac29529edf0877f1674fa15e4.jpg,993,1490,14,,,
+552,atlas-collection/evidence/cache/atlas-collection/originals/4b5b5b57089ba4a7395cb7de9f2b5008aab07e42a8194de131de25334bdde4b0.png,674,674,17,,,
+553,atlas-collection/evidence/cache/atlas-collection/originals/4f9dc391d25f6501f42f113ba4c221004bf73cf6844d43cc9e0391aead8d8b3d.jpg,3648,5472,79,,,
+554,atlas-collection/evidence/cache/atlas-collection/originals/4fc253eb278a65cfcff10d3e25d3f927ebc72c5d9b1ebe6feddc92711152eb1d.png,683,1024,10,,,
+555,atlas-collection/evidence/cache/atlas-collection/originals/62cdadfb971e417b7d3d6c46eb96e0e23299ff57cc48bc04728cfe2c02222dde.jpg,1080,1080,10,,,
+556,atlas-collection/evidence/cache/atlas-collection/originals/6c6bffd42d4d3420df34bfa72d49866bcd24f49c3c62d955729a86bf650cefd4.jpg,800,800,8,,,
+557,atlas-collection/evidence/cache/atlas-collection/originals/79f9c0f70d677dd58327f61924c883a36e64eb7643cca18e0d9acb0da200c469.png,674,674,17,,,
+558,atlas-collection/evidence/cache/atlas-collection/originals/7bb333b0dc6a2422cb10460657111a5425e9940f140757159f510a743c3e1374.jpg,1080,1441,14,,,
+559,atlas-collection/evidence/cache/atlas-collection/originals/8e1be1d981165fbc74353f957c75a7da62bc7df919cb450f883e2c871c0b8f83.jpg,1080,1439,14,,,
+560,atlas-collection/evidence/cache/atlas-collection/originals/8fd590fa24ca6cc5191d35c722ddb62366085b3fe593126bf9d86d1259f1887c.jpg,800,800,8,,,
+561,atlas-collection/evidence/cache/atlas-collection/originals/a222db19da7afa6fe98323585881151992a4bf139e498f218f067924691127ba.jpg,1080,1620,16,,,
+562,atlas-collection/evidence/cache/atlas-collection/originals/abd752e07d02aa76c4bbe556372c58222fd5fd1955d3aa0e0b68447dbe6d5d29.jpg,1080,1080,10,,,
+563,atlas-collection/evidence/cache/atlas-collection/originals/b11460ecfbc83f76e1cd89e5f2d36db4d002c3cf403ec0bae154fcb7dd7e7d81.jpg,800,800,8,,,
+564,atlas-collection/evidence/cache/atlas-collection/originals/b59715c61fabb75d0145997e5b7c69768bf1118b7abb161e44e3528b255032b1.jpg,1000,1000,19,,,
+565,atlas-collection/evidence/cache/atlas-collection/originals/ba87d7f3e451f9aff535f01279ae0bfce7818d92cea289f1f5777172b7609cc0.jpg,800,800,15,,,
+566,atlas-collection/evidence/cache/atlas-collection/originals/be7420164c3e71304f070c3a186bb5c4f09a8b0f93918bf701a016df6a30fc53.jpg,1080,1080,10,,,
+567,atlas-collection/evidence/cache/atlas-collection/originals/bf9ef43313a4f6a82c5195f2fff3b22710b609aac4aee133c1eee185be105e0e.jpg,800,800,12,,,
+568,atlas-collection/evidence/cache/atlas-collection/originals/d3d4e8344f5b5ae4d1b448bef9b372fabf0b3197addaaec57d8ce0cea007f42f.jpg,800,800,15,,,
+569,atlas-collection/evidence/cache/atlas-collection/originals/d420563db824c4a3983c06bd187753c6a47d252b6ff8e34f212d8968c6c13c73.jpg,800,800,12,,,
+570,atlas-collection/evidence/cache/atlas-collection/originals/d5f0a48e701397e50802fc284d20921cbe37f845ace159d26d3e598b1c8b2615.jpg,1080,1920,19,,,
+571,atlas-collection/evidence/cache/atlas-collection/originals/e6002442d1088d352af83157c5b67064f48023268b549c9bef711fe7871fb762.jpg,800,800,8,,,
+572,atlas-collection/evidence/cache/atlas-collection/originals/f613ef974faa11f0b3c58c89a2cab90f55472bf876c4eb05d299e395ab3ec7a4.jpg,800,800,12,,,
+573,atlas-collection/evidence/cache/atlas-collection/originals/f9e3f35641b2d410b61fcb37a0f97c1d1cbc85ffe33bfa92e82c11508cc00d99.jpg,800,800,39,,,
+574,atlas-collection/evidence/cache/atlas-collection/review/candidates-2.jpg,1500,1520,15,,,
+575,atlas-collection/evidence/cache/atlas-collection/review/details.jpg,1800,1800,17,,,
+576,atlas-collection/evidence/cache/atlas-collection/review/eryuancraft-0.jpg,920,925,22,,,
+577,atlas-collection/evidence/cache/atlas-collection/review/mountain-0.jpg,920,925,9,,,
+578,atlas-collection/evidence/cache/atlas-collection/review/wasephoto-0.jpg,920,925,13,,,
+579,atlas-collection/evidence/cache/atlas-collection/review/wedding-0.jpg,920,925,9,,,
+580,atlas-collection/evidence/cache/atlas-collection/review/xinhua-0.jpg,920,925,9,,,
+581,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-08.jpg,561,794,19,,,
+582,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-10.jpg,448,700,7,,,
+583,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-26.jpg,2092,2568,74,,,
+584,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-33.jpg,1872,3328,32,,,
+585,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-37.jpg,3929,3929,38,,,
+586,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-39.jpg,3244,4860,141,,,
+587,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-42.jpg,3671,3672,71,,,
+588,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-49.jpg,2304,3456,167,,,
+589,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-51.jpg,3868,4088,40,,,
+590,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/commons-56.jpg,4843,4843,164,,,
+591,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/hpc-fc01-27.jpg,782,1020,29,,,
+592,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/hpc-mo01-104.jpg,650,1020,25,,,
+593,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0020857.jpg,1094,1714,17,,,
+594,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0020859.jpg,1101,1697,25,,,
+595,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031303.jpg,2690,4232,41,,,
+596,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031304.jpg,2675,4241,41,,,
+597,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031305.jpg,2635,4204,41,,,
+598,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031306.jpg,2690,4231,103,,,
+599,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031307.jpg,4224,6566,63,,,
+600,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031308.jpg,2681,4247,82,,,
+601,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0031309.jpg,2680,4278,42,,,
+602,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/originals/wellcome-l0032632.jpg,3624,5682,55,,,
+603,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/screening/commons-alias-poyi.jpg,2690,4232,41,,,
+604,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/screening/commons-dali-540.jpg,2022,2904,42,,,
+605,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/screening/commons-girl-dali.jpg,4151,6265,60,,,
+606,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/screening/commons-old-baiyi.jpg,1734,2482,24,,,
+607,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/screening/hpc-fc01-02.jpg,786,1020,20,,,
+608,atlas-overseas-r8/evidence/cache/atlas-overseas-r8/screening/hpc-hv08-130.jpg,426,600,10,,,
+609,atlas-overseas-r8/evidence/cache/atlas-overseas-r9/originals/Achang_brocade_-_Yunnan_Provincial_Museum_-_DSC02006.JPG.jpg,3240,4320,63,,,
+610,atlas-overseas-r8/evidence/cache/atlas-overseas-r9/originals/Achang_woman_brocade_dress_detail_-_Yunnan_Nationalities_Museum_-_DSC04292.JPG.jpg,3240,4320,63,,,
+611,atlas-overseas-r8/evidence/cache/atlas-overseas-r9/originals/Achang_woman_brocade_dress_detail_-_Yunnan_Nationalities_Museum_-_DSC04293.JPG.jpg,3240,4320,105,,,
+612,atlas-texts-r8/evidence/cache/atlas-collection-r13-yunlong-lanping/candidates/L02/02.png,542,542,17,,,
+613,atlas-texts-r8/evidence/cache/atlas-texts-r8/raw/colquhoun/n280_w600.jpg,1157,1933,37,,,
+614,atlas-texts-r8/evidence/cache/atlas-texts-r8/raw/garnier_atlas/plates_hi/p086.jpg,2282,3168,30,,,
+615,atlas-texts-r8/evidence/cache/atlas-texts-r8/raw/garnier_atlas/plates_hi/p094.jpg,2694,3744,54,,,
+616,atlas-texts-r8/evidence/cache/atlas-texts-r8/raw/garnier_atlas/plates_hi/p102_crop_left.jpg,1684,2157,31,,,
+617,atlas-texts-r8/evidence/cache/atlas-texts-r8/raw/garnier_atlas/plates_hi/p102_crop_mid.jpg,1760,2292,44,,,
+618,atlas-texts-r8/evidence/cache/atlas-texts-r8b/originals/TX8B-P04_yunnan-sanyi-baiman-vol2-p3-bairen.jpg,1280,1483,22,,,
+619,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave1/h006.jpg,526,526,7,,,
+620,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave1/h010.jpg,607,607,7,,,
+621,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave1/h012.jpg,607,607,10,,,
+622,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave1/h038.jpg,608,608,10,,,
+623,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave1/h041.jpg,608,608,10,,,
+624,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave1/h045.jpg,768,1024,10,,,
+625,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave1/h066.jpg,3542,5314,51,,,
+626,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave1/h069.jpg,600,935,13,,,
+627,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave1/h071.jpg,600,783,30,,,
+628,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h023.jpg,1333,2000,48,,,
+629,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h024.jpg,1333,2000,48,,,
+630,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h028.jpg,1333,2000,19,,,
+631,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h054.jpg,1280,1707,17,,,
+632,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h055.jpg,1280,1707,25,,,
+633,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h110.jpg,608,608,17,,,
+634,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h118.jpg,717,717,24,,,
+635,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h134.jpg,495,495,7,,,
+636,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h136.jpg,498,498,13,,,
+637,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h157.jpg,606,608,10,,,
+638,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave2/h158.jpg,608,608,10,,,
+639,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave3/h004.jpg,720,720,10,,,
+640,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave3/h007.jpg,720,720,7,,,
+641,jinhua-lane-gov/build/jinhua-branch/batch-07-gov/raw/harvest-wave3/h010.jpg,720,720,7,,,
+642,jinhua-lane-overseas/build/jinhua-branch/batch-07-overseas/raw/wm-06-minpaku-osaka-bai-2001.jpg,1280,1707,25,,,
+643,jinhua-lane-overseas/build/jinhua-branch/batch-07-overseas/raw/wm-07-ynm-DSC04341-embroidered.jpg,1280,1707,25,,,
+644,jinhua-lane-overseas/build/jinhua-branch/batch-07-overseas/raw/wm-08-ynm-DSC04339-hemp-shell.jpg,1280,1707,25,,,
+645,jinhua-lane-overseas/build/jinhua-branch/batch-07-overseas/raw/wm-11-1963-peoples-pictorial-bai-girl.jpg,1280,1538,30,,,
+646,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-jiangzongde/bili-jiangzongde-13.jpg,1080,1617,16,,,
+647,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-jiangzongde/bili-jiangzongde-14.jpg,1080,1617,31,,,
+648,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-jiangzongde/bili-jiangzongde-18.jpg,1080,1617,23,,,
+649,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-07.jpg,960,1280,19,,,
+650,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-09.jpg,961,1280,25,,,
+651,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-11.jpg,961,1280,25,,,
+652,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-12.jpg,960,1280,56,,,
+653,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-13.jpg,960,1280,25,,,
+654,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-14.jpg,1080,1439,42,,,
+655,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-15.jpg,960,1280,19,,,
+656,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-17.jpg,1080,1439,28,,,
+657,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-22.jpg,960,1280,31,,,
+658,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/bili-sangling/bili-sangling-23.jpg,960,1280,12,,,
+659,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-cunwan/wb-cunwan-07.jpg,512,512,10,,,
+660,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-hongli/wb-hongli-07.jpg,2664,3848,37,,,
+661,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-hongli-xz/hongli-xz-02.jpg,3808,5712,110,,,
+662,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-hongli-xz/hongli-xz-03.jpg,3024,4032,98,,,
+663,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-hongli-xz/hongli-xz-05.jpg,3808,5735,55,,,
+664,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-pinky/wb-pinky-01.jpg,1280,1706,17,,,
+665,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-pinky/wb-pinky-02.jpg,1280,1706,33,,,
+666,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-pinky/wb-pinky-03.jpg,1280,1706,17,,,
+667,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-pinky/wb-pinky-04.jpg,1280,1707,17,,,
+668,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-pinky/wb-pinky-05.jpg,1280,1706,50,,,
+669,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-pinky/wb-pinky-07.jpg,2000,2247,55,,,
+670,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-pinky/wb-pinky-09.jpg,1280,1706,17,,,
+671,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-sanhe/wb-sanhe-03.jpg,1079,1607,23,,,
+672,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-01.jpg,3213,5712,83,,,
+673,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-02.jpg,3213,5712,55,,,
+674,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-03.jpg,2268,4032,58,,,
+675,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-04.jpg,3213,5712,220,,,
+676,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-05.jpg,3213,5712,55,,,
+677,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-06.jpg,2268,4032,39,,,
+678,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-07.jpg,2268,4032,39,,,
+679,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-09.jpg,2268,4032,39,,,
+680,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-wz-lvkz/wz-lvkz-10.jpg,512,512,13,,,
+681,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-xiuri/wb-xiuri-01.jpg,446,600,7,,,
+682,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-xiuri/wb-xiuri-03.jpg,411,600,7,,,
+683,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-xiuri/wb-xiuri-04.jpg,436,600,7,,,
+684,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-yuanlv/wb-yuanlv-01.jpg,1080,1440,42,,,
+685,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-yuanlv/wb-yuanlv-07.jpg,1080,1440,14,,,
+686,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-yuanlv/wb-yuanlv-09.jpg,1080,1440,21,,,
+687,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/weibo-zhaishu/wb-zhaishu-01.jpg,3072,4096,198,,,
+688,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/zhihu-zh-1/zh-1-11.jpg,425,637,7,,,
+689,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/images/zhihu-zh-2/zh-2-24.jpg,604,874,21,,,
+690,jinhua-lane-ugc/build/jinhua-branch/batch-07-ugc/logs/sheets/sheet-bili-sangling.jpg,1560,1710,25,,,
