@@ -1,0 +1,15 @@
+sid,type,title,institution,publisher_or_owner,url,accessed,grade,used_for,note
+S-CT-01,catalogue,白族藏品检索结果（209 笔 / 5 页）,輔仁大學織品服裝學系中華服飾文化中心,—,https://ctccc.tc.fju.edu.tw/index.php?t=%E6%9F%A5%E8%A9%A2&fm=tcdmsearch&search_ch=result&Ethnic_Group=%E7%99%BD%E6%97%8F&page=1,2026-12-26,A,确定白族藏品全量边界（209 件）,同库云南全库 712 件；白族 209 件为其中子集
+S-CT-02,catalogue,单件馆卡（登錄編號／藏品類型／中文名稱／使用地理範圍／族群／使用時間／收藏者／藏品簡述／長寬高／材質／技法）,同上,—,https://ctccc.tc.fju.edu.tw/index.php?ch=view&no=0011270000&fm=tcdm02,2026-12-26,A,逐件抄录字段；量法与年代材质技法四栏为空,209 件全部直读，原页存于 evidence/records/
+S-CT-03,catalogue,圖書出版（24 项 / 3 页）,同上,—,https://ctccc.tc.fju.edu.tw/index.php?t=%E5%9C%96%E6%9B%B8%E5%87%BA%E7%89%88&pro_id=res01&fm=info01,2026-12-26,A,核查该中心是否出版白族图录（如《滇之锦绣》）,24 项中无白族专题；无《滇之锦绣》
+S-CT-04,catalogue,袖套关键词检索（3 笔）,同上,—,https://ctccc.tc.fju.edu.tw/index.php?t=%E6%9F%A5%E8%A9%A2&fm=tcdmsearch&search_ch=result&find=%E8%A2%96%E5%A5%97,2026-12-26,A,判定甸南袖套是否有同库对应,3 件全为苗族（黎平／从江／未注）
+S-CT-05,catalogue,云南全库检索（712 笔 / 15 页）,同上,—,https://ctccc.tc.fju.edu.tw/index.php?t=%E6%9F%A5%E8%A9%A2&fm=tcdmsearch&search_ch=result&Geographic_Area=%E9%9B%B2%E5%8D%97%E7%9C%81&page=1,2026-12-26,A,确认白族之外的 503 件中无白族/甸南相关,名称层扫查，0 命中
+S-CT-06,record,0011270000 手縫壓線花蝶紋圍腰（周城型）原页存档,—,—,https://ctccc.tc.fju.edu.tw/index.php?ch=view&no=0011270000&fm=tcdm02,2026-12-26,A,量法判定与数字复核,evidence/records/0011270000.html
+S-CT-07,record,0011240000 立領右衽黑絨布背心（周城型）原页存档,—,—,https://ctccc.tc.fju.edu.tw/index.php?ch=view&no=0011240000&fm=tcdm02,2026-12-26,A,同上,evidence/records/0011240000.html
+S-CT-08,record,0011260000 立領右衽長衫（周城型）原页存档,—,—,https://ctccc.tc.fju.edu.tw/index.php?ch=view&no=0011260000&fm=tcdm02,2026-12-26,A,同上,evidence/records/0011260000.html
+S-CT-09,record,0061250000 上衣（周城型中年妇女盛装）原页存档,—,—,https://ctccc.tc.fju.edu.tw/index.php?ch=view&no=0061250000&fm=tcdm02,2026-12-26,A,同上,evidence/records/0061250000.html
+S-CT-10,record,0044971000 彩布鑲緄衣袖套（苗族·从江）原页存档,—,—,https://ctccc.tc.fju.edu.tw/index.php?ch=view&no=0044971000&fm=tcdm02,2026-12-26,A,反证：连村级地名都登记得出来，白族件只到州是编目事实而非系统限制,evidence/records/0044971000.html
+S-CT-11,upstream,atlas-form-pilot r20-multisource 判据表（24 部件 / IC01—IC24 / 独立源计数）,—,—,atlas-form-pilot/docs/atlas-texts-r20-multisource/independent-count.csv,2026-12-26,B,本轮"能否升 2＋"的比对标尺,— 
+S-CT-12,upstream,FJU-FUREN 白族馆藏采集缓存（209 卡 / 299 图 / 纳入 177 件 254 图）,—,—,atlas-collection/evidence/cache/atlas-collection-round3/fju-items.csv,2026-12-26,B,净新核账：本轮 CTCCC 图像已在项目账上,— 
+S-CT-13,bibliography,《滇之锦绣 云南特有少数民族服饰考析》书目（云南省标准化研究院编著，中国质检出版社/中国标准出版社，2017-05，ISBN 978-7-5066-8577-1，239 页）,中国质检出版社/中国标准出版社,—,https://book.douban.com/subject/30851400/,2026-12-26,B,排除"80×55 出自 CTCCC 出版物"的可能,出版者与 CTCCC 无关
+S-CT-14,aggregator,云南省博物馆藏「白族女子套装」藏品卡（鸿蒙艺术云库转载）,云南省博物馆,—,https://www.hongmengyishu.com/portal/article/index/id/469751.html,2026-12-26（未复访，沿用上游）,B,"57×46 的真实出处（非 CTCCC）",本轮未复核该页，见 handover 待办
