@@ -1,0 +1,37 @@
+seq,ts,action,query_or_url,result,http_status,items_found,notes,blocked_by
+1,2026-12-26,合并跨仓基线,atlas-*/**/*.csv（含 atlas-index-v2b/image-ledger.csv）,ok,,0,"得 19,980 SHA / 16,657 dHash / 11,192 URL / 706 CSV；含 r19-wedding、r19-festival 等兄弟仓",
+2,2026-12-26,检索,大理 白族 新娘 头饰 花冠 图文,ok,,,首轮检索，得网易《大理新娘服饰》等已入库稿,
+3,2026-12-26,抓取,https://www.163.com/dy/article/KIOA2SPK0550AN9P.html,duplicate,200,17,17 帧 dHash 全距 0，全部命中基线,
+4,2026-12-26,抓取,http://news.qq.com/rain/a/20230303A00PXL00,duplicate,200,28,28 帧 SHA 全部命中基线（2023 周城婚礼组图）,
+5,2026-12-26,抓取,http://yn.people.com.cn/n2/2025/0512/c372453-41224725.html,duplicate,200,3,人民网云南甸南刺绣稿 3 帧全部命中基线,
+6,2026-12-26,抓取,http://www.wenlvnews.com/p/680156.html,blocked,200,0,文旅头条，prior-url 已在基线 URL 集，跳过,prior-url
+7,2026-12-26,抓取,https://m.yunnan.cn/system/2024/04/20/033020920.shtml,blocked,200,0,云南网甸南专稿 14 帧图源返回 0（CDN 需 referer）,image-cdn
+8,2026-12-26,抓取,http://www.eryuan.gov.cn/.../1988831137840074752,duplicate,200,3,洱源县政府凤凰帽 3 帧 dHash 距 0,
+9,2026-12-26,抓取,https://whhly.xiaogan.gov.cn/ywgz/wh/202405/t20240517_210470.shtml,duplicate,200,15,孝感博物馆白族服饰展 15 帧全部命中基线,
+10,2026-12-26,抓取,https://www.ynnmuseum.cn/collection-1/show-44.html,partial,200,11,兰坪勒墨人女服 2 帧未见基线（d=11／16），头饰未入镜、非新娘专用，不入册,
+11,2026-12-26,抓取,https://k.sina.cn/article_3163717330_bc927ed2001017muw.html,duplicate,200,17,云龙关坪 17 帧全部命中基线,
+12,2026-12-26,抓取,https://view.inews.qq.com/k/20260417A06WTK00,duplicate,200,3,甸北／甸南差异稿 3 帧命中基线，文字入 literature,
+13,2026-12-26,检索,剑川 新娘 兔耳帽 甸南 头饰 图,ok,,,风花雪月网《剑川白族姑娘的兔耳帽》0 图；县融媒未见上头图文,
+14,2026-12-26,抓取,https://www.dlzrm.cn/daliwenl/2025/0221/42441.html,blocked,200,0,剑川兔耳帽稿页面无 <img>（图集为空）,no-image
+15,2026-12-26,抓取,http://m.toutiao.com/group/7467152728704156195/,blocked,200,0,头条 JS 渲染，curl 得 0 图,js-render
+16,2026-12-26,抓取,http://m.toutiao.com/group/7706690888117830185/,blocked,200,0,《苍洱婚韵》头条 JS 渲染，0 图,js-render
+17,2026-12-26,检索,鹤庆 甸南 新娘装 盘盘帽 上头 图,ok,,,得鹤庆县政府志书条目（文字最详）、云南网甸南专稿、人民网云南刺绣稿,
+18,2026-12-26,抓取,https://www.heqing.gov.cn/.../1982704327012225024,duplicate,200,1,县政府志书页仅 1 图（绣娘），命中基线；文字入 literature L01,
+19,2026-12-26,抓取,https://www.sohu.com/a/855335344_121106902,blocked,200,0,搜狐非遗大理中国年，13 帧图源 JS 注入不可直取,js-render
+20,2026-12-26,抓取,https://www.sohu.com/a/291464970_99896650,blocked,200,0,搜狐旧稿，图源同样 JS 注入,js-render
+21,2026-12-26,抓取,https://blog.sina.cn/dpool/blog/s/blog_130cf963d0102v8zd.html,blocked,200,0,新浪博客图已换成 360×360 占位,placeholder
+22,2026-12-26,抓取,https://www.dlzbwg.cn/getArticle.go?genre=展览&key=新展预告&id=65,duplicate,200,3,州博新展预告 3 帧全部 SHA 命中基线,
+23,2026-12-26,抓取,http://www.heqing.gov.cn/.../1982704630830829568,duplicate,200,1,鹤庆绣娘图命中基线,
+24,2026-12-26,检索,洱源 凤羽 凤凰帽 新娘 图,ok,,,得云南网凤凰帽专稿（图源废）、洱源县政府图说（图已入库）、中国妇女网布扎稿,
+25,2026-12-26,抓取,https://m.yunnan.cn/system/2024/10/10/033260639.shtml,blocked,200,0,云南网凤羽服饰稿 14 帧图源返回 0,image-cdn
+26,2026-12-26,抓取,https://www.cnwomen.com.cn/2025/12/10/wap_99753192.html,blocked,200,0,中国妇女网布扎稿 3 帧 0 取,image-cdn
+27,2026-12-26,检索,云龙 关坪 白族 婚礼 新娘 包头,ok,,,结果与既库新浪 2019 稿同源,
+28,2026-12-26,检索,兰坪 白族 新娘 头饰 勒墨 那马,ok,,,仅得云南民族博物馆勒墨人女服与县政府非遗页,
+29,2026-12-26,抓取,https://www.lanping.gov.cn/xxgk/577250565/info/2024-248837.html,blocked,200,0,兰坪县政府非遗页 18 张图 URL 全废（返回占位）,image-404
+30,2026-12-26,检索,"""大理风物"" 白族传统婚俗 正喜 梳头 花冠",ok,,,定位到本轮唯一成规模净新源：腾讯／网易“正喜”稿,
+31,2026-12-26,抓取,https://view.inews.qq.com/k/20240715A08EF400,ok,200,12,12 帧，最近基线距 9–17，全部判净新,
+32,2026-12-26,抓取,https://www.163.com/dy/article/J75RFM840550AN9P.html,duplicate,200,17,网易镜像与 S28 逐帧同图（d=0–1），只留 S28,
+33,2026-12-26,抓取,http://news.qq.com/rain/a/20240715A08EF400,ok,200,24,腾讯完整版多出 12 帧（喜门牌、洞房、说书等）；与 S28 重复 12 帧按批内判重剔除，净取 5 帧入册,
+34,2026-12-26,抓取,https://news.qq.com/rain/a/20240702A01DNA00,duplicate,200,6,《白族婚俗》前篇 6 帧全部命中基线，只取文字,
+35,2026-12-26,抓取,https://www.dlzrm.cn/daliwenl/2025/0828/54638.html,duplicate,200,6,凤羽肖像展采风稿 6 帧命中基线,
+36,2026-12-26,人工判读,S28／S34 入册帧逐帧判读,ok,,17,按 A/B/C 分级，剔除 9 帧非服饰主体,
