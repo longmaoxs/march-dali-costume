@@ -81,6 +81,32 @@ def tables():
         if not r["reason"]:
             bad.append([r["na_id"], "缺读不到原因"])
 
+    suit = read("dn-suit.csv")
+    res["suit"] = len(suit)
+    for r in suit:
+        if r["quote_row"] not in ids:
+            bad.append([r["dn_id"], "quote_row 不存在: " + r["quote_row"]])
+        if not r["measure_method"].strip():
+            bad.append([r["dn_id"], "缺量法／口径说明"])
+    # 成套组一律片区层，不进村格
+    for r in sp:
+        if r["row_id"].startswith("WS20-DN"):
+            if not r["level"].startswith("镇（甸南片区）"):
+                bad.append([r["row_id"], "成套组层级越界: " + r["level"]])
+            if r["village"] != "未注":
+                bad.append([r["row_id"], "成套组不得填村名"])
+
+    cc = read("crosscheck-sp20.csv")
+    res["crosscheck"] = len(cc)
+    vs = {}
+    for r in cc:
+        vs[r["verdict"]] = vs.get(r["verdict"], 0) + 1
+        if r["verdict"] not in ("一致", "不一致", "一方未提", "互补"):
+            bad.append([r["cc_id"], "verdict 越界: " + r["verdict"]])
+        if not r["basis"].strip():
+            bad.append([r["cc_id"], "缺依据"])
+    res["crosscheck_verdict"] = vs
+
     res["bad"] = bad
     print(json.dumps(res, ensure_ascii=False, indent=1))
     with open(os.path.join(HERE, "tables.json"), "w", encoding="utf-8") as f:
