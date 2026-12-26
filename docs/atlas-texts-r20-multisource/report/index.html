@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R20 多源同源核验｜甸南数值的可追溯性</title><style>
+:root{--ink:#1b1b18;--ink2:#4a4a44;--mut:#7d7d74;--line:#dcd9cf;--bg:#faf9f4;--card:#fffef9;
+--ty:#8c3f2f;--ind:#2f5d50;--acc:#a8752a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font-family:"Songti SC","Source Han Serif SC",Georgia,serif;line-height:1.72;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:56px 40px 80px}
+header{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:8px}
+.kicker{font-family:"PingFang SC",sans-serif;font-size:11px;letter-spacing:.28em;color:var(--acc);text-transform:uppercase}
+h1{font-size:32px;line-height:1.28;margin:10px 0 8px;font-weight:700;letter-spacing:.01em}
+.sub{color:var(--ink2);font-size:14px;font-family:"PingFang SC",sans-serif}
+.meta{margin-top:14px;font-family:"PingFang SC",sans-serif;font-size:12px;color:var(--mut);display:flex;gap:18px;flex-wrap:wrap}
+h2{font-size:20px;margin:44px 0 6px;font-weight:700;letter-spacing:.02em}
+h2 .no{font-family:"PingFang SC",sans-serif;font-size:12px;color:var(--acc);letter-spacing:.2em;margin-right:10px}
+h3{font-size:15px;margin:26px 0 6px;color:var(--ink2);font-family:"PingFang SC",sans-serif;font-weight:600}
+p{margin:10px 0;font-size:15px}
+.lede{font-size:16px;color:var(--ink2)}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;margin:22px 0 6px;border:1px solid var(--line);background:var(--line)}
+.kpi{background:var(--card);padding:16px 14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-family:"PingFang SC",sans-serif;font-weight:600;letter-spacing:-.02em}
+.kpi span{display:block;font-size:11.5px;color:var(--mut);margin-top:6px;font-family:"PingFang SC",sans-serif;letter-spacing:.03em}
+.kpi .warn{color:var(--ty)}
+.lin{border:1px solid var(--line);background:var(--card);padding:20px 22px;margin:18px 0}
+.lin-root{font-size:14.5px;border-left:3px solid var(--ty);padding-left:12px}
+.lin-branch{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0 4px;padding-top:16px;border-top:1px dashed var(--line)}
+.node{font-size:12.5px;font-family:"PingFang SC",sans-serif;background:#f4f1e8;padding:9px 10px;border-left:2px solid var(--mut)}
+.node.edit{border-left-color:var(--acc);background:#f8f1e4}
+.node .mut{display:block;margin-top:4px;font-size:11px;line-height:1.5}
+.lin-foot{font-size:13px;color:var(--ink2);padding-top:12px;border-top:1px dashed var(--line);font-family:"PingFang SC",sans-serif}
+.num{font-family:"PingFang SC",sans-serif;font-size:12.5px;color:var(--acc)}
+.mut{color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:13px;background:var(--card)}
+th{background:#f1eee4;text-align:left;font-family:"PingFang SC",sans-serif;font-weight:600;font-size:11.5px;
+letter-spacing:.06em;padding:8px 10px;border-bottom:1px solid var(--ink);white-space:nowrap}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr.ty td:first-child{border-left:3px solid var(--ty)}
+tbody tr.ind td:first-child{border-left:3px solid var(--ind)}
+tr.ty{background:#fdf8f6}
+.mono{font-family:"SF Mono",Menlo,monospace;font-size:11.5px;letter-spacing:-.02em}
+td.mono{white-space:nowrap}
+.sm{font-size:12px;line-height:1.6}
+.no{color:var(--ty)}
+.tier{font-family:"PingFang SC",sans-serif;font-weight:600;text-align:center;white-space:nowrap}
+.t2{color:var(--ind)} .t1{color:var(--acc)} .t0{color:var(--ty)}
+.note{border-left:3px solid var(--acc);background:#f8f1e4;padding:12px 16px;font-size:13.5px;margin:16px 0;
+font-family:"PingFang SC",sans-serif;line-height:1.7}
+ul{margin:8px 0 8px 0;padding-left:20px;font-size:14.5px}
+li{margin:5px 0}
+footer{margin-top:52px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--mut);font-family:"PingFang SC",sans-serif}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:900px){.wrap{padding:36px 20px 60px}h1{font-size:24px}
+.kpis{grid-template-columns:repeat(2,1fr)}.lin-branch{grid-template-columns:1fr}
+.two{grid-template-columns:1fr}table{font-size:12.5px}th,td{padding:7px 8px}}
+@media(max-width:520px){.wrap{padding:24px 14px 48px}h1{font-size:21px}h2{font-size:17px}
+.kpi b{font-size:24px}.kpis{grid-template-columns:1fr 1fr}
+.kpi:last-child{grid-column:1 / -1}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table,tbody,tr,td{display:block;width:100%}
+thead{display:none}
+tr{border-bottom:1px solid var(--line);padding:7px 0 8px;margin:0}
+td{border:0;padding:2px 0;font-size:12.5px;line-height:1.6}
+td::before{content:attr(data-l);display:inline-block;min-width:6.6em;padding-right:4px;color:var(--mut);
+font-family:"PingFang SC",sans-serif;font-size:10.5px;letter-spacing:.04em;vertical-align:top}
+td.mono{white-space:normal}
+tbody tr.ty td:first-child{border-left:0}
+td.tier{text-align:left}}
+</style></head><body><div class="wrap">
+<header>
+<div class="kicker">march-dali-costume · atlas-form-pilot · R20 multisource</div>
+<h1>同一句话，五个网页：<br>判据②的「互证」有多少是转引</h1>
+<div class="sub">甸南新娘装、甸北方巾、剑川孝布、周城围腰——把已达成的每一个数追到原始文献，再做同源检测</div>
+<div class="meta"><span>2026-12-26</span><span>本表只计净新；strict 与 publishable 一律 0</span><span>evidence_grade 单轨</span></div>
+</header>
+
+<h2><span class="no">01</span>结论</h2>
+<p class="lede">甸南那三个数（檐 30／口 15／褶 60）确实只有一条腿，而且比预想的更彻底：<b>州政府页、鹤庆县页、文旅头条、大理旅游网、民族文化资源库</b>五个页面，全部可以追到<b>同一篇 2014 年大理州博物馆的调查文</b>（陈萍《鹤庆甸南白族新娘服赏析》）。复核前被当作「两源一致」的 8 组数，全部落在这一条链上。</p>
+<div class="kpis">
+<div class="kpi"><b>155</b><span>逐条盘点的数值记录</span></div>
+<div class="kpi"><b>33</b><span>同源／同值组（判同源 28 组）</span></div>
+<div class="kpi"><b>2</b><span>部件已达独立源 2＋</span></div>
+<div class="kpi"><b>20</b><span>仍单源、只能作参考的条目</span></div>
+<div class="kpi"><b class="warn">0</b><span>本轮新入账独立源（候选 1 条）</span></div>
+</div>
+<div class="note"><b>一句话给形制阶段：</b>甸南新娘装的每一处厘米数，目前都只能算「一家之言」；周城型围腰与上衣有 2＋ 独立馆藏卡可支撑量级；孝布三地三说互相矛盾，谁都定不了案。</div>
+
+<h2><span class="no">02</span>核心发现：甸南是一条链，不是两个源</h2>
+
+    <div class="lin">
+      <div class="lin-root"><b>祖本</b>　陈萍《鹤庆甸南白族新娘服赏析》<span class="mut">（大理州博物馆·2014；豆丁 05-16／新浪 11-13）</span><br>
+        <span class="num">围腰 72／72／96　把手 35×3　腰带 58×3.5　方巾 43　袖差 15　袖口 24　袖套 22×25　肩窝 35　帽檐 30／帽口 15／60 褶　银链 12×40</span></div>
+      <div class="lin-branch">
+        <div class="node"><b>逐字转录</b><br>州政府页 2026<br><span class="mut">含 l4／l5 错字；银丝 0.1 脱落</span></div>
+        <div class="node"><b>再转录</b><br>民族文化资源库<br><span class="mut">保留 0.1；自注『来源：州政府网』</span></div>
+        <div class="node"><b>逐字转录</b><br>大理旅游网 2019<br><span class="mut">连『在是』错字一并保留</span></div>
+        <div class="node edit"><b>编辑改写 8 处</b><br>鹤庆县政府 2020<br><span class="mut">14→16　35→33　3→3.5　4→3<br>0.6→0.4　1.5→1　8-10→10　2-3→2</span></div>
+        <div class="node edit"><b>剪切拼接</b><br>文旅头条／网易 2022<br><span class="mut">帽段逐字抄祖本＋数值取县页</span></div>
+      </div>
+      <div class="lin-foot">五个页面、两种数值版本，<b>只有一个原始调查</b>。复核前被当作「州页 vs 县页互证」的 8 组数，全部落在这一条链上。</div>
+    </div>
+<h3>怎么判的（四条硬证据）</h3>
+<ul>
+<li><b>逐字同句：</b>州政府页「围腰长而大，全长72厘米…使长衣的袖口处露出2－3厘米」，与陈萍原文一字不差，连「l4」「l5」的全角错字都一起过去。</li>
+<li><b>脱字可复原：</b>州政府页写「细丝即用较细的银丝（直径厘米）」，缺了数；民族文化资源库版作「(直径0.1厘米)」，且页首自注「来源：大理白族自治州人民政府网」——证明州页是转录，脱漏的是 0.1。</li>
+<li><b>改写只动数：</b>鹤庆县页保留「围腰长且大」「肩窝特别大，足有」「帽口下另有一条士林兰布衬子」等原句，只把 8 处数值换掉（14→16、35→33、3→3.5、4→3、0.6→0.4、1.5→1、8-10→10、2-3→2）。这是编辑，不是第二次测量。</li>
+<li><b>拼接痕迹：</b>文旅头条 2022 的帽段与陈萍逐字同（「分为平顶和帽口两层连体…篾环作衬…两道黑辫子镶嵌」），但肩窝 33、绦须 10、露出 2、花边「11 道」全部随县页——一份稿子同时踩在两个版本上。</li>
+</ul>
+
+<h2><span class="no">03</span>逐部件：独立源 0／1／2＋</h2>
+<p>「2＋」只给到：作者、机构、年代皆不同，且互不引用、措辞不同的两组以上文本。<b>同一原始的不同转写，一律记 1。</b></p>
+<div class="scroll"><table>
+<thead><tr><th>部件</th><th>独立源档位</th><th>能支撑到哪一步</th><th>缺口</th></tr></thead>
+<tbody><tr><td data-l='部件'><b>头帕宽</b></td><td class='tier t1' data-l='独立源档位'>1</td><td data-l='能支撑到哪一步'>只能给『方巾 1 尺 2 寸』这一档；四地四型互不可比</td><td class='sm mut' data-l='缺口'>甸南/剑川/云龙都缺实物</td></tr>
+<tr><td data-l='部件'><b>围腰长宽</b></td><td class='tier t2' data-l='独立源档位'>2＋</td><td data-l='能支撑到哪一步'>周城型有 2＋ 可作量级区间（46—98 cm）；甸南新娘围腰仍 1 源</td><td class='sm mut' data-l='缺口'>甸南 72/72/96 只一条腿</td></tr>
+<tr><td data-l='部件'><b>袖长</b></td><td class='tier t1' data-l='独立源档位'>1</td><td data-l='能支撑到哪一步'>喜洲 31 与下关 149 是两个口径，各自 1 源；甸南无绝对袖长</td><td class='sm mut' data-l='缺口'>量法未说明，不可互推</td></tr>
+<tr><td data-l='部件'><b>裤长裤脚</b></td><td class='tier t1' data-l='独立源档位'>1</td><td data-l='能支撑到哪一步'>裤长仅省博卡 98 cm；甸南只有束口位置</td><td class='sm mut' data-l='缺口'>束口位置≠裤长</td></tr>
+<tr><td data-l='部件'><b>孝布</b></td><td class='tier t1' data-l='独立源档位'>1</td><td data-l='能支撑到哪一步'>三地各 1 源且互相矛盾（3.5 尺 / 6—8 尺 / 117—150 cm）</td><td class='sm mut' data-l='缺口'>同县不能互校</td></tr>
+<tr><td data-l='部件'><b>银饰件数</b></td><td class='tier t1' data-l='独立源档位'>1</td><td data-l='能支撑到哪一步'>甸南 12 条×40 cm 单源；新华手镯 80 g 是另一件</td><td class='sm mut' data-l='缺口'>不可混为一件</td></tr>
+<tr><td data-l='部件'><b>层数</b></td><td class='tier t1' data-l='独立源档位'>1</td><td data-l='能支撑到哪一步'>帽 2 层/60 褶、帽花 4 层、鞋底 3 层、上衣 3 部分全在同一文本族</td><td class='sm mut' data-l='缺口'>知乎访谈未复核</td></tr>
+<tr><td data-l='部件'><b>鞋通长</b></td><td class='tier t1' data-l='独立源档位'>1</td><td data-l='能支撑到哪一步'>仅沙坪 22 cm 一条；甸南无通长</td><td class='sm mut' data-l='缺口'>缺甸南鞋长</td></tr>
+<tr><td data-l='部件'><b>上衣衣长/摆宽</b></td><td class='tier t1' data-l='独立源档位'>1</td><td data-l='能支撑到哪一步'>周城型 2＋（71.5—122.8）；喜洲/沙坪 1 源</td><td class='sm mut' data-l='缺口'>两口径（衣长/通袖）混用</td></tr>
+<tr><td data-l='部件'><b>背被</b></td><td class='tier t2' data-l='独立源档位'>2＋</td><td data-l='能支撑到哪一步'>三机构三件，2＋；但品类不同</td><td class='sm mut' data-l='缺口'>192 是否含背带未说明</td></tr>
+<tr><td data-l='部件'><b>袖套</b></td><td class='tier t1' data-l='独立源档位'>1</td><td data-l='能支撑到哪一步'>甸南 22×25、11 道花边，单源</td><td class='sm mut' data-l='缺口'>—</td></tr></tbody></table></div>
+
+<h3>明细（24 条）</h3>
+<div class="scroll"><table>
+<thead><tr><th>编号</th><th>部件</th><th>支系／类型</th><th>数值</th><th>档</th><th>依据</th></tr></thead>
+<tbody><tr><td class='mono' data-l='编号'>IC01</td><td data-l='部件'>头帕宽</td><td data-l='支系／类型'>鹤庆·甸北 方头巾边长</td><td class='num' data-l='数值'>1 尺 2 寸（≈40 cm）</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>S07、S08 两文互不引用、措辞不同，但都把该数解释为象征（12 个月 / 360 天），属同一象征公式；按『同一原始即同源』口径不计互证</td></tr>
+<tr><td class='mono' data-l='编号'>IC02</td><td data-l='部件'>头帕宽</td><td data-l='支系／类型'>大理·周城 头饰</td><td class='num' data-l='数值'>44×15 cm</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>云南省博物馆藏品卡单条</td></tr>
+<tr><td class='mono' data-l='编号'>IC03</td><td data-l='部件'>头帕宽</td><td data-l='支系／类型'>云龙 头巾</td><td class='num' data-l='数值'>宽 1 尺；长 2.4 丈；折叠后 2 寸；须 2 尺</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>徐东海文单条</td></tr>
+<tr><td class='mono' data-l='编号'>IC04</td><td data-l='部件'>头帕宽</td><td data-l='支系／类型'>剑川 老年黑头帕</td><td class='num' data-l='数值'>4 尺见方</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>分型论文单条</td></tr>
+<tr><td class='mono' data-l='编号'>IC05</td><td data-l='部件'>头帕宽</td><td data-l='支系／类型'>大理州（标准化著录）</td><td class='num' data-l='数值'>20×50 cm</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>《滇之锦绣》书介单条；原文『约为』</td></tr>
+<tr><td class='mono' data-l='编号'>IC06</td><td data-l='部件'>围腰长宽</td><td data-l='支系／类型'>鹤庆·甸南 新娘围腰</td><td class='num' data-l='数值'>长 72 / 上口 72 / 下口 96 / 镶边 14 或 16</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>州页、县页、罗曼玉文、陈萍文四份文本同一祖本；yaml ODN-APRON-01 亦同族</td></tr>
+<tr><td class='mono' data-l='编号'>IC07</td><td data-l='部件'>围腰长宽</td><td data-l='支系／类型'>大理·沙坪（1950s 征集）</td><td class='num' data-l='数值'>围腰 74 / 摆宽 95 cm</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>藏品卡单条（与喜洲三件同页）</td></tr>
+<tr><td class='mono' data-l='编号'>IC08</td><td data-l='部件'>围腰长宽</td><td data-l='支系／类型'>大理·周城型</td><td class='num' data-l='数值'>57×46；97.8×68.3；80×55</td><td class='tier t2' data-l='档'>2＋</td><td class='sm' data-l='依据'>省博卡、辅仁 CTCCC、画册三条独立；三件不同实物</td></tr>
+<tr><td class='mono' data-l='编号'>IC09</td><td data-l='部件'>袖长</td><td data-l='支系／类型'>大理·喜洲</td><td class='num' data-l='数值'>袖长 31 cm（衣长 111）</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>藏品卡单条</td></tr>
+<tr><td class='mono' data-l='编号'>IC10</td><td data-l='部件'>袖长</td><td data-l='支系／类型'>大理·下关</td><td class='num' data-l='数值'>袖通长 149 cm（衣长 95.5）</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>同一页另一件；与 IC09 同源同页</td></tr>
+<tr><td class='mono' data-l='编号'>IC11</td><td data-l='部件'>袖长</td><td data-l='支系／类型'>鹤庆·甸南</td><td class='num' data-l='数值'>无绝对袖长：只给『比衬衣短 15』『袖口宽 24』『袖套 22×25』</td><td class='tier t0' data-l='档'>0</td><td class='sm' data-l='依据'>祖本全篇不给袖长；15 是两件衣服的差，不是袖长</td></tr>
+<tr><td class='mono' data-l='编号'>IC12</td><td data-l='部件'>裤长裤脚</td><td data-l='支系／类型'>大理（省博卡）</td><td class='num' data-l='数值'>裤 腰 25 / 长 98 cm</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>藏品卡单条</td></tr>
+<tr><td class='mono' data-l='编号'>IC13</td><td data-l='部件'>裤长裤脚</td><td data-l='支系／类型'>鹤庆·甸南</td><td class='num' data-l='数值'>束口位置 8—10 / 10 cm</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>祖本与县页同族</td></tr>
+<tr><td class='mono' data-l='编号'>IC14</td><td data-l='部件'>孝布</td><td data-l='支系／类型'>剑川·本城</td><td class='num' data-l='数值'>六尺 / 八尺（按佩戴者分档）</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>T12 单条</td></tr>
+<tr><td class='mono' data-l='编号'>IC15</td><td data-l='部件'>孝布</td><td data-l='支系／类型'>剑川·马登</td><td class='num' data-l='数值'>三尺五左右</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>T13 单条</td></tr>
+<tr><td class='mono' data-l='编号'>IC16</td><td data-l='部件'>孝布</td><td data-l='支系／类型'>大理·周城</td><td class='num' data-l='数值'>男 117 / 女约 150 cm</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>N01 单条（唯一厘米制）</td></tr>
+<tr><td class='mono' data-l='编号'>IC17</td><td data-l='部件'>银饰件数</td><td data-l='支系／类型'>鹤庆·甸南 三须</td><td class='num' data-l='数值'>12 条×40 cm；十二生肖坠</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>祖本、县页、州页、yaml 全部同族</td></tr>
+<tr><td class='mono' data-l='编号'>IC18</td><td data-l='部件'>银饰件数</td><td data-l='支系／类型'>鹤庆·新华 扭丝手镯</td><td class='num' data-l='数值'>旧时半斤/八两；今约 80 g</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>S23 单条，且原文自标『听说』</td></tr>
+<tr><td class='mono' data-l='编号'>IC19</td><td data-l='部件'>层数</td><td data-l='支系／类型'>鹤庆·甸南</td><td class='num' data-l='数值'>帽 2 层/60 褶；帽花 4 层；鞋底 3 层；上衣 3 部分（原 10 件）；整套约 10 层</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>四份文本同族；罗曼玉文帽段与陈萍逐字同。T20 另给件数（10→3），口径不同不能补层数</td></tr>
+<tr><td class='mono' data-l='编号'>IC20</td><td data-l='部件'>鞋通长</td><td data-l='支系／类型'>大理·沙坪</td><td class='num' data-l='数值'>22 cm</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>藏品卡单条</td></tr>
+<tr><td class='mono' data-l='编号'>IC21</td><td data-l='部件'>上衣衣长/摆宽</td><td data-l='支系／类型'>大理·喜洲、沙坪</td><td class='num' data-l='数值'>111；108/61</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>同一页两件</td></tr>
+<tr><td class='mono' data-l='编号'>IC22</td><td data-l='部件'>上衣衣长</td><td data-l='支系／类型'>大理·周城型</td><td class='num' data-l='数值'>87/107；71.5/61；111.5/122.8；88/117</td><td class='tier t2' data-l='档'>2＋</td><td class='sm' data-l='依据'>辅仁 CTCCC 三件＋省博卡一件，互不引用</td></tr>
+<tr><td class='mono' data-l='编号'>IC23</td><td data-l='部件'>背被</td><td data-l='支系／类型'>三机构三件</td><td class='num' data-l='数值'>68×192；53×36；46×66</td><td class='tier t2' data-l='档'>2＋</td><td class='sm' data-l='依据'>中国美术馆、云南民族博物馆、中央民族大学三条独立</td></tr>
+<tr><td class='mono' data-l='编号'>IC24</td><td data-l='部件'>袖套</td><td data-l='支系／类型'>鹤庆·甸南</td><td class='num' data-l='数值'>22×25 cm；花边 11 道</td><td class='tier t1' data-l='档'>1</td><td class='sm' data-l='依据'>同族三版</td></tr></tbody></table></div>
+
+<h2><span class="no">04</span>只靠一条腿的数（20 条）</h2>
+<p>下列各条在形制阶段<b>只能作参考</b>，不能作为定案依据；也不许在图上标成实测比例。</p>
+<div class="scroll"><table>
+<thead><tr><th>编号</th><th>部件</th><th>数值</th><th>涉及记录</th><th>为什么单源</th><th>禁止用法</th></tr></thead>
+<tbody><tr><td class='mono' data-l='编号'>SG-01</td><td data-l='部件'>围腰长</td><td class='num' data-l='数值'>72 cm</td><td class='mono sm' data-l='涉及记录'>D019 / AW01 / AW02</td><td data-l='为什么单源'>四份文本同一祖本（陈萍 2014）</td><td class='sm no' data-l='禁止用法'>不得写成『两源一致』；不得作为判据②定案依据</td></tr>
+<tr><td class='mono' data-l='编号'>SG-02</td><td data-l='部件'>围腰上/下口</td><td class='num' data-l='数值'>72 / 96 cm</td><td class='mono sm' data-l='涉及记录'>D020 / D021 / AW01 / AW02</td><td data-l='为什么单源'>同上；『两源一致』实为同源</td><td class='sm no' data-l='禁止用法'>不得计为互证</td></tr>
+<tr><td class='mono' data-l='编号'>SG-03</td><td data-l='部件'>围腰侧镶边</td><td class='num' data-l='数值'>14 或 16 cm</td><td class='mono sm' data-l='涉及记录'>D022 / D023 / AW01 / AW02</td><td data-l='为什么单源'>同族内两个编辑版本，无第三方</td><td class='sm no' data-l='禁止用法'>不得取中值 15</td></tr>
+<tr><td class='mono' data-l='编号'>SG-04</td><td data-l='部件'>袖（甸南）</td><td class='num' data-l='数值'>比衬衣短 15；袖口宽 24；袖套 22×25</td><td class='mono sm' data-l='涉及记录'>D044 / D045 / D046</td><td data-l='为什么单源'>全族同句；且 15 是差值不是袖长</td><td class='sm no' data-l='禁止用法'>不得当袖长，不得与喜洲 31、下关 149 并列比较</td></tr>
+<tr><td class='mono' data-l='编号'>SG-05</td><td data-l='部件'>方巾</td><td class='num' data-l='数值'>43 cm；绦须 8—10 / 10</td><td class='mono sm' data-l='涉及记录'>D030 / D031</td><td data-l='为什么单源'>同族</td><td class='sm no' data-l='禁止用法'>不得计互证</td></tr>
+<tr><td class='mono' data-l='编号'>SG-06</td><td data-l='部件'>飘带/围腰带</td><td class='num' data-l='数值'>58×3.5 或 58×3</td><td class='mono sm' data-l='涉及记录'>D027 / D028 / D029</td><td data-l='为什么单源'>同族改数</td><td class='sm no' data-l='禁止用法'>不得两值并用算面积</td></tr>
+<tr><td class='mono' data-l='编号'>SG-07</td><td data-l='部件'>坎肩肩窝</td><td class='num' data-l='数值'>35 或 33 cm</td><td class='mono sm' data-l='涉及记录'>D055 / D056</td><td data-l='为什么单源'>同族改数，非量点差异</td><td class='sm no' data-l='禁止用法'>不得写『两说可能是量点不同』</td></tr>
+<tr><td class='mono' data-l='编号'>SG-08</td><td data-l='部件'>帽（甸南）</td><td class='num' data-l='数值'>帽檐 30 / 帽口 15 / 60 褶</td><td class='mono sm' data-l='涉及记录'>D017 / L01 / SS-21</td><td data-l='为什么单源'>同族；yaml 出处登记有误（30 不在文旅头条文内）</td><td class='sm no' data-l='禁止用法'>不得引 ODN-HAT-01 作独立源</td></tr>
+<tr><td class='mono' data-l='编号'>SG-09</td><td data-l='部件'>鞋（甸南）</td><td class='num' data-l='数值'>三层牛皮、船形</td><td class='mono sm' data-l='涉及记录'>D069 / L03</td><td data-l='为什么单源'>同族</td><td class='sm no' data-l='禁止用法'>不得当鞋长；鞋通长仍缺</td></tr>
+<tr><td class='mono' data-l='编号'>SG-10</td><td data-l='部件'>银三须</td><td class='num' data-l='数值'>12 条×40 cm；镯 1.5/0.2/0.1</td><td class='mono sm' data-l='涉及记录'>D074 / D075 / D076 / D077</td><td data-l='为什么单源'>同族；州页脱 0.1 由资源库版补证</td><td class='sm no' data-l='禁止用法'>不得与新华手镯 80 g 混为一件</td></tr>
+<tr><td class='mono' data-l='编号'>SG-11</td><td data-l='部件'>裤脚束口</td><td class='num' data-l='数值'>8—10 / 10 cm</td><td class='mono sm' data-l='涉及记录'>D066 / D067</td><td data-l='为什么单源'>同族改数</td><td class='sm no' data-l='禁止用法'>不得当裤长</td></tr>
+<tr><td class='mono' data-l='编号'>SG-12</td><td data-l='部件'>头帕（甸北）</td><td class='num' data-l='数值'>1 尺 2 寸（≈40 cm）</td><td class='mono sm' data-l='涉及记录'>D001 / D002</td><td data-l='为什么单源'>两文独立但同为象征公式</td><td class='sm no' data-l='禁止用法'>不得写成『两源独立互证』（上一轮 D002 note 语）</td></tr>
+<tr><td class='mono' data-l='编号'>SG-13</td><td data-l='部件'>头绳（甸北）</td><td class='num' data-l='数值'>3 丈 6 尺 / 24 丈</td><td class='mono sm' data-l='涉及记录'>D003 / D004</td><td data-l='为什么单源'>两文互相矛盾，无第三源</td><td class='sm no' data-l='禁止用法'>不得取任一值作图</td></tr>
+<tr><td class='mono' data-l='编号'>SG-14</td><td data-l='部件'>头帕（剑川）</td><td class='num' data-l='数值'>4 尺见方</td><td class='mono sm' data-l='涉及记录'>D011</td><td data-l='为什么单源'>单文</td><td class='sm no' data-l='禁止用法'>尺制未标，不得折厘米</td></tr>
+<tr><td class='mono' data-l='编号'>SG-15</td><td data-l='部件'>头帕（云龙）</td><td class='num' data-l='数值'>2.4 丈×1 尺；折 2 寸；须 2 尺</td><td class='mono sm' data-l='涉及记录'>D007 / D008 / D009</td><td data-l='为什么单源'>单文（同一作者三句）</td><td class='sm no' data-l='禁止用法'>不得折厘米后与甸北 40 cm 比较</td></tr>
+<tr><td class='mono' data-l='编号'>SG-16</td><td data-l='部件'>孝布（剑川本城）</td><td class='num' data-l='数值'>六尺/八尺</td><td class='mono sm' data-l='涉及记录'>M01 / M02</td><td data-l='为什么单源'>单文，且尺制 unknown</td><td class='sm no' data-l='禁止用法'>不得折 200/213 厘米当定值</td></tr>
+<tr><td class='mono' data-l='编号'>SG-17</td><td data-l='部件'>孝布（马登）</td><td class='num' data-l='数值'>三尺五左右</td><td class='mono sm' data-l='涉及记录'>M03</td><td data-l='为什么单源'>单文</td><td class='sm no' data-l='禁止用法'>不得与本城 6/8 尺平均</td></tr>
+<tr><td class='mono' data-l='编号'>SG-18</td><td data-l='部件'>孝布（周城）</td><td class='num' data-l='数值'>117 / 150 cm</td><td class='mono sm' data-l='涉及记录'>MF01</td><td data-l='为什么单源'>单文（转载 PDF）</td><td class='sm no' data-l='禁止用法'>不得当全州通例</td></tr>
+<tr><td class='mono' data-l='编号'>SG-19</td><td data-l='部件'>上衣/袖（喜洲沙坪）</td><td class='num' data-l='数值'>111/50/31/92；108/61/61.5/74/95/22</td><td class='mono sm' data-l='涉及记录'>D034—D043、D068、AW03</td><td data-l='为什么单源'>一页四件，来源为商业站转载，未注馆藏单位</td><td class='sm no' data-l='禁止用法'>不得注为『某馆实测』；袖长 31 与袖通长 149 不可加</td></tr>
+<tr><td class='mono' data-l='编号'>SG-20</td><td data-l='部件'>层数（整套）</td><td class='num' data-l='数值'>约十层</td><td class='mono sm' data-l='涉及记录'>L05</td><td data-l='为什么单源'>2022 新增表述，祖本无</td><td class='sm no' data-l='禁止用法'>不得与 T20『10 件上衣』混为一谈</td></tr></tbody></table></div>
+
+<h2><span class="no">05</span>同源检测全表（33 组）</h2>
+<div class="scroll"><table>
+<thead><tr><th>组</th><th>部件</th><th>值</th><th>成员</th><th>判定</th><th>证据</th></tr></thead>
+<tbody><tr class='ty'><td class='mono' data-l='组'>SS-01</td><td data-l='部件'>围腰（长）</td><td class='num' data-l='值'>72 cm</td><td class='mono' data-l='成员'>D019 AW01 AW02</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>三行同出一句『围腰长而大，全长72厘米』；AW01/AW02 分别取自州页与县页，两页同出陈萍 2014</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-02</td><td data-l='部件'>围腰（上口宽）</td><td class='num' data-l='值'>72 cm</td><td class='mono' data-l='成员'>D020 AW01 AW02</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>同上句；数字与句子位置完全一致</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-03</td><td data-l='部件'>围腰（下口宽）</td><td class='num' data-l='值'>96 cm</td><td class='mono' data-l='成员'>D021 AW01 AW02</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>同上句；D021 note 称『鹤庆县政府页同记 96 厘米，两源一致』——实为同一祖本</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-04</td><td data-l='部件'>围腰侧镶边宽</td><td class='num' data-l='值'>14 或 16 cm（两说）</td><td class='mono' data-l='成员'>D022 D023 AW01 AW02</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>祖本作『l4厘米直条绿色丝绸边』；县页改写为『16厘米绿色缎料边』（丝绸→缎料、各镶→直镶）。同一句的两个编辑版本，不是两次测量</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-05</td><td data-l='部件'>围腰把手（长）</td><td class='num' data-l='值'>35 cm</td><td class='mono' data-l='成员'>D024 D026</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>祖本『围腰把手为双层，长35厘米，宽3厘米』；县页只改宽不改长</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-06</td><td data-l='部件'>围腰把手（宽）</td><td class='num' data-l='值'>3 或 3.5 cm</td><td class='mono' data-l='成员'>D025 D026</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>同一句宽 3→3.5</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-07</td><td data-l='部件'>围腰带/飘带（长）</td><td class='num' data-l='值'>58 cm</td><td class='mono' data-l='成员'>D027 D029 AW02</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>祖本『围腰带长58厘米，宽3.5厘米』；县页改称『飘带』并改宽。换名不换数</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-08</td><td data-l='部件'>围腰带（宽）</td><td class='num' data-l='值'>3.5 或 3 cm</td><td class='mono' data-l='成员'>D028 D029</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>同上句</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-09</td><td data-l='部件'>方巾（边长）</td><td class='num' data-l='值'>43 cm</td><td class='mono' data-l='成员'>D030</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>D030 note 称『县政府页同记 43 厘米』；两句同出祖本</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-10</td><td data-l='部件'>方巾绦须长</td><td class='num' data-l='值'>8—10 cm / 10 cm</td><td class='mono' data-l='成员'>D031</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>祖本 8－10，县页 10</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-11</td><td data-l='部件'>衣袖比衬衣短</td><td class='num' data-l='值'>15 cm</td><td class='mono' data-l='成员'>D044</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>祖本与县页均 15，句式相同</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-12</td><td data-l='部件'>袖口宽</td><td class='num' data-l='值'>24 cm</td><td class='mono' data-l='成员'>D045</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>同上</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-13</td><td data-l='部件'>袖套（长×宽）</td><td class='num' data-l='值'>22×25 cm</td><td class='mono' data-l='成员'>D046</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>三版同句</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-14</td><td data-l='部件'>袖口花边（首道）</td><td class='num' data-l='值'>4 或 3 cm</td><td class='mono' data-l='成员'>D047 D048</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>祖本 4，县页 3</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-15</td><td data-l='部件'>袖口花边（五道组）</td><td class='num' data-l='值'>0.6 或 0.4 cm</td><td class='mono' data-l='成员'>D049 D050</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>祖本 0.6，县页 0.4</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-16</td><td data-l='部件'>袖口花边（第三道）</td><td class='num' data-l='值'>1.5 或 1 cm</td><td class='mono' data-l='成员'>D051 D052</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>祖本 1.5，县页 1</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-17</td><td data-l='部件'>袖口花边（四道组）</td><td class='num' data-l='值'>0.4 cm×4</td><td class='mono' data-l='成员'>D053</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>祖本与县页均 0.4×4</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-18</td><td data-l='部件'>袖口露出量</td><td class='num' data-l='值'>2—3 cm / 2 cm</td><td class='mono' data-l='成员'>D054</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>祖本 2－3，县页与 2022 文均 2</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-19</td><td data-l='部件'>坎肩肩窝</td><td class='num' data-l='值'>35 或 33 cm</td><td class='mono' data-l='成员'>D055 D056</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>祖本『足有35厘米』，县页『足有33厘米』，罗曼玉文取 33；三处同一句、同一『足有』</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-20</td><td data-l='部件'>裤脚束口位置</td><td class='num' data-l='值'>8—10 或 10 cm</td><td class='mono' data-l='成员'>D066 D067</td><td data-l='判定'>同源（同族内改数）</td><td class='sm' data-l='证据'>祖本 8－10，县页 10</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-21</td><td data-l='部件'>舵盘帽（檐径/口径）</td><td class='num' data-l='值'>30 / 15 cm</td><td class='mono' data-l='成员'>D017</td><td data-l='判定'>同源（出处登记有误）</td><td class='sm' data-l='证据'>30 只见于州政府页与豆丁版；文旅头条 2022 只写『帽口直径只有15厘米』。ODN-HAT-01 把 30 挂到该文名下无据</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-22</td><td data-l='部件'>银三须（条数/链长）</td><td class='num' data-l='值'>12 条×40 cm</td><td class='mono' data-l='成员'>D074 D075</td><td data-l='判定'>同源（同文派生）</td><td class='sm' data-l='证据'>祖本『针筒银链长40厘米，它是由l2条银链排列组合』；县页改写成『各长40厘米的12条细银链并排组合的三须』；州页只留链长</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-23</td><td data-l='部件'>银手镯（丝径/圈径）</td><td class='num' data-l='值'>1.5 / 0.2 / 0.1 cm</td><td class='mono' data-l='成员'>D076 D077</td><td data-l='判定'>同源（同文派生，州页脱 0.1）</td><td class='sm' data-l='证据'>祖本『细丝(直径0.1厘米)…直径l.5厘米』；州页『（直径厘米）』缺数；民族文化资源库版保留 0.1</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-24</td><td data-l='部件'>银饰重量（扭丝手镯）</td><td class='num' data-l='值'>半斤/八两；今 80 g</td><td class='mono' data-l='成员'>D078 D079</td><td data-l='判定'>同源（同文两时态）</td><td class='sm' data-l='证据'>同一文两句话，『以前听说』与『现在一般』，非两次独立称量</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-25</td><td data-l='部件'>甸北方巾边长</td><td class='num' data-l='值'>1 尺 2 寸</td><td class='mono' data-l='成员'>D001 D002</td><td data-l='判定'>同源（共同母题／象征公式）</td><td class='sm' data-l='证据'>两文措辞不同、互不引用，但都把该数解释为象征（S07『象征着一年360天』口径在红头绳；S08『1尺2寸，表示一年有十二个月』）。同一象征公式，属口传常数，不是两次测量</td></tr>
+<tr class='ind'><td class='mono' data-l='组'>SS-26</td><td data-l='部件'>甸北红头绳长</td><td class='num' data-l='值'>3 丈 6 尺 / 24 丈</td><td class='mono' data-l='成员'>D003 D004</td><td data-l='判定'>非同源，但互相矛盾</td><td class='sm' data-l='证据'>两文各自成套，数值差近 7 倍；S07 记 3丈6尺（360天），S08 记二十四丈（24节气）</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-27</td><td data-l='部件'>松桂/北衙包头黑布</td><td class='num' data-l='值'>2 丈 4 尺</td><td class='mono' data-l='成员'>D005 E05</td><td data-l='判定'>同源（同一文两条）</td><td class='sm' data-l='证据'>D005 与 E05 同出 S07/T11（同一 URL）</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-28</td><td data-l='部件'>鹤庆围腰边长（二尺四）</td><td class='num' data-l='值'>2 尺 4 寸</td><td class='mono' data-l='成员'>D018 E01</td><td data-l='判定'>同源（同一文重复入账）</td><td class='sm' data-l='证据'>D018 与 E01 同出 S08/T08（同一 URL）；E02 衣尾亦二尺四，属同段互证而非独立测量</td></tr>
+<tr class='ty'><td class='mono' data-l='组'>SS-29</td><td data-l='部件'>大理喜洲四件藏品尺寸</td><td class='num' data-l='值'>111/50/31/92 等</td><td class='mono' data-l='成员'>D034 D035 D036 D037 D038 D039 D040 D041 D042 D043 D068 AW03</td><td data-l='判定'>同源（同一藏品卡页 4 件）</td><td class='sm' data-l='证据'>12 条全部出自 S11/N06 同一页的四件藏品卡；同页不同件不等于不同源</td></tr>
+<tr class='ind'><td class='mono' data-l='组'>SS-30</td><td data-l='部件'>剑川孝布（六尺/八尺 与 三尺五）</td><td class='num' data-l='值'>6/8 尺；3.5 尺</td><td class='mono' data-l='成员'>M01 M02 M03</td><td data-l='判定'>非同源，且互不印证</td><td class='sm' data-l='证据'>T12（剑川本城）与 T13（马登）两文两地；数值相差一倍以上</td></tr>
+<tr class='ind'><td class='mono' data-l='组'>SS-31</td><td data-l='部件'>甸南上衣件数/层数</td><td class='num' data-l='值'>10 件→3 件；整套十层</td><td class='mono' data-l='成员'>L04 L05</td><td data-l='判定'>非同源，口径不同</td><td class='sm' data-l='证据'>T20 是传承人访谈（件数），L05 是 2022 报道（层数），二者不能相加</td></tr>
+<tr class='ind'><td class='mono' data-l='组'>SS-32</td><td data-l='部件'>周城围腰/上衣（馆藏卡）</td><td class='num' data-l='值'>57×46、97.8×68.3、80×55</td><td class='mono' data-l='成员'></td><td data-l='判定'>独立（不同机构、不同实物）</td><td class='sm' data-l='证据'>省博卡、辅仁 CTCCC、画册三条互不引用，量的是三件不同实物</td></tr>
+<tr class='ind'><td class='mono' data-l='组'>SS-33</td><td data-l='部件'>背被/背扇（三机构）</td><td class='num' data-l='值'>68×192、53×36、46×66</td><td class='mono' data-l='成员'>D070 D071 D072</td><td data-l='判定'>独立（不同机构、不同实物、不同品类）</td><td class='sm' data-l='证据'>中国美术馆背扇成品、云博背扇纸样、民大背被，三者品类不同，不可互证同一件</td></tr></tbody></table></div>
+
+<h2><span class="no">06</span>方法</h2>
+<ul>
+<li><b>净新口径：</b>只收本轮真正新出现的数与源；重复转载记为「同源」，不重复计数。strict／publishable 一律 0。</li>
+<li><b>同源判定：</b>①有引用关系（一方点名另一方）②措辞逐字重合或仅改数 ③同一页面／同一展签／同一县志条目 ④同一作者同文多版。命中任一即判同源。</li>
+<li><b>象征数单列：</b>如「1 尺 2 寸＝12 个月」「3 丈 6 尺＝360 天」，即便两文独立，也是同一口传常数，不计为两次测量。</li>
+<li><b>口径不混用：</b>袖长≠袖通长；束口位置≠裤长；层数≠件数。凡混用一律拆行。</li>
+<li><b>限制：</b>知乎策展人访谈（S-OBJ-DN-04）本次被平台阻断，未复核，按「不计独立」处理；两篇 2025 年期刊论文（《天津纺织科技》李胤霖等；万方编号 tjfzkj202502006）疑为真独立源，全文需付费，未获数据，列候选不入账。</li>
+</ul>
+
+<footer>march-dali-costume / atlas-form-pilot · docs/atlas-texts-r20-multisource · 表：numeric-inventory.csv（155 行，含候选 11）· provenance.csv（75 源）· same-source.csv（33 组）· independent-count.csv（24 行）· single-source.csv（20 行）</footer>
+</div></body></html>
