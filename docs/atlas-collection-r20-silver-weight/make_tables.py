@@ -479,7 +479,7 @@ REVIEW = [
 def write_csv(name, header, rows):
     path = os.path.join(HERE, name)
     with open(path, "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(header)
         w.writerows(rows)
     print(f"{name}: {len(rows)} rows")
