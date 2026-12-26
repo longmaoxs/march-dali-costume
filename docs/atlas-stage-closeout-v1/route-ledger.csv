@@ -1,0 +1,92 @@
+route_id,路线名,车道(worktree),证据落点目录,发起日,净新,单位,结论一句话,可再审等级,可再审条件
+RL-01,展演/赛事类白族服饰样本,atlas-index-r2,docs/atlas-collection-r20-staged,2026-12-26,54,幅,净新54幅、判重13幅；舞台化24/传统15；对照表12条,B,C5官方海报只剩4幅，须换县市融媒节庆海报、景区门票导览、车站文旅海报实拍
+RL-02,同框证据册（盛装队伍+日常旁观者）,atlas-index-r2,docs/atlas-collection-r20-same-scene,2026-12-26,23,帧,23帧同框、95条差值、29帧不可用；差值非拍摄条件所致,B,S4赛装为0，须县级文化馆或主办方原片；S2本主节新闻图集已尽，转村史馆图版
+RL-03,判据②供给侧盘点（厘米著录）,atlas-index-r2,docs/atlas-dims-supply-r20,2026-12-26,0,幅,24馆：能读5/只给目录10/需授权1/打不开8；馆方厘米落不到县村,E,昆明市文博数据库需人为点查；州博藏品卡需馆方授权，是唯一可落县村的国内渠道
+RL-04,族属打标回写（SMVK 42帧）,atlas-index-r2,docs/atlas-ethnic-flag-r20,2026-12-26,0,幅,42帧打标：可判非白族37；计入2286→2277，白族可用一帧未少,F,上游70件逐件判完、可判白族0；剩余动作是补村籍与器物批（转RL-05）
+RL-05,账面口径审计（四批必须复核）,atlas-index-r2,docs/atlas-ledger-audit-r20,2026-12-26,0,幅,白族可用1947→1640（明写761/推定879）；矩阵480→426格,A,余RB01/RB03/RB07/RB08四批可套audit-rule.md续判；53个归零县级格可回源补族名
+RL-06,全库图注语料库（判据③底账）,atlas-index-r2,docs/atlas-texts-r20-caption-corpus,2026-12-26,0,条,2105条图注四要素全仅13条(0.6%)，材质7.7%、穿法16.8%,F,语料已全量抽取，缺的是原文本身不写材质与穿法
+RL-07,近合格46条回原页补缺项,atlas-index-r2,docs/atlas-texts-r20-near-miss,2026-12-26,0,条,46条仅1条真补成，31条原页确无该项；合格句13→14,G,原页确实不写那一项；8条未核里5条账内无source_url，补地址亦无原文
+RL-08,词表缺口与全库复算,atlas-index-r2,docs/atlas-texts-r20-lexicon-gap,2026-12-26,0,条,5条假缺=1条抄录截短+4条词表不收「布」；真提升0条,B,泛称「布」规则待拍板；4条新晋句全落未注桶，须回原页采证才进支系
+RL-09,服饰图录系统提取（判据②第二源）,atlas-index-r2,docs/atlas-texts-r20-costume-albums,2026-12-26,0,幅,10源正文可读4；21条白族条目11条带尺寸10条转引；能升2+支系0,C,5部图录需购或需借；《滇之锦绣》须核原书印刷页
+RL-10,标识取证（57格找图内文字）,atlas-index-r2,docs/atlas-visual-locator-r20,2026-12-26,0,幅,57格重开51格、读到11处文字、直接证明1处，救回率0.0%,G,能读的字都读了；村名牌不进景框，再派人只剩换图或补拍
+RL-11,洱海西岸七村日常补采,atlas-collection-r7,docs/atlas-collection-r20-dali-lakeside,2026-12-26,11,幅,七村日常只剩头帕+围腰一层，男装日常已不可见；祭仪格仍0,B,祭仪/供物格须村级庙会页或村史馆图版，新闻图集侧已尽
+RL-12,大理城区日常与商业租赁,atlas-collection-r7,docs/atlas-collection-r20-urban-dali,2026-12-26,35,幅,城区日常只剩早市中老年女性8幅；商业租赁/旅拍16幅+13条商铺台账,A,租赁侧可续采（新店与旅拍上新）；日常侧边际近0
+RL-13,prior=0 的60个村格首扫,atlas-collection,docs/atlas-collection-r20-fresh-villages,2026-12-26,6,幅,扫60格仅填2格，58格no_source,G,48格连图都没有、10格有图但图注不落村，已由RL-10证明图内找字救不回
+RL-14,剑川县民族博物馆公开面首轮,atlas-collection,docs/atlas-collection-r20-jianchuan-museum,2026-12-26,4,幅,展签只到「征集地：剑川县」，可读展签2条；成衣清晰帧短边不足400px,D,须实地拍展柜（反光覆盖约1/3）或取得馆方图录
+RL-15,兰坪怒江支系（拉玛/那玛）,atlas-collection,docs/atlas-collection-r20-lanping-nujiang,2026-12-26,27,幅,净新27幅(A0/B24/C3)；「白子」「白尼」20页原文零命中,B,拉玛与那玛是否同群证据不足，须族名原文或地方志
+RL-16,泸水洛本卓勒墨（巴尼）人,atlas-collection,docs/atlas-collection-r21-lemo,2026-12-26,19,幅,净新19幅(B16/C3)；按乡分村逐点核查,B,绑腿/挎刀带/儿童形制三件缺失；2023尚旺节17帧受图床限制，换环境可整页入册
+RL-17,剑川24格缺口补采,atlas-evidence-index,docs/atlas-collection-r20-jianchuan-gaps,2026-12-26,13,幅,剑川66格里挑24格打，净新13幅,G,乡级公开页只有区划与「绿美村庄」公示，村级图源已贴地
+RL-18,男性日常劳作装束,atlas-evidence-index,docs/atlas-collection-r20-male-craft,2026-12-26,24,幅,净新24幅，首采开海渔民与羊皮褂老者；盐帮背夫/石匠/核桃采收/麂皮褂仍0,B,四格须行业口述或工坊公开图文
+RL-19,换渠道：文史资料/村史馆/族谱/旧影,atlas-evidence-index,docs/atlas-collection-r20-wenshi,2026-12-26,3,幅,24格只有5格能填、19格无源；改走四条线下重于线上的线,C,文史资料与族谱须借阅或购书；报刊旧影须库内检索
+RL-20,县级文史资料正文攻坚（六篇）,atlas-evidence-index,docs/atlas-collection-r20-wenshi-texts,2026-12-26,0,条,六篇全部未获正文；14个入口逐条记卡点,C,须借阅纸本或读秀/超星登录，属条件性而非穷尽
+RL-21,本主出巡仪仗器物与队伍角色,atlas-archive-r8,docs/atlas-collection-r20-benzhu-procession,2026-12-26,36,幅,净新36幅；沙溪寺登/石龙0幅画面，原文有而图无,B,沙溪两村须县级文化馆原片或村史馆图版
+RL-22,随身器物与附件（六类）,atlas-archive-r8,docs/atlas-collection-r20-accessories,2026-12-26,15,幅,32帧主账净新15、器物28条；蓑衣仅文本、绑腿图未取到,B,蓑衣/背被须馆藏原图（下载截断）或实物平铺；搜狐新浪头条图域403可换同稿转载页
+RL-23,剑川/鹤庆本主出巡专项,atlas-r20-heqing-benzhu,docs/atlas-collection-r20-heqing-jianchuan-benzhu,2026-12-26,20,幅,鹤庆出巡仍0、剑川本主巡境仍0；收获在制度文字与太子会,F,县内四庙会官方稿自述已转集市/对歌/非遗展演，出巡影像结构性消失
+RL-24,县域布匹经营与布票配额,atlas-r20-film,docs/atlas-texts-r20-county-cloth,2026-12-26,56,条,净新56条：县域布匹21+配额1+执行层21+无源13,C,新编县志商业卷有棉针织品专节但仍在版权页内，须购书或馆藏
+RL-25,本地布料与用量,atlas-r20-film,docs/atlas-texts-r20-local-cloth,2026-12-26,73,条,「一套衣服用几尺布」大理本地原文清零；另得四项侧面,F,该问句在全库原文里无答案；再搜不增量
+RL-26,服饰制作链,atlas-r20-film,docs/atlas-texts-r20-production-chain,2026-12-26,94,条,净新94条，该主题此前全库零记录；州志省志只到目录级,C,州志省志两部须馆藏或购书补正文
+RL-27,用料与幅面对账（码数）,atlas-r20-film,docs/atlas-texts-r20-yardage,2026-12-26,0,条,24条来源A5/B6/C13，20条原文无一条A级,F,A级全在收票规则侧；形制侧原文不存在可核出处
+RL-28,节令换装时间轴（十二月）,atlas-r20-film,docs/atlas-collection-r20-calendar,2026-12-26,0,条,28条节令、12个换装节点、18条写到日的原文,B,三条头条分享页与一学会站403或壳页，须换公开转载或方志
+RL-29,影片静帧与动作拆解,atlas-r20-film,docs/atlas-collection-r20-film-stills,2026-12-26,19,帧,29条影片、19条画面记录、28步动作；围腰与背被仍空,B,片内时间点须逐片播放打点，属工时；围腰/背被须新片
+RL-30,村志/乡镇志源类试点,atlas-r20-film,docs/atlas-collection-r20-village-gazetteer,2026-12-26,0,幅,16条出版物里正文可读1条（周城志稿），得15句全部落村,C,4村有书读不到（付费/纸本/无电子正文），须借阅或购书
+RL-31,政协文史资料源类,atlas-r20-film,docs/atlas-collection-r20-wenshi-ziliao,2026-12-26,0,条,篇名直指服饰改革，与甸南「改良风俗」互为上下文；正文未读,C,政协文史资料多为纸本或内部编印，须借阅
+RL-32,洱源县缺口补采,atlas-r20-eryuan,docs/atlas-collection-r20-eryuan-gaps,2026-12-26,14,幅,影像只集中凤羽与右所/茈碧湖会场级两线；8个location_key无该村该场合帧,G,其余8村找到活动但无人穿传统服饰，属素材形态
+RL-33,最高分缺口专项（两组）,atlas-r20-eryuan,docs/atlas-collection-r20-topgaps,2026-12-26,4,帧,A组0格、B组2格；净新4帧,G,两个60分满分格（梨园栽秧会、火把节）公开侧无源
+RL-34,留观格收口执行（169格）,atlas-r20-eryuan,docs/atlas-collection-r20-closure-exec,2026-12-26,0,格,169留观格落村净新0，填格率0.0%，低于首扫3.3%,F,已证明村级定向采集边际收益为0；缺的是村籍标注与在场授权
+RL-35,同件多面补齐（判据①专项）,atlas-r20-faces,docs/atlas-collection-r20-multi-face,2026-12-26,10,帧,九支里只有甸南能打勾①：盘盘帽正面8°+严格侧面88°,E,其余八支须馆方多视角或按机位补拍
+RL-36,照片比例测量 v1,atlas-r20-measure,docs/atlas-collection-r20-photo-measure,2026-12-26,24,条,89张筛出15张可测得24条区间，74张不可测,F,可测池已由v2/v3扩到全库，本路无剩余产能
+RL-37,照片比例测量 v2（全库扩容）,atlas-r20-measure,docs/atlas-collection-r20-photo-measure-v2,2026-12-26,19,条,样本池扩到11345张唯一图，捞18张可测19条；说明到不了40张,F,扩容已到全库分母，上限由素材形态决定
+RL-38,照片比例测量 v3（82张穷尽）,atlas-r20-measure,docs/atlas-collection-r20-photo-measure-v3,2026-12-26,5,条,82张只有6张过三关，可测率7.3%（净新5张9条）；方法到底,F,自述「后续不再开扩容」；ipd_est筛选精度极低，重跑只会重撞
+RL-39,银饰与佩饰形制谱系,atlas-r20-nianhua,docs/atlas-collection-r20-silver,2026-12-26,11,幅,42件佩饰、18条佩戴规矩、影像净新11幅,B,缺件名与工坊对应，须传承人口述或工坊图文
+RL-40,银饰重量与用银量,atlas-r20-nianhua,docs/atlas-collection-r20-silver-weight,2026-12-26,80,条,「几两几钱」公开原文几乎为零，全库只两条白族数,F,称重类原文公开文本不存在，只能靠实物称量
+RL-41,火把节专项,atlas-r20-torch,docs/atlas-collection-r20-torch,2026-12-26,57,幅,净新57幅；夜间帧只能判有无头帕与深浅,B,夜间色相一律unknown；要判色须官方摄影或补光更好的照片
+RL-42,白语服饰词表,atlas-r20-torch,docs/atlas-texts-r20-bai-lexicon,2026-12-26,90,条,90条词条、13个部位组；背被无白语词、头帕只有工序名,C,85条出自《白汉词典》一部，另三部须借阅（其中一部需登录）
+RL-43,白语服饰动词与工序序,atlas-r20-torch,docs/atlas-texts-r20-bai-verbs,2026-12-26,0,条,词能定名不能定序；只有两段被词序钉住,F,单书来源，序关系原文不载
+RL-44,鞋类专册,atlas-r20-torch,docs/atlas-texts-r20-shoes,2026-12-26,7,条,鞋单独成册，四步俱全2源；缺的是表格位,G,鞋长/帮高/跟高全库0条，属证据结构性缺口
+RL-45,SMVK 馆藏号核查,atlas-texts-r8,docs/atlas-collection-r20-smvk,2026-12-26,21,帧,SMVK公开记录页给完整馆藏号+逐图许可，推翻「馆藏号不可得」,F,该馆已逐条翻完；余下是族属问题（转RL-04）
+RL-46,实物藏品与织物/金银器工艺,atlas-texts-r8,docs/atlas-collection-r20-textile-objects,2026-12-26,8,幅,实物26条、材料77条、工艺34条、影像净新8幅,E,省博/云民博馆藏号仍缺，须文物局数据库或馆方公众号取号
+RL-47,SMVK Lessing 1933 族属审计,atlas-texts-r8,docs/atlas-collection-r20-ethnic-audit,2026-12-26,42,帧,70件里可判白族0、可判非白族63,F,采集人目录卡写明族名，逐件判完
+RL-48,1950–60年代民族调查丛刊可达性,atlas-texts-r8,docs/atlas-texts-r20-ethnographic-survey,2026-12-26,0,条,11种口径0种能读正文；7处服饰节位已定位，passages 0行,C,公开网络不可读；孔夫子有货¥7–800，BS07是全丛刊唯一「服饰」入节名
+RL-49,民国期刊层,atlas-texts-r8,docs/atlas-texts-r20-republican,2026-12-26,0,条,24条篇目12段原文，能补③合格句仅2条；净新段落11,C,民国期刊多需库内检索或登录；许烺光英文版村名表须馆藏
+RL-50,围腰部件专档（第一册）,jinhua-lane-academic,docs/atlas-part-apron-v1,2026-12-26,0,幅,79条证据；同物异名4、同名异物1；尺寸21–97.8cm,G,外廓形24行只有2行有可画外缘句，扩支15支一支都没有
+RL-51,头帕部件专档（第二册）,jinhua-lane-academic,docs/atlas-part-headwrap-v1,2026-12-26,0,幅,84条证据；帕类结构性缺口是「缠后尺寸」，33行无一行有,G,黑布帕有长有宽有须长，唯独无缠后高/径
+RL-52,下装部件专档（第三册）,jinhua-lane-academic,docs/atlas-part-trousers-v1,2026-12-26,0,幅,56条证据；甸南裤长0、周城无裤类尺寸,G,下装是零证据重灾区，原文只有裤管与束口位置
+RL-53,上衣部件专档（第四册）,jinhua-lane-overseas,docs/atlas-part-jacket-v1,2026-12-26,0,幅,84条上衣证据27变体；14支有证据、13支零证据,G,全库无一条厘米同时满足村级归属+量法注明
+RL-54,鞋履部件专档（第五册）,jinhua-lane-academic,docs/atlas-part-footwear-v1,2026-12-26,0,幅,92条证据（鞋本体67）；32支0支三判据全过；帮高0条,G,唯一真长度江尾沙坪22cm且量法只写「通长」
+RL-55,尺制专档（单位前置件）,jinhua-lane-academic,docs/atlas-unit-ruler-v1,2026-12-26,0,条,31条：1条可折单值/21条只给区间/8条不折；救回9格6支,G,「白族尺」无原文不得折算；大理老尺37.6无样本无量法
+RL-56,尺寸原文落地（81条）,jinhua-lane-academic,docs/atlas-texts-r20-dimensions,2026-12-26,81,条,尺寸81条、量制19条、衣料10条；判据②未闭合,G,数字有了但尺制归属与本地旧尺空白，非检索问题
+RL-57,尺制与五项专攻（第二路）,jinhua-lane-academic,docs/atlas-texts-r20-dimensions-v2,2026-12-26,45,条,45条（旧尺15/几尺几寸5/用布6/孝服10/换算审计9）；（1）（5）部分闭合,G,（2）（3）（4）仍不闭合，缺原文
+RL-58,实测专攻（孝布/围腰宽/新娘用料）,jinhua-lane-academic,docs/atlas-texts-r20-measures-field,2026-12-26,23,条,孝布4条首得厘米级实长117/150cm；围腰宽3条；新娘用料仍0,D,第一手数值须实地量体或称量，二手转述已穷
+RL-59,传承人口述（六类工艺）,jinhua-lane-academic,docs/atlas-texts-r20-artisan-voices,2026-12-26,74,条,六类拿到第一人称原文；量体/孝服等级/银饰抽丝三规矩仍空,D,公开材料无具名说话人，须实地访谈
+RL-60,背被与背扇专路,jinhua-lane-gov,docs/atlas-collection-r20-carrier,2026-12-26,2,帧,六面钉形制；系法4条unknown是结论；第三方转载须先查dHash,E,谱系6支仅名目或间接，须馆藏实物或传承人
+RL-61,童帽与背被深挖,jinhua-lane-gov,docs/atlas-collection-r20-child-deep,2026-12-26,17,幅,净新17幅；一顶帽可同时五种工艺,E,三种白族童帽谱系均未收和尚帽/狗头帽，须馆藏或传承人
+RL-62,非遗名册路（四级名录）,jinhua-lane-gov,docs/atlas-collection-r20-ich-roster,2026-12-26,0,幅,18项目16传承人19段形制描述，12段可直接引用,E,名录页只给摘要，形制在申报书，须文旅部门申请
+RL-63,非遗申报书深层,jinhua-lane-gov,docs/atlas-collection-r20-ich-deep,2026-12-26,0,条,能推的只有5支、每支1–2句，集中老年装或新娘装,E,申报书不公开，须机构授权
+RL-64,昆明沙朗（西翥）白族,jinhua-lane-gov,docs/atlas-collection-r20-kunming-sharang,2026-12-26,3,幅,域外白族；背被白语名「把被」四段命名齐全,B,域外支系须地方志或区文化馆，网络侧薄
+RL-65,丧服专项,jinhua-lane-gov,docs/atlas-collection-r20-mourning,2026-12-26,6,幅,丧服是全库最薄一环；25段丧服原文（孝布八尺/六尺等）,B,逐县有/无已清；缺图证须民俗现场或村史馆
+RL-66,丧服角色分工,jinhua-lane-gov,docs/atlas-collection-r20-mourning-roles,2026-12-26,1,幅,外家/道士/抬棺者白族原文0条，仅跨族对照,F,角色着装原文在公开文本里不存在
+RL-67,新娘头面专项,jinhua-lane-overseas,docs/atlas-collection-r20-bridal-headdress,2026-12-26,17,幅,周城17帧(A4/B10/C3)流程齐全；甸南图证0,D,甸南盘盘帽文字最厚而图证0，须实地或摄影者原片
+RL-68,甸南新娘补图,jinhua-lane-overseas,docs/atlas-collection-r20-diannan-bride,2026-12-26,11,幅,甸南净新11幅（盘盘帽7条）；兰坪全域仍0,D,只剩原件级缺口（60道褶/葵花件/扎脚带），须原尺寸图或实物
+RL-69,甸南层数三数冲突,jinhua-lane-overseas,docs/atlas-collection-r20-diannan-layering-conflict,2026-12-26,31,条,3/3/6是三把尺子不是三个答案；不下定论,D,须实物核（4衬衫+2比甲），全库唯一到6层
+RL-70,层数与件数字段化,jinhua-lane-overseas,docs/atlas-collection-r20-layering,2026-12-26,58,条,25条层数+33条可数；新娘档内部差6倍，日常稳定2层,D,季节无原文可依；甸南实物核是唯一可推进项
+RL-71,对象多视角（判据①替代路）,jinhua-lane-overseas,docs/atlas-collection-r20-object-faces,2026-12-26,7,件,14馆逐页翻得7件多视角，4件≥2严格面（全为V&A头饰）,E,大英/州博403；其余须馆方开放多视角
+RL-72,对象尺寸（藏品页厘米）,jinhua-lane-overseas,docs/atlas-collection-r20-object-sizes,2026-12-26,33,件,35件带尺寸字段（净新33），来自3处来源；18馆可达性已盘,E,8家无法核实（403/429/需授权）
+RL-73,袖与「多层」观感,jinhua-lane-overseas,docs/atlas-collection-r20-sleeve,2026-12-26,50,条,多层观感全部来自袖，腕口可同时8–10道边缘；袖段数≠衣层数,E,袖段数须实物清点；文本只到「三段叠接」
+RL-74,V&A 四件头饰逐件,jinhua-lane-overseas,docs/atlas-collection-r20-va-hats,2026-12-26,0,帧,四件四登录号各带4–6多视角；149/151三面齐可对模,E,150的穿法为唯一缺口，须馆方补录或周城已婚日用田野记录
+RL-75,周城头饰并入支系档案,jinhua-lane-overseas,docs/atlas-branch-zhoucheng-headdress-merge,2026-12-26,0,框,148/149/150写明Zhou Cheng；对上1项、部分1项、对不上2项,E,对不上两项须馆方档案或周城实物
+RL-76,周城新娘冠（②影像区间）,atlas-form-pilot,docs/atlas-collection-r20-zhoucheng-crown,2026-12-26,0,帧,②影像侧成立（冠体高21.7cm[17.9–25.5]，u=17.4%），文本侧不成立,D,须同一顶冠独立复核（新机位或实物），现仅1帧C级估算
+RL-77,V&A 四件独立复核,atlas-form-pilot,docs/atlas-recheck-r20-va-hats,2026-12-26,0,件,0件齐：148/149材料不足、151不可判、150否决,E,单源问题只能靠第二独立源，须馆方或实物
+RL-78,多源数值盘点（判据②腿数）,atlas-form-pilot,docs/atlas-texts-r20-multisource,2026-12-26,0,条,155条数值/75来源/33同源组；真独立源2+仅3处,G,同源判定已做完，加检索只会增加同祖本转写
+RL-79,当代逐部件文本（判据③）,atlas-form-pilot,docs/atlas-texts-r20-contemporary-parts,2026-12-26,21,条,当代文本不写面料；周城4格部分成立，喜洲独立句为0,G,周城/喜洲政府级文本已逐句量过；喜洲不存在独立当代句
+RL-80,视觉轴判读（20轴980格）,atlas-form-pilot,docs/atlas-form-visual-axes-v1,2026-12-26,0,格,图×轴可判率25.3%（对照测量路7.3%）；6轴8组能定档,D,判不动的轴要正面全身含脚下摆，须按fullbody-spec三机位拍
+RL-81,全身构图定向采集,atlas-form-pilot,docs/atlas-shots-fullbody-r20,2026-12-26,0,帧,30张「差一点」全不合格，合格A/B/C=0，轴增益0,D,公开池已翻尽，须按fullbody-spec实拍三机位
+RL-82,帧号挂接（①补环）,atlas-form-pilot,docs/atlas-frames-linkage-v1,2026-12-26,0,组,326行登记帧/316独立帧/27同件组；正+侧+背全库只1组,D,帧号已挂尽；缺硬同件证据（缝线/破损/编号/同框尺）
+RL-83,形制判据三案提案（A/B/C）,atlas-form-pilot,docs/atlas-form-criteria-proposal,2026-12-26,0,格,A→0支0格、B→3支4格、C→3支5格；四判据交集为空,F,方案算术已闭合，待拍板不是待检索
+RL-84,五册形制进度表（120格矩阵）,atlas-form-pilot,docs/atlas-form-register-v1,2026-12-26,0,格,120格：可定25/半可定28/只有名19/零证据48,G,48个零多为「未查」，但外廓形/缠后尺寸等轴原文不载
+RL-85,B案执行算账（51格试算）,atlas-form-pilot,docs/atlas-form-scenario-b-exec,2026-12-26,0,格,51格试算能开4格3支，全为部件级；器物级1→0,F,算账完毕，剩余是拍板与许可，不是采集
+RL-86,支系档案 v3（甸南复核）,atlas-form-pilot,docs/atlas-branch-dossiers-v3,2026-12-26,0,支,甸南ready不成立降partial；全库ready仍0,D,缺①同件正+侧，须补拍
+RL-87,大理之外：桑植白族,atlas-overseas-r8,docs/atlas-collection-r20-sangzhi-bai,2026-12-26,29,幅,净新29幅；本地旧制只剩文献可拆，异在坎肩/围腰/童帽/傩戏,E,桑植本地须县文化馆或田野
+RL-88,贵州白族（大方白素衣+上小河村）,atlas-overseas-r8,docs/atlas-collection-r20-guizhou-bai,2026-12-26,12,幅,净新12幅；白素衣制度层与同类分布已查清,E,黑地绣花围腰缺图证；大方县文管所/奢香博物馆须函询
+RL-89,贵州白素衣单件专档,atlas-overseas-r8,docs/atlas-collection-r20-baishuyi,2026-12-26,0,幅,白色面实拍0张；书内图版与r18误标已核,C,白色面须购书取书内图版，或实地看展
+RL-90,辅仁 CTCCC 209件逐件核录,atlas-overseas-r8,docs/atlas-collection-r20-ctccc,2026-12-26,0,件,209件逐件读，尺寸長208/寬161/高57；甸南第二源未得,E,2个403旧域名+1处需机构授权
+RL-91,1949年前公有领域影像（亚东印画辑）,atlas-overseas-r8,docs/atlas-pd-images-r20,2026-12-26,16,帧,净新16帧；主线亚东印画辑+东亚同文书院云南卷,E,民国期刊检索平台需登录；部分库须馆内访问
