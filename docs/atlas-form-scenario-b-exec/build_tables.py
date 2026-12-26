@@ -11,6 +11,8 @@
   docs/atlas-collection-r20-zhoucheng-crown/{crown-dims.csv,photo-estimate.csv,verdict.md}
   docs/atlas-recheck-r20-va-hats/{license.csv,verdict.md}
   01-evidence/photos/*.yaml                             （license_class 逐条统计）
+  另一 worktree 的 atlas-r20-film（只读，不改）：
+  docs/atlas-collection-r20-wenshi-ziliao/{dn-suit.csv,passages.csv,recall-caveat.md}
 
 输出（① 补挂后重算版，2026-12-26 第二轮）：
   b-cell-matrix.csv  51 格 × 主算（c1_after，严格读法）＋ alt（alt_reading）
@@ -18,6 +20,11 @@
   b-blocked.csv      47 格（过不了；主算）
   b-two-readings.csv 51 格，两套读法并列（主算 / alt）
   b-alt-open-list.csv 4 格，alt 读法下的开画清单
+
+2026-12-26 第三轮（② 成套同源）：
+  b-diannan-metrics.csv 10 行，甸南成套组量目台账（逐件：量的是什么、量法注没注、是不是主尺寸）
+  甸南五格的 ②③ 依据改写；② 的「一套 10 件＝1 个来源组」由 c2_group 列逐格写明。
+  级别与格数不变（见 b-criteria §9），原因不是「没算」，是 ① 与 ② 的主尺寸都还空着。
 
 口径：B 案三级定义抄自 scenario-compare.csv 的 B 行与 proposal.md §3，一字不改。
 ① 的取值不再由本脚本自判，逐格取 docs/atlas-frames-linkage-v1/one-frame-checklist.csv
@@ -34,6 +41,12 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 PROP = os.path.join(ROOT, "docs", "atlas-form-criteria-proposal")
 LINK = os.path.join(ROOT, "docs", "atlas-frames-linkage-v1")
 CHECKLIST = os.path.join(LINK, "one-frame-checklist.csv")
+
+# 上游在另一个 worktree：只读，不改一个字节。可用环境变量指到别处（复跑用）。
+UPSTREAM = os.environ.get("ATLAS_SIBLING_ROOT") or os.path.dirname(ROOT)
+DN_DIR = os.path.join(UPSTREAM, "atlas-r20-film", "docs", "atlas-collection-r20-wenshi-ziliao")
+DN_SUIT = os.path.join(DN_DIR, "dn-suit.csv")
+DN_PASSAGES = os.path.join(DN_DIR, "passages.csv")
 
 BRANCHES = [
     ("yunlong", "云龙（含长新关坪）"),
@@ -87,13 +100,20 @@ cell(cell_id="b-yunlong-shoe", branch="yunlong", slot="shoe", part="鞋", varian
      level="不可画", open="否", summary="只有 ③", upstream="branch-parts.csv:yunlong/part-29")
 
 # ============ 甸南（4 张，全在头） ============
+# 第三轮（② 成套同源）：甸南五格的 ②③ 依据统一改挂 WS-H03 那一套数字的原句上。
+# ② 的源数：dn-suit.csv 十行是**一篇文章、一个作者、一个时点**的成套描述（WS-H03《鹤庆文史资料》
+# 第3辑，谢嘉槐《鹤庆县甸南白族新娘服饰》，1994，书页 174–175，回忆年 1940 年代中期前后），
+# 全库同族 FAM-DN 的祖本（帽段与陈萍 2014 DN-ROOT 逐字同）→ **一套 10 件 = 1 个来源组**，
+# 不是 10 条独立源，也不能当第二个源。② 的等级因此一格都没升。
 cell(cell_id="b-diannan-head-cap", branch="diannan", slot="head", part="头饰", variant="盘盘帽（新娘）",
      c1="band", c1_basis="两帧 F1 正面 25–40°／F2 侧面 80–90°，同件 7 项核判 0 项支持（背景＋衣装 2 项对不上、5 项不可判）→ 非同件；正＋侧两类帧俱在，可作 composite",
-     c2="pass", c2_basis="帽檐 30／帽口 15／褶 60（陈萍 2014 谱系，单源；与任何照片未绑定）", c2_src="单源",
-     c3="pass", c3_basis="R20-010（县政府 2020）＋R20-011（传承人口述 2022），部位／材质／颜色／穿法 4/4",
+     c2="pass", c2_basis="帽檐径 30／帽口径 15／帽厚约 3／葵花径约 7／金链约 8／衬子 38×4.5／辫子里 1·外 0.5／褶 60 道（WS20-DN-01，书页 174）：9 项 cm 级量目，量法全未注（内径还是外径、含不含镶边皆未说）；原句自注可推檐宽 (30−15)/2＝7.5 但「不入量目」",
+     c2_src="单源",
+     c2_group="一套 10 件＝1 个来源组（WS-H03 谢嘉槐 1994，书页 174–175）；与本族祖本 DN-ROOT（陈萍 2014）帽段逐字同，不是第二源",
+     c3="pass", c3_basis="DN-01 部位（平顶圆形／平顶与帽口两层连体／上层扁平／下层 60 道褶／两层间篾环作衬／帽口两道黑辫子镶嵌）＋材质（黑丝绒·金线·灯芯绒、篾环、黑辫子、衬子）＋颜色（黑、金）三项齐；另有穿法（后脑束发髻＋长衣针固定、以「花」位辨方位）。比原判 R20-010/011 多出「两层结构＋篾环衬＋辫子宽窄＋固定法」四组结构句",
      level="部件级", open="是",
-     summary="②③ 齐，① 有正＋侧角度带（非同件）→ 部件级成立；器物级不开",
-     upstream="recheck-diannan.md §1–5；IC06；R20-010/011；G20")
+     summary="②③ 齐，① 有正＋侧角度带（非同件）→ 部件级成立；器物级不开。③ 本轮由成套组增厚，但不改级别——① 仍受帧约束",
+     upstream="WS20-DN-01（dn-suit.csv:DN-01／passages.csv，书页 174）；recheck-diannan.md §1–5；IC06；R20-010/011；G20")
 cell(cell_id="b-diannan-head-scarf", branch="diannan", slot="head", part="头饰", variant="头帕",
      c1="blank", c1_basis="v1 无任何证据格（术语有、档案无）", c2="blank", c2_basis="无", c2_src="—",
      c3="blank", c3_basis="无本支头帕逐部件文本",
@@ -107,28 +127,36 @@ cell(cell_id="b-diannan-head-tiger", branch="diannan", slot="head", part="头饰
      level="不可画", open="否", summary="三判据全空", upstream="branch-parts.csv:diannan/part-07")
 cell(cell_id="b-diannan-top", branch="diannan", slot="top", part="上衣", variant="衬衣＋长衣＋领褂",
      c1="blank", c1_basis="4 张实拍全在头饰；除头外无一张帧，① 无从成立",
-     c2="blank", c2_basis="无衣长；IC11 明确「甸南无绝对袖长，15 是两件之差、24 是袖口宽」，不可顶替", c2_src="—",
-     c3="pass", c3_basis="R20-012 长衣（丝绸／粉红桃红／4/4）、R20-013 领褂（金绒＋银空心扣／4/4）、R20-014 坎肩大镶滚 4/4",
-     level="不可画", open="否", summary="只有 ③；① 与 ② 双空，且 ② 是「量错量」不是「没量」",
-     upstream="R20-012/013/014；IC11；G17")
+     c2="blank", c2_basis="DN-02/03/04 只给局部数：站领 2／肩窝 33（口径不明）／袖口宽 24／袖套 22×25／花边 3·0.4×5·1·0.4×4，全篇无衣长、无胸围、无下摆宽——只有局部数＝量了别的量（与鹤庆上衣同一条线），不构成主尺寸",
+     c2_src="—",
+     c2_group="一套 10 件＝1 个来源组（同 DN-01）",
+     c3="pass", c3_basis="DN-02/03/04 部位（衬衣＋长衣＋坎肩三件；长衣如男长衫、前襟下摆齐大腿中部、袖比衬衣短、外接袖套；坎肩大镶滚、2cm 站领绣金花、肩窝特别大、空心圆形银扣）＋材质（粉红·桃红·大红·黑缎料、红或黑金绒、五色花边、银扣）＋颜色（粉红／桃红／大红／黑／金）三项齐；穿法另给（长衣袖口露出 2cm、袖套套于袖外、坎肩在最外）",
+     level="不可画", open="否", summary="只有 ③；① 与 ② 双空，且 ② 是「有局部数、无主尺寸」不是「没量」",
+     upstream="WS20-DN-02/03/04（书页 174–175）；R20-012/013/014；IC11；G17")
 cell(cell_id="b-diannan-apron", branch="diannan", slot="apron", part="围腰", variant="新娘大围腰＋方巾＋飘带",
      c1="blank", c1_basis="无一张围腰帧（94 幅中围腰不可逐图判）",
-     c2="pass", c2_basis="长 72／上口 72／下口 96／镶边 14 或 16／腰带 58×3.5（IC06 单源，四份文本同一祖本）", c2_src="单源",
-     c3="pass", c3_basis="R20-015 大围腰（绸面＋绿丝绸镶边／4/4）、R20-016 飘带、R20-017 方巾",
+     c2="pass", c2_basis="长 72／上口 72／下口 96／两侧直镶各 16（州网页转录作 14）／把手 35×3.5／腰带 58×3（WS20-DN-06/07，书页 175）：平铺直线量，未注是否含镶边、是否含褶；长与上口同为 72 为原文并列给值",
+     c2_src="单源",
+     c2_group="一套 10 件＝1 个来源组（同 DN-01）；IC06 四份文本是同一祖本的转录，不另计",
+     c3="pass", c3_basis="DN-06/07/08 部位（长且大、上口／下口、左右两侧直镶、双层红面料把手 35×3.5、碎花围腰带 58×3、粉红方巾 43×43 对角叠三角别于左上）＋材质（黑面料、绿缎镶边、红面料、碎花、翠绿缘须）＋颜色（黑／绿／红／粉红／翠绿）三项齐；穿法另给（围腰自然展平、腰带不紧束——对周城「紧束」的直接反证）",
      level="不可画", open="否",
-     summary="两项齐（②③），但第三项 ① 是空白不是区间：一帧都没有，没法写角度带",
-     upstream="IC06；R20-015/016/017；G17")
+     summary="两项齐（②③），但第三项 ① 是空白不是区间：一帧都没有，没法写角度带。③ 本轮由成套组增厚（长／上口／下口＋镶边＋把手＋腰带＋方巾），仍不改级别",
+     upstream="WS20-DN-06/07/08（书页 175）；IC06；R20-015/016/017；G17；crosscheck-sp20.csv")
 cell(cell_id="b-diannan-trouser", branch="diannan", slot="trouser", part="下装", variant="宽腰大裆裤",
      c1="blank", c1_basis="无裤帧",
-     c2="blank", c2_basis="IC13：只给束口位置 8–10／10 cm，不是裤长；甸南裤长为 0", c2_src="—",
-     c3="pass", c3_basis="R20-018 新娘宽腰大裆裤（黑色面料＋扎脚带／4/4）",
-     level="不可画", open="否", summary="只有 ③；② 有数但量的是别的量",
-     upstream="IC13；R20-018")
+     c2="blank", c2_basis="DN-05 只有「裤腿下口 10cm 处用扎脚带束紧」——位置量不是围度；裤长／腰围／裆深／裤脚围／扎脚带规格原文列在 not_in_suit，全篇未提",
+     c2_src="—",
+     c2_group="一套 10 件＝1 个来源组（同 DN-01）",
+     c3="pass", c3_basis="DN-05 部位（宽腰大裆裤、裤腿下口以扎脚带束紧）＋材质（黑色面料、扎脚带）＋颜色（黑）三项齐",
+     level="不可画", open="否", summary="只有 ③；② 有数但量的是位置不是尺寸",
+     upstream="WS20-DN-05（书页 175）；IC13；R20-018")
 cell(cell_id="b-diannan-shoe", branch="diannan", slot="shoe", part="鞋", variant="船头鞋",
      c1="blank", c1_basis="婚礼 23 幅未见足部特写",
-     c2="blank", c2_basis="IC20：22 cm 是大理沙坪，甸南鞋通长 0", c2_src="—",
-     c3="pass", c3_basis="R20-019 船形绣花鞋（桃红绸缎＋三层牛皮底／4/4）",
-     level="不可画", open="否", summary="只有 ③；② 的数是别支的", upstream="IC20；R20-019")
+     c2="blank", c2_basis="DN-09 只给「鞋底常用牛皮三层」——层数是计数不是尺寸；鞋长／鞋宽／鞋码／底厚原文列在 not_in_suit，全篇未给。IC20 的 22cm 是大理沙坪，甸南鞋通长仍 0",
+     c2_src="—",
+     c2_group="一套 10 件＝1 个来源组（同 DN-01）",
+     c3="pass", c3_basis="DN-09 部位（桃红缎帮、两侧绣花边、后跟杏叶形鞋叶绣「如意」、鞋如船俗称船形绣花鞋）＋材质（桃红缎、牛皮底）＋颜色（桃红）三项齐；穿法未提",
+     level="不可画", open="否", summary="只有 ③；② 的数是层数，不是尺寸", upstream="WS20-DN-09（书页 175）；IC20；R20-019")
 
 # ============ 周城（10 张） ============
 cell(cell_id="b-zhoucheng-head-crown", branch="zhoucheng", slot="head", part="头饰", variant="新娘冠",
@@ -355,13 +383,26 @@ OPEN = {
         note="**① 补挂后由器物级降为部件级：器物级由 1 格变 0 格。** 原判 ① pass 所据的「正面」是 Z23-25（正斜，不入 0±10），真 0° 正面是 Z23-30；三面齐但同件只到「同一新人同一场婚礼」，够不上缝线／破损／编号／同框尺，且正背均为全身级、冠细部不足 400 px。"
              "器物级零格不改变「能开 4 格」这个数，但改变了这 4 格能出什么图：四视图这一档没了"),
     "b-diannan-head-cap": dict(
-        evidence="E-P001（侧面 F2，80–90°）／E-P002（正面 F1，25–40°），同篇春城晚报 2024-04-19，internal-only；E-P003 弃用（3/4 侧、带 HOLLY PHOTOGRAPHY 水印）；E-P059 群体全身低清（occlusion 0.35）；IC06 30/15/60",
-        missing="① 同一顶帽的正＋侧两帧（G20）；② 与照片的绑定（现为「有数无绑定」）",
-        source="单源（FAM-DN 四份文本同一祖本）",
-        allow="局部可见图：帽盘轮廓（圆平顶／葵花饰）＋帽花与珠链的位置关系＋帽口与帽身的层次；图注必须写 composite（F1 正面 25–40°／F2 侧面 80–90°，不是同一件）",
-        forbid="具体尺寸数值与比例尺（30 cm 未与任何照片绑定）；帽花的具体颗数与珠链长度（两帧无法比对）；把两帧当同一顶做对称推演",
+        evidence="E-P001（侧面 F2，80–90°）／E-P002（正面 F1，25–40°），同篇春城晚报 2024-04-19，internal-only；E-P003 弃用（3/4 侧、带 HOLLY PHOTOGRAPHY 水印）；E-P059 群体全身低清（occlusion 0.35）；"
+                 "文本侧 WS20-DN-01（《鹤庆文史资料》第3辑·谢嘉槐《鹤庆县甸南白族新娘服饰》，1994，书页 174；回忆年 1940 年代中期前后；evidence_grade A）；IC06 30/15/60",
+        missing="① 同一顶帽的正＋侧两帧（G20）；② 与照片的绑定（现为「有数无绑定」）＋主尺寸的量法（内径／外径、含不含镶边）；② 的第二源（WS-H03 与陈萍 2014 逐字同，仍是 1 个来源组）",
+        source="单源（WS-H03 1994 一套 10 件＝1 个来源组；与 DN-ROOT 陈萍 2014 帽段逐字同，不是第二源）",
+        allow="局部有锚点图（partial_visible），只按「结构关系」画，可画 ⑦ 组："
+              "① 两层连体——上层扁平、下层带褶，两层的层位与厚薄关系；"
+              "② 帽檐径与帽口径的倍数关系（檐外缘明显大于套头口径，以「倍数」表述，不落数值）；"
+              "③ 上下两层之间的篾环衬——画为夹层里的一个环，不画竹丝编法；"
+              "④ 帽口边两道黑辫子并置，外道明显窄于里道（可写「外道约为里道一半」，不写 cm）；"
+              "⑤ 下层靠檐处的葵花／孔雀饰位，与花心金链垂饰的位置关系（链短于帽厚，不出长度）；"
+              "⑥ 后脑束发髻＋长衣针的固定方式（示意，不画针长）；"
+              "⑦ 以「花」位标方位的读法（前／侧／后）。"
+              "图注必须写 composite（F1 正面 25–40°／F2 侧面 80–90°，不是同一件），标 single_source、标注「回忆值」、量法未注、u 未核",
+        forbid="把回忆值当定型值：30／15／3／7／8／38×4.5／1／0.5 一律不得作为标注数值或比例尺（上游 recall-caveat §一「只能用于形制描述与命名，不能用于尺寸核定」）；"
+               "檐宽 7.5 cm 是原文自己声明「不入量目」的推算，禁画禁标；"
+               "60 道褶不得画成可数的 60 条（按密度关系示意，不点条数）；"
+               "篾环的编织法、辫子的编法、葵花／孔雀的纹样细节（原文未述，一律留白）；"
+               "把两帧当同一顶做对称推演；四视图全套（器物级不成立）",
         figure="局部有锚点图（partial_visible，部件级）",
-        note="部件级。角度带是全库写得最实的一处（耳位＋鼻尖双依据）"),
+        note="部件级。角度带是全库写得最实的一处（耳位＋鼻尖双依据）。本轮 ③ 由成套组增厚（两层结构／篾环衬／两道辫子／固定法），**级别不变**——① 仍受帧约束，② 仍是单源且量法未注。B-3 读法下这批数更不能变成比例表。"),
     "b-heqing-head-scarf": dict(
         evidence="E-P019（正面近景 C）、E-P010（严格侧面，实物卸下平放 B）、E-P009／E-P011（背面，两名对象 B）、E-P067（黑巾群像 B）、E-P061（白头巾劳作 B）；IC01 1 尺 2 寸≈40 cm；R20-007/008/009",
         missing="① 同一件的正＋侧（现为多对象合成）；② 的第二源（IC01 两文同一象征公式，只计 1 份）",
@@ -384,10 +425,14 @@ OPEN = {
 # ---------------------------------------------------------------- 输出
 MATRIX_COLS = ["cell_id", "branch_id", "branch_cn", "part_slot", "part_cn", "variant",
                "c1_prev", "c1", "c1_change", "c1_basis", "c1_basis_src",
-               "c2", "c2_basis", "c2_source", "c3", "c3_basis",
+               "c2", "c2_basis", "c2_source", "c2_group", "c3", "c3_basis",
                "met", "band", "level", "open",
                "c1_alt", "level_alt", "open_alt",
                "summary", "upstream"]
+
+DN_METRIC_COLS = ["dn_id", "component", "cell_id", "quote_row", "book_page", "source",
+                  "measures_orig", "quant_kind", "measure_method_note",
+                  "main_dim", "usable_in_drawing", "note"]
 
 TWO_COLS = ["cell_id", "branch_id", "branch_cn", "part_slot", "part_cn", "variant",
             "c1_strict", "level_strict", "open_strict",
@@ -415,13 +460,13 @@ FIX = {
     "b-diannan-head-scarf": ("①②③", "v1 无任何证据格（术语有、档案无）", "补一组实拍＋一条逐部件文本＋一次实量", "能补·出门实量", "自始缺格"),
     "b-diannan-head-roundcap": ("①②③", "无证据格", "同上", "能补·出门实量", "自始缺格；C06 已裁定「盘盘帽／土锅帽同名异物」，勿混"),
     "b-diannan-head-tiger": ("①②③", "无证据格", "同上", "能补·出门实量", "童帽档，与本册主档不同变体"),
-    "b-diannan-top": ("①②", "4 张实拍全在头饰；IC11 明写「甸南无绝对袖长」，15 是两件之差、24 是袖口宽",
-                      "补一组全身＋部件近景（G17）；衣长实量", "能补·出门实量", "③ 是全库最厚的九格之一，救不了 ①②"),
-    "b-diannan-apron": ("①", "②③ 已齐；① 是一帧都没有——围腰只在文本里，94 幅中不可逐图判",
+    "b-diannan-top": ("①②", "4 张实拍全在头饰；DN-02/03/04 只有局部数（站领 2／肩窝 33 口径不明／袖口宽 24／袖套 22×25／花边宽），无衣长、无胸围、无下摆宽——「有局部数、无主尺寸」",
+                      "补一组全身＋部件近景（G17）；衣长（或胸围／下摆宽）带尺实量", "能补·出门实量", "③ 是全库最厚的九格之一（成套组把三件套的部位／材质／颜色全写到了），救不了 ①②"),
+    "b-diannan-apron": ("①", "②③ 已齐且 ③ 本轮由成套组增厚（长／上口／下口＋两侧直镶＋把手＋腰带＋方巾成套结构句）；① 是一帧都没有——围腰只在文本里，94 幅中不可逐图判",
                         "补一张围腰本体帧（正＋侧），即可由「空白」升为「区间」，本格当场成部件级",
-                        "能补·出门实拍（一张即可）", "**全库离开画最近的一格**：只差一张图，不缺数也不缺文"),
-    "b-diannan-trouser": ("①②", "IC13 只给束口位置 8–10／10 cm，不是裤长；甸南裤长为 0", "裤长实量＋裤帧", "能补·出门实量", "有数但量的是别的量"),
-    "b-diannan-shoe": ("①②", "IC20 的 22 cm 属大理沙坪；甸南鞋通长 0，只有「三层牛皮／船形」定性", "鞋通长实量＋足部特写", "能补·出门实量", "别支的数不能借"),
+                        "能补·出门实拍（一张即可）", "**全库离开画最近的一格**：只差一张图，不缺数也不缺文；② 的平铺量与未注镶边只挡比例表，不挡 B 的 pass"),
+    "b-diannan-trouser": ("①②", "DN-05 只给「裤腿下口 10cm 处」——位置量不是围度；裤长／腰围／裆深／裤脚围／扎脚带规格原文列在 not_in_suit，一条都没有", "裤长实量＋裤帧", "能补·出门实量", "② 有数但量的是位置不是尺寸；③ 三项齐（黑面料＋扎脚带＋宽腰大裆）"),
+    "b-diannan-shoe": ("①②", "DN-09 只给「鞋底常用牛皮三层」——层数是计数不是尺寸；鞋长／鞋宽／鞋码／底厚全篇未给", "鞋通长实量＋足部特写", "能补·出门实量", "别支的数不能借（IC20 的 22cm 属大理沙坪）；③ 三项齐（桃红缎＋牛皮＋杏叶鞋叶）"),
 
     "b-zhoucheng-head-scarf": ("①", "②③ 齐；① 缺正面锚点（E-P045/046 斜侧、E-P047 背面，无正面、无严格侧）",
                                "补一张正面头帕近景，① 即由空白变区间，本格转部件级", "能补·一次拍摄",
@@ -487,6 +532,75 @@ FIX = {
 }
 
 
+# ---------------------------------------------------------------- 甸南成套组量目台账
+# 上游 dn-suit.csv 的 measures 列**原样搬入**（一字不改），本表只加"量的是什么 / 量法注没注 /
+# 是不是主尺寸 / 画的时候能不能用"四列判断。② 需要的正是这四列——B 的 ② 问的是"有没有可用数值"，
+# 可用不可用取决于量的是不是主尺寸、量法注没注，而不取决于有几篇文章说了同一个数。
+DN_META = {
+    "DN-01": dict(cell_id="b-diannan-head-cap", main_dim="是（檐径／口径／厚三项都是主尺寸）",
+                  quant_kind="直径／厚度／长宽／计数（60 道褶）",
+                  usable="可作结构关系（两层、篾环夹层、两道辫子的宽窄比）；不得作标注值或比例尺",
+                  note="量法全未注（内径／外径、含不含镶边与褶）；檐宽 7.5cm 是原文自己声明不入量目的推算"),
+    "DN-02": dict(cell_id="b-diannan-top", main_dim="无（本件未给任何尺寸）",
+                  quant_kind="无（只有「五色」颜色数）",
+                  usable="无（无尺寸可画，只能画「五色花边叠接」这一层做法）",
+                  note="衬衣只给袖口做法；长度、领型、襟式、面料、颜色原文均未提"),
+    "DN-03": dict(cell_id="b-diannan-top", main_dim="否（无衣长；15 是两件之差，不是袖长）",
+                  quant_kind="差值／宽度／配套件尺寸／花边宽度",
+                  usable="只可作结构关系（袖比衬衣短、袖套套于袖外、花边四道宽窄次序）；不作标注值",
+                  note="「齐大腿中部」是相对位置不是绝对长；袖套 22×25 未注围还是筒"),
+    "DN-04": dict(cell_id="b-diannan-top", main_dim="否（站领高与肩窝都不是衣身主尺寸）",
+                  quant_kind="领高／肩窝（口径不明）",
+                  usable="只可作结构关系（大镶滚＋窄站领＋超大肩窝的宽窄对比）；不作标注值",
+                  note="「肩窝 33」未注是肩宽、肩窝围还是两肩点距——口径不明，照录不推"),
+    "DN-05": dict(cell_id="b-diannan-trouser", main_dim="否（10cm 是位置量，不是围度）",
+                  quant_kind="位置量（自裤脚向上）",
+                  usable="只可作结构关系（扎脚带束在下口以上一小段、裤形宽腰大裆）；不作标注值",
+                  note="裤长／腰围／裆深／裤脚围／扎脚带规格原文全未提"),
+    "DN-06": dict(cell_id="b-diannan-apron", main_dim="是（长、上口、下口三项都是主尺寸）",
+                  quant_kind="平铺直线长宽",
+                  usable="可作结构关系（上口与长同值／下口明显外张成梯形／两侧镶边占宽比例）；不作标注值",
+                  note="未注是否含镶边、是否含褶；「长与上口同为 72」为原文并列给值，不作笔误处理"),
+    "DN-07": dict(cell_id="b-diannan-apron", main_dim="否（把手与腰带是配件）",
+                  quant_kind="长宽（把手／腰带）",
+                  usable="只可作结构关系（双层把手比腰带宽而短、系时不紧束）；不作标注值",
+                  note="「不紧束」是系法不是尺寸，且是对周城「紧紧束起」的直接反证"),
+    "DN-08": dict(cell_id="b-diannan-apron", main_dim="否（方巾是佩饰，边长不是围腰主尺寸）",
+                  quant_kind="边长／缘须长",
+                  usable="只可作结构关系（对角叠成三角、别于围腰左上、缘须宽于缝份）；不作标注值",
+                  note="别法（针别还是系别）未提"),
+    "DN-09": dict(cell_id="b-diannan-shoe", main_dim="否（三层是层数，不是厚度或长宽）",
+                  quant_kind="层数（计数）",
+                  usable="只可作结构关系（三层底的层叠、船形轮廓、杏叶鞋叶位置）；不作标注值",
+                  note="鞋长／鞋宽／鞋码／底厚原文全未给——这是 ② 在本格仍为空白的唯一原因"),
+    "DN-10": dict(cell_id="（无格：首饰不在 5 部件轴内）", main_dim="否（丝径与链长都不是服饰主尺寸）",
+                  quant_kind="线径／成形直径／链长／条数",
+                  usable="不入本轮网格；首饰件不与服饰件合并计格",
+                  note="10 件里只有这一件落在 5 部件轴之外，本轮不为它新开格（避免悄悄把 51 格变 52 格）"),
+}
+
+
+def load_dn_suit():
+    """读上游 dn-suit.csv（measures 原样）与 passages.csv（书页／原句行号）。只读。"""
+    with open(DN_SUIT, encoding="utf-8-sig", newline="") as f:
+        suit = list(csv.DictReader(f))
+    with open(DN_PASSAGES, encoding="utf-8-sig", newline="") as f:
+        pas = {r["row_id"]: r for r in csv.DictReader(f)}
+    out = []
+    for r in suit:
+        q = r["quote_row"]
+        assert q in pas, "dn-suit 的 quote_row %s 在 passages.csv 里找不到" % q
+        m = DN_META[r["dn_id"]]
+        out.append(dict(
+            dn_id=r["dn_id"], component=r["component"], cell_id=m["cell_id"],
+            quote_row=q, book_page=pas[q]["book_page"],
+            source="WS-H03《鹤庆文史资料》第3辑·谢嘉槐 1994（回忆年 1940s）·evidence_grade %s" % pas[q]["evidence_grade"],
+            measures_orig=r["measures"], quant_kind=m["quant_kind"],
+            measure_method_note=r["measure_method"],
+            main_dim=m["main_dim"], usable_in_drawing=m["usable"], note=m["note"]))
+    return out
+
+
 def build():
     chk = load_checklist()
     ids = {c["cell_id"] for c in C}
@@ -507,6 +621,7 @@ def build():
 
     for c in C:
         c.setdefault("c2_src", "—")
+        c.setdefault("c2_group", "—")
         bcn = dict(BRANCHES)[c["branch"]]
         c["branch_cn"] = bcn
         c["met"] = sum(1 for k in ("c1", "c2", "c3") if c[k] == "pass")
@@ -587,6 +702,13 @@ def build():
         w.writeheader()
         w.writerows(two)
 
+    # ---- 甸南成套组量目台账（第三轮）
+    dn_rows = load_dn_suit()
+    with open(os.path.join(HERE, "b-diannan-metrics.csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=DN_METRIC_COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(dn_rows)
+
     alt_rows = []
     ALT_TEXT = {
         "b-zhoucheng-head-crown": dict(
@@ -614,10 +736,10 @@ def build():
         w.writeheader()
         w.writerows(alt_rows)
 
-    return rows, open_rows, blocked_rows, two, alt_rows
+    return rows, open_rows, blocked_rows, two, alt_rows, dn_rows
 
 
-def check(rows, open_rows, blocked_rows, two, alt_rows):
+def check(rows, open_rows, blocked_rows, two, alt_rows, dn_rows):
     errs = []
 
     def need(cond, msg):
@@ -703,6 +825,37 @@ def check(rows, open_rows, blocked_rows, two, alt_rows):
     need(len([r for r in rows if r["c3"] == "pass"]) == 16, "③ 通过格 %d≠16" % len([r for r in rows if r["c3"] == "pass"]))
     need(len([r for r in rows if r["c2"] != "blank"]) == 11, "② 有数格 %d≠11" % len([r for r in rows if r["c2"] != "blank"]))
 
+    # 9 第三轮：甸南成套组 = 1 个来源组，不得变成 10 条独立源；格数/级别一格不动
+    need(len(dn_rows) == 10, "dn-suit 行数 %d≠10" % len(dn_rows))
+    need([r["dn_id"] for r in dn_rows] == ["DN-%02d" % i for i in range(1, 11)], "dn_id 序列异常")
+    dn_cells = [r["cell_id"] for r in dn_rows]
+    need(dn_cells.count("（无格：首饰不在 5 部件轴内）") == 1, "dn-suit 里应有且仅有 1 件（首饰）不入格")
+    in_cell = [c for c in dn_cells if c.startswith("b-")]
+    need(sorted(set(in_cell)) == ["b-diannan-apron", "b-diannan-head-cap", "b-diannan-shoe",
+                                  "b-diannan-top", "b-diannan-trouser"],
+         "dn-suit 落到的格集合异常：%s" % sorted(set(in_cell)))
+    for r in dn_rows:
+        need(bool(r["measures_orig"].strip()), "%s 的量目是空的" % r["dn_id"])
+        # 量目台账里不得出现任何"独立源""第二源"一类措辞（成套组=1 个来源组）
+        for bad in ("独立源", "第二源", "真双源"):
+            need(bad not in r["usable_in_drawing"] and bad not in r["note"],
+                 "%s 的台账里出现「%s」，成套组不得被拆成独立源" % (r["dn_id"], bad))
+    dn5 = [r for r in rows if r["branch_id"] == "diannan"
+           and r["cell_id"] in in_cell]
+    need(len(dn5) == 5, "甸南落格数 %d≠5" % len(dn5))
+    for r in dn5:
+        need(r["c2_source"] in ("单源", "—"),
+             "%s 的 ② 源被记成 %s——成套组不得升为双源" % (r["cell_id"], r["c2_source"]))
+        need("一套 10 件" in r["c2_group"], "%s 的 c2_group 未写明「一套 10 件＝1 个来源组」" % r["cell_id"])
+        need(r["c3"] == "pass", "%s 的 ③ 应为 pass（三项齐）" % r["cell_id"])
+    # 级别一格不动：甸南只有 head-cap 开画，且仍是部件级
+    dn_open = [r for r in open_rows if r["branch_id"] == "diannan"]
+    need([r["cell_id"] for r in dn_open] == ["b-diannan-head-cap"], "甸南开画格异常")
+    need(dn_open[0]["level"] == "部件级", "甸南盘盘帽级别≠部件级")
+    # ① 不受文本影响：甸南五格的 ① 与上游 c1_after 一致（已在上文逐格断言），此处只再确认 head-cap 仍是 band
+    need(next(r for r in rows if r["cell_id"] == "b-diannan-head-cap")["c1"] == "band",
+         "甸南盘盘帽 ① 被文本带跑了（应为 band）")
+
     return errs
 
 
@@ -710,18 +863,19 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="写完再跑断言")
     a = ap.parse_args()
-    rows, op, bl, two, alt = build()
-    print("OK b-cell-matrix %d 行 / b-open-list %d 行 / b-blocked %d 行 / b-two-readings %d 行 / b-alt-open-list %d 行"
-          % (len(rows), len(op), len(bl), len(two), len(alt)))
+    rows, op, bl, two, alt, dn = build()
+    print("OK b-cell-matrix %d 行 / b-open-list %d 行 / b-blocked %d 行 / b-two-readings %d 行 / "
+          "b-alt-open-list %d 行 / b-diannan-metrics %d 行"
+          % (len(rows), len(op), len(bl), len(two), len(alt), len(dn)))
     if a.check:
-        errs = check(rows, op, bl, two, alt)
+        errs = check(rows, op, bl, two, alt, dn)
         if errs:
             print("FAIL")
             for e in errs:
                 print("  -", e)
             return 1
         print("OK 断言全过：51 格 / ① 0-7-44 / 主算开 4 格(器物级 0·部件级 4) / alt 开 4 格(器物级 1) / "
-              "卡 47 / 3 支 / 单源 4 真双源 0 / 整套级 0")
+              "卡 47 / 3 支 / 单源 4 真双源 0 / 整套级 0 / 甸南成套组 10 件=1 来源组")
     return 0
 
 
