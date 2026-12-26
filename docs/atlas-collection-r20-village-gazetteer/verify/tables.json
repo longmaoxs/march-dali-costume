@@ -1,0 +1,49 @@
+{
+  "sources": 16,
+  "source_access": {
+    "full_scan": 1,
+    "paid": 3,
+    "toc_only": 4,
+    "news_only": 1,
+    "print_only": 2,
+    "platform_no_village": 2,
+    "policy_only": 2,
+    "article_only": 1
+  },
+  "sp_rows": 15,
+  "sp_net_new": 12,
+  "sp_dup": 3,
+  "sp_category": {
+    "服饰": 7,
+    "数量": 6,
+    "族属": 2
+  },
+  "sp_level": {
+    "村": 15
+  },
+  "sp_villages": [
+    "周城"
+  ],
+  "villages": 10,
+  "village_status": {
+    "read_out": 1,
+    "catalog_only": 1,
+    "toc_only": 1,
+    "paid": 1,
+    "print_only": 1,
+    "none": 5
+  },
+  "no_access": 11,
+  "no_access_status": {
+    "paid": 3,
+    "print_only": 2,
+    "news_only": 1,
+    "platform_no_village": 2,
+    "unreachable": 1,
+    "absent": 2
+  },
+  "problems": [],
+  "strict": 0,
+  "publishable": 0,
+  "net_new_images": 0
+}

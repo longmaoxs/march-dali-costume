@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R20 村志／乡镇志 · 检索报告</title>
+<style>
+:root{--ink:#1b1b1b;--mut:#666;--line:#d8d2c4;--bg:#faf7f0;--acc:#8c1d1d}
+*{box-sizing:border-box}
+body{margin:0;padding:32px 24px 64px;background:var(--bg);color:var(--ink);
+ font:16px/1.7 "Songti SC","Noto Serif SC",serif;max-width:1180px;margin:0 auto}
+h1{font-size:28px;line-height:1.3;margin:0 0 4px;letter-spacing:.04em}
+.sub{color:var(--mut);font-size:14px;margin-bottom:28px}
+h2{font-size:20px;margin:44px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+p{margin:10px 0}
+.kpis{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 8px}
+.kpi{flex:1 1 150px;border:1px solid var(--line);background:#fff;padding:12px 14px}
+.kpi b{display:block;font-size:24px;line-height:1.2}
+.kpi span{font-size:13px;color:var(--mut)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f2ece0;font-weight:600;white-space:nowrap}
+td.q{min-width:320px}
+td.nw{white-space:nowrap}
+.q-table td{min-width:74px}
+.tag{display:inline-block;font-size:12px;padding:1px 6px;border:1px solid var(--line);color:var(--mut)}
+.note{font-size:13px;color:var(--mut)}
+@media (max-width:430px){body{padding:20px 14px 48px}h1{font-size:22px}}
+</style></head><body>
+<h1>村志、乡镇志、自然村简志</h1>
+<div class="sub">大理白族自治州 · R20 新源类试点 · 2026-12-26 · 分支 <code>atlas-r20-film</code> ·
+ 手机端表格可横向滑动</div>
+
+<div class="kpis">
+  <div class="kpi"><b>16</b><span>盘点出版物／平台</span></div>
+  <div class="kpi"><b>1</b><span>读到正文</span></div>
+  <div class="kpi"><b>15</b><span>原句（净新 12）</span></div>
+  <div class="kpi"><b>7</b><span>服饰句</span></div>
+  <div class="kpi"><b>6</b><span>定量句</span></div>
+  <div class="kpi"><b>1</b><span>落村（周城）</span></div>
+  <div class="kpi"><b>11</b><span>读不到</span></div>
+  <div class="kpi"><b>0</b><span>净新图幅</span></div>
+</div>
+<p class="note">strict = 0，publishable = 0；只用 evidence_grade。唯一可读来源与前批 LS06 同源（dup），
+本批取的是前批未取的「服饰」章节，故句子净新、来源不净新。</p>
+
+<h2>一、来源台账 · gazetteer-sources.csv</h2>
+<div class="scroll"><table class="q-table"><thead><tr><th>id</th><th>名称</th><th>层级</th><th>地点</th><th>出版方</th><th>年份</th><th>可达状态</th></tr></thead><tbody><tr><td class="nw">GZ01</td><td>云南大理周城志稿</td><td class="nw">村（行政村）</td><td>大理市喜洲镇周城村</td><td>自印（中国人民大学历史系）</td><td class="nw">1985</td><td class="nw">full_scan</td></tr>
+<tr><td class="nw">GZ02</td><td>挖色镇志</td><td class="nw">乡镇</td><td>大理市挖色镇</td><td>团结出版社</td><td class="nw">2021（版权页记 2020）</td><td class="nw">paid</td></tr>
+<tr><td class="nw">GZ03</td><td>剑川沙溪古镇二十年图志</td><td class="nw">乡镇</td><td>剑川县沙溪镇</td><td>方志出版社</td><td class="nw">2021-12</td><td class="nw">toc_only</td></tr>
+<tr><td class="nw">GZ04</td><td>金星村志</td><td class="nw">村</td><td>大理市（乡镇待核）</td><td>版权页未详（ISBN 为 962 段）</td><td class="nw">2004</td><td class="nw">paid</td></tr>
+<tr><td class="nw">GZ05</td><td>大波那村志</td><td class="nw">村</td><td>祥云县（乡镇待核）</td><td>云南民族出版社</td><td class="nw">2008</td><td class="nw">paid</td></tr>
+<tr><td class="nw">GZ06</td><td>温泉村志</td><td class="nw">村</td><td>南涧县拥翠乡温泉村</td><td>未详（自筹出版）</td><td class="nw">2025</td><td class="nw">news_only</td></tr>
+<tr><td class="nw">GZ07</td><td>中国名村·云南诺邓（书目写作「邓诺」）</td><td class="nw">村</td><td>云龙县诺邓村</td><td>知识产权出版社</td><td class="nw">2014—2017</td><td class="nw">print_only</td></tr>
+<tr><td class="nw">GZ08</td><td>中国名镇·云南喜洲</td><td class="nw">乡镇</td><td>大理市喜洲镇</td><td>知识产权出版社</td><td class="nw">2014</td><td class="nw">print_only</td></tr>
+<tr><td class="nw">GZ09</td><td>中国名镇·云南沙溪</td><td class="nw">乡镇</td><td>剑川县沙溪镇</td><td>知识产权出版社</td><td class="nw">2017</td><td class="nw">toc_only</td></tr>
+<tr><td class="nw">GZ10</td><td>中国名镇·云南凤羽镇</td><td class="nw">乡镇</td><td>洱源县凤羽镇</td><td>知识产权出版社</td><td class="nw">2014—2017</td><td class="nw">toc_only</td></tr>
+<tr><td class="nw">GZ11</td><td>中国名镇·云南州城</td><td class="nw">乡镇</td><td>宾川县州城镇</td><td>知识产权出版社</td><td class="nw">2014—2017</td><td class="nw">toc_only</td></tr>
+<tr><td class="nw">GZ12</td><td>云南数字方志馆</td><td class="nw">平台（省志／州县志／其他志书）</td><td>全省</td><td>云南省地方志编纂委员会办公室</td><td class="nw">2020 上线</td><td class="nw">platform_no_village</td></tr>
+<tr><td class="nw">GZ13</td><td>云南古籍数字图书馆</td><td class="nw">平台（古籍）</td><td>全省</td><td>云南省图书馆</td><td class="nw">—</td><td class="nw">platform_no_village</td></tr>
+<tr><td class="nw">GZ14</td><td>中国名村志文化工程实施方案（2022 修订）</td><td class="nw">制度</td><td>全国</td><td>中国方志网</td><td class="nw">2022</td><td class="nw">policy_only</td></tr>
+<tr><td class="nw">GZ15</td><td>承续乡土文化促进乡村振兴——德宏州《大寨村志》编纂出版纪实</td><td class="nw">村（他州参照）</td><td>德宏州太平镇大寨村</td><td>云南省地方志编纂委员会办公室</td><td class="nw">2022</td><td class="nw">article_only</td></tr>
+<tr><td class="nw">GZ16</td><td>大理白族自治州第三轮志书编纂工作启动</td><td class="nw">制度（州）</td><td>大理州 12 县市</td><td>中国方志网</td><td class="nw">2026-11</td><td class="nw">policy_only</td></tr>
+</tbody></table></div>
+
+<h2>二、服饰／族属／数量原句 · sentence-passages.csv</h2>
+<p class="note">定量句的 <code>dup_of</code> 指回母句，避免把一句数成两处；尺值一律不折算。</p>
+<div class="scroll"><table class="q-table"><thead><tr><th>id</th><th>村</th><th>来源</th><th>书页</th><th>原句</th><th>类</th><th>层级</th><th>定量值</th><th>单位</th></tr></thead><tbody><tr><td class="nw">SP20-01</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">102（PDF 109）</td><td>衣对襟汗褂或中山装，青年小伙子则喜欢穿西装革履，只有到节庆日（如绕三灵会时）才穿民族服装。内穿白衬衣一件，外披黑白、兰色于襟褂子三至五件（布纽扣三个一对，约四对），外套黑领褂一件，头上打白布包头（长二丈四尺，宽二尺，两头绣花，吊有玻璃圆珠，）大短裤一条（裤管约八至九寸）腿上打的是绣花绑腿（白布），系绣花拖鬃裤带，脚穿扎满红绒珠的芝麻草鞋（花线做的，有各种颜色的花草鞋），又称“凤凰头鞋”。</td><td class="nw">服饰</td><td class="nw">村</td><td class="nw"></td><td class="nw"></td></tr>
+<tr><td class="nw">SP20-02</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">102（PDF 109）</td><td>头上打白布包头（长二丈四尺，宽二尺，两头绣花，吊有玻璃圆珠，）</td><td class="nw">数量</td><td class="nw">村</td><td class="nw">24／2</td><td class="nw">尺（长／宽）</td></tr>
+<tr><td class="nw">SP20-03</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">102（PDF 109）</td><td>大短裤一条（裤管约八至九寸）</td><td class="nw">数量</td><td class="nw">村</td><td class="nw">8—9</td><td class="nw">寸（裤管）</td></tr>
+<tr><td class="nw">SP20-04</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">102（PDF 109）</td><td>外披黑白、兰色于襟褂子三至五件（布纽扣三个一对，约四对）</td><td class="nw">数量</td><td class="nw">村</td><td class="nw">3—5</td><td class="nw">件（褂子）</td></tr>
+<tr><td class="nw">SP20-05</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">102（PDF 109）</td><td>这里的妇女服饰还一直保持着本民族的传统装束，她们除了戴耳环、头簪、银链子、玉手镯、戒指等饰品外，最突出的就是头上的装束和围腰的变化，根据她们的服饰打扮可以判断出女人的大概年龄。</td><td class="nw">族属</td><td class="nw">村</td><td class="nw"></td><td class="nw"></td></tr>
+<tr><td class="nw">SP20-06</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">103（PDF 110）</td><td>女性从老到少一律都系围腰，少女们喜欢把围腰盖至膝盖以上，即恰到好处地显示少女的青春朝气又衬出女性柔美的体态。围腰带子用漂白布缝制，在围带上及边脚上还要用白丝线，绣上花样，如福寿花、万字花、石榴花、蝴蝶花、蜜蜂采图案。中年妇女的围腰则过膝，色彩由暖色转向冷色，花色由繁变简，不再象少女们那样浓艳耀目。老年妇女的围腰更长，一直没过小腿，而且是黑色或兰色。</td><td class="nw">服饰</td><td class="nw">村</td><td class="nw"></td><td class="nw"></td></tr>
+<tr><td class="nw">SP20-07</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">103（PDF 110）</td><td>然后用一条很宽的几尺长的束腰带，将腰部紧紧束起，再系上围腰。</td><td class="nw">数量</td><td class="nw">村</td><td class="nw">几尺</td><td class="nw">尺（长，未给数）</td></tr>
+<tr><td class="nw">SP20-08</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">103（PDF 110）</td><td>结婚后的妇女则是另一种发式。他们把头发分成三瓣，盘在后脑上成为挽髻，梳成皇后头，绾以鬃子或缠以黑色包头帕。</td><td class="nw">服饰</td><td class="nw">村</td><td class="nw"></td><td class="nw"></td></tr>
+<tr><td class="nw">SP20-09</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">103（PDF 110）</td><td>解放前中青年妇女的坎肩上缝花边，裤脚上也缝花边四串，裤子一般是红、绿色，老年妇女的衣服、裤管都较大，颜色不鲜，一般为兰、黑色。现在妇女的裤子与汉族妇女一样。</td><td class="nw">服饰</td><td class="nw">村</td><td class="nw"></td><td class="nw"></td></tr>
+<tr><td class="nw">SP20-10</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">103（PDF 110）</td><td>定婚的女孩或已经结了婚的妇女则在右边裤子上拴一串银的鱼骨，或三条、五条不限，左手腕戴一只玉镯，这些都标志着她们已有了人家或结了婚了。</td><td class="nw">服饰</td><td class="nw">村</td><td class="nw"></td><td class="nw"></td></tr>
+<tr><td class="nw">SP20-11</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">69（PDF 76）</td><td>穿着方面：过去，人们还需要穿相当数量的自制土布服装，现在，已绝大部份购置衣料和成衣，用于穿著的费用大大增加。服装的质地也从过去的布质面料转为化纤、毛料等。在服装样式上也有所变化：男子已不单纯穿中山装，而是热衷于西服、猎装、花格衫、牛仔裤等。</td><td class="nw">服饰</td><td class="nw">村</td><td class="nw"></td><td class="nw"></td></tr>
+<tr><td class="nw">SP20-12</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">69（PDF 76）</td><td>据调查，一件白族女装的造价相当于同等面料汉族服装的三倍到四倍。与服装相应的头饰和手饰也更加丰富，价格也更昂贵。</td><td class="nw">数量</td><td class="nw">村</td><td class="nw">3—4</td><td class="nw">倍（造价／同料汉装）</td></tr>
+<tr><td class="nw">SP20-13</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">70（PDF 77）</td><td>周城妇女的一双玉手镯价格最贵的可达2500元—2800元。另外白族妇女改穿时装的也越来越多，一般青年妇女都有时装，她们经常换着穿。</td><td class="nw">数量</td><td class="nw">村</td><td class="nw">2500—2800</td><td class="nw">元（一双玉手镯）</td></tr>
+<tr><td class="nw">SP20-14</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">78（PDF 85）</td><td>饭后，给姑娘送一付名叫腌鱼骨的银首饰和玉镯及其它礼物。</td><td class="nw">服饰</td><td class="nw">村</td><td class="nw"></td><td class="nw"></td></tr>
+<tr><td class="nw">SP20-15</td><td class="nw">周城</td><td class="nw">GZ01</td><td class="nw">101—102（PDF 108—109）</td><td>周城的白族男子的服饰大体与汉族相同</td><td class="nw">族属</td><td class="nw">村</td><td class="nw"></td><td class="nw"></td></tr>
+</tbody></table></div>
+
+<h2>三、逐村 · by-village.csv</h2>
+<div class="scroll"><table class="q-table"><thead><tr><th>村</th><th>县</th><th>乡镇</th><th>志书</th><th>有</th><th>可读</th><th>句</th><th>服饰</th><th>定量</th><th>层级</th><th>级</th><th>状态</th></tr></thead><tbody><tr><td class="nw">周城</td><td class="nw">大理市</td><td class="nw">喜洲镇</td><td>云南大理周城志稿（1985）</td><td class="nw">yes</td><td class="nw">yes</td><td class="nw">12</td><td class="nw">8</td><td class="nw">6</td><td class="nw">村</td><td class="nw">A</td><td class="nw">read_out</td><td>本轮唯一读到正文的村志；服饰为独立小节（第六章 二、服饰，书页 101—103）＋物质生活「穿着方面」（69—70）。源与前批 LS06 同（dup），但服饰章节前批未取句，故句子净新、来源不净新</td></tr>
+<tr><td class="nw">喜洲</td><td class="nw">大理市</td><td class="nw">喜洲镇</td><td>中国名镇·云南喜洲（2014）；另有《大理喜洲翔龙村张氏族谱》等族谱见文</td><td class="nw">yes</td><td class="nw">no</td><td class="nw">0</td><td class="nw">0</td><td class="nw">0</td><td class="nw">镇</td><td class="nw">C</td><td class="nw">catalog_only</td><td>名镇卷为「丛书」非志体，纸本无电子正文</td></tr>
+<tr><td class="nw">沙溪</td><td class="nw">剑川县</td><td class="nw">沙溪镇</td><td>剑川沙溪古镇二十年图志（2021）；中国名镇·云南沙溪（2017）</td><td class="nw">yes</td><td class="nw">no</td><td class="nw">0</td><td class="nw">0</td><td class="nw">0</td><td class="nw">镇</td><td class="nw">B</td><td class="nw">toc_only</td><td>两部都有目录可读，服饰最可能落在图志第八章第一节「民风民俗」或名镇卷「风俗习惯」</td></tr>
+<tr><td class="nw">挖色</td><td class="nw">大理市</td><td class="nw">挖色镇</td><td>挖色镇志（2021）</td><td class="nw">yes</td><td class="nw">no</td><td class="nw">0</td><td class="nw">0</td><td class="nw">0</td><td class="nw">镇</td><td class="nw">B</td><td class="nw">paid</td><td>16 篇 46 章，2022-07 出版发布会；正文只在付费库与纸本</td></tr>
+<tr><td class="nw">诺邓</td><td class="nw">云龙县</td><td class="nw">诺邓镇（果郎）</td><td>中国名村·云南诺邓（2014—2017）</td><td class="nw">yes</td><td class="nw">no</td><td class="nw">0</td><td class="nw">0</td><td class="nw">0</td><td class="nw">村</td><td class="nw">C</td><td class="nw">print_only</td><td>内容提要写明含「风俗大观」；无正文。书目页把村名写作「邓诺」，按原样记</td></tr>
+<tr><td class="nw">双廊</td><td class="nw">大理市</td><td class="nw">双廊镇</td><td>—</td><td class="nw">no</td><td class="nw">no</td><td class="nw">0</td><td class="nw">0</td><td class="nw">0</td><td class="nw">—</td><td class="nw">—</td><td class="nw">none</td><td>以「双廊＋志／村史／文史资料」检索，未见任何村志或镇志出版物；属「查过没有」，不是「读不到」</td></tr>
+<tr><td class="nw">萂村</td><td class="nw">宾川县</td><td class="nw">大营镇</td><td>—</td><td class="nw">no</td><td class="nw">no</td><td class="nw">0</td><td class="nw">0</td><td class="nw">0</td><td class="nw">—</td><td class="nw">—</td><td class="nw">none</td><td>检索只回《宾川州志》《鸡足山志》等旧志扫描，无萂村村志</td></tr>
+<tr><td class="nw">沙坪</td><td class="nw">未核</td><td class="nw">未核</td><td>—</td><td class="nw">no</td><td class="nw">no</td><td class="nw">0</td><td class="nw">0</td><td class="nw">0</td><td class="nw">—</td><td class="nw">—</td><td class="nw">none</td><td>村籍（县／镇）未取得原文依据，按纪律不推；同名的沙坪村在州内不止一处，本轮不立论</td></tr>
+<tr><td class="nw">甸南</td><td class="nw">鹤庆县</td><td class="nw">甸南镇</td><td>—</td><td class="nw">no</td><td class="nw">no</td><td class="nw">0</td><td class="nw">0</td><td class="nw">0</td><td class="nw">—</td><td class="nw">—</td><td class="nw">none</td><td>甸南新娘装是州内知名形制，但检索未见甸南镇志或村志；只有州政府「白族服饰」网页散文（非志体，不进表）</td></tr>
+<tr><td class="nw">梨园</td><td class="nw">未核</td><td class="nw">未核</td><td>—</td><td class="nw">no</td><td class="nw">no</td><td class="nw">0</td><td class="nw">0</td><td class="nw">0</td><td class="nw">—</td><td class="nw">—</td><td class="nw">none</td><td>「梨园」在州内同名村不止一处，未见村志；不按县名推村名</td></tr>
+</tbody></table></div>
+
+<h2>四、读不到 · no-access.csv</h2>
+<div class="scroll"><table class="q-table"><thead><tr><th>id</th><th>条目</th><th>地点</th><th>年</th><th>何处见到</th><th>读不到的原因</th><th>试过什么</th><th>状态</th></tr></thead><tbody><tr><td class="nw">NA20-01</td><td>挖色镇志</td><td>大理市挖色镇</td><td class="nw">2021</td><td>历史仓库 lscangku.com 书目页</td><td>付费（PDF ¥17）＋纸本</td><td>书目页、内容简介、出版新闻（大理融媒 2022-07-30）</td><td class="nw">paid</td></tr>
+<tr><td class="nw">NA20-02</td><td>剑川沙溪古镇二十年图志</td><td>剑川县沙溪镇</td><td class="nw">2021</td><td>国家出版发行信息平台 书目百科</td><td>纸本（孔网 ¥456.87），无电子正文</td><td>全目录、内容提要、孔网书页</td><td class="nw">print_only</td></tr>
+<tr><td class="nw">NA20-03</td><td>金星村志</td><td>大理市</td><td class="nw">2004</td><td>历史仓库 lscangku.com 书目页</td><td>付费＋需站点账号</td><td>书目页、凡例</td><td class="nw">paid</td></tr>
+<tr><td class="nw">NA20-04</td><td>大波那村志</td><td>祥云县</td><td class="nw">2008</td><td>历史仓库 lscangku.com 书目页</td><td>付费＋纸本</td><td>书目页、章节目录</td><td class="nw">paid</td></tr>
+<tr><td class="nw">NA20-05</td><td>温泉村志</td><td>南涧县拥翠乡温泉村</td><td class="nw">2025</td><td>《大理日报》2025-11-26 第 7 版</td><td>只有出版消息，无正文、无篇目</td><td>报纸正文（消息全文）、县融媒转载</td><td class="nw">news_only</td></tr>
+<tr><td class="nw">NA20-06</td><td>中国名村·云南诺邓／中国名镇·云南喜洲／沙溪／凤羽镇／州城（丛书 5 册）</td><td>云龙、大理、剑川、洱源、宾川</td><td class="nw">2014—2017</td><td>知识产权出版社书目页、馆藏 OPAC</td><td>纸本；丛书非志体</td><td>内容提要、部分册目录</td><td class="nw">print_only</td></tr>
+<tr><td class="nw">NA20-07</td><td>云南数字方志馆全库（村志门类）</td><td>全省</td><td class="nw">2020—</td><td>dfz.yn.gov.cn/record</td><td>平台无村志／乡镇志门类；书页为逐页图像无文本层</td><td>三级目录（省志 14＋68、州县志、其他志书）</td><td class="nw">platform_no_village</td></tr>
+<tr><td class="nw">NA20-08</td><td>云南古籍数字图书馆</td><td>全省</td><td class="nw">—</td><td>msq.ynlib.cn</td><td>馆藏为古籍旧志，检索无村志</td><td>站内首页与馆藏统计（3865 部）</td><td class="nw">platform_no_village</td></tr>
+<tr><td class="nw">NA20-09</td><td>Internet Archive（archive.org）全站检索</td><td>—</td><td class="nw">—</td><td>archive.org advancedsearch</td><td>网络不可达（curl 两次 30—40 s 超时，000）</td><td>两次 GET，均连接超时</td><td class="nw">unreachable</td></tr>
+<tr><td class="nw">NA20-10</td><td>维基共享资源（Commons）其他云南村志扫描</td><td>—</td><td class="nw">—</td><td>commons.wikimedia.org API</td><td>除周城志稿外无第二部云南村志；日文 NDL 村志不属云南</td><td>依次检索 村志／SSID 云南／喜洲／双廊／诺邓／挖色／萂村 等 10 组词</td><td class="nw">absent</td></tr>
+<tr><td class="nw">NA20-11</td><td>洱源／剑川／鹤庆县政协文史资料（服饰篇）</td><td>洱源、剑川、鹤庆</td><td class="nw">—</td><td>公开检索</td><td>未见任何在线正文或篇目；检索无结果</td><td>两轮中文检索（含 pdf 词）</td><td class="nw">absent</td></tr>
+</tbody></table></div>
+
+<p class="note">403／429／验证码：本轮未遇。仅 archive.org 连接超时（000），如实记 unreachable 后停手。</p>
+</body></html>

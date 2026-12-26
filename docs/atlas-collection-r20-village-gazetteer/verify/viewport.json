@@ -1,0 +1,18 @@
+{
+  "shot-1280.png": {
+    "pageW": 1280,
+    "viewW": 1280,
+    "pageH": 5785,
+    "tables": 4,
+    "overflow": 0,
+    "hOverflow": false
+  },
+  "shot-390.png": {
+    "pageW": 390,
+    "viewW": 390,
+    "pageH": 16435,
+    "tables": 4,
+    "overflow": 4,
+    "hOverflow": false
+  }
+}
