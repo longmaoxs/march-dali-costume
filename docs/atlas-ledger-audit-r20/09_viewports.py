@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 QC = os.path.join(ROOT, "qc")
 URL = "file://" + os.path.join(ROOT, "report.html")
 VIEWPORTS = [(1280, 900, "1280"), (390, 844, "390")]
-MUST = ["1947", "1641", "306", "2286", "301", "255", "54", "426"]
+MUST = ["1947", "1640", "307", "2286", "301", "256", "54", "426"]
 
 
 def main():

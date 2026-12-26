@@ -1,5 +1,5 @@
 lane,counted,row_level_bai,bai_after,ref_after,other_after,bai_share_pct
-v4-base,1811,609,1231,305,275,68.0
+v4-base,1811,608,1230,306,275,67.9
 r20-torch,55,10,46,9,0,83.6
 r20-staged,54,25,46,7,1,85.2
 r20-benzhu-procession,36,0,36,0,0,100.0

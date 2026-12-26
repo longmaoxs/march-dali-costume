@@ -272,10 +272,13 @@ def classify(r, ledger, corpus, overrides, lane_text=None, lane_eth=None):
 
     own, corp = row_text(r, ledger, corpus, lane_text)
     # 原文直接判“非白族”的，按他族处置，不再走工艺参照
+    distrust = bool(re.search(r"旧推断|不据此|待核|存疑|未核实|未证实", own))
     if re.search(r"非白族|不属白族|非白族确认", own + " " + corp):
         return dict(tier="N3", tier_label="原文判非白族",
                     basis="限制栏/复核原文写明“非白族确认”", bucket="他族或未注")
     bai_own, other_own = ethnic_tokens(own)
+    if distrust and bai_own and not other_own:
+        bai_own = False  # 上游自认“旧推断/不据此”，不作族属依据
     bai_corp, other_corp = ethnic_tokens(corp)
     bai = bai_own or bai_corp
     others = other_own or other_corp

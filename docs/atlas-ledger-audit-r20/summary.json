@@ -13,7 +13,7 @@
       "cells": 425
     },
     "D_逐行（本轮建议）": {
-      "bai": 1641,
+      "bai": 1640,
       "cells": 426
     }
   },
@@ -22,18 +22,18 @@
     "counted": 2286,
     "old_bai_available": 1947,
     "old_definition": "计入 − kind=museum-object",
-    "new_bai_available": 1641,
-    "new_bai_strict_n1": 762,
-    "new_ref": 353,
+    "new_bai_available": 1640,
+    "new_bai_strict_n1": 761,
+    "new_ref": 354,
     "new_other": 292,
-    "delta_bai": -306,
-    "delta_bai_strict": -1185,
-    "bai_available_no_longer": 306
+    "delta_bai": -307,
+    "delta_bai_strict": -1186,
+    "bai_available_no_longer": 307
   },
   "tiers": {
-    "U2": 348,
+    "U2": 349,
     "P": 827,
-    "N1": 741,
+    "N1": 740,
     "U0": 70,
     "U1": 208,
     "N3": 66,
@@ -46,9 +46,9 @@
     "U2-ov": 13
   },
   "buckets": {
-    "工艺参照": 361,
+    "工艺参照": 362,
     "白族可用（推定）": 902,
-    "白族可用": 776,
+    "白族可用": 775,
     "他族或未注": 406
   },
   "matrix": {
@@ -391,13 +391,13 @@
       "rows_total_ac3": 344,
       "by_bucket": {
         "他族或未注": 7,
-        "白族可用": 39,
-        "工艺参照": 255
+        "白族可用": 38,
+        "工艺参照": 256
       },
       "by_action": {
         "从白族可用剔除": 7,
-        "继续计入（白族可用）": 39,
-        "降为参考不计入": 255
+        "继续计入（白族可用）": 38,
+        "降为参考不计入": 256
       },
       "by_family": {
         "": 2,
