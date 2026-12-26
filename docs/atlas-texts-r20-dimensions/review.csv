@@ -1,0 +1,16 @@
+﻿rev_id,table,check_item,result,detail
+R01,dimensions,条数,pass,81 条，id 连续 D001—D081
+R02,dimensions,三档分布,pass,明确数值 59 条；约数 13 条；相对描述 9 条
+R03,dimensions,strict / publishable,pass,strict 非 0 行 0；publishable 非 0 行 0
+R04,dimensions,原文网址齐备,pass,缺 url 行 0
+R05,dimensions,evidence_grade 只用 A/B/C,pass,分布：B 36；C 6；A 39
+R06,dimensions,约数不得计入明确数值,pass,约数词（约/左右/上下/余）出现在“明确数值”档的行：无；“左右”仅作方位义时（如 D022“左右两侧”）不计
+R07,dimensions,同物异记（冲突）,warn,D003/D004 红头绳 3丈6尺 vs 24丈；D022/D023 镶边 14 vs 16cm；D055/D056 肩窝 35 vs 33cm；D025/D026 把手宽 3 vs 3.5cm；D028/D029 飘带宽 3.5 vs 3cm；D047/D048 首道花边 4 vs 3cm；D049/D050 五道花边 0.6 vs 0.4cm；D051/D052 第三道花边 1.5 vs 1cm
+R08,dimensions,单位混杂,note,原文单位有 尺/寸/丈/幅/斤/两/cm/m 七类；未换算，一律照录 size_text 与 unit
+R09,units,条数,pass,19 条，覆盖尺/丈/寸、庹、拃、方、幅、斤两、米制
+R10,units,大理本地旧尺,gap,未检得任何一条直接说明大理地区旧尺与市尺实测关系的原文；现有均为全国性或省级口径（S17/S18/S19）
+R11,fabric-yards,条数,pass,10 条
+R12,fabric-yards,成套用布,gap,“一套新娘装需几丈布”全库 0 条；仅有周城“2.4丈为一件，可做一套男装”（F01）与河西布“2.8丈一套”（F06，非白族）
+R13,object-vs-text,条数,pass,10 条，其中实物—文本同源 3 条（O01—O03）、纯文本互校 5 条、数值并列 2 条
+R14,object-vs-text,实物尺寸可用性,warn,三条实物著录均未见原件复核；O01 宽 192 厘米未说明是否含背带展开，O03 为二手转载
+R15,全部,换算克制,pass,除 note 中标注的原文自带换算（F06 原文已给米数）外，未做任何单位换算
