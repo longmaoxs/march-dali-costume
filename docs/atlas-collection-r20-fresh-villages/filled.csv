@@ -1,0 +1,7 @@
+record_id,cell_id,county,town,village,occasion,source_sid,strict_delta,publishable_delta,evidence_grade,pixel_size,short_side,sha256_16,bytes,village_basis,sha256,dup_of,limits
+R20FV-001,V09-C1,宾川县,大营镇,萂村（黑家邑）,火把节,S18,0,0,B,8192x6144,6144,6ffeb319d7b0ccae,2286420,article_scope+caption,6ffeb319d7b0ccaedd0eab83a85ce55c9f793e0233e87917d1e27dcfc3545bcf,,原文无逐图图注，服饰归属依“文内单村专稿＋画面火把场合”推定；年龄为目视记，未标
+R20FV-002,V01-C5,大理市,挖色镇,大城村,劳作/工艺,S01,0,0,B,1000x750,750,da7b492870876843,131127,article_scope,da7b492870876843206c671ddd281956ba8eb43ce7fda43cdcc693c61e1d3c34,,无逐图图注；同源三站按一篇计，不重复计入
+R20FV-003,V01-C5,大理市,挖色镇,大城村,劳作/工艺,S01,0,0,B,1080x608,608,66c2986c24f0a3e7,147182,article_scope,66c2986c24f0a3e73e88424654539b2bcf9c441c97640ff2aa902446642c71d4,,年龄为目视区间，非原文；不得据此填年龄档结论，只记“目视”
+R20FV-004,新格：大城村×赶街/集市,大理市,挖色镇,大城村,赶街/集市,S01/S02,0,0,B,1000x750,750,e41b09bbe3d90c0c,178847,article_scope,e41b09bbe3d90c0c7cd3de604e05b74bd04e3f4354a562b584ee5d30ad14fb74,,村内赶街此前已有 2 幅（R13-023/024，sha 不同），此帧为第三幅；只增幅不加格
+R20FV-005,新格：桑岭村×表演/舞台,剑川县,金华镇,桑岭村,表演/舞台,S17,0,0,B,1280x853,853,8f7d3fb873861fb0,2497217,in_image_text,8f7d3fb873861fb042d4b34909fc90ae6d71614d62cd5e53839325795d07e145,,演出装（staged），只作配色与舞台形制参考，不得外推日常形制
+R20FV-006,新格：大达村×表演/舞台,云龙县,长新乡,大达村,表演/舞台,S23,0,0,C,1080x603,603,5cf8ba2fb1ebc21b,954710,article_scope,5cf8ba2fb1ebc21be257cdc0f3eee5b8de04c40990474552265fcf9dca871619,,戏装≠日常服饰；只记“村内演出装”，不进日常形制结论

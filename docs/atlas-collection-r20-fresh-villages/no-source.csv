@@ -1,0 +1,59 @@
+cell_id,county,village,occasion,priority_rank,priority_score,three_channel_states,reason_code,reason_detail,any_image_seen
+V01-C1,大理市,大城村,开海节,4,58,有图但图注不落村|有图但图注不落村|no_source,site_not_in_village,开海仪式在挖色码头小广场（S03），渔民稿点名海印村（S04）；大城村在镇中心东 3 公里，非湖岸作业点,是
+V02-C1,大理市,挖色村,开海节,5,58,有图但图注不落村|有图但图注不落村|no_source,caption_no_village,开海仪式场地即挖色码头，疑在本村，但原文只写“挖色码头”（S03），按规则不落村,是
+V03-C1,大理市,沙坪村,开海节,6,58,no_source|no_source|no_source,no_image_of_occasion,沙坪在罗时江入湖口，公开稿为治水与巡护（S09），无开海节作业图,否
+V04-C1,大理市,西城尾村,其他明注,7,57,no_source|有图但图注不落村|有图但图注不落村,composite_screenshot,新京报（S10）点名西城尾村老人新年照，但配图为小红书九宫格截图 1080×1080，非单幅实拍,是
+V05-C1,大理市,马久邑村,栽秧会/开秧门,8,57,no_source|no_source|no_source,caption_no_village,绕三灵四站点通稿（S46 类）只写站点与县，无“马久邑村栽秧会”图注,否
+V05-C2,大理市,马久邑村,火把节,9,57,no_source|no_source|no_source,caption_no_village,火把节通用稿只到州/镇,否
+V05-C3,大理市,马久邑村,日常,10,56,no_source|no_source|no_source,visitor_only,马久邑为环海民宿带，公开“日常”帧主体为游客/旅拍,否
+V05-C4,大理市,马久邑村,赶街/集市,11,56,no_source|no_source|no_source,market_not_in_village,村内无独立街场；赶街需到喜洲/大理古城,否
+V06-C1,大理市,城北村,本主节/接本主,12,55,有图但图注不落村|有图但图注不落村|no_source,caption_no_village,喜洲本主节稿只写喜洲镇；城北村本主庙在文中有，但无图注落村,是
+V05-C5,大理市,马久邑村,劳作/工艺,13,55,no_source|no_source|no_source,no_image_of_occasion,无劳作/工艺帧,否
+V07-C1,云龙县,诺邓村,火把节,14,55,no_source|no_source|no_source,text_only,非遗名录（S13）给“六月二十四火把节”，但无图,否
+V08-C1,剑川县,桑岭村,栽秧会/开秧门,15,55,no_source|no_source|no_source,no_image_of_occasion,无栽秧会原文或图,否
+V08-C2,剑川县,桑岭村,火把节,16,55,no_source|no_source|no_source,no_image_of_occasion,无火把节村名图注,否
+V01-C2,大理市,大城村,栽秧会/开秧门,18,55,no_source|no_source|no_source,homonym_noise,“大城村 栽秧会”全被四川岳池/甘肃甘谷/四川平武/云南昌宁同名村占据；大理市大城村无栽秧会原文,否
+V01-C3,大理市,大城村,火把节,19,55,有图但图注不落村|有图但图注不落村|no_source,caption_no_village,挖色镇火把节稿只写“各村开展”（S05）；古村落稿（S01）通篇不提火把节,是
+V10-C1,云龙县,大达村,火把节,20,55,no_source|no_source|no_source,no_image_of_occasion,火把节无村名图注；村域主角是吹吹腔,否
+V11-C1,云龙县,天池村,火把节,21,55,no_source|no_source|no_source,no_image_of_occasion,无火把节原文或图,否
+V02-C2,大理市,挖色村,栽秧会/开秧门,22,55,no_source|no_source|no_source,no_image_of_occasion,无任何“挖色村 栽秧会”原文或图,否
+V02-C3,大理市,挖色村,火把节,23,55,有图但图注不落村|no_source|no_source,text_only,上科大纪实点名“在挖色村……火把节……五个方阵”（S06），但配图为学生合影，无服饰帧；镇稿只到镇（S05）,是
+V03-C2,大理市,沙坪村,栽秧会/开秧门,24,55,no_source|no_source|no_source,no_image_of_occasion,无栽秧会原文或图,否
+V03-C3,大理市,沙坪村,火把节,25,55,no_source|no_source|no_source,no_image_of_occasion,无火把节村名图注,否
+V06-C2,大理市,城北村,婚礼/回门,26,54,no_source|no_source|no_source,no_image_of_occasion,婚礼/回门无任何原文或图,否
+V05-C6,大理市,马久邑村,其他节庆,27,54,no_source|no_source|no_source,no_image_of_occasion,“其他节庆”无村名依据,否
+V05-C7,大理市,马久邑村,表演/舞台,28,54,no_source|no_source|no_source,no_image_of_occasion,无舞台/表演帧,否
+V12-C1,大理市,古生村,其他节庆,29,54,no_source|no_source|no_source,below_400px,人民日报海外版本主节帧 400×252，短边 252<400，按门槛不取,否
+V07-C2,云龙县,诺邓村,日常,30,54,no_source|no_source|no_source,text_only,日常无图；澎湃（S14）配图为村落/盐井/火腿,否
+V07-C3,云龙县,诺邓村,赶街/集市,31,54,no_source|no_source|no_source,text_only,原文有“每月初一、十五赶大街，每月初八、二十三赶小街”（S13）——村内自有街子，但无影像,否
+V08-C3,剑川县,桑岭村,日常,32,54,no_source|no_source|no_source,below_400px,民宗网（S15）600×359、搜狐（S16）被裁 200×200；院落舞蹈帧均不合门槛,否
+V08-C4,剑川县,桑岭村,赶街/集市,33,54,no_source|no_source|no_source,no_image_of_occasion,无集市原文或图,否
+V13-C1,大理市,才村,日常,34,54,no_source|no_source|no_source,visitor_only,才村为旅拍/民宿村，公开帧主体为游客,否
+V14-C1,大理市,桃源村,日常,35,54,no_source|no_source|no_source,visitor_only,桃源码头为旅游码头，公开帧为航拍与牌坊,否
+V15-C1,大理市,河尾村,日常,36,54,no_source|no_source|no_source,person_not_villager,无日常村民帧,否
+V15-C2,大理市,河尾村,赶街/集市,37,54,no_source|no_source|no_source,market_not_in_village,江尾街为集市所在（镇级），河尾村内无街场原文,否
+V09-C2,宾川县,萂村（黑家邑）,日常,38,54,页面打不开/图未放出|页面打不开/图未放出|no_source,page_blocked,宾川融媒服饰专稿原图未放出（腾讯转载压成 200×200）；搜狐凉帽稿图片懒加载未取回,是
+V09-C3,宾川县,萂村（黑家邑）,赶街/集市,39,54,no_source|no_source|no_source,market_not_in_village,萂村集市未见于公开图注；本主“接天子”仪仗（S20）属另一场合,否
+V01-C4,大理市,大城村,日常,40,54,有图但图注不落村|有图但图注不落村|no_source,image_shows_other_occasion,古村落稿（S01）有“身着白族服饰的村民”群像，但可用帧都在刺绣与赶集，无纯日常场景帧,是
+V16-C1,大理市,龙龛村,赶街/集市,41,54,no_source|no_source|no_source,market_not_in_village,龙龛集市未见原文；村东渡口牌坊为景物,否
+V10-C2,云龙县,大达村,日常,42,54,no_source|no_source|no_source,no_image_of_occasion,无日常帧；彩龙社区游记图懒加载未取回（S22）,否
+V10-C3,云龙县,大达村,赶街/集市,43,54,no_source|no_source|no_source,market_not_in_village,村内无街场原文,否
+V11-C2,云龙县,天池村,日常,44,54,no_source|no_source|no_source,below_400px,风花雪月网（S25）1053×594 远景，人物 <30px，不可用,否
+V11-C3,云龙县,天池村,赶街/集市,45,54,no_source|no_source|no_source,market_not_in_village,村内无街场原文,否
+V02-C4,大理市,挖色村,日常,46,54,no_source|no_source|no_source,no_image_of_occasion,挖色村为镇政府驻地，公开稿皆写镇，无村内日常场景帧,否
+V02-C5,大理市,挖色村,赶街/集市,47,54,no_source|no_source|no_source,market_not_in_village,挖色街为镇级街场（日期尾数 0/5，见 S02 对读），村内无独立街场,否
+V03-C4,大理市,沙坪村,日常,48,54,no_source|no_source|no_source,person_not_villager,沙坪洋人街被原文明确为“旅游休闲村街”而非物资集市（S31），日常帧无村民主体,否
+V04-C2,大理市,西城尾村,丧葬/孝服,49,53,no_source|no_source|no_source,no_image_of_occasion,丧葬/孝服无任何原文或图；公开检索零命中,否
+V07-C4,云龙县,诺邓村,劳作/工艺,50,53,no_source|no_source|no_source,image_not_clothing,盐井/火腿/驮马等劳作帧有，但无白族服饰人物,否
+V08-C5,剑川县,桑岭村,劳作/工艺,51,53,no_source|no_source|no_source,no_image_of_occasion,无劳作/工艺帧,否
+V13-C2,大理市,才村,劳作/工艺,52,53,no_source|no_source|no_source,no_image_of_occasion,无劳作帧；耍海会（S29/S45）属另一场合且无村名图注,否
+V15-C3,大理市,河尾村,劳作/工艺,53,53,no_source|no_source|no_source,text_only,刺绣论文（S39）有文字无可用图；耆英会（S40）纯文字,否
+V09-C4,宾川县,萂村（黑家邑）,劳作/工艺,54,53,页面打不开/图未放出|有图但图注不落村|no_source,image_not_clothing,关注森林游记（S20）接天子仪仗图 1024×677 为转载 C 级；服饰专稿原图未放出,是
+V16-C2,大理市,龙龛村,劳作/工艺,56,53,no_source|no_source|no_source,text_only,耍香龙（S30）有儿童着装文字，但配图为插画,否
+V10-C4,云龙县,大达村,劳作/工艺,57,53,no_source|no_source|no_source,image_not_clothing,戏装/舞台装（S23）不属日常服饰,否
+V02-C6,大理市,挖色村,劳作/工艺,58,53,no_source|no_source|no_source,no_image_of_occasion,无劳作/工艺帧；本主崇拜稿（S33）为纯文字,否
+V03-C5,大理市,沙坪村,劳作/工艺,59,53,no_source|有图但图注不落村|no_source,image_not_clothing,苏家银器店有原文（S08）但配图为院落与座谈；锤银过程无服饰帧,是
+V17-C1,大理市,光邑村,开海节,60,53,no_source|no_source|no_source,site_not_in_village,光邑村“地处挖色镇中央”（S35），非洱海作业渔村；开海节作业在湖岸,否
+V18-C1,大理市,长育村,开海节,61,53,no_source|no_source|no_source,site_not_in_village,开海节祭祀在红山半岛（S44）；长育村无开海作业图注,否
+V19-C1,大理市,上关村（江尾街）,开海节,62,53,no_source|no_source|no_source,site_not_in_village,上关村（江尾街）为市集聚落，开海节图注未落村,否
+V20-C1,大理市,大建旁村,开海节,63,53,no_source|no_source|no_source,site_not_in_village,大建旁世代捕鱼（S43），但开海节祭祀在红山半岛（S44），村内无该场合图,否
