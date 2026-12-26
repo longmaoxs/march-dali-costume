@@ -1,0 +1,41 @@
+cid,stage,decision,reason,net_new
+se-01,去重,dup-near（d=7，r18:R18-235）,白素衣展陈照同一拍摄角度，仅裁切不同；R18-235 已收,no
+se-02,去重,dup-near（d=1，r18:R18-235）,同上，方图裁切,no
+se-03,去重,dup-sha（r18:R18-235）,字节级重复,no
+df24-a,去重+筛图,kept,通过（见 evidence.csv）,yes
+df24-b,去重+筛图,kept,通过（见 evidence.csv）,yes
+df24-c,去重+筛图,kept,通过（见 evidence.csv）,yes
+df24-d,去重+筛图,kept,通过（见 evidence.csv）,yes
+df24-e,标题/正文筛选,screen-reject,雨中伞群，人物着装不可辨,no
+df24-f,去重,in-batch dup-sha（df24-e）,页面同一文件被复用两次，按一幅计,no
+df24-g,标题/正文筛选,screen-reject,主体为扎染布与手部，人物仅背面局部，不作服饰件,no
+df23-a,去重+筛图,kept,通过（见 evidence.csv）,yes
+df23-b,标题/正文筛选,screen-reject,舞台演出，人物小、服装为通用演出装，无白族辨识特征,no
+df23-c,标题/正文筛选,screen-reject,民族服饰走秀，非本族着装,no
+df23-d,标题/正文筛选,screen-reject,拔河/掰腕，无着装信息,no
+df23-e,标题/正文筛选,screen-reject,民宿外景，无人物,no
+df23-f,去重+筛图,kept,通过（见 evidence.csv）,yes
+df26-a,标题/正文筛选,screen-reject,人群远景观演，服饰不可辨,no
+df26-b,标题/正文筛选,screen-reject,传统体育竞技，无着装信息,no
+df26-c,标题/正文筛选,screen-reject,游客体验，着便装,no
+df26-d,去重+筛图,kept,通过（见 evidence.csv）,yes
+df26-e,去重+筛图,kept,通过（见 evidence.csv）,yes
+df26-f,标题/正文筛选,screen-reject,粉色长裙舞台演出服，无白族形制特征,no
+rm21-a,去重+筛图,kept,通过（见 evidence.csv）,yes
+rm21-b,标题/正文筛选,screen-reject,迎本主队列远景，人物过小，服饰不可辨,no
+rm21-c,标题/正文筛选,screen-reject,舞台群像，红龙道具占画面主体,no
+mzt-a,标题/正文筛选,screen-reject,寨门建筑,no
+mzt-b,标题/正文筛选,screen-reject,村落远景,no
+mzt-d,标题/正文筛选,screen-reject,同心石,no
+mzt-e,去重,dup-sha（r20s:R20-029）,r20 已收,no
+mzt-f,去重,dup-sha（r20s:R20-028）,r20 已收,no
+mzt-g,去重+筛图,kept,通过（见 evidence.csv）,yes
+sc-a,去重+筛图,kept,通过（见 evidence.csv）,yes
+zs-01,标题/正文筛选,screen-reject,论文扫描页，非图像证据,no
+yc3-01,去重,dup-sha（r18:R18-242）,男式马甲（蓝地白花对襟），r18 已收；r18 未拆图题，见 handover 复核条,no
+yc3-02,去重,dup-sha（r18:R18-238）,身着盛装的白族男子，r18 已收,no
+yc3-03,去重,dup-sha（r18:R18-243）,白素衣彩色正背面白底图，r18 已收,no
+yc3-04,去重,dup-sha（r18:R18-241）,传统女装，r18 已收,no
+yc3-05,去重+筛图,kept,通过（见 evidence.csv）,yes
+yc3-06,去重,dup-sha（r18:R18-237）,手工绣花鞋一排（红地），r18 已收,no
+yc3-07,去重,dup-sha（r18:R18-239）,花海风景，无服饰；r18 已收同幅，按重复计,no
