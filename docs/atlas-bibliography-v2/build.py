@@ -22,6 +22,15 @@ def norm(t):
     return t.lower()
 
 
+def match_key(t):
+    """Aggressive key for cross-file matching: drop bracketed asides,
+    leading book marks, punctuation and spacing."""
+    t = t or ""
+    t = re.sub(r"[（(【\[][^）)】\]]{0,30}[）)】\]]", "", t)
+    t = re.sub(r"^[《\s]+|[》\s]+$", "", t)
+    return norm(t)
+
+
 def load_curated():
     rows = []
     for i in (1, 2, 3):
@@ -31,7 +40,7 @@ def load_curated():
                 r = {k: (v or "").strip() for k, v in r.items() if k}
                 r["has_dress_text"] = r.pop("dress", "unknown")
                 r["has_plates"] = r.pop("plates", "unknown")
-                r["status"] = "入账"
+                r["status"] = "入账" if r.get("tier") in ("A", "B") else "备查"
                 r["provenance"] = "curated"
                 rows.append(r)
     return rows
@@ -68,6 +77,7 @@ def guess_genre(title, venue):
 def main():
     curated = load_curated()
     cset = {norm(r["title"]): r for r in curated}
+    mset = {match_key(r["title"]): r for r in curated}
 
     works = list(csv.DictReader(open(os.path.join(HERE, "works.csv"), encoding="utf-8")))
     auto = []
@@ -76,11 +86,12 @@ def main():
         if not t:
             continue
         n = norm(t)
-        hit = cset.get(n)
+        m = match_key(t)
+        hit = cset.get(n) or mset.get(m)
         if not hit:
-            for ct in cset:                      # containment match, long titles only
+            for ct in list(cset) + list(mset):   # containment match, long titles only
                 if len(ct) >= 8 and (ct in n or n in ct):
-                    hit = cset[ct]
+                    hit = cset.get(ct) or mset.get(ct)
                     break
         if hit:
             continue
@@ -108,6 +119,16 @@ def main():
             "note": "",
             "provenance": "round-literature:" + str(w["n_rows"]),
         })
+
+    # dedupe within the auto tier on the aggressive key, preferring rows with a url
+    seen = {}
+    for r in sorted(auto, key=lambda x: (not x["url"], -len(x["evidence_ids"]))):
+        k = match_key(r["title"]) or r["title"]
+        if k in seen:
+            seen[k]["evidence_ids"] = (seen[k]["evidence_ids"] + ";" + r["evidence_ids"]).strip(";")
+            continue
+        seen[k] = r
+    auto = list(seen.values())
 
     allrows = curated + auto
     for r in allrows:
@@ -141,7 +162,8 @@ def main():
 
     def dump(name, rows):
         with open(os.path.join(HERE, name), "w", newline="", encoding="utf-8") as fh:
-            w = csv.DictWriter(fh, fieldnames=COLS, extrasaction="ignore")
+            w = csv.DictWriter(fh, fieldnames=COLS, extrasaction="ignore",
+                               lineterminator="\n")
             w.writeheader()
             for r in rows:
                 w.writerow({c: r.get(c, "") for c in COLS})
