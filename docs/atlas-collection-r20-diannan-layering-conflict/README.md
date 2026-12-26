@@ -26,7 +26,7 @@
 | 口径记录 | **12 条**（`conflict-file.csv` 中 `kind=record`） |
 | 两两判断 | **6 组**（`kind=pair`），含 4 组「口径不同，暂不可比」、1 组「同物异述」、1 组「互斥（局部误记）」 |
 | 影像侧核 | **13 帧**（正面 6／3-4 侧 3／背面 1／袖口特写 2／领口 1） |
-| 新增原文来源 | **1 条**（S-R20LC-01「六层绣花袖」，库外，C 级，未落快照） |
+| 新增原文来源 | **1 条**（S-R20LC-01「六层绣花袖」，库外，C 级；HTML＋纯文本快照已落在本目录 `raw/S-R20LC-01/`） |
 | 逐字校验 | 库内 `excerpts/` 与 raw 快照比对出 **4 处差异**（见 `quotes-raw.md` §7） |
 | 立变体 | **0 条**（未确认存在礼服／常服两套并存形制） |
 | strict / publishable | **0 / 0**，仅用 `evidence_grade`（A 1、B 21、C 9，共 31 条） |
@@ -69,7 +69,8 @@
 | `report/index.html` | 复核页（数据源为本目录四张表，无外链、无图片依赖） |
 | `verification.md` | 1280 / 390 双视口验收记录 |
 | `handover.md` | 交接＋勘误清单＋`WORKER_DONE` 行 |
-| `build_*.py`、`_quotes_extracted.json` | 原文抽取与两表生成脚本，保证逐字与可复算 |
+| `build_quotes.py`→`write_quotes_md.py`／`build_conflict.py`／`build_photos.py`／`build_report.py`、`_quotes_extracted.json` | 原文抽取与成文、两表与复核页的生成脚本，保证逐字与可复算（`build_quotes.py` 直接读库内 raw 与本目录新源快照） |
+| `raw/S-R20LC-01/` | 新增来源快照：`sina-finance.html`（原件）＋`sina-finance.txt`（去标签纯文本，仅检索用） |
 
 ## 五、刻意没做的
 
