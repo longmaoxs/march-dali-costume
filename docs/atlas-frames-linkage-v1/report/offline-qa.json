@@ -1,0 +1,75 @@
+{
+  "report": "report/report.html",
+  "report_sha256": "90bf32629a2db1469a3561d780be35473ea8db61eda0c5a3ab0818abd13f899d",
+  "csv_rows": {
+    "frame-inventory.csv": 326,
+    "same-object-groups.csv": 27,
+    "one-frame-checklist.csv": 51,
+    "stays_under_gate": 35
+  },
+  "viewports": {
+    "1280": {
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "tables": 5,
+      "rows": [
+        12,
+        51,
+        27,
+        35,
+        5
+      ],
+      "heads": [
+        2,
+        8,
+        9,
+        6,
+        2
+      ],
+      "img": 0,
+      "link": 0,
+      "script": 0,
+      "iframe": 0,
+      "height": 9995,
+      "external_requests": [],
+      "h_overflow": 0,
+      "screenshot": "report/review-1280.png"
+    },
+    "390": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "tables": 5,
+      "rows": [
+        12,
+        51,
+        27,
+        35,
+        5
+      ],
+      "heads": [
+        2,
+        8,
+        9,
+        6,
+        2
+      ],
+      "img": 0,
+      "link": 0,
+      "script": 0,
+      "iframe": 0,
+      "height": 51797,
+      "external_requests": [],
+      "h_overflow": 0,
+      "screenshot": "report/review-390.png"
+    }
+  },
+  "failures": [],
+  "dom_rows_expected": [
+    12,
+    51,
+    27,
+    35,
+    5
+  ],
+  "verdict": "PASS"
+}

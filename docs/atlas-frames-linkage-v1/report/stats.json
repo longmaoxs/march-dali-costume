@@ -1,0 +1,119 @@
+{
+  "frames_rows": 326,
+  "frames_unique": 316,
+  "aliases": 10,
+  "alias_pairs": [
+    {
+      "frame": "old-115",
+      "alias": "E-P059",
+      "repo": "atlas-form-pilot"
+    },
+    {
+      "frame": "G10-R1",
+      "alias": "Z23-25",
+      "repo": "atlas-collection-r7"
+    },
+    {
+      "frame": "G10-R2",
+      "alias": "Z23-26",
+      "repo": "atlas-collection-r7"
+    },
+    {
+      "frame": "G10-R3",
+      "alias": "Z23-30",
+      "repo": "atlas-collection-r7"
+    },
+    {
+      "frame": "G10-R4",
+      "alias": "Z23-31",
+      "repo": "atlas-collection-r7"
+    },
+    {
+      "frame": "G11-R1",
+      "alias": "C26-01",
+      "repo": "atlas-collection-r7"
+    },
+    {
+      "frame": "G11-R2",
+      "alias": "C26-12",
+      "repo": "atlas-collection-r7"
+    },
+    {
+      "frame": "G11-R3",
+      "alias": "C26-23",
+      "repo": "atlas-collection-r7"
+    },
+    {
+      "frame": "G11-R4",
+      "alias": "C26-28",
+      "repo": "atlas-collection-r7"
+    },
+    {
+      "frame": "G11-R5",
+      "alias": "C26-42",
+      "repo": "atlas-collection-r7"
+    }
+  ],
+  "by_repo": {
+    "atlas-form-pilot": 187,
+    "atlas-collection-r7": 37,
+    "atlas-r20-faces": 10,
+    "atlas-overseas-r8": 92
+  },
+  "by_table": {
+    "主库照片 yaml(E-P)": 89,
+    "周城婚礼 lane figures.tsv": 38,
+    "甸南-周城 lane image-delta": 59,
+    "r7 同人组 candidates": 37,
+    "r20-faces 面账": 10,
+    "海外仓 evidence": 92,
+    "round11（兰坪单帧）": 1
+  },
+  "face_usable": {
+    "yes": 123,
+    "no-face": 197,
+    "no-flat-side": 1,
+    "no-group": 5
+  },
+  "px_fail": 16,
+  "px_unknown": 19,
+  "groups": 27,
+  "same_object": 20,
+  "unknown_groups": 7,
+  "front_side_back": [
+    "OBJ-Z23B-CROWN"
+  ],
+  "front_back": 12,
+  "front_side": [
+    "OBJ-Z23B-CROWN",
+    "OBJ-DN-HATA"
+  ],
+  "checklist": {
+    "blank": 44,
+    "band": 7
+  },
+  "checklist_changes": [
+    {
+      "cell": "b-zhoucheng-head-crown",
+      "change": "pass→band"
+    },
+    {
+      "cell": "b-zhoucheng-top",
+      "change": "blank→band"
+    },
+    {
+      "cell": "b-zhoucheng-trouser",
+      "change": "blank→band"
+    },
+    {
+      "cell": "b-zhoucheng-shoe",
+      "change": "blank→band"
+    }
+  ],
+  "crown_back_frame": "Z23-26",
+  "crown_frames": [
+    "Z23-30",
+    "Z23-26",
+    "Z23-27"
+  ]
+}
