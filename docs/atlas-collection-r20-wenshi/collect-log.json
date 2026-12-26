@@ -1,0 +1,712 @@
+[
+ {
+  "pid": "W01",
+  "title": "新华网/云南日报《云南洱源：传承农耕文化 展示农业智慧》",
+  "page": "http://www.yn.xinhuanet.com/20250410/3e709d4ecce1434ba2f78db41d636e7a/c.html",
+  "status": "",
+  "n_img": 8,
+  "items": [
+   {
+    "i": 1,
+    "url": "http://yn.news.cn/lib/images/ewm.png",
+    "file": "cand-W01-01.png",
+    "size": "94x119",
+    "bytes": 16632,
+    "sha": "484a60bd779d4f11e12a7b398fa13720030e9fa011b0272a7373c29986edb591",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r19-male/verification/qa-1280-full.png",
+    "dist": 19
+   },
+   {
+    "i": 2,
+    "url": "http://www.yn.xinhuanet.com/20250410/3e709d4ecce1434ba2f78db41d636e7a/zxcode_202504103e709d4ecce1434ba2f78db41d636e7a.jpg",
+    "file": "cand-W01-02.jpg",
+    "size": "300x300",
+    "bytes": 1594,
+    "sha": "a7ff92f910b14dc7df34a1cfd7e50322b866de6d1b0a25ce6c4a33f17c70bda8",
+    "sha_hit": null,
+    "near": "archive/legacy/heads/06-06-yunlong-heibupa.png",
+    "dist": 18
+   },
+   {
+    "i": 3,
+    "url": "http://yn.news.cn/lib/images/qrcode-app.png",
+    "file": "cand-W01-03.png",
+    "size": "100x100",
+    "bytes": 12859,
+    "sha": "c81a9f22d281f437c3087ec7f8a5b72b160f8bd723d43bbbed31603b8a3ed060",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r16-lake-jianchuan-gaps/verification/qa-1280.png",
+    "dist": 19
+   },
+   {
+    "i": 4,
+    "url": "http://www.yn.xinhuanet.com/20250410/3e709d4ecce1434ba2f78db41d636e7a/202504103e709d4ecce1434ba2f78db41d636e7a_20250410d49d2d52c9d94707ad10b50e7bc47bf7.jpg",
+    "file": "cand-W01-04.jpg",
+    "size": "900x590",
+    "bytes": 1260780,
+    "sha": "d9e36290829fdb454feb31ccce149d1e695a08bcba921cc020f3c98400c634f1",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r18-eyuan-hills/evidence/R18-021.jpg",
+    "dist": 20
+   },
+   {
+    "i": 5,
+    "url": "http://www.yn.xinhuanet.com/20250406/f60e12aa7de54d618fdb6afdad190ba9/2b2e23b93fb24328bac62a83cb0247c2.jpg",
+    "file": "cand-W01-05.jpg",
+    "size": "900x619",
+    "bytes": 532071,
+    "sha": "e06ce43c325b6dcd9dbe4d67d899879f6030fc44e5260c0a033cf70d77c9e27d",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r16-lake-jianchuan-gaps/originals/bunnyhat2023/s02.jpg",
+    "dist": 18
+   },
+   {
+    "i": 6,
+    "url": "http://www.yn.xinhuanet.com/20250410/cc892d46e6d24571bb98aa249ecd6896/20250410cc892d46e6d24571bb98aa249ecd6896_20250409428a5e5608e6433287473a5f0445c267.jpg",
+    "file": "cand-W01-06.jpg",
+    "size": "760x470",
+    "bytes": 583944,
+    "sha": "2a650696baa216bcacfba72d0dc6a627e344864ce1af0e3991b627e68384cd9f",
+    "sha_hit": null,
+    "near": "docs/figures/brand/logo-mono.png",
+    "dist": 21
+   },
+   {
+    "i": 7,
+    "url": "http://www.yn.xinhuanet.com/20250409/a8584c1ea5ec4d6ab37ff09c67225773/9d9163a44cbd44238874028695d20030.jpg",
+    "file": "cand-W01-07.jpg",
+    "size": "760x470",
+    "bytes": 329903,
+    "sha": "fa1d29ac4a229097e1601d8afa44d76e18ef859a4e839bcb5c8f95f32b3919e2",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/4d6856d9b9/c20.jpg",
+    "dist": 16
+   },
+   {
+    "i": 8,
+    "url": "http://www.yn.xinhuanet.com/20250409/2ac9efd375174f40b00e39d1f00df90a/dd81514808a14c389af103cad97d3878.jpeg",
+    "file": "cand-W01-08.jpg",
+    "size": "900x600",
+    "bytes": 569631,
+    "sha": "e5dc07ccf0b40aeb8ca15ff8eadb3e847e9edc888f484407245e06a6b189a7d3",
+    "sha_hit": null,
+    "near": "01-evidence/photos/heqing-dianbei/p09-front-bodice.jpg",
+    "dist": 18
+   }
+  ],
+  "final_url": "http://www.yn.xinhuanet.com/20250410/3e709d4ecce1434ba2f78db41d636e7a/c.html"
+ },
+ {
+  "pid": "W02",
+  "title": "云南网《洱源县乡村博物馆：传承农耕文化 展示农业智慧》",
+  "page": "https://m.yunnan.cn/system/2025/04/10/033445005.shtml",
+  "status": "",
+  "n_img": 2,
+  "items": [
+   {
+    "i": 1,
+    "url": "https://m.yunnan.cn/image/www.png?v=b",
+    "file": "cand-W02-01.jpg",
+    "size": "168x63",
+    "bytes": 5924,
+    "sha": "c1a5d75098c61e9d51ccbd77eb1846aeaf77e37d7427f03373013203af5dc7a4",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/f145fd5a2b/c6.jpg",
+    "dist": 19
+   },
+   {
+    "i": 2,
+    "url": "https://m.yunnan.cn/pic/003/069/724/00306972470_ef201b41.jpg",
+    "file": "cand-W02-02.jpg",
+    "size": "600x393",
+    "bytes": 70957,
+    "sha": "81fcba8e56595d5919cebec4986dbbbb239c440aa89e7f891993ce69444a36b0",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r18-eyuan-hills/evidence/R18-021.jpg",
+    "dist": 20
+   }
+  ],
+  "final_url": "https://m.yunnan.cn/system/2025/04/10/033445005.shtml"
+ },
+ {
+  "pid": "W03",
+  "title": "风花雪月网《那一年，坐船去赶月街……》（李志华 三月街老照片）",
+  "page": "https://www.dlzrm.cn/daliwenl/2025/0407/45052.html",
+  "status": "",
+  "n_img": 38,
+  "items": [
+   {
+    "i": 1,
+    "url": "https://img.dlzrm.cn/site/1/pc/dali/images/logo.png",
+    "file": "cand-W03-01.png",
+    "size": "440x104",
+    "bytes": 40478,
+    "sha": "5725fd3949e38c696497af614784796f043d92c63942e8a3703d951c45616d68",
+    "sha_hit": null,
+    "near": "archive/legacy/cards-v0/02-jianchuan-sanhe.png",
+    "dist": 17
+   },
+   {
+    "i": 2,
+    "url": "https://img.dlzrm.cn/site/1/pc/dali/images/logo_desc.png",
+    "file": "cand-W03-02.png",
+    "size": "453x66",
+    "bytes": 18881,
+    "sha": "a1266e718a54b6ccf6e7618bb2ceb7703e31def6f84ddd8b94b1d1aae92c4375",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/4d6856d9b9/c7.jpg",
+    "dist": 20
+   },
+   {
+    "i": 3,
+    "url": "https://img.dlzrm.cn/site/1/pc/dali/images/phone.png",
+    "file": "cand-W03-03.png",
+    "size": "56x56",
+    "bytes": 657,
+    "sha": "d0fd2416eb959e285b8531341a1b25156784e3020f5342999b7aa206c3d73aa8",
+    "sha_hit": null,
+    "near": "01-evidence/photos/dali-yunnan/w07-textile-flat.jpg",
+    "dist": 17
+   },
+   {
+    "i": 4,
+    "url": "https://img.dlzrm.cn/site/1/pc/dali/images/phone-qr.png",
+    "file": "cand-W03-04.png",
+    "size": "296x296",
+    "bytes": 21748,
+    "sha": "95af47a64aef64ba8ffdbf7859f280c90b2d5cc1635635ad07d2c712db2b063a",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r16-lake-jianchuan-gaps/verification/qa-390-b.png",
+    "dist": 17
+   },
+   {
+    "i": 5,
+    "url": "https://img.dlzrm.cn/site/1/pc/dali/images/wechat.png",
+    "file": "cand-W03-05.png",
+    "size": "56x56",
+    "bytes": 1675,
+    "sha": "e3b581d4c65b33f8be535445667850e86108c92d520670e25a0740d9ceb80e8b",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r19-male/evidence/R19-017.jpg",
+    "dist": 18
+   },
+   {
+    "i": 6,
+    "url": "https://img.dlzrm.cn/site/1/pc/dali/images/weixin-qr.png",
+    "file": "cand-W03-06.png",
+    "size": "366x365",
+    "bytes": 72038,
+    "sha": "1b14e4999eb8794cfa36f6ed1be7bf0e34654ed0de2341d0a43aa521700adfa1",
+    "sha_hit": null,
+    "near": "01-evidence/photos/yunlong-shandi/s01-two-women-apron.jpg",
+    "dist": 19
+   },
+   {
+    "i": 7,
+    "url": "https://img.dlzrm.cn/site/1/pc/dali/images/wb.png",
+    "file": "cand-W03-07.png",
+    "size": "56x56",
+    "bytes": 2420,
+    "sha": "3798d9a70df6732f8e46f457b9d7b9acdd5b6f70891e61da09f9ee8e0df7fc54",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r18-eyuan-hills/evidence/R18-028.jpg",
+    "dist": 19
+   },
+   {
+    "i": 8,
+    "url": "https://img.dlzrm.cn/site/1/pc/dali/images/weibo-qr.png",
+    "file": "cand-W03-08.png",
+    "size": "256x256",
+    "bytes": 19798,
+    "sha": "e13ff5f87a21413cd06e158d967184ab4142a6ce70ce7e75c8b2f85a92e48e01",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/0ba8159be3/c15.jpg",
+    "dist": 19
+   },
+   {
+    "i": 9,
+    "url": "https://img.dlzrm.cn/site/1/pc/dali/images/serach.png",
+    "file": "cand-W03-09.png",
+    "size": "56x56",
+    "bytes": 1299,
+    "sha": "513d3d446e076ccc820c085b6387a33382228a7bd18337f0d2e6488950dc9c4b",
+    "sha_hit": null,
+    "near": "01-evidence/photos/dali-yunnan/w07-textile-flat.jpg",
+    "dist": 20
+   },
+   {
+    "i": 10,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988840146657.png",
+    "file": "cand-W03-10.png",
+    "size": "386x41",
+    "bytes": 417,
+    "sha": "b3a5275379c54c5aa18ef62764e373d616e0d4a96aa48e91f7532c9aaed2fcec",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r16-lake-jianchuan-gaps/verification/qa-390-b.png",
+    "dist": 14
+   },
+   {
+    "i": 11,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988841418456.jpg",
+    "file": "cand-W03-11.jpg",
+    "size": "1080x732",
+    "bytes": 218428,
+    "sha": "30cc2a908a9872dea11cd7cc5a94090f21a88ca4a1b65955ac215b38f975a985",
+    "sha_hit": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c9.jpg",
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c9.jpg",
+    "dist": 0
+   },
+   {
+    "i": 12,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988843350681.jpg",
+    "file": "cand-W03-12.jpg",
+    "size": "1080x1445",
+    "bytes": 215721,
+    "sha": "70cea48c95e3eadc754a6f4d11a5cb9a84d415b935152b47b8d3ffd5ab1b83f7",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r19-male/evidence/R19-020.jpg",
+    "dist": 21
+   },
+   {
+    "i": 13,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988843398818.jpg",
+    "file": "cand-W03-13.jpg",
+    "size": "1080x721",
+    "bytes": 105136,
+    "sha": "881d11a9b895547920840a53d0216808ff852e640457f981e1c6a876fc55f26d",
+    "sha_hit": null,
+    "near": "01-evidence/photos/dali-yunnan/w01-ghost-full-front.jpg",
+    "dist": 18
+   },
+   {
+    "i": 14,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988844156763.jpg",
+    "file": "cand-W03-14.jpg",
+    "size": "1080x1094",
+    "bytes": 119639,
+    "sha": "ff4d304c13e40e6f388ec3061c413539595a9868ce5cf5ca3d200df58efdcc23",
+    "sha_hit": null,
+    "near": "archive/legacy/paper/b_sanhe.jpg",
+    "dist": 16
+   },
+   {
+    "i": 15,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988845386225.jpg",
+    "file": "cand-W03-15.jpg",
+    "size": "1080x720",
+    "bytes": 147880,
+    "sha": "560922872957c8e0956f14663a2952935bd8143ab897be298dde7eb748bcac56",
+    "sha_hit": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c13.jpg",
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c13.jpg",
+    "dist": 0
+   },
+   {
+    "i": 16,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988847529833.jpg",
+    "file": "cand-W03-16.jpg",
+    "size": "1080x1098",
+    "bytes": 197074,
+    "sha": "23c816b58a576c87c03ff78db99370775e820b5c9858d3925f0d3d518770ec78",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r18-eyuan-hills/evidence/R18-003.jpg",
+    "dist": 18
+   },
+   {
+    "i": 17,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988850573902.jpg",
+    "file": "cand-W03-17.jpg",
+    "size": "1080x699",
+    "bytes": 122815,
+    "sha": "2da68fb9b90b7a2784e3205a3afcf8cf6b0d258120582a22f575104ae60f881b",
+    "sha_hit": null,
+    "near": "01-evidence/photos/heqing-dianbei/p15-sitting-weaving.jpg",
+    "dist": 22
+   },
+   {
+    "i": 18,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988852238271.jpg",
+    "file": "cand-W03-18.jpg",
+    "size": "1080x752",
+    "bytes": 135028,
+    "sha": "ee91c649b1a8589f732e957e3746420d2908760bed56336e43b565622557e379",
+    "sha_hit": null,
+    "near": "01-evidence/photos/heqing-dianbei/p12-apron-row.jpg",
+    "dist": 21
+   },
+   {
+    "i": 19,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988854745690.jpg",
+    "file": "cand-W03-19.jpg",
+    "size": "1080x1029",
+    "bytes": 124602,
+    "sha": "472504c56027c5cfd9d71991493d02942dc705949963c397d57a26634d0e4c25",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r16-lake-jianchuan-gaps/originals/minzunet_rsl/c19.jpg",
+    "dist": 19
+   },
+   {
+    "i": 20,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988857471348.jpg",
+    "file": "cand-W03-20.jpg",
+    "size": "1080x732",
+    "bytes": 152606,
+    "sha": "a5470a42c36278c11b5f71c0f6a5d0643d86d84dd710f3b3399b9b2ed83ae404",
+    "sha_hit": null,
+    "near": "01-evidence/photos/dali-yunnan/w10-elder-half-b.jpg",
+    "dist": 22
+   },
+   {
+    "i": 21,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988859226068.jpg",
+    "file": "cand-W03-21.jpg",
+    "size": "1080x699",
+    "bytes": 130772,
+    "sha": "e91704faf4ba807bd0360f4414a5bf4012bd9d61a8fdfca3414aa47897cd7ff6",
+    "sha_hit": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c19.jpg",
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c19.jpg",
+    "dist": 0
+   },
+   {
+    "i": 22,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988861352197.jpg",
+    "file": "cand-W03-22.jpg",
+    "size": "1080x699",
+    "bytes": 107114,
+    "sha": "171ec15babd89d6199e746dacb3f983509e570eb61df23c987d2d80b409d1d22",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r16-lake-jianchuan-gaps/originals/xinhua2026zrc/c01.jpg",
+    "dist": 15
+   },
+   {
+    "i": 23,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988864305139.jpg",
+    "file": "cand-W03-23.jpg",
+    "size": "1080x699",
+    "bytes": 140266,
+    "sha": "12a99656ea70d1d066508b1322f81aeb6d0c87d831dac2f68fdcd253efbc0afe",
+    "sha_hit": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c21.jpg",
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c21.jpg",
+    "dist": 0
+   },
+   {
+    "i": 24,
+    "url": "https://upload.dlzrm.cn/1/2025/0407/1743988867825809.jpg",
+    "file": "cand-W03-24.jpg",
+    "size": "1080x732",
+    "bytes": 190071,
+    "sha": "82a4d7aafa4abd7b60c2f79d812f6ff37405ce99a3aea45f1b4970bef4464d6a",
+    "sha_hit": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c22.jpg",
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/8a4e734295/c22.jpg",
+    "dist": 0
+   }
+  ],
+  "final_url": "https://www.dlzrm.cn/daliwenl/2025/0407/45052.html"
+ },
+ {
+  "pid": "W04",
+  "title": "春城文艺《1985年前的大理影像记忆》（林坚 摄）",
+  "page": "http://wl.km.gov.cn/c/2018-09-20/2749321.shtml",
+  "status": "",
+  "n_img": 124,
+  "items": [
+   {
+    "i": 1,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821228_500x500.jpg",
+    "file": "cand-W04-01.jpg",
+    "size": "500x375",
+    "bytes": 135417,
+    "sha": "82d5d391399097d76e4bf3851bfaf28dd4819618a59ca081c2d716f6468eb2c0",
+    "sha_hit": null,
+    "near": "02-form/measure/heqing-dianbei/E-P009-grid.png",
+    "dist": 21
+   },
+   {
+    "i": 2,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821230_500x500.jpg",
+    "file": "cand-W04-02.jpg",
+    "size": "500x375",
+    "bytes": 138059,
+    "sha": "bc92499947c51ea877816c37df19291956e7f2f244aa321319e1717d43952241",
+    "sha_hit": null,
+    "near": "archive/legacy/heads/06-06-yunlong-heibupa.png",
+    "dist": 21
+   },
+   {
+    "i": 3,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821232_500x500.jpg",
+    "file": "cand-W04-03.jpg",
+    "size": "375x500",
+    "bytes": 181219,
+    "sha": "6b37a9e9b2794431c53fe5556122013b7129fa307f98e7f1f34ba841abe2b540",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r19-male/evidence/R19-002.jpg",
+    "dist": 23
+   },
+   {
+    "i": 4,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821233_500x500.jpg",
+    "file": "cand-W04-04.jpg",
+    "size": "500x375",
+    "bytes": 118463,
+    "sha": "2b0f1df447e3f0863c9659ee012595d6d29f6d30a08c98981118600cbea550f9",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r19-male/evidence/R19-023.jpg",
+    "dist": 16
+   },
+   {
+    "i": 5,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821235_500x500.jpg",
+    "file": "cand-W04-05.jpg",
+    "size": "500x375",
+    "bytes": 129737,
+    "sha": "03cdef0c2cccd24e740551580df935b83d9bd9f99810a60881ed44a68c756db8",
+    "sha_hit": null,
+    "near": "archive/legacy/paper/p_fengyu_old.jpg",
+    "dist": 20
+   },
+   {
+    "i": 6,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821237_500x500.jpg",
+    "file": "cand-W04-06.jpg",
+    "size": "500x375",
+    "bytes": 153687,
+    "sha": "699a28451a736398c948bf3aaa2000a610eb7f738047b87be994ecfbaee03db6",
+    "sha_hit": null,
+    "near": "archive/legacy/figures/b_dianbei_front3q_hero.jpg",
+    "dist": 19
+   },
+   {
+    "i": 7,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821240_500x500.jpg",
+    "file": "cand-W04-07.jpg",
+    "size": "500x375",
+    "bytes": 151613,
+    "sha": "9210ce0d08114a51e56e2703cc5e5e1f70e8bf291e63b31149f795d5c2429a26",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r19-male/evidence/R19-005.jpg",
+    "dist": 21
+   },
+   {
+    "i": 8,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821241_500x500.jpg",
+    "file": "cand-W04-08.jpg",
+    "size": "500x375",
+    "bytes": 79459,
+    "sha": "2c855bb8846a87b7a63e49ff633760a03d3e712f321ba90c31ece322d82ce742",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/4d6856d9b9/c20.jpg",
+    "dist": 19
+   },
+   {
+    "i": 9,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821243_500x500.jpg",
+    "file": "cand-W04-09.jpg",
+    "size": "500x375",
+    "bytes": 171738,
+    "sha": "71e457d339fd6afa6c255bfa0b52d8fafb8dcefce529a5fd3514421f47d9a31d",
+    "sha_hit": null,
+    "near": "docs/figures/brand/logo-mono.png",
+    "dist": 17
+   },
+   {
+    "i": 10,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821245_500x500.jpg",
+    "file": "cand-W04-10.jpg",
+    "size": "500x375",
+    "bytes": 153665,
+    "sha": "b93951f9c71cd2c4cd28c25147e1ac775ae521468ad470fb4ac7508e86d10323",
+    "sha_hit": null,
+    "near": "01-evidence/photos/heqing-dianbei/p06-head-detail.jpg",
+    "dist": 18
+   },
+   {
+    "i": 11,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821247_500x500.jpg",
+    "file": "cand-W04-11.jpg",
+    "size": "500x375",
+    "bytes": 191389,
+    "sha": "baf9be426d2a5fe17439c9b24b240f79c49cc5e1576cd9a9367797d909aaaf7f",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r16-lake-jianchuan-gaps/originals/xinhua2026zrc/c03.jpg",
+    "dist": 20
+   },
+   {
+    "i": 12,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821249_500x500.jpg",
+    "file": "cand-W04-12.jpg",
+    "size": "500x375",
+    "bytes": 175549,
+    "sha": "143db85c5444f48c0f70e1ecf868f345e1ec2f311eedd998bc65cdf91e528755",
+    "sha_hit": null,
+    "near": "docs/figures/brand/logo-mark-transparent.png",
+    "dist": 19
+   },
+   {
+    "i": 13,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821251_500x500.jpg",
+    "file": "cand-W04-13.jpg",
+    "size": "375x500",
+    "bytes": 218209,
+    "sha": "4f0acd2c7b30f4ca2e35ecbe49cc5792e43d48d42124e7d417d89adc6618ee4b",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/06ff2b5c34/c13.jpg",
+    "dist": 21
+   },
+   {
+    "i": 14,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821253_500x500.jpg",
+    "file": "cand-W04-14.jpg",
+    "size": "500x375",
+    "bytes": 66553,
+    "sha": "31d2ca2c4fea3b59f62c1d2936cd41fafb818004cb0ad84ce3c5acb760e280c4",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r16-lake-jianchuan-gaps/originals/zhouchengwedding2024/c17.jpg",
+    "dist": 22
+   },
+   {
+    "i": 15,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821255_500x500.jpg",
+    "file": "cand-W04-15.jpg",
+    "size": "500x375",
+    "bytes": 81924,
+    "sha": "8312fcc12e4408c294f8a78deea843410974e54f34dcedcdd93ce07c5a8b1a20",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r18-eyuan-hills/evidence/R18-021.jpg",
+    "dist": 18
+   },
+   {
+    "i": 16,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821256_500x500.jpg",
+    "file": "cand-W04-16.jpg",
+    "size": "500x375",
+    "bytes": 147523,
+    "sha": "c556f3e5e6a1637b4422b513f7159fa1b59fad985a5a04ad13ec4508e18a035c",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r20-male-craft/verification/qa-390-b.png",
+    "dist": 19
+   },
+   {
+    "i": 17,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821258_500x500.jpg",
+    "file": "cand-W04-17.jpg",
+    "size": "370x500",
+    "bytes": 170370,
+    "sha": "5da7e9b9afff20d47b205d1fe18340dbdc4e7642f4d22a4b8760bc5e4b91dc41",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r18-eyuan-hills/evidence/R18-008.jpg",
+    "dist": 20
+   },
+   {
+    "i": 18,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821260_500x500.jpg",
+    "file": "cand-W04-18.jpg",
+    "size": "500x375",
+    "bytes": 189492,
+    "sha": "07a0898f6a41ed5347d9e9f4d2a75189375f3b8005db9edb382f9a73d6b7096c",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/0f61b92e58/c10.jpg",
+    "dist": 20
+   },
+   {
+    "i": 19,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821262_500x500.jpg",
+    "file": "cand-W04-19.jpg",
+    "size": "500x382",
+    "bytes": 168869,
+    "sha": "86fc1d5a678b673590f2c290318b5276083f503088d97d7ec3d4080af8ae860a",
+    "sha_hit": null,
+    "near": "01-evidence/photos/heqing-dianbei/p15-sitting-weaving.jpg",
+    "dist": 21
+   },
+   {
+    "i": 20,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821264_500x500.jpg",
+    "file": "cand-W04-20.jpg",
+    "size": "500x375",
+    "bytes": 164677,
+    "sha": "913906154eb4ff66f06b1fdd4dc01b65506ae971e88292a5c30c0f1b7d2928e7",
+    "sha_hit": null,
+    "near": "01-evidence/photos/dali-yunnan/w07-textile-flat.jpg",
+    "dist": 18
+   },
+   {
+    "i": 21,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821265_500x500.jpg",
+    "file": "cand-W04-21.jpg",
+    "size": "500x375",
+    "bytes": 142579,
+    "sha": "bd06800f6526cd28e9db85f8dceeba21cda66cd44c9db23d764bca0428236ecc",
+    "sha_hit": null,
+    "near": "01-evidence/photos/eryuan-fengyu/f06-portrait-indoor.jpg",
+    "dist": 20
+   },
+   {
+    "i": 22,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821267_500x500.jpg",
+    "file": "cand-W04-22.jpg",
+    "size": "500x348",
+    "bytes": 165046,
+    "sha": "f5df041b194235726b30c0f3ccd0061364956570af2dc0ead55f39bf5cd9efeb",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/52b8648bfb/c10.jpg",
+    "dist": 20
+   },
+   {
+    "i": 23,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821269_500x500.jpg",
+    "file": "cand-W04-23.jpg",
+    "size": "375x500",
+    "bytes": 162724,
+    "sha": "fe7a8ce80ea4a5de65d5dd039ed043212e4b4973c750c417c627fd11d19f30d3",
+    "sha_hit": null,
+    "near": "archive/legacy/paper/p_haidong_wife.jpg",
+    "dist": 16
+   },
+   {
+    "i": 24,
+    "url": "http://wl.km.gov.cn/upload/resources/image/2018/09/20/2821270_500x500.jpg",
+    "file": "cand-W04-24.jpg",
+    "size": "375x500",
+    "bytes": 146069,
+    "sha": "ba294dc65d7a0811cef7a0b825cb85d10036ad11b2e2b45dd5f25f73df4e88ae",
+    "sha_hit": null,
+    "near": "01-evidence/photos/dali-yunnan/m03-shoes-museum.jpg",
+    "dist": 17
+   }
+  ],
+  "final_url": "http://wl.km.gov.cn/c/2018-09-20/2749321.shtml"
+ },
+ {
+  "pid": "W05",
+  "title": "云南网《阿夫甲有真情 桑岭村有大美》（桑岭村乡愁馆）",
+  "page": "https://m.yunnan.cn/system/2026/04/28/033984134.shtml",
+  "status": "",
+  "n_img": 2,
+  "items": [
+   {
+    "i": 1,
+    "url": "https://m.yunnan.cn/image/www.png?v=b",
+    "file": "cand-W05-01.jpg",
+    "size": "168x63",
+    "bytes": 5924,
+    "sha": "c1a5d75098c61e9d51ccbd77eb1846aeaf77e37d7427f03373013203af5dc7a4",
+    "sha_hit": null,
+    "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/f145fd5a2b/c6.jpg",
+    "dist": 19
+   },
+   {
+    "i": 2,
+    "url": "https://m.yunnan.cn/pic/003/078/845/00307884549_637ed5a3.png",
+    "file": "cand-W05-02.png",
+    "size": "446x300",
+    "bytes": 218090,
+    "sha": "ee4a5d11deedfdac78fef733235c9201246090ea2a1d2ecd389b7f4d69c285d4",
+    "sha_hit": null,
+    "near": "docs/atlas-collection-r19-male/verification/qa-1280.png",
+    "dist": 19
+   }
+  ],
+  "final_url": "https://m.yunnan.cn/system/2026/04/28/033984134.shtml"
+ }
+]

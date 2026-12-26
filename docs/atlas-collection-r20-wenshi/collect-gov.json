@@ -1,0 +1,226 @@
+{
+ "W06": [
+  {
+   "i": 1,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/tr6WeKk9.jpg",
+   "file": "cand-W06-01.jpg",
+   "size": "1920x1080",
+   "bytes": 305467,
+   "sha": "fe91edd447fab579a8c57343ee30cad2729f672a94ad3637ce939149be336a49",
+   "sha_hit": null,
+   "dist": 13,
+   "near": "docs/atlas-collection-r19-male/evidence/R19-003.jpg"
+  },
+  {
+   "i": 2,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/PEBr2dvU.jpg",
+   "file": "cand-W06-02.jpg",
+   "size": "1920x1080",
+   "bytes": 208893,
+   "sha": "3cbd54a8fc0b50e9f3b966a357f6f001f730bdb069a8482286645be06c8a9c1e",
+   "sha_hit": null,
+   "dist": 16,
+   "near": "docs/atlas-collection-r18-eyuan-hills/evidence/R18-010.jpg"
+  },
+  {
+   "i": 3,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/n3O7K9Gr.jpg",
+   "file": "cand-W06-03.jpg",
+   "size": "1920x1080",
+   "bytes": 174204,
+   "sha": "c65c03c3b9ae40c6a0fd00d054ad49debbd3b6607c48095bd903e52b60bef533",
+   "sha_hit": null,
+   "dist": 16,
+   "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/9c3576ebe8/c6.jpg"
+  },
+  {
+   "i": 4,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/NveOz4T8.jpg",
+   "file": "cand-W06-04.jpg",
+   "size": "1920x1080",
+   "bytes": 229904,
+   "sha": "71ee81f75f4bec0643a62e95689a95ccbdc4eaacfb49a97a6d482b689c96d444",
+   "sha_hit": null,
+   "dist": 19,
+   "near": "evidence/cache/atlas-collection-r16-lake-jianchuan-gaps/originals/wase_benzhu/u10.jpg"
+  },
+  {
+   "i": 5,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/eM4JtAHr.jpg",
+   "file": "cand-W06-05.jpg",
+   "size": "431x431",
+   "bytes": 36367,
+   "sha": "80d8bd9860c0716dd6cc0dcb486b43426f4e2f31afb6ec6d27ae29c917dbe12f",
+   "sha_hit": null,
+   "dist": 20,
+   "near": "docs/atlas-collection-r19-male/evidence/R19-024.jpg"
+  },
+  {
+   "i": 6,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/mt3nhJxn.jpg",
+   "file": "cand-W06-06.jpg",
+   "size": "1920x1080",
+   "bytes": 187570,
+   "sha": "a1fb66ee12ea13b3d16e108ce797c6594391d8321407e16e71e536bbb24a861d",
+   "sha_hit": null,
+   "dist": 14,
+   "near": "01-evidence/photos/dali-yunnan/w01-ghost-full-front.jpg"
+  },
+  {
+   "i": 7,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/CorbNEO1.jpg",
+   "file": "cand-W06-07.jpg",
+   "size": "1920x1080",
+   "bytes": 257549,
+   "sha": "3d4a6057d416fd5cb87728a0d852a0f9aae6578a852dec08685edfdecfe63696",
+   "sha_hit": null,
+   "dist": 19,
+   "near": "docs/atlas-collection-r19-male/evidence/R19-015.jpg"
+  },
+  {
+   "i": 8,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/ogqyi8vq.jpg",
+   "file": "cand-W06-08.jpg",
+   "size": "497x608",
+   "bytes": 47099,
+   "sha": "e533415df5c6d2a5aeff3ed6902a2d1ad4dd985e929bbbcbb8256dcca01aa77f",
+   "sha_hit": null,
+   "dist": 20,
+   "near": "docs/atlas-collection-r19-male/verification/qa-1280.png"
+  },
+  {
+   "i": 9,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/NbkTp2fE.jpg",
+   "file": "cand-W06-09.jpg",
+   "size": "711x608",
+   "bytes": 41546,
+   "sha": "910064f0f443ae99cdc7d6e55cc5180465ffadbe44e0e958b81d86c989b3f3c8",
+   "sha_hit": null,
+   "dist": 19,
+   "near": "evidence/cache/atlas-collection-r16-lake-jianchuan-gaps/originals/bunnyhat2023/s02.jpg"
+  },
+  {
+   "i": 10,
+   "url": "http://www.jianchuan.gov.cn/jcxrmzf/c102087/2064606064328888320/HkWUEuys.jpg",
+   "file": "cand-W06-10.jpg",
+   "size": "1920x1080",
+   "bytes": 164890,
+   "sha": "37063078f83c62343e273642d0394e5a3f0093edbf444cb5351a9b9497d58c4e",
+   "sha_hit": null,
+   "dist": 16,
+   "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/9c3576ebe8/c5.jpg"
+  }
+ ],
+ "W07": [
+  {
+   "i": 1,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/MXszVVJZ.jpeg",
+   "file": "cand-W07-01.jpg",
+   "size": "1080x808",
+   "bytes": 140133,
+   "sha": "e91b90477ab85e2c65d0489ca2e14dbe8ccb329e46cfad521bca9f846c7c2669",
+   "sha_hit": null,
+   "dist": 20,
+   "near": "docs/atlas-collection-r20-jianchuan-gaps/verification/qa-1280.png"
+  },
+  {
+   "i": 2,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/zyvWV8WP.png",
+   "file": "cand-W07-02.jpg",
+   "size": "629x355",
+   "bytes": 499854,
+   "sha": "2e5f7c1a69c79dfd509e78123691ec77df1e232e6e99cc94d37b99a589e79266",
+   "sha_hit": null,
+   "dist": 18,
+   "near": "02-form/measure/heqing-dianbei/E-P010-band.png"
+  },
+  {
+   "i": 3,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/GUn0Ch96.png",
+   "file": "cand-W07-03.jpg",
+   "size": "637x355",
+   "bytes": 416879,
+   "sha": "bcde0e28fefd0ba06742441f5646fea3a1b6b36b35d029e1eb724ae6b18a94d3",
+   "sha_hit": null,
+   "dist": 23,
+   "near": "01-evidence/photos/eryuan-fengyu/f01-hat-silver-closeup.jpg"
+  },
+  {
+   "i": 4,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/GRl5Lgtp.jpeg",
+   "file": "cand-W07-04.jpg",
+   "size": "1080x498",
+   "bytes": 109107,
+   "sha": "f0f0ab0f4a0576af5f5c28caa2b2a2f29490203cffe2820c51e567a92afb84bd",
+   "sha_hit": null,
+   "dist": 14,
+   "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/0ba8159be3/c9.jpg"
+  },
+  {
+   "i": 5,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/aOSCrSwM.jpeg",
+   "file": "cand-W07-05.jpg",
+   "size": "1080x644",
+   "bytes": 106552,
+   "sha": "45508911ed1f28812aecc3c334034468afa0a6e8006b3275a4fcf31badd253c6",
+   "sha_hit": null,
+   "dist": 19,
+   "near": "01-evidence/photos/dali-yunnan/w06-group-full-front.jpg"
+  },
+  {
+   "i": 6,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/KvIPshXZ.jpeg",
+   "file": "cand-W07-06.jpg",
+   "size": "1080x608",
+   "bytes": 124635,
+   "sha": "fa2d2d0507c11a7a4a3dddb22da3de513a0f60496b41ce8b9def1761ec5386cf",
+   "sha_hit": null,
+   "dist": 16,
+   "near": "docs/atlas-collection-r19-male/evidence/R19-017.jpg"
+  },
+  {
+   "i": 7,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/Kl1qlW95.jpeg",
+   "file": "cand-W07-07.jpg",
+   "size": "1080x608",
+   "bytes": 165857,
+   "sha": "c9eaff8b33063785a14867019d5eb2b7c73a2e2ccc4557ce0132e08daa6d9be4",
+   "sha_hit": null,
+   "dist": 18,
+   "near": "archive/legacy/heads/13-01-heqing-dianbei-bust.png"
+  },
+  {
+   "i": 8,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/7fTaCCuJ.png",
+   "file": "cand-W07-08.jpg",
+   "size": "629x341",
+   "bytes": 406423,
+   "sha": "21ae6ddb417665cca477d017d3b5db638b94f3b2b758f225886e8d6de9618490",
+   "sha_hit": null,
+   "dist": 18,
+   "near": "01-evidence/photos/dali-yunnan/w06-group-full-front.jpg"
+  },
+  {
+   "i": 9,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/Q8FGDTBC.jpeg",
+   "file": "cand-W07-09.jpg",
+   "size": "1080x1397",
+   "bytes": 282089,
+   "sha": "f1f0396c0ee92e919dde8da030f7591d3d10d644a4ca18f02dd9f4ff251e17cd",
+   "sha_hit": null,
+   "dist": 21,
+   "near": "evidence/cache/atlas-collection-r16-lake-jianchuan-gaps/originals/jianchuan_huoba2025/u04.jpg"
+  },
+  {
+   "i": 10,
+   "url": "https://www.jianchuan.gov.cn/jcxrmzf/c108508/2054380932830388224/kgtUDKE4.jpeg",
+   "file": "cand-W07-10.jpg",
+   "size": "1080x1421",
+   "bytes": 296456,
+   "sha": "2e73910219a5fe9b2768c51056e348119562769ec175669b0b585946d167616a",
+   "sha_hit": null,
+   "dist": 20,
+   "near": "evidence/cache/atlas-collection-r13-dali-ba/originals/9c3576ebe8/c9.jpg"
+  }
+ ]
+}
