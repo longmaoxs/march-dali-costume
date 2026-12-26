@@ -37,4 +37,4 @@ python3 work/shots.py      # 1280 / 390 截图
 2. **优先走“改挂/关格”而非采集。** 可立即关：古生村 其他节庆（存量 2 幅火把节 C）。需维护者拍板：化龙村 劳作/工艺（杨文焕图已在 `records-v5` 记作“展览/陈列”）、大城村 日常（择菜图疑首扫劳作帧，sha 待验）、康廊村 本主节（E0 待核格）。
 3. **要提率只能换渠道**：村史馆/地方志图版、摄影者个人授权、馆藏编号追查、临展图文。换渠道时按 `remaining-clusters.csv` 的 20 簇分批，先打私域占比低、`image_no_caption` 集中的簇（挖色 24、大理镇 20、上关 19）。
 
-WORKER_DONE: yes 0 docs/atlas-collection-r20-closure-exec/
+WORKER_DONE: yes  0  docs/atlas-collection-r20-closure-exec/
