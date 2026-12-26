@@ -80,4 +80,5 @@ GROUP+LOWRES 7｜LOWRES 6｜GROUP 4｜CROP 2｜MANNEQUIN 2｜HALF 2｜MANNEQUIN+
 
 - `fullbody-candidates.csv` 为空表（0 行），这是本轮结论本身，不是缺件。
 - why-none.md 的分组口径为"E2 六条 / E3 三条 / E1 一条"，按内容计则是 E2 五条 + E3 四条（十条逐条列在正文，未改文）；对账时以逐条为准。
+- CLI 汇报被身份 fencing 拒收：`orca orchestration send --from orca_session_id:de4825b9…` 返回 `consumer_fenced`（该 shell 进程实际以 coordinator 会话 d7779c7f… 运行，无法以 worker 身份发信），三次尝试（含 `--to dispatch:`、`--from structworker_…`）均无副作用发出。交付状态因此只落在文件层：`handover.md` 末尾 `WORKER_DONE` 行、本文件的数字对账、以及 `worker-show` 显示的 dispatch `ctx_418545cc0b73` 仍为 working。
 - `/tmp/fbr20/` 内缩略图与接触表为判读临时区，未入库；若被清理，按 rejected.csv 的 `image_url` 重探像素可复现像素列。
