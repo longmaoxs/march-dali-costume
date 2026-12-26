@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""把三张 CSV ＋ 结论写成单文件离线报告（无图片、无外链、无脚本）。
+
+输出：
+    build/atlas-form-scenario-b-exec/report.html
+    docs/atlas-form-scenario-b-exec/report.html
+"""
+import csv
+import html
+import os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+BUILD = os.path.join(ROOT, "build", "atlas-form-scenario-b-exec")
+
+
+def rows(name):
+    with open(os.path.join(HERE, name), encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+LABELS = {
+    "cell_id": "格", "branch_cn": "支系", "part_cn": "部件", "variant": "形制",
+    "c1": "①", "c2": "②", "c3": "③", "c1_basis": "① 依据", "c2_basis": "② 依据",
+    "c3_basis": "③ 依据", "c2_source": "② 源", "met": "过项", "band": "带项",
+    "level": "级别", "open": "开画", "summary": "一句话",
+    "source_class": "② 源", "evidence_rows": "证据行（帧／表）", "missing_item": "缺哪一项",
+    "figure_type": "出什么图", "draw_allowed": "允许画", "draw_forbidden": "不许画",
+    "blocked_at": "卡在第几项", "failed_items": "未过项", "stuck_on_evidence": "卡的是哪条证据",
+    "fix_needed": "补什么能过", "fix_feasibility": "可行性", "note": "备注",
+}
+
+
+def table(caption, fields, rs, cls=""):
+    head = "".join("<th>%s</th>" % html.escape(LABELS.get(f, f)) for f in fields)
+    body = []
+    for r in rs:
+        cells = []
+        for f in fields:
+            v = r.get(f, "")
+            mark = ""
+            if f in ("open", "level"):
+                if v == "是" or v in ("器物级", "部件级", "整套级"):
+                    mark = " class=ok"
+                elif v == "否" or v == "不可画":
+                    mark = " class=no"
+            if f in ("c1", "c2", "c3"):
+                if v == "pass":
+                    mark = " class=ok"
+                elif v == "band":
+                    mark = " class=warn"
+                else:
+                    mark = " class=no"
+            cells.append('<td%s data-label="%s">%s</td>' % (
+                mark, html.escape(LABELS.get(f, f)),
+                html.escape(v).replace("\n", "<br>")))
+        body.append("<tr>%s</tr>" % "".join(cells))
+    return ('<div class="tw"><table class="%s"><caption>%s</caption><thead><tr>%s</tr></thead>'
+            "<tbody>%s</tbody></table></div>" % (cls, caption, head, "".join(body)))
+
+
+def main():
+    mx = rows("b-cell-matrix.csv")
+    op = rows("b-open-list.csv")
+    bl = rows("b-blocked.csv")
+
+    n_open = len(op)
+    n_block = len(bl)
+    n_branch_open = len({r["branch_id"] for r in op})
+    lv = {k: sum(1 for r in mx if r["level"] == k) for k in ("器物级", "部件级", "整套级")}
+    single = sum(1 for r in op if r["source_class"].startswith("单源"))
+
+    summary = [
+        {"k": "试算格数", "v": "%d 格（9 支系×5 部件，头饰列按具名形制展开为 15 格）" % len(mx)},
+        {"k": "能开画", "v": "%d 格 / %d 支（周城、甸南、鹤庆）" % (n_open, n_branch_open)},
+        {"k": "器物级", "v": "1 格（周城新娘冠）"},
+        {"k": "部件级", "v": "3 格（甸南盘盘帽、鹤庆头帕、鹤庆扇面包头）"},
+        {"k": "整套级", "v": "0 格（无一支的全部部件同时达部件级）"},
+        {"k": "卡住", "v": "%d 格" % n_block},
+        {"k": "开画格：单源 / 真双源", "v": "%d / %d" % (single, n_open - single)},
+        {"k": "全网格「真双源」格", "v": "2 格（周城上衣 IC22、周城围腰 IC08）——两格都被 ①③ 卡死"},
+        {"k": "① 通过 / 区间", "v": "%d / %d 格" % (sum(1 for r in mx if r["c1"] == "pass"),
+                                                     sum(1 for r in mx if r["c1"] == "band"))},
+        {"k": "许可门挡住的印", "v": "%d / %d 格（4 格全部 internal-only，可画不可印）" % (n_open, n_open)},
+    ]
+
+    criteria = [
+        {"k": "器物级可画", "v": "①同件成立＋②有数（单源可用但须标 single_source）＋③三项齐（部位／材质／颜色；穿法可缺但须记 unknown）"},
+        {"k": "部件级可画", "v": "①②③中两项齐，且第三项有明确区间（不是空白）"},
+        {"k": "整套级可画", "v": "该套全部部件都达部件级（任一件不达即整套不达）"},
+        {"k": "④ 的位置", "v": "退出绘图前置，只作发布前置：internal-only 可画、不可印；印刷前逐图换授权或重绘自持版权图"},
+    ]
+
+    gate = [
+        {"k": "周城·新娘冠（器物级）", "v": "可画不可印；可印范围 0；仅内部（背面帧 SP-G10 本库无 yaml、无许可档位）"},
+        {"k": "甸南·盘盘帽（部件级）", "v": "可画不可印；可印范围 0；仅内部（E-P001/E-P002 internal-only，E-P003 带水印弃用）"},
+        {"k": "鹤庆·头帕（部件级）", "v": "可画不可印；可印范围 0；仅内部（6 张全 internal-only）"},
+        {"k": "鹤庆·扇面包头（部件级）", "v": "可画不可印；可印范围 0；仅内部（与头帕共用 3 张）"},
+    ]
+
+    body = []
+    body.append("<h1>B 案执行算账：能开几格、卡在哪、印不印得</h1>")
+    body.append('<p class="lead">2026-12-26 · 不替用户拍板，只把 B 案「算实」。'
+                '净新 0 幅；strict／publishable 一律 0；只用 evidence_grade；不新采、不改 upstream、不判 ready、不启动绘图。</p>')
+
+    body.append("<h2>0 · 四个数</h2>")
+    body.append("<ol>"
+                "<li><b>试算 51 格</b>：9 支系 × 5 部件；头饰列必须按具名形制展开（15 格），否则开画格会被压成 3 格。</li>"
+                "<li><b>能开 4 格 / 3 支</b>：周城新娘冠（器物级）、甸南盘盘帽、鹤庆头帕、鹤庆扇面包头（部件级）；整套级 0。</li>"
+                "<li><b>卡住 47 格</b>：其中 30 格三判据全空；只有 1 格是「两项齐但第三项是空白」（甸南围腰），1 格同型（周城头帕）。</li>"
+                "<li><b>单源 4 / 真双源 0</b>：这是本轮最该被看见的一句——能开的 4 格，② 全是单源；"
+                "全库唯二的「真双源」格（周城上衣、周城围腰）反而被 ①③ 卡死。</li>"
+                "</ol>")
+
+    body.append("<h2>1 · 关键数</h2>")
+    body.append("<table><thead><tr><th>项</th><th>值</th></tr></thead><tbody>" +
+                "".join("<tr><td>%s</td><td><b>%s</b></td></tr>" % (html.escape(r["k"]), html.escape(r["v"]))
+                        for r in summary) + "</tbody></table>")
+
+    body.append("<h2>2 · B 案三级定义（逐字抄自 scenario-compare.csv，一字未改）</h2>")
+    body.append("<table><thead><tr><th>项</th><th>原文</th></tr></thead><tbody>" +
+                "".join("<tr><td>%s</td><td>%s</td></tr>" % (html.escape(r["k"]), html.escape(r["v"]))
+                        for r in criteria) + "</tbody></table>")
+    body.append("<p>本轮另把「第三项有明确区间」落成可勾选的动作（<code>b-criteria.md</code> §2）："
+                "① 的区间＝<b>正面类帧与侧面类帧同时存在、各有角度估计</b>（同件未证）；"
+                "② 的区间＝只有约数／相对描述／尺制未注无折算；"
+                "③ 的区间＝三项到两项、缺项有原文可补。此为本轮读法，不是新口径。</p>")
+
+    body.append("<h2>3 · 51 格逐格试算</h2>")
+    body.append('<p><b>①</b> 同件两面（pass／band／blank）；<b>②</b> 有数；<b>③</b> 三项齐。'
+                'band＝有明确区间，blank＝空白。级别按 B 案：三过为器物级，两过且第三项有区间为部件级。</p>')
+    body.append(table("逐格试算（b-cell-matrix.csv，%d 行）" % len(mx),
+                      ["branch_cn", "part_cn", "variant", "c1", "c2", "c3", "c2_source",
+                       "level", "open", "summary"],
+                      mx))
+
+    body.append("<h2>4 · 能开画的 4 格：画什么、不许画什么</h2>")
+    body.append('<p>绘图暂停期先把它写清，恢复后直接照此画。<b>「不许画」这一栏和「允许画」一样重要。</b></p>')
+    body.append(table("开画清单（b-open-list.csv，%d 行）" % len(op),
+                      ["branch_cn", "part_cn", "variant", "level", "source_class",
+                       "figure_type", "draw_allowed", "draw_forbidden"],
+                      op))
+
+    body.append("<h2>5 · 卡住的 47 格：卡第几项、补什么</h2>")
+    body.append('<p>「可行性」一栏区分<b>能补</b>（补文本／复算／出门实量／补拍）与<b>结构性缺口</b>；'
+                '本轮 47 格全部落在「能补」，没有一格是「结构上补不到」——'
+                '但同一批材料在 ② 的「需双源」读法下会整批变成补不到，见 §6。</p>')
+    body.append(table("卡住清单（b-blocked.csv，%d 行）" % len(bl),
+                      ["branch_cn", "part_cn", "variant", "blocked_at", "failed_items",
+                       "stuck_on_evidence", "fix_needed", "fix_feasibility"],
+                      bl))
+
+    body.append("<h2>6 · 许可门（④ 从绘图前置降为发布前置）</h2>")
+    body.append("<table><thead><tr><th>格</th><th>判定</th></tr></thead><tbody>" +
+                "".join("<tr><td>%s</td><td>%s</td></tr>" % (html.escape(r["k"]), html.escape(r["v"]))
+                        for r in gate) + "</tbody></table>")
+    body.append("<p>V&amp;A 四件的条款逐条挂上：<b>非 CC</b>（自有条款）、<b>无再分发授权</b>、"
+                "<b>非商业印刷限 A5／≤4000 册／单次单版／仅内文</b>、<b>封面与整页图版属商业条款</b>（须逐图书面授权）。"
+                "本册图鉴是整页图版，幅面超 A5 → 超条款范围。"
+                "91 张登记照里 10 张 redistributable 全在州域通用层，没有一张是支系专属主体件，所以 4 格的「可印范围」都是 0。</p>")
+
+    body.append("<h2>7 · 三件必须由用户拍板的事（我不裁）</h2>")
+    body.append("<ol>"
+                "<li><b>②「单源可标」与 V&amp;A 复核「单源不足以过 ②」正面冲突。</b>"
+                "本轮 4 个开画格的 ② 全是单源。三种读法后果完全不同："
+                "B-1 单源可画（4 格开）／B-2 需 ≥2 独立源（4 格全关，B 归零、等于 A）／"
+                "B-3 单源可画但只出「量级图」、不出比例表。复核方原文："
+                "「单源是否足以让 ② 过——这是口径选择，不是材料事实……这一条交用户拍板，复核方不给终裁。」</li>"
+                "<li><b>鹤庆两格是不是一格。</b>头帕与扇面包头共用同一组照片与同一个数值源（IC01）。"
+                "按「一件一格」是 3 支 3 格，按「一种具名形制一格」是 3 支 4 格（上一轮与本轮按后者）。</li>"
+                "<li><b>周城冠的 ① 帧号未挂。</b>上游写「正＋背两面在册」但 faces_refs 为空，背面帧在另一仓、本库无 yaml。"
+                "若按「帧号挂不上即降为区间」，器物级不成立，B 变成 0 器物级 + 4 部件级。</li>"
+                "</ol>")
+
+    body.append("<h2>8 · 成本与三条不降</h2>")
+    body.append("<p>4 格共 <b>16 张在册底图</b>（可用 14、弃用 1、低清辅助 1），另有 1 张背面帧在本库之外（SP-G10）。"
+                "返工点：周城冠 5 处、甸南帽 4 处、鹤庆头帕 4 处、扇面包头 3 处。"
+                "最硬的一条：<b>周城冠的三张底图全是正面</b>，侧面与斜侧一帧都没有——"
+                "按 <code>16-three-views.md</code>「某一面找不到依据，该面不出图」与 <code>G1.8</code> 四视图闸，"
+                "这件器物级的完整四视图<b>现在出不来</b>，只能出正／背两面。</p>")
+    body.append("<p><b>B 案不降低 400 px、不放宽量法、不合并同名。</b>"
+                "400 px 门槛（min(w,h)≥400）不降：u=17.4% 已经是勉强过门槛的结果。"
+                "量法不放宽：未注量法的数只能标 provisional，不进比例表。"
+                "同名不合并：盘盘帽≠土锅帽（C06）、格格装是套名（C07）。</p>")
+
+    body.append('<h2>9 · 边界</h2>')
+    body.append('<p>净新 0 幅；strict／publishable 一律 0；只用 evidence_grade（A/B/C/D）；'
+                '不新采、不改任何 upstream 表、不判 ready、不启动绘图；不推送、不联系机构、不登录、不绕墙。'
+                '与并发落盘的 <code>docs/atlas-form-register-v1/</code> 只做交叉核对，不改它一个字。'
+                'Ready 仍是 0——本轮新增的只是「可画」这个状态，不是 ready。</p>')
+
+    doc = ('<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">'
+           '<meta name="viewport" content="width=device-width, initial-scale=1">'
+           '<title>B 案执行算账</title><style>'
+           'body{margin:0;padding:24px 20px 64px;font:16px/1.7 -apple-system,"PingFang SC","Hiragino Sans GB",'
+           '"Microsoft YaHei",sans-serif;color:#1a1a1a;background:#faf8f5;max-width:1180px;margin:0 auto}'
+           'h1{font-size:26px;margin:0 0 8px}h2{font-size:19px;margin:34px 0 10px;padding-bottom:6px;'
+           'border-bottom:1px solid #e0d8cc}p.lead{color:#666;margin:0 0 24px}'
+           'table{width:100%;border-collapse:collapse;margin:12px 0 20px;font-size:13.5px;background:#fff;'
+           'table-layout:auto}caption{caption-side:top;text-align:left;font-size:12.5px;color:#777;padding:4px 0 6px}'
+           'th,td{border:1px solid #e3ddd3;padding:6px 8px;text-align:left;vertical-align:top;'
+           'word-break:break-word;overflow-wrap:anywhere;min-width:52px}'
+           '.tw{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}'
+           'th{background:#f2eee7;font-weight:600}'
+           'td.ok{color:#1d6b3f;font-weight:700}td.no{color:#8a3a2a}td.warn{color:#8a5a12;font-weight:600}'
+           'ol{padding-left:22px}li{margin:6px 0}code{background:#f1ede6;padding:0 4px;border-radius:3px}'
+           '@media (max-width:520px){body{padding:16px 12px 48px;font-size:15px}'
+           'h1{font-size:21px}h2{font-size:17px}table{font-size:12px}'
+           'th,td{padding:5px 5px}'
+           '.tw{overflow-x:visible}'
+           'thead{display:none}'
+           'table{display:block;background:transparent}'
+           'tbody{display:block}'
+           'tr{display:block;background:#fff;border:1px solid #e3ddd3;border-radius:6px;margin:0 0 10px;padding:2px 0}'
+           'td{display:block;border:0;border-bottom:1px dashed #ece6dc;padding:6px 10px}'
+           'td:last-child{border-bottom:0}'
+           'td::before{content:attr(data-label);display:block;font-size:11px;color:#8a7f70;font-weight:600;margin-bottom:2px}'
+           'td.ok,td.no,td.warn{font-weight:700}}'
+           '</style></head><body>' + "".join(body) + "</body></html>")
+
+    os.makedirs(BUILD, exist_ok=True)
+    for path in (os.path.join(BUILD, "report.html"), os.path.join(HERE, "report.html")):
+        with open(path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(doc)
+    print("OK report.html：%d 张表 / %d 字节" % (doc.count("<table"), len(doc.encode("utf-8"))))
+    print("  表格期望：6（关键数 1、口径 1、矩阵 1、开画 1、卡住 1、许可门 1）")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
