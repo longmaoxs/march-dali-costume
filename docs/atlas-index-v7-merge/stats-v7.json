@@ -1,0 +1,217 @@
+{
+  "built_from": {
+    "records_v6": "docs/atlas-index-v6-coverage/records-v6.csv",
+    "coverage_v6": "docs/atlas-index-v6-coverage/coverage-v6.csv",
+    "locations_v6": "docs/atlas-index-v6-coverage/locations-v6.csv",
+    "sources": {
+      "sp20": "atlas-r20-film/docs/atlas-collection-r20-village-gazetteer",
+      "ws20": "atlas-r20-film/docs/atlas-collection-r20-wenshi-ziliao",
+      "dn": "atlas-r20-film/docs/atlas-collection-r20-wenshi-ziliao/dn-suit.csv",
+      "os": "jinhua-lane-overseas/docs/atlas-collection-r20-object-sizes",
+      "sv": "atlas-r20-nianhua/docs/atlas-collection-r20-silver-weight",
+      "mr": "jinhua-lane-gov/docs/atlas-collection-r20-mourning-roles",
+      "ac": "atlas-archive-r8/docs/atlas-collection-r20-accessories",
+      "bz": "atlas-r20-heqing-benzhu/docs/atlas-collection-r20-heqing-jianchuan-benzhu",
+      "cp": "atlas-form-pilot/docs/atlas-texts-r20-contemporary-parts",
+      "bs": "atlas-overseas-r8/docs/atlas-collection-r20-baishuyi"
+    }
+  },
+  "records_total": 2821,
+  "records_v6": 2456,
+  "records_new_rows": 365,
+  "records_counted": 2592,
+  "records_not_counted": 229,
+  "net_new": 296,
+  "net_new_by_lane": {
+    "r21-sp20-zhoucheng-gazetteer": 12,
+    "r21-ws20-wenshi": 57,
+    "r21-object-sizes": 33,
+    "r21-silver-weight": 80,
+    "r21-mourning-roles": 38,
+    "r21-accessories": 28,
+    "r21-contemporary-parts": 21,
+    "r21-baishuyi": 27
+  },
+  "new_rows_by_lane": {
+    "r21-sp20-zhoucheng-gazetteer": 15,
+    "r21-ws20-wenshi": 70,
+    "r21-object-sizes": 35,
+    "r21-silver-weight": 80,
+    "r21-mourning-roles": 38,
+    "r21-accessories": 28,
+    "r21-benzhu-frames": 51,
+    "r21-contemporary-parts": 21,
+    "r21-baishuyi": 27
+  },
+  "new_rows_not_counted_by_lane": {
+    "r21-sp20-zhoucheng-gazetteer": 3,
+    "r21-ws20-wenshi": 3,
+    "r21-object-sizes": 2,
+    "r21-benzhu-frames": 51
+  },
+  "bucket": {
+    "工艺参照": 409,
+    "白族可用（推定）": 915,
+    "白族可用": 872,
+    "他族或未注": 396,
+    "不计入": 229
+  },
+  "bucket_v6": {
+    "工艺参照": 354,
+    "白族可用（推定）": 879,
+    "白族可用": 761,
+    "他族或未注": 292,
+    "不计入": 170
+  },
+  "bucket_new": {
+    "白族可用（推定）": 36,
+    "不计入": 59,
+    "他族或未注": 104,
+    "白族可用": 111,
+    "工艺参照": 55
+  },
+  "bai_total": 1787,
+  "bai_written": 858,
+  "bai_inferred": 870,
+  "bai_matrix": 1733,
+  "bai_unattributed": 54,
+  "cells_total": 72352,
+  "cells_evidence_any": 436,
+  "cells_evidence_image": 426,
+  "cells_evidence_v6": 426,
+  "cells_evidence_v5": 480,
+  "cells_new_by_text": 10,
+  "cells_new_by_image": 0,
+  "cells_lost": 0,
+  "cell_keys_equal": true,
+  "text_cells": 21,
+  "text_units_in_matrix": 147,
+  "image_units_in_matrix": 1586,
+  "units_in_matrix": 1733,
+  "fill_any": {
+    "county": [
+      120,
+      9792,
+      1.23
+    ],
+    "town": [
+      133,
+      20128,
+      0.66
+    ],
+    "village": [
+      178,
+      39712,
+      0.45
+    ],
+    "site": [
+      5,
+      2720,
+      0.18
+    ]
+  },
+  "fill_image": {
+    "county": [
+      114,
+      9792,
+      1.16
+    ],
+    "town": [
+      131,
+      20128,
+      0.65
+    ],
+    "village": [
+      176,
+      39712,
+      0.44
+    ],
+    "site": [
+      5,
+      2720,
+      0.18
+    ]
+  },
+  "fill_v6": {
+    "county": [
+      114,
+      9792,
+      1.16
+    ],
+    "town": [
+      131,
+      20128,
+      0.65
+    ],
+    "village": [
+      176,
+      39712,
+      0.44
+    ],
+    "site": [
+      5,
+      2720,
+      0.18
+    ]
+  },
+  "fill_v5": {
+    "county": [
+      167,
+      9792,
+      1.71
+    ],
+    "town": [
+      132,
+      20128,
+      0.66
+    ],
+    "village": [
+      176,
+      39712,
+      0.44
+    ],
+    "site": [
+      5,
+      2720,
+      0.18
+    ]
+  },
+  "locations": 133,
+  "locations_by_level": {
+    "county": 18,
+    "town": 37,
+    "village": 73,
+    "site": 5
+  },
+  "out_of_prefecture_locations": 9,
+  "avg_units_per_filled_cell": 3.97,
+  "avg_images_per_filled_cell": 3.64,
+  "strict": 0,
+  "publishable": 0,
+  "ready": 0,
+  "invariants": {
+    "cell_keys_equal_72352": true,
+    "image_filled_village": 176,
+    "image_filled_town": 131,
+    "image_filled_county": 114,
+    "image_filled_site": 5,
+    "v6_image_filled_village": 176,
+    "v6_image_filled_town": 131,
+    "v6_image_filled_county": 114,
+    "v6_image_filled_site": 5,
+    "levels_unchanged": {
+      "village": true,
+      "town": true,
+      "county": true,
+      "site": true
+    },
+    "locations_unchanged": true
+  },
+  "v6_ref": {
+    "records_total": 2456,
+    "bai_total": 1640,
+    "bai_matrix": 1586,
+    "cells_evidence": 426,
+    "net_new": 0
+  }
+}
