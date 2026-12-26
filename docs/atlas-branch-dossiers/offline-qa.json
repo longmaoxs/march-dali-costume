@@ -1,0 +1,175 @@
+{
+  "task": "九支系形制档案离线验收（空目录副本）",
+  "date": "2026-12-25",
+  "reportPath": "Users/louis/orca/workspaces/march-dali-costume/atlas-form-pilot/build/atlas-branch-dossiers/report.html",
+  "reportBytes": 84568,
+  "reportSha256": "26a92d826a31e3ee7805af84880bf2a8ddf4e1acc16fdc93e62ff2fc40f5e9b6",
+  "copiedIntoEmptyDir": "空目录副本（位于 build/atlas-branch-dossiers/offline-*；验收后清理）",
+  "offlineMode": {
+    "networkOffline": true,
+    "cacheDisabled": true
+  },
+  "expected": {
+    "branches": 9,
+    "rows": 108,
+    "partRows": 99,
+    "structuralRows": 9,
+    "conflicts": 9,
+    "conflictSides": 18,
+    "filters": 6,
+    "summaryRows": 9,
+    "visible": {
+      "confirmed": 0,
+      "suspected": 24,
+      "text_only": 9,
+      "conflict": 7,
+      "missing": 68,
+      "all": 108
+    }
+  },
+  "checks": [
+    {
+      "onLine": false,
+      "statsRows": 1,
+      "statItems": 7,
+      "navRows": 1,
+      "openDetails": 0,
+      "tableWraps": 16,
+      "images": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 1280,
+      "docWidth": 1280,
+      "overflowNodes": [],
+      "scrollingTables": 0,
+      "scrollingWhich": [],
+      "branches": 9,
+      "rows": 108,
+      "structural": 9,
+      "conflicts": 9,
+      "conflictSides": 18,
+      "detailsWithBothSides": 9,
+      "detailsWithRuling": 9,
+      "filters": 6,
+      "counts": {
+        "suspected": 24,
+        "missing": 68,
+        "text_only": 9,
+        "conflict": 7
+      },
+      "navLinks": 11,
+      "summaryRows": 126,
+      "filterLog": {
+        "confirmed": {
+          "shown": 0,
+          "chip": "0 / 108 行",
+          "pressed": 1
+        },
+        "suspected": {
+          "shown": 24,
+          "chip": "24 / 108 行",
+          "pressed": 1
+        },
+        "text_only": {
+          "shown": 9,
+          "chip": "9 / 108 行",
+          "pressed": 1
+        },
+        "conflict": {
+          "shown": 7,
+          "chip": "7 / 108 行",
+          "pressed": 1
+        },
+        "missing": {
+          "shown": 68,
+          "chip": "68 / 108 行",
+          "pressed": 1
+        },
+        "all": {
+          "shown": 108,
+          "chip": "108 / 108 行",
+          "pressed": 1
+        }
+      }
+    },
+    {
+      "onLine": false,
+      "statsRows": 4,
+      "statItems": 7,
+      "navRows": 2,
+      "openDetails": 0,
+      "tableWraps": 16,
+      "images": 0,
+      "decoded": 0,
+      "externalLinks": 0,
+      "externalResources": 0,
+      "viewport": 390,
+      "docWidth": 390,
+      "overflowNodes": [],
+      "scrollingTables": 10,
+      "scrollingWhich": [
+        "summary",
+        "branch-jinhua",
+        "branch-diannan",
+        "branch-zhoucheng",
+        "branch-xizhou",
+        "branch-fengyu",
+        "branch-dengchuan-yousuo",
+        "branch-yunlong",
+        "branch-heqing",
+        "branch-lanping"
+      ],
+      "branches": 9,
+      "rows": 108,
+      "structural": 9,
+      "conflicts": 9,
+      "conflictSides": 18,
+      "detailsWithBothSides": 9,
+      "detailsWithRuling": 9,
+      "filters": 6,
+      "counts": {
+        "suspected": 24,
+        "missing": 68,
+        "text_only": 9,
+        "conflict": 7
+      },
+      "navLinks": 11,
+      "summaryRows": 126,
+      "filterLog": {
+        "confirmed": {
+          "shown": 0,
+          "chip": "0 / 108 行",
+          "pressed": 1
+        },
+        "suspected": {
+          "shown": 24,
+          "chip": "24 / 108 行",
+          "pressed": 1
+        },
+        "text_only": {
+          "shown": 9,
+          "chip": "9 / 108 行",
+          "pressed": 1
+        },
+        "conflict": {
+          "shown": 7,
+          "chip": "7 / 108 行",
+          "pressed": 1
+        },
+        "missing": {
+          "shown": 68,
+          "chip": "68 / 108 行",
+          "pressed": 1
+        },
+        "all": {
+          "shown": 108,
+          "chip": "108 / 108 行",
+          "pressed": 1
+        }
+      }
+    }
+  ],
+  "passed": true,
+  "failedReasons": []
+}
