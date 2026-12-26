@@ -28,6 +28,7 @@ verbs.csv：123 条，全部通过词典原文校验
 | 文件 | sha256 | 说明 |
 |---|---|---|
 | `raw/baihan-cidian.txt` | `630310530bb4411718b3d374805cc5e3fbe982054f0c6e01b6a6999b0a544dff` | 299 页分页标记，不入库（.gitignore） |
+| `verbs.csv` | `3ba0b49d8683aa63d317001e147d0cf32c6a59e7f0b5420d07d7436cf21526ab` | 123 条，例句已去掉词典原有的释义标签前缀 |
 | `report/index.html`（最后一次构建） | `26468147b735ead96b93346fbaa109d4706a16d3d1f9180a162a04acd6834737` | 单页、无外部资源 |
 
 ## 三、表格行数

@@ -92,6 +92,11 @@ def extract_example(body, ex):
     segs = re.split(r"(?<=[。！？!?])", txt)
     for s in segs:
         if norm(ex) in norm(s):
+            # 去掉词典在例句前的释义标签（如「捆扎: G- zil at geil. 捆成一捆。」）
+            if re.search(r"[:：]", s):
+                tail = re.split(r"[:：]", s, maxsplit=1)[1]
+                if norm(ex) in norm(tail) and re.search(r"[a-zA-Z]", tail):
+                    s = tail
             return s.strip()
     return ""
 
