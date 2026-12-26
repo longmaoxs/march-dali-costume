@@ -9,9 +9,9 @@
 | units-yunnan.csv | 15 | 15 | 0 |
 | exact-widths.csv | 5 | 19 | 0 |
 | fabric-new.csv | 6 | 14 | 0 |
-| mourning-measures.csv | 5 | 17 | 0 |
+| mourning-measures.csv | 10 | 21 | 0 |
 | conversion-audit.csv | 9 | 15 | 0 |
-| **合计** | **40** | — | **0** |
+| **合计** | **45** | — | **0** |
 
 校验脚本（已执行）：
 
@@ -32,7 +32,7 @@ PY
 - units-yunnan：A 10／B 3／C 2
 - exact-widths：A 1／B 1／C 3
 - fabric-new：B 1／C 5
-- mourning-measures：B 2／C 3
+- mourning-measures：A 1／B 5／C 4；档位：明确数值 2／约数 1／无尺寸 7；firsthand：否 8／部分 2
 - conversion-audit：A 4／B 2／C 2／—（政策条目 1）
 
 ## 3. “表内不换算”抽查
@@ -44,7 +44,7 @@ PY
 ## 4. 双视口验收（1280／390）
 
 ```bash
-python3 render_report.py   # report/index.html 40 条
+python3 render_report.py   # report/index.html 45 条
 python3 shoot.py
 ```
 
@@ -74,7 +74,7 @@ python3 shoot.py
 a33e06678a8e3c7916ddb0dd01c8f004  conversion-audit.csv
 43ff1d511c0f8f2c031e88a80ff5884f  exact-widths.csv
 d5b91500e4f0b120a8727fddf89cb555  fabric-new.csv
-53c2937bd270a69362f3d20ef0d12056  mourning-measures.csv
+d39e871471ccfbae86195a6026584903  mourning-measures.csv
 36c23086daf57673f3a5d8419f2be45c  units-yunnan.csv
 ```
 
@@ -83,7 +83,7 @@ d5b91500e4f0b120a8727fddf89cb555  fabric-new.csv
 - 未推送、未联系任何机构或个人、未登录任何平台、未绕任何墙。全部来源为公开网页。
 - 未用现代市尺倒推任何旧尺尺寸；未把 cm 反推成尺。
 - 每条原文均可回溯到 `source_id → url`；转引（U09）与回忆（G03／G04／G19 引文）已标 `record_type`。
-- 冲突未做调和：U08 自身 32／37.6 并存、M01 六／八尺与 M02 三尺五并存、甸南围腰 72 与 14／16 厘米并存（另见 r20-dimensions 的冲突表）。
+- 冲突未做调和：U08 自身 32／37.6 并存、M01／M02（八尺／六尺）与 M03（三尺五）并存、甸南围腰 72 与 14／16 厘米并存（另见 r20-dimensions 的冲突表）。
 
 ## 7. 未通过项（如实记录）
 
@@ -91,5 +91,5 @@ d5b91500e4f0b120a8727fddf89cb555  fabric-new.csv
 |---|---|
 | (2) 围腰逐县精确宽 | **未闭合**，仅 1 条约数 + 1 条衣尾 |
 | (3) 一套新娘装用布丈数 | **0**，只有件数／工时／价钱 |
-| (4) 孝服第一手实测 | **0**，五条全为二级描述或在场见闻无尺寸 |
+| (4) 孝服尺幅（已分档） | 明确 2 档（八尺／六尺）＋约数 1 档（三尺五）＝3；**第一手实测仍为 0**，尺制 unknown |
 | (5) 老尺实物照／检定记录 | **0**，只有一条论文括注 37.6 厘米 |

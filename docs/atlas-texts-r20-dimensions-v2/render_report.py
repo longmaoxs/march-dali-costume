@@ -19,8 +19,9 @@ SECTIONS = [
      [("place", "地点"), ("material_or_garment", "布／衣"), ("size_text", "原文数值"),
       ("record_type", "记录性质")]),
     ("mourning-measures.csv", "四 · 孝服尺幅与孝布颜色", "mo_id",
-     [("place", "地点"), ("item", "对象"), ("size_text", "原文尺数"),
-      ("who_wears", "谁戴"), ("color_system", "颜色"), ("firsthand", "第一手")]),
+     [("place", "地点"), ("route", "来源路径"), ("item", "对象"),
+      ("size_text", "原文尺数"), ("size_tier", "档位"), ("who_wears", "谁戴"),
+      ("color_system", "颜色"), ("firsthand", "第一手")]),
     ("conversion-audit.csv", "五 · 换算审计", "cv_id",
      [("formula_verbatim", "原式"), ("who_states", "提出者"),
       ("audit_result", "审计结论"), ("usable_for_garment", "可否用于服饰")]),
@@ -116,7 +117,7 @@ for fn, title, idk, cols in SECTIONS:
 
 parts.append("""<div class="warn"><b>四条风险，须随表一起引用：</b><br>
 1. 大理老尺 37.6 厘米出自单篇论文的括注，同句又写“1尺≈32厘米”，该文自算的“9尺=320厘米”三者不能同时成立——<b>37.6 可引，但不可据此几何换算</b>。<br>
-2. 剑川孝布“六尺／八尺”与马登“三尺五左右”相差一倍以上，两说并存，<b>不取舍、不平均</b>。<br>
+2. 剑川孝布三档并存：本城“八尺／六尺”（明确数值）、马登“三尺五左右”（约数），同一县内相差一倍以上，<b>不取舍、不平均、不合并</b>；六尺八尺的尺制一律 unknown。<br>
 3. 围腰只有“方方二尺四左右”一条约数，<b>全县逐字的“宽几尺几寸”仍未取得</b>。<br>
 4. 一套新娘装的用布丈数，五路检索只得到件数、工时与价钱，<b>用布数仍为 0</b>。</div>
 </div></body></html>""")
