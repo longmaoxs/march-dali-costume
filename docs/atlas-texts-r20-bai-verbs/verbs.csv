@@ -1,0 +1,124 @@
+verb_id,汉语动词,工序相位,白语词形,记音方式,释义（原文）,例句（原文）,出处,出处定位,方言点,构成方式,evidence_grade,备注
+V001,拈量（以手掂估轻重）,量,cenl,拉丁转写,拈量: Ga* mot ～ meip!拈量一下嘛！,拈量一下嘛！,D1,《白汉词典》印刷页 34（PDF 第 49 页）【cenl】,剑川（中部方言代表点）,单纯动词,A,词典只给「拈量」义，例为掂估轻重；白语无「量衣／量体」动词，量衣只有量具名（见 README 第五节）
+V002,定做（量体后下定）,量,dien*,拉丁转写,定: D- yil konl. 定做件衣服；D-jiaint cel.定准了。,定: D- yil konl. 定做件衣服；D-jiaint cel.定准了。,D1,《白汉词典》印刷页 56（PDF 第 71 页）【dien*】,剑川（中部方言代表点）,单纯动词,A,「D-yil konl」＝定做件衣服，是词典里唯一把「定」直接落在衣服上的例句
+V003,裁剪,裁,gaip,拉丁转写,裁剪: G- sit mot yil konl.给他裁剪一件衣服。,裁剪: G- sit mot yil konl.给他裁剪一件衣服。,D1,《白汉词典》印刷页 78（PDF 第 93 页）【gaip】,剑川（中部方言代表点）,单纯动词,A,「G- sit mot yil konl」＝给他裁剪一件衣服——裁与衣直接同现，是本轮最硬的一条裁剪例证
+V004,剪裁,裁,gaip yil,拉丁转写,剪裁,,D1,《白汉词典》印刷页 78（PDF 第 93 页）【gaip yil】,剑川（中部方言代表点）,动宾（裁＋衣）,A,「gaip yil」＝剪＋衣，动宾式；说明白语把「裁衣」直接说成「剪衣」
+V005,裁（纸）,裁,hhaip,拉丁转写,裁: Hh- zix.裁纸。,裁: Hh- zix.裁纸。,D1,《白汉词典》印刷页 109（PDF 第 124 页）【hhaip】,剑川（中部方言代表点）,单纯动词,A,例为裁纸，非裁布；与 gaip 并存，二者分工未见说明，本表并列不收一
+V006,剪断,剪,gaip zeip,拉丁转写,剪断,,D1,《白汉词典》印刷页 78（PDF 第 93 页）【gaip zeip】,剑川（中部方言代表点）,动补（剪＋断）,A,gaip（剪）＋zeip（断），动补式；补语 zeip 与「割断关系」条同源
+V007,缝，钉,缝,zeind,拉丁转写,"缝,钉: Z-yil.缝衣服.","缝,钉: Z-yil.缝衣服.",D1,《白汉词典》印刷页 264（PDF 第 279 页）【zeind】,剑川（中部方言代表点）,单纯动词,A,「Z-yil」＝缝衣服。白语「缝」与「钉」同词，说明缝合与钉缀在语感上是一件事
+V008,缝（衣领）,缝,jiainp,拉丁转写,①钉：J- jiainl.钉钉子；J- svlbeid.钉书皮。②缝：J- yil ngaix.缝衣领。,②缝：J- yil ngaix.缝衣领。,D1,《白汉词典》印刷页 121（PDF 第 136 页）【jiainp】,剑川（中部方言代表点）,单纯动词,A,同条另有「①钉：钉钉子／钉书皮」义，缝与钉同形；例「J- yil ngaix」＝缝衣领
+V009,钉（扣绊、衣领）,缝,dap,拉丁转写,钉: D-yent zix gond.钉扣绊儿；D-yil ngaix.钉衣领。,钉: D-yent zix gond.钉扣绊儿；D-yil ngaix.钉衣领。,D1,《白汉词典》印刷页 49（PDF 第 64 页）【dap】,剑川（中部方言代表点）,单纯动词,A,「D-yent zix gond」＝钉扣绊儿、「D-yil ngaix」＝钉衣领——上扣绊与上领都用 dap
+V010,缝补,缝,bux,拉丁转写,缝补: B- yil.补衣。,缝补: B- yil.补衣。,D1,《白汉词典》印刷页 28（PDF 第 43 页）【bux】,剑川（中部方言代表点）,单纯动词,A,「B- yil」＝补衣。bux 兼「缝补」与「补（锅）」义
+V011,缝补,缝,bux zua*,拉丁转写,缝补: Dap mel hhep ga* ～.帮他们缝补一下。,缝补: Dap mel hhep ga* ～.帮他们缝补一下。,D1,《白汉词典》印刷页 28（PDF 第 43 页）【bux zua*】,剑川（中部方言代表点）,同义并列（补＋缝）,A,bux（补）＋zua*（连缀），二字并列成词
+V012,缝补,缝,jiainp zua*,拉丁转写,缝补: J- yil beip. 缝补衣服。,缝补: J- yil beip. 缝补衣服。,D1,《白汉词典》印刷页 121（PDF 第 136 页）【jiainp zua*】,剑川（中部方言代表点）,同义并列（缝＋连缀）,A,与 V011 同构、词根不同（jiainp 对 bux），是白语「缝补」的两套说法并存
+V013,缝补（随便缝一下）,缝,jiainl zua*,拉丁转写,缝补: Suil zvp ga*～.随便缝补一下。,缝补: Suil zvp ga*～.随便缝补一下。,D1,《白汉词典》印刷页 121（PDF 第 136 页）【jiainl zua*】,剑川（中部方言代表点）,同义并列,A,jiainl 与 jiainp 同源异写（-p／-l），词典分立两条
+V014,补衣服,缝,bux yil beip,拉丁转写,补衣服,,D1,《白汉词典》印刷页 28（PDF 第 43 页）【bux yil beip】,剑川（中部方言代表点）,动宾,A,补＋衣服，动宾式；yil beip 为「衣服」的通用词
+V015,打补丁,缝,do* sei* gv* zix,拉丁转写,拼布块，打补丁: D-noxyil guanl beid.打补丁的衣服。,拼布块，打补丁: D-noxyil guanl beid.打补丁的衣服。,D1,《白汉词典》印刷页 58（PDF 第 73 页）【do* sei* gv* zix】,剑川（中部方言代表点）,动宾,A,释义作「拼布块，打补丁」——补丁在语感上是「拼上去的布块」
+V016,打补钉,缝,bux sei* kol,拉丁转写,打补钉,,D1,《白汉词典》印刷页 28（PDF 第 43 页）【bux sei* kol】,剑川（中部方言代表点）,动宾,A,补＋布块；与 V015 分工：sei* kol 为布块，do* sei* gv* zix 为拼补动作
+V017,挖补,缝,wap bux,拉丁转写,挖补,,D1,《白汉词典》印刷页 225（PDF 第 240 页）【wap bux】,剑川（中部方言代表点）,偏正（挖＋补）,A,以挖代补的补法，说明补不只一种手法
+V018,连缀（把裂口连起来）,缝,zua*,拉丁转写,连;连缀 (衣服): Yil konl noxpeil cel cvnl ～sanl jiet mot.把衣服上的裂口连在一起。,连;连缀 (衣服): Yil konl noxpeil cel cvnl ～sanl jiet mot.把衣服上的裂口连在一起。,D1,《白汉词典》印刷页 276（PDF 第 291 页）【zua*】,剑川（中部方言代表点）,单纯动词,A,「把衣服上的裂口连在一起」；zua* 同时是 V011／V012 的第二语素，是缝补的词根
+V019,手工缝纫的一种针法（似机缝）,缝,qil,拉丁转写,手工缝纫的一种针法(象用机器缝的一样),,D1,《白汉词典》印刷页 187（PDF 第 202 页）【qil】,剑川（中部方言代表点）,名词性（针法名）,A,词典专门为「像机器缝的一样」的针法立词，说明白语对针脚外观有分辨
+V020,回针,缝,danp zainl go*,拉丁转写,回针（缝纫时的一种针法）,,D1,《白汉词典》印刷页 49（PDF 第 64 页）【danp zainl go*】,剑川（中部方言代表点）,动宾（回＋针脚）,A,danp＝回，zainl go*＝针脚；以「针脚」为词根的针法命名
+V021,缝缝连连（连针缝补）,缝,mai* mai* zeind zeind,拉丁转写,"缝缝连连,缝缝补补 (一种连针的缝补方法)",,D1,《白汉词典》印刷页 150（PDF 第 165 页）【mai* mai* zeind zeind】,剑川（中部方言代表点）,叠用,A,叠用式，释义点明是「一种连针的缝补方法」，属针法而非泛称
+V022,粗糙的缝补（粗针大线）,缝,dop zainl dop hex,拉丁转写,粗糙的缝补: D- noxzeind.粗针大线地缝补。,粗糙的缝补: D- noxzeind.粗针大线地缝补。,D1,《白汉词典》印刷页 62（PDF 第 77 页）【dop zainl dop hex】,剑川（中部方言代表点）,叠用,A,dop＝粗；针（zainl）与线（hex）并举，可证针线是一对基本工具
+V023,缝缝连连,缝,jiainp jiainp zua* zua*,拉丁转写,缝缝连连: Dapmel hhep～lil gaip sait zep.替他缝缝连连对他太有好处了。,缝缝连连: Dapmel hhep～lil gaip sait zep.替他缝缝连连对他太有好处了。,D1,《白汉词典》印刷页 121（PDF 第 136 页）【jiainp jiainp zua* zua*】,剑川（中部方言代表点）,叠用,A,双词各自叠用，是白语表示反复、逐处的常规手段
+V024,缝缝补补,缝,zeind zainl bux winx,拉丁转写,缝缝补补,,D1,《白汉词典》印刷页 264（PDF 第 279 页）【zeind zainl bux winx】,剑川（中部方言代表点）,并列（缝＋补）,A,zeind（缝）在前、bux（补）在后——复合词序即为工序序，见 chain.csv C03
+V025,合缝（成衣）,缝,hhap yil gvt,拉丁转写,合缝(成衣),,D1,《白汉词典》印刷页 110（PDF 第 125 页）【hhap yil gvt】,剑川（中部方言代表点）,动宾,A,释义直注「成衣」，是词典里唯一指向「把衣片合成一件衣」的词
+V026,对角折叠着缝拢,缝,hhap gv*,拉丁转写,对角折叠: Hh～nox ga*zeind. 对角折叠地缝拢。,对角折叠: Hh～nox ga*zeind. 对角折叠地缝拢。,D1,《白汉词典》印刷页 110（PDF 第 125 页）【hhap gv*】,剑川（中部方言代表点）,动补（折叠＋缝）,A,「对角折叠地缝拢」——一句话里同时给出折叠与缝，是本轮唯一由例句直接定序的工序对
+V027,打裥（接衣缝处收褶）,缝,gvnx gvnt,拉丁转写,打裥[栽缝接衣缝],,D1,《白汉词典》印刷页 98（PDF 第 113 页）【gvnx gvnt】,剑川（中部方言代表点）,动宾,A,释义方注作「[栽缝接衣缝]」，即裁缝接衣缝时打褶；裥是布量的调节手段
+V028,挑花（妇女缝纫工艺）,刺绣,tvnl hol,拉丁转写,"挑花 (妇女缝纫工艺): T- zulmot svnl,sonx mel seit yvnx tix. 做一副挑花的套袖,送给他的小妹妹。","挑花 (妇女缝纫工艺): T- zulmot svnl,sonx mel seit yvnx tix. 做一副挑花的套袖,送给他的小妹妹。",D1,《白汉词典》印刷页 218（PDF 第 233 页）【tvnl hol】,剑川（中部方言代表点）,动宾,A,「T- zul mot svnl」＝做一副挑花的套袖。挑花在白语里是动宾式，不是单纯动词
+V029,刺绣,刺绣,qiai*,拉丁转写,刺绣: Mel hol ～qionl. 她的花绣得好。,刺绣: Mel hol ～qionl. 她的花绣得好。,D1,《白汉词典》印刷页 184（PDF 第 199 页）【qiai*】,剑川（中部方言代表点）,单纯动词,A,「Mel hol qiai* qionl」＝她的花绣得好。绣的总称
+V030,绣花,刺绣,qiai* hol,拉丁转写,绣花,,D1,《白汉词典》印刷页 184（PDF 第 199 页）【qiai* hol】,剑川（中部方言代表点）,动宾（绣＋花）,A,绣＋花，动宾式；hol（花）是被绣对象
+V031,绣花,刺绣,sat hol,拉丁转写,绣花 (同义词为 qiai* hol),,D1,《白汉词典》印刷页 197（PDF 第 212 页）【sat hol】,剑川（中部方言代表点）,动宾,A,词典明注「同义词为 qiai* hol」——两个词根并存于同一义位
+V032,绣（用某色线绣成）,刺绣,xio*,拉丁转写,绣: Let zonl zex yonp cai*seinp～qi* nox. 这张是用红线绣成的。,绣: Let zonl zex yonp cai*seinp～qi* nox. 这张是用红线绣成的。,D1,《白汉词典》印刷页 235（PDF 第 250 页）【xio*】,剑川（中部方言代表点）,单纯动词,A,例「用红线绣成」，可与 V029 互证
+V033,刺绣（学针线）,刺绣,sonx,拉丁转写,刺绣: Yvnx ngal zainl seinp meldel (def）～。姑娘我才开始学针线。,姑娘我才开始学针线。,D1,《白汉词典》印刷页 206（PDF 第 221 页）【sonx】,剑川（中部方言代表点）,单纯动词,A,与 V036（绱鞋）、V038（上钮袢）同形 sonx——同一词形承担三个缝纫义，是本轮最重要的同形发现
+V034,刺绣（很会绣）,刺绣,zul hol pa* yo*,拉丁转写,刺绣: Z-mot kux dod.她很会刺绣。,刺绣: Z-mot kux dod.她很会刺绣。,D1,《白汉词典》印刷页 279（PDF 第 294 页）【zul hol pa* yo*】,剑川（中部方言代表点）,动宾（四音节）,A,四音节动宾式，与 qiai*／sat hol 并存
+V035,纳（鞋底）,制鞋,na*,拉丁转写,纳: N- ngeid jinx.纳鞋底。,纳: N- ngeid jinx.纳鞋底。,D1,《白汉词典》印刷页 162（PDF 第 177 页）【na*】,剑川（中部方言代表点）,动宾（纳＋鞋底）,A,「N- ngeid jinx」＝纳鞋底。制鞋链的第一道手工
+V036,绱（鞋）,制鞋,sonx,拉丁转写,绱: S-sit mot ngeid jinx yax!给他绱双鞋吧!,给他绱双鞋吧!,D1,《白汉词典》印刷页 206（PDF 第 221 页）【sonx】,剑川（中部方言代表点）,单纯动词,A,「S-sit mot ngeid jinx」＝给他绱双鞋。绱＝鞋帮上到鞋底，词义本身蕴含鞋底已存在
+V037,绱鞋,制鞋,sonx ngeid,拉丁转写,绱鞋,,D1,《白汉词典》印刷页 206（PDF 第 221 页）【sonx ngeid】,剑川（中部方言代表点）,动宾,A,绱＋鞋，动宾式
+V038,上（钮袢）,制鞋,sonx,拉丁转写,钮子和钮袢: Yilkol mel～zei* hhaf sonx kex. 衣服的钮子钮袢都还没上好。,钮子和钮袢: Yilkol mel～zei* hhaf sonx kex. 衣服的钮子钮袢都还没上好。,D1,《白汉词典》印刷页 245（PDF 第 260 页）【yent zix yent gond】,剑川（中部方言代表点）,单纯动词,A,「衣服的钮子钮袢都还没上好」——同一个 sonx 又用于上钮袢；三个义（绣／绱／上）都落在「使两片结合」上
+V039,细密又细密地（绱鞋）,制鞋,zaip……mop……,拉丁转写,副词①细密又细密地:Zaip na* mop na* nox sonx ngeid.细密又细密地绱鞋。②重复又重复地:Zaip sua*mop sua*. 重复又重复地说服。,副词①细密又细密地:Zaip na* mop na* nox sonx ngeid.细密又细密地绱鞋。,D1,《白汉词典》印刷页 260（PDF 第 275 页）【zaip……mop……】,剑川（中部方言代表点）,副词框架,A,「Zaip na* mop na* nox sonx ngeid」——副词框架嵌动词，说明针距密是绱鞋的评价标准
+V040,拓鞋（照鞋样做）,制鞋,tua* ngeid,拉丁转写,拓鞋 (照鞋样做）,,D1,《白汉词典》印刷页 217（PDF 第 232 页）【tua* ngeid】,剑川（中部方言代表点）,动宾,A,释义注「照鞋样做」——有鞋样才谈得上拓，鞋样是前置件
+V041,裱（布壳，做鞋用）,制鞋,biaot,拉丁转写,裱: B-sei* beid.裱布壳(做鞋）。,裱: B-sei* beid.裱布壳(做鞋）。,D1,《白汉词典》印刷页 22（PDF 第 37 页）【biaot】,剑川（中部方言代表点）,单纯动词,A,「B-sei* beid」＝裱布壳（做鞋）。鞋帮的硬衬来自裱糊，是制鞋的备料工序
+V042,抻大（鞋、帽）,制鞋,kuil,拉丁转写,①抻大(鞋、帽)：Ngeid jinx～ dop.鞋子抻大。②严格训练：Mel nox zex meldix～qi*.他是他的爸爸严格训练出来的。,①抻大(鞋、帽)：Ngeid jinx～ dop.鞋子抻大。,D1,《白汉词典》印刷页 139（PDF 第 154 页）【kuil】,剑川（中部方言代表点）,单纯动词,A,「Ngeid jinx kuil dop」＝鞋子抻大——成鞋后的整形，属后道
+V043,纺线,备料,cei* hol,拉丁转写,纺线: C- zil sei*.纺棉线织布。,纺线: C- zil sei*.纺棉线织布。,D1,《白汉词典》印刷页 33（PDF 第 48 页）【cei* hol】,剑川（中部方言代表点）,动宾（纺＋线）,A,「C- zil sei*」＝纺棉线织布——一句话里同时出现纺与织，是备料段的直接依据
+V044,搓（绳、线）,备料,co*,拉丁转写,搓: C- so*.搓绳子。C- hex.搓线。,C- hex.搓线。,D1,《白汉词典》印刷页 36（PDF 第 51 页）【co*】,剑川（中部方言代表点）,单纯动词,A,「C- so*」搓绳子、「C- hex」搓线；搓线是纺之前的加捻动作
+V045,搓线,备料,cuit hex,拉丁转写,搓线,,D1,《白汉词典》印刷页 39（PDF 第 54 页）【cuit hex】,剑川（中部方言代表点）,动宾（搓＋线）,A,co* 的动宾化形式，专指搓线
+V046,弹（棉花）,备料,dad,拉丁转写,弹: D- xionl zix.弹三弦。D- milhual.弹棉花。Tio* ～ kex.（高高地）弹跳起来。,D- milhual.弹棉花。,D1,《白汉词典》印刷页 44（PDF 第 59 页）【dad】,剑川（中部方言代表点）,单纯动词,A,「D- mil hual」＝弹棉花。与弹三弦同词，说明白语以「弹」统一弹拨与弹棉
+V047,絮（在衣里铺棉花）,备料,jial,拉丁转写,①絮(在衣服里铺棉花)：J- mil hualyil.絮棉衣，絮棉袄。②做（钉）：J- lotbot.做被子。,①絮(在衣服里铺棉花)：J- mil hualyil.絮棉衣，絮棉袄。,D1,《白汉词典》印刷页 122（PDF 第 137 页）【jial】,剑川（中部方言代表点）,单纯动词,A,「J- mil hual yil」＝絮棉衣。絮是成形前的填絮，属缝制前段
+V048,织,备料,zil,拉丁转写,织: Z-hhod zonl.织网。,织: Z-hhod zonl.织网。,D1,《白汉词典》印刷页 268（PDF 第 283 页）【zil】,剑川（中部方言代表点）,单纯动词,A,例为织网，非织布；但「zil sei* jia*」＝织布机同根，可证 zil 覆盖织布
+V049,系（蓑衣、草绳）,系,konl,拉丁转写,①系：Beip bit～so*.披簑衣系草绳。②缠：Yainp con* yinl～mat zix.背枪缠子弹带。,①系：Beip bit～so*.披簑衣系草绳。,D1,《白汉词典》印刷页 137（PDF 第 152 页）【konl】,剑川（中部方言代表点）,单纯动词,A,「Beip bit konl so*」＝披蓑衣系草绳——系与披同句，是本轮唯一「披」的语境证据
+V050,缠（子弹带）,缠,konl,拉丁转写,①系：Beip bit～so*.披簑衣系草绳。②缠：Yainp con* yinl～mat zix.背枪缠子弹带。,②缠：Yainp con* yinl～mat zix.背枪缠子弹带。,D1,《白汉词典》印刷页 137（PDF 第 152 页）【konl】,剑川（中部方言代表点）,单纯动词,A,同一个 konl 兼「系」与「缠」——系与缠在白语里不分家，这是判断绑腿、围腰类穿戴动作的关键
+V051,缠绕,缠,ga* kex,拉丁转写,缠绕: Hex yap～zil at kuil.线缠绕成一团。,缠绕: Hex yap～zil at kuil.线缠绕成一团。,D1,《白汉词典》印刷页 74（PDF 第 89 页）【ga* kex】,剑川（中部方言代表点）,动补,A,「Hex yap ga* kex zil at kuil」＝线缠绕成一团
+V052,纠缠，缠绕,缠,dei* ga* kex,拉丁转写,纠缠，缠绕: D- zaind atzeinx.纠缠成一堆。,纠缠，缠绕: D- zaind atzeinx.纠缠成一堆。,D1,《白汉词典》印刷页 53（PDF 第 68 页）【dei* ga* kex】,剑川（中部方言代表点）,动补复合,A,结（dei*）＋缠绕（ga* kex），复合词把「打结」与「缠绕」并成一事
+V053,捆,扎,ce*,拉丁转写,捆: Zep zep nox ～.紧紧捆扎。,捆: Zep zep nox ～.紧紧捆扎。,D1,《白汉词典》印刷页 33（PDF 第 48 页）【ce*】,剑川（中部方言代表点）,单纯动词,A,「Zep zep nox ce*」＝紧紧捆扎。扎染的「扎」，白语首选此词
+V054,捆扎,扎,ce* ce* fvp fvp,拉丁转写,捆扎: Ga* ～.把东西捆扎绑扎。,捆扎: Ga* ～.把东西捆扎绑扎。,D1,《白汉词典》印刷页 33（PDF 第 48 页）【ce* ce* fvp fvp】,剑川（中部方言代表点）,叠用,A,ce* 与 fvp 双双重叠，表反复捆扎
+V055,捆扎,扎,ce* fvp,拉丁转写,捆扎: Yonp ma* yap ～ kexjiai*.把稻谷杆儿捆扎起点儿。,捆扎: Yonp ma* yap ～ kexjiai*.把稻谷杆儿捆扎起点儿。,D1,《白汉词典》印刷页 33（PDF 第 48 页）【ce* fvp】,剑川（中部方言代表点）,同义并列（捆＋绑）,A,「Yonp ma* yap ce* fvp kex jiai*」＝把稻谷杆儿捆扎起
+V056,捆绑，捆扎,扎,fvp ce*,拉丁转写,捆绑，捆扎,,D1,《白汉词典》印刷页 73（PDF 第 88 页）【fvp ce*】,剑川（中部方言代表点）,同义并列,A,与 V055 语序相反，两序并存（见 README 第五节「词序不载序」）
+V057,捆扎（成一捆）,扎,ge*,拉丁转写,捆扎: G- zil at geil. 捆成一捆。,捆扎: G- zil at geil. 捆成一捆。,D1,《白汉词典》印刷页 81（PDF 第 96 页）【ge*】,剑川（中部方言代表点）,单纯动词,A,「G- zil at geil」＝捆成一捆
+V058,扎（用绳子扎住）,扎,zal,拉丁转写,扎: Yonp so* yenp～kex.用蝇子扎住。,扎: Yonp so* yenp～kex.用蝇子扎住。,D1,《白汉词典》印刷页 261（PDF 第 276 页）【zal】,剑川（中部方言代表点）,单纯动词,A,「Yonp so* yenp zal kex」＝用绳子扎住。原文「蝇子」为「绳子」之误，照录
+V059,捆扎（衣、围腰）,系,zal ce*,拉丁转写,捆扎: Yil zil beix jitjient～. 衣服围腰紧紧地捆扎好。,捆扎: Yil zil beix jitjient～. 衣服围腰紧紧地捆扎好。,D1,《白汉词典》印刷页 261（PDF 第 276 页）【zal ce*】,剑川（中部方言代表点）,同义并列,A,「Yil zil beix jit jient zal ce*」＝衣服围腰紧紧地捆扎好——穿围腰的动作直接叫「捆扎」，不是「系扣」
+V060,包，包裹,裹,baol,拉丁转写,"①动词,包,包裹 Yonp sol dodbaol～kex jiai*. 把糖包起来吧。②量词,包: Sol dod～danl sit mot.把这包糖拿给他。","①动词,包,包裹 Yonp sol dodbaol～kex jiai*. 把糖包起来吧。",D1,《白汉词典》印刷页 16（PDF 第 31 页）【baol】,剑川（中部方言代表点）,单纯动词,A,例为包糖；「包」与「裹」在白语里同一词，无汉语那样的分工
+V061,包裹（婴儿、麻袋）,裹,gox,拉丁转写,包裹: G-al ba* ba* zix. 裹婴儿。Nal yind nox～de* bop nod neid.那人身上裹着一个麻袋,包裹: G-al ba* ba* zix. 裹婴儿。,D1,《白汉词典》印刷页 91（PDF 第 106 页）【gox】,剑川（中部方言代表点）,单纯动词,A,「Gal ba* ba* zix」＝裹婴儿；另有「身上裹着一个麻袋」
+V062,绕（线）,缠,so*,拉丁转写,绕: Hex yenp～kex mel nox. 把线绕在它上面。,绕: Hex yenp～kex mel nox. 把线绕在它上面。,D1,《白汉词典》印刷页 204（PDF 第 219 页）【so*】,剑川（中部方言代表点）,单纯动词,A,「Hex yenp so* kex mel nox」＝把线绕在它上面
+V063,绕（几圈）,缠,jiod,拉丁转写,绕: J- mot gaf dot.绕几圈儿。,绕: J- mot gaf dot.绕几圈儿。,D1,《白汉词典》印刷页 128（PDF 第 143 页）【jiod】,剑川（中部方言代表点）,单纯动词,A,与 so* 分工未见说明，本表并列
+V064,结（结网、打结）,系,dei*,拉丁转写,①结:D-hhod zonl.结张网； D-motkox.结一个结。 ②郁闷:Xinl kox～kex.心情郁闷。,①结:D-hhod zonl.结张网； D-motkox.结一个结。,D1,《白汉词典》印刷页 53（PDF 第 68 页）【dei*】,剑川（中部方言代表点）,单纯动词,A,「D- mot kox」＝结一个结。dei* 同时是「绳结」名词的词根
+V065,打结（线打结）,系,ga* dei*,拉丁转写,①痉挛; Jinl yap～ kex. 筋络痉挛。②打结:Seinp kuil～kex. 一团丝线打结起来。,②打结:Seinp kuil～kex. 一团丝线打结起来。,D1,《白汉词典》印刷页 74（PDF 第 89 页）【ga* dei*】,剑川（中部方言代表点）,动宾,A,「Seinp kuil ga* dei* kex」＝一团丝线打结起来
+V066,线结、线疙瘩,系,hex dei* zix,拉丁转写,线结。线疙瘩: Zeind zeindbux bux zil xinl dei* ～. 缝缝补补之前先得打个线结。,线疙瘩: Zeind zeindbux bux zil xinl dei* ～. 缝缝补补之前先得打个线结。,D1,《白汉词典》印刷页 108（PDF 第 123 页）【hex dei* zix】,剑川（中部方言代表点）,名词（动宾化）,A,★ 本轮最关键的一条：「Zeind zeind bux bux zil xinl dei* hex dei* zix」＝缝缝补补之前先得打个线结。例句用「xinl（先）」明写先后
+V067,解（扣、结）,解,tei*,拉丁转写,"解(结): T-niot zix gond,解扣子。","解(结): T-niot zix gond,解扣子。",D1,《白汉词典》印刷页 214（PDF 第 229 页）【tei*】,剑川（中部方言代表点）,单纯动词,A,「T-niot zix gond」＝解扣子。解与扣（banp）构成一对反义动词
+V068,解开,解,tei* keil cel,拉丁转写,"①解除；②解开:Mel xinlkox ～lap.他的心事解除了。②解开: Ga*ded mal binl～,把头发辫解开。","②解开: Ga*ded mal binl～,把头发辫解开。",D1,《白汉词典》印刷页 214（PDF 第 229 页）【tei* keil cel】,剑川（中部方言代表点）,动补,A,「把头发辫解开」；tei*（解）＋keil（开）＋cel（了）
+V069,开（解绳结）,解,keil,拉丁转写,开: So* dot lil tei*～mot.把绳结也解开。,开: So* dot lil tei*～mot.把绳结也解开。,D1,《白汉词典》印刷页 134（PDF 第 149 页）【keil】,剑川（中部方言代表点）,单纯动词,A,「So* dot lil tei* keil mot」＝把绳结也解开，与 V068 互证
+V070,扣（纽扣）,扣,banp,拉丁转写,①扣:Yonp niotzix kox～kexjiai*.把纽扣儿扣起来。②扣(门栓):Yonpmeid seinp ～ kexjiai*.把门栓扣起来,①扣:Yonp niotzix kox～kexjiai*.把纽扣儿扣起来。,D1,《白汉词典》印刷页 16（PDF 第 31 页）【banp.】,剑川（中部方言代表点）,单纯动词,A,「Yonp niotzix kox banp kex jiai*」＝把纽扣儿扣起来。niot zix＝纽子
+V071,扣，罩,扣,ko*,拉丁转写,扣，罩,,D1,《白汉词典》印刷页 136（PDF 第 151 页）【ko*】,剑川（中部方言代表点）,单纯动词,A,与 banp 并存；ko* 兼「罩」义，覆盖范围比 banp 宽
+V072,锁扣眼／滚镶（衣领、鞋口）,扣,net,拉丁转写,"锁①N- yent zix gon.锁扣眼。②滚,镶：N- yil ngaix.给衣领滚 (镶）花边。",锁①N- yent zix gon.锁扣眼。,D1,《白汉词典》印刷页 164（PDF 第 179 页）【net】,剑川（中部方言代表点）,单纯动词,A,一条两义：「锁扣眼」与「滚、镶」。扣眼是扣子的前置件——见 chain.csv C07
+V073,镶边（领上、鞋口）,缝,guint,拉丁转写,镶 边 : G-yil ngaix. 领 上 的边;G-ngeid zvnd.在鞋口上镶边。,镶 边 : G-yil ngaix. 领 上 的边;G-ngeid zvnd.在鞋口上镶边。,D1,《白汉词典》印刷页 95（PDF 第 110 页）【 guint 】,剑川（中部方言代表点）,单纯动词,A,「Guint yil ngaix」＝领上的边、「Guint ngeid zvnd」＝在鞋口上镶边
+V074,镶（边）,缝,xianl,拉丁转写,①镶 X-binl.镶边;X-zix ba*.镶牙。②砌: X-gail ded bix.砌台阶,①镶 X-binl.镶边;X-zix ba*.镶牙。,D1,《白汉词典》印刷页 229（PDF 第 244 页）【xianl】,剑川（中部方言代表点）,单纯动词,A,「X-binl」镶边；与 guint 并存
+V075,脱（衣裤）,脱,luil,拉丁转写,脱: L- yil～guanl.脱衣脱裤。,脱: L- yil～guanl.脱衣脱裤。,D1,《白汉词典》印刷页 148（PDF 第 163 页）【luil】,剑川（中部方言代表点）,单纯动词,A,「L- yil luil guanl」＝脱衣脱裤。脱与穿（yip）成对
+V076,脱掉，捋掉（手镯）,脱,sua*(S‘-)cel,拉丁转写,"①脱掉, 捋掉 Mot yonp jidpo*～lap.她把手镯捋掉了。②拉脱:Mel sexpo* jix～.他(没拉稳)手拉脱了。③失掉:Saf sex het ～.从手中失掉。","①脱掉, 捋掉 Mot yonp jidpo*～lap.她把手镯捋掉了。",D1,《白汉词典》印刷页 208（PDF 第 223 页）【sua*(S‘-)cel】,剑川（中部方言代表点）,动补,A,「Mot yonp jid po* sua* cel lap」
+V077,挣脱（锁链）,脱,piel cel,拉丁转写,①挣脱：O* kuanx ded～.恶狗挣脱了 (锁链）。②夭折。③消失; 无影无踪:Bei*～cel.走得无影无踪。。,①挣脱：O* kuanx ded～.恶狗挣脱了 (锁链）。,D1,《白汉词典》印刷页 179（PDF 第 194 页）【piel cel】,剑川（中部方言代表点）,动补,A,例为恶狗挣脱锁链，非衣物；仅作反义补位
+V078,穿（衣）,穿,yip,拉丁转写,穿,,D1,《白汉词典》印刷页 250（PDF 第 265 页）【yip】,剑川（中部方言代表点）,单纯动词,A,词条只给「穿」一字；用例散见「Yip kex jiai*（穿点衣服）」「yip nox dient hanp（穿着很时髦）」
+V079,穿戴，穿着,穿,yip zo*,拉丁转写,"穿戴,穿着: Y-zeid zap. 穿着整齐。","穿戴,穿着: Y-zeid zap. 穿着整齐。",D1,《白汉词典》印刷页 251（PDF 第 266 页）【yip zo*】,剑川（中部方言代表点）,并列（穿＋打扮）,A,「Y-zeid zap」＝穿着整齐。zo* 另义为「穿（鞋）／戴（首饰）」
+V080,穿（鞋）／戴（首饰）,穿,zo*,拉丁转写,①穿 Z- ngeid.穿鞋。②戴 Z-yinxgond.戴耳环。,①穿 Z- ngeid.穿鞋。,D1,《白汉词典》印刷页 271（PDF 第 286 页）【zo*】,剑川（中部方言代表点）,单纯动词,A,「Zo* ngeid」＝穿鞋、「Zo* yinx gond」＝戴耳环——脚上与头上用 zo*，衣身用 yip，两者分工明确
+V081,卷（袖子）,穿,binl,拉丁转写,①编 B-ded mal.编辫子; B-svl.编书。②捲(袖子):Dap hhep ga* yil dedpo*～kex jiai*! 请帮忙把这只袖子捲起来!③别: Yil gua* zv* het～de* yinx gol beid.腰里别着旱烟袋。,请帮忙把这只袖子捲起来!,D1,《白汉词典》印刷页 25（PDF 第 40 页）【binl】,剑川（中部方言代表点）,单纯动词,A,「把这只袖子捲起来」；binl 另义为「编（辫子）」
+V082,捋（袖子）,穿,sa*,拉丁转写,捋: Ga* yil ded po*～kex zul. 把一只袖子捋起来干活。,捋: Ga* yil ded po*～kex zul. 把一只袖子捋起来干活。,D1,《白汉词典》印刷页 192（PDF 第 207 页）【sa*】,剑川（中部方言代表点）,单纯动词,A,「把一只袖子捋起来干活」；与 sua* 同义并存（两写）
+V083,趿（拖鞋）,穿,sal,拉丁转写,趿: S-ngeid zeip zix.趿拖鞋。,趿: S-ngeid zeip zix.趿拖鞋。,D1,《白汉词典》印刷页 194（PDF 第 209 页）【sal】,剑川（中部方言代表点）,单纯动词,A,「Sal ngeid zeip zix」＝趿拖鞋；白语为「半穿」单独立词
+V084,别（把花别在衣上）,穿,beip,拉丁转写,①插 B-jid.插旗; B-xionl ganl.插香; B-de* con* meid.插着一杆枪。②别:Yil kox nox～de* hol dox. 衣服上别着一朵花。③交叉: Yonp sex svnl～zed hhex.把手交叉在背后。④披: Mel nox～de* yondbeid sei*. 他身上 披 着一 张 羊皮。,②别:Yil kox nox～de* hol dox. 衣服上别着一朵花。,D1,《白汉词典》印刷页 19（PDF 第 34 页）【beip】,剑川（中部方言代表点）,单纯动词,C,词典释义为「插／别」，只在「Beip bit konl so*（披蓑衣系草绳）」一例中对应汉语「披」。不作「披」的专词认定，故降级
+V085,洗,洗,seix,拉丁转写,洗,,D1,《白汉词典》印刷页 199（PDF 第 214 页）【seix】,剑川（中部方言代表点）,单纯动词,A,洗的总称；seix 另有「知道」一义（同形异义）
+V086,洗衣服,洗,seix yil beip,拉丁转写,洗衣服,,D1,《白汉词典》印刷页 199（PDF 第 214 页）【seix yil beip】,剑川（中部方言代表点）,动宾,A,洗＋衣服
+V087,搓洗,洗,yenl seix,拉丁转写,搓洗: Y-yil konl gait. 搓洗一下衣服。,搓洗: Y-yil konl gait. 搓洗一下衣服。,D1,《白汉词典》印刷页 245（PDF 第 260 页）【yenl seix】,剑川（中部方言代表点）,偏正（搓＋洗）,A,「Y-yil konl gait」＝搓洗一下衣服。搓与洗分开，说明洗有手法之分
+V088,漂洗,洗,cuai*,拉丁转写,漂洗: Yonp yil konl ～ cel mot.把衣服漂洗干净。,漂洗: Yonp yil konl ～ cel mot.把衣服漂洗干净。,D1,《白汉词典》印刷页 38（PDF 第 53 页）【cuai*】,剑川（中部方言代表点）,单纯动词,A,「Yonp yil konl cuai* cel mot」＝把衣服漂洗干净。漂洗是与「洗」并列的独立动词
+V089,洗涤,洗,cuai* seix,拉丁转写,洗涤,,D1,《白汉词典》印刷页 38（PDF 第 53 页）【cuai* seix】,剑川（中部方言代表点）,同义并列（漂＋洗）,A,语序为「漂→洗」
+V090,洗涤,洗,seix cuai*,拉丁转写,洗涤: Dap hhep ga*～! 帮忙洗涤一下!,帮忙洗涤一下!,D1,《白汉词典》印刷页 199（PDF 第 214 页）【seix cuai*】,剑川（中部方言代表点）,同义并列（洗＋漂）,A,语序为「洗→漂」，与 V089 相反——两条并存，故不自此定序
+V091,浣，洗涤,洗,nguat,拉丁转写,"①搅 Ng-xuix.搅水。②洗涤,浣:Ngaid dvnl meind gua*～yil beip. 到东门外洗涤衣服。","②洗涤,浣:Ngaid dvnl meind gua*～yil beip. 到东门外洗涤衣服。",D1,《白汉词典》印刷页 168（PDF 第 183 页）【nguat】,剑川（中部方言代表点）,单纯动词,A,「Ngaid dvnl meind gua* nguat yil beip」＝到东门外洗涤衣服；nguat 另有「搅」义
+V092,擦洗，洗刷,洗,cvl seix,拉丁转写,擦洗，洗刷: Ga* med kox ～.把土锅洗刷一下。,擦洗，洗刷: Ga* med kox ～.把土锅洗刷一下。,D1,《白汉词典》印刷页 41（PDF 第 56 页）【cvl seix】,剑川（中部方言代表点）,偏正,A,例为洗锅，非衣物；作洗法之一收
+V093,干洗,洗,ganl seix,拉丁转写,干洗,,D1,《白汉词典》印刷页 80（PDF 第 95 页）【ganl seix】,剑川（中部方言代表点）,偏正（干＋洗）,A,「干洗」一义在词典里独立成条，说明白语区分水洗与干洗
+V094,拆洗,洗,cail seix,拉丁转写,拆洗: C- lot bot.拆洗被子。,拆洗: C- lot bot.拆洗被子。,D1,《白汉词典》印刷页 30（PDF 第 45 页）【cail seix】,剑川（中部方言代表点）,连动（拆＋洗）,A,★「C- lot bot」＝拆洗被子。拆在前、洗在后，复合词序即工序序
+V095,洗净,洗,seix ganl jienp,拉丁转写,洗净,,D1,《白汉词典》印刷页 199（PDF 第 214 页）【seix ganl jienp】,剑川（中部方言代表点）,动补,A,洗＋干净
+V096,染,染,seinx,拉丁转写,染: S-he* cel.染黑。,染: S-he* cel.染黑。,D1,《白汉词典》印刷页 198（PDF 第 213 页）【seinx】,剑川（中部方言代表点）,单纯动词,A,「S-he* cel」＝染黑。词典只给「染」一义，不区分冷染／热染、单次／反复
+V097,浸,浸,jien*,拉丁转写,浸: J- yin* xuixhet.浸入水中。,浸: J- yin* xuixhet.浸入水中。,D1,《白汉词典》印刷页 124（PDF 第 139 页）【jien*】,剑川（中部方言代表点）,单纯动词,A,「J- yin* xuixhet」＝浸入水中
+V098,浸湿，泡湿,浸,jien* hainl,拉丁转写,浸湿，泡湿,,D1,《白汉词典》印刷页 124（PDF 第 139 页）【jien* hainl】,剑川（中部方言代表点）,动补,A,浸＋湿
+V099,泡透，浸透,浸,jien* tet,拉丁转写,泡透，浸透,,D1,《白汉词典》印刷页 124（PDF 第 139 页）【jien* tet】,剑川（中部方言代表点）,动补,A,浸＋透；与 V098 构成「湿→透」的程度梯
+V100,浸（在水里）,浸,zed,拉丁转写,浸: Yonp mot～yin* xuix yap het.把它浸泡在水里。,浸: Yonp mot～yin* xuix yap het.把它浸泡在水里。,D1,《白汉词典》印刷页 263（PDF 第 278 页）【zed】,剑川（中部方言代表点）,单纯动词,A,「Yonp mot zed yin* xuix yap het」＝把它浸泡在水里。与 jien* 并存
+V101,浸泡,浸,tonl,拉丁转写,浸泡,,D1,《白汉词典》印刷页 216（PDF 第 231 页）【tonl】,剑川（中部方言代表点）,单纯动词,A,第三个「浸」义词；三个词的分工词典未说明，本表并列不收一
+V102,晾,晾晒,sonl,拉丁转写,晾: S-yil beip.晾衣服。,晾: S-yil beip.晾衣服。,D1,《白汉词典》印刷页 205（PDF 第 220 页）【sonl (s‘-）】,剑川（中部方言代表点）,单纯动词,A,「S-yil beip」＝晾衣服。晾与晒分属两词
+V103,晾干,晾晒,sonl ganl,拉丁转写,晾干: Ga* yil konl～cel mot.把衣服晾干。,晾干: Ga* yil konl～cel mot.把衣服晾干。,D1,《白汉词典》印刷页 205（PDF 第 220 页）【sonl (s‘-）ganl】,剑川（中部方言代表点）,动补,A,「Ga* yil konl sonl ganl cel mot」＝把衣服晾干
+V104,晒,晾晒,hot,拉丁转写,①晒 H-yil beip.晒衣服。②撇开:Yonp mot～mel da*.把他撇开在一边。,①晒 H-yil beip.晒衣服。,D1,《白汉词典》印刷页 115（PDF 第 130 页）【hot】,剑川（中部方言代表点）,单纯动词,A,「H-yil beip」＝晒衣服；「Ngel yil konl hot kex ngua* nox」＝我的衣服晒在外面
+V105,捶（用拳）,捶,zv*,拉丁转写,捶 (用拳头): Z-cel sit motgonx～.捶了他两拳。,捶 (用拳头): Z-cel sit motgonx～.捶了他两拳。,D1,《白汉词典》印刷页 281（PDF 第 296 页）【zv*】,剑川（中部方言代表点）,单纯动词,A,词典只有「捶（用拳头）」，例为捶人；捶衣无专词，只有工具名 zet bil kol（木杵，洗衣时捶打衣服用）——见 README 第四节
+V106,蒸,蒸,zenl,拉丁转写,蒸: Z-hail sit.蒸饭。,蒸: Z-hail sit.蒸饭。,D1,《白汉词典》印刷页 265（PDF 第 280 页）【zenl】,剑川（中部方言代表点）,单纯动词,A,例为蒸饭，属炊事；染事之「蒸煮」在词典里无对应动词（对 34 环节的对照见 vs-craft-chain.csv T1-6）
+V107,翻,翻,fainx,拉丁转写,翻: F-svl.翻书； Bad～cel.闹翻了。,翻: F-svl.翻书； Bad～cel.闹翻了。,D1,《白汉词典》印刷页 69（PDF 第 84 页）【fainx】,剑川（中部方言代表点）,单纯动词,A,例为翻书；「翻（衣里）」无专例
+V108,翻腾，翻动,翻,fainx naix,拉丁转写,①翻腾，翻动:F-jil zil nadhenx.翻动多了难熟。②加工: Kul gei* laplil zei* yonx ga* mot～.雕刻出来后要再加加工。,①翻腾，翻动:F-jil zil nadhenx.翻动多了难熟。,D1,《白汉词典》印刷页 69（PDF 第 84 页）【fainx naix】,剑川（中部方言代表点）,动补,A,例为翻动食物；词典给的翻动义偏炊事
+V109,折叠,叠,jiap,拉丁转写,①折叠：Zil zonl～ kex. 把纸一张张地折叠起来。②叠被子，叠床:Yonp kvtneid～kex meip!把床叠好！,把床叠好！,D1,《白汉词典》印刷页 123（PDF 第 138 页）【jiap】,剑川（中部方言代表点）,单纯动词,A,一条两义：折叠（纸）与叠被。叠被义见「Yonp kvt neid jiap kex meip!」
+V110,折叠,叠,zail,拉丁转写,折叠: Z-zix zonl.折叠纸张。,折叠: Z-zix zonl.折叠纸张。,D1,《白汉词典》印刷页 258（PDF 第 273 页）【zail】,剑川（中部方言代表点）,单纯动词,A,与 jiap 并存；zail 例为折纸
+V111,叠被子,叠,jiap lot bot,拉丁转写,叠被子,,D1,《白汉词典》印刷页 123（PDF 第 138 页）【jiap lot bot】,剑川（中部方言代表点）,动宾,A,叠＋被子，动宾式专条
+V112,叠得平整,叠,baind zainx,拉丁转写,平整: Jiap nox～ lex.(被子）还叠得平整。,平整: Jiap nox～ lex.(被子）还叠得平整。,D1,《白汉词典》印刷页 11（PDF 第 26 页）【baind zainx】,剑川（中部方言代表点）,形容词作补,A,「Jiap nox baind zainx lex」＝（被子）还叠得平整；可证叠的评价标准是「平整」
+V113,拆,拆,cail,拉丁转写,拆: Hot gainl ～ cel mot.把房子拆了。,拆: Hot gainl ～ cel mot.把房子拆了。,D1,《白汉词典》印刷页 30（PDF 第 45 页）【cail】,剑川（中部方言代表点）,单纯动词,A,例为拆房；扎染「拆线」用同一 cail，无专词
+V114,拆开,拆,cail keil cel,拉丁转写,拆开: Yonp mal gonx yindhainl ～.把他俩硬拆开。,拆开: Yonp mal gonx yindhainl ～.把他俩硬拆开。,D1,《白汉词典》印刷页 30（PDF 第 45 页）【cail keil cel】,剑川（中部方言代表点）,动补,A,拆＋开＋了
+V115,试,试,sait,拉丁转写,①比试 Mot yonp yil danlzix～kex mal nox. 他拿刀对他们比试(比试着要杀）。②试:Zil～gad mot mi*. 在嘴里含一小截试试。,②试:Zil～gad mot mi*. 在嘴里含一小截试试。,D1,《白汉词典》印刷页 194（PDF 第 209 页）【sait (s‘-）】,剑川（中部方言代表点）,单纯动词,A,一条两义：比试／试
+V116,试,试,zap,拉丁转写,试: Ga*～.试一试。,试: Ga*～.试一试。,D1,《白汉词典》印刷页 262（PDF 第 277 页）【zap】,剑川（中部方言代表点）,单纯动词,A,「Ga* zap」＝试一试；zap 另有「试探」义
+V117,试试，试行，试用,试,ga* sait,拉丁转写,"试试,试行,试用: Sainxmot ～! 让他试试(让他碰碰钉了）!/Letbil zil nal ～zix wal.这件事情你们可以试行一下。",让他试试(让他碰碰钉了）!,D1,《白汉词典》印刷页 74（PDF 第 89 页）【ga* sait】,剑川（中部方言代表点）,前缀＋动词,A,ga* 为「随便做一做／试做」的体貌前缀，与 sait 合为「试试」
+V118,试试，试一试,试,zil sait,拉丁转写,"试试,试一试: Z-ga* sua* meip!试试看,能不能把他说服!","试试看,能不能把他说服!",D1,《白汉词典》印刷页 269（PDF 第 284 页）【zil sait】,剑川（中部方言代表点）,前缀＋动词,A,「Z-ga* sua* meip!」＝试试看
+V119,试试（以手试体温）,试,hanl sait,拉丁转写,试试: H- ga* yinl mo* zixzef! 试摸摸您的头 (以手试体温）!,试摸摸您的头 (以手试体温）!,D1,《白汉词典》印刷页 104（PDF 第 119 页）【hanl sait】,剑川（中部方言代表点）,动词连用,A,hanl（看／摸）＋sait（试），「试摸」式连用
+V120,试探,试,zap mo*,拉丁转写,试探: Ga* mot～. 试探他～下。,试探: Ga* mot～. 试探他～下。,D1,《白汉词典》印刷页 262（PDF 第 277 页）【zap mo*】,剑川（中部方言代表点）,动宾,A,试＋摸；与 zap to* 同义并存
+V121,（动词前的）试做体貌,试,ga*,拉丁转写,"一下 (放在动词前,表示随便做一做或试做一做): G- ye* meip!随便吃一下儿 (一点儿)吧!/G-mix laf sua*. 想一下 (想想）又说。/G-sait zix meip!试一试呀!",随便吃一下儿 (一点儿)吧!,D1,《白汉词典》印刷页 74（PDF 第 89 页）【ga* (a*）】,剑川（中部方言代表点）,前缀（体貌）,A,「Ga* ye* meip!」＝随便吃一下儿。这不是独立动词，是加在动词前的「试做／随便做」标记——白语把「试」语法化了
+V122,錾,錾,zan*,拉丁转写,錾: Z-mel nox svl zet. 錾个字在上面。,錾: Z-mel nox svl zet. 錾个字在上面。,D1,《白汉词典》印刷页 261（PDF 第 276 页）【zan*】,剑川（中部方言代表点）,单纯动词,A,「Z-mel nox svl zet」＝錾个字在上面；对应汉文银饰链的「錾花」
+V123,熔化,熔,hua*,拉丁转写,①融化：Sui* yap～cel lap.雪融化了。②熔化:H-xil.熔化锡块。,②熔化:H-xil.熔化锡块。,D1,《白汉词典》印刷页 115（PDF 第 130 页）【hua*】,剑川（中部方言代表点）,单纯动词,A,「H-xil」＝熔化锡块；泛用，非银匠专词
