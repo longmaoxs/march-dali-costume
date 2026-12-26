@@ -1,0 +1,23 @@
+candidate,family,sha_dhash,sha256_16,nearest_prior_hash,ham_distance,verdict,todo
+R20C-001,S01,1594b515b8e8a9a7,1da6ba6dde84e701,5cf185155ce00909,21,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-002,S01,c83973333ff894c7,3cb5bbb12979900d,8f5bd2b31230109a,25,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-003,S01,0d86254d9a592623,6681c6e3c8cfdc46,0f07cccce9492307,20,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-004,S01,0c8dc9486c310c4c,671a37d814f37de4,8e6bd99a66310b0a,20,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-005,S01,c0d0d4752e3aac8c,9e645d412ddb1353,20d17969686c6c2c,23,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-006,S03,e6b494d8adb1b9b9,a71edac84b28fbfd,f3b1b4b4b1bbcbf3,22,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-007,S02,0b3b3b74f8387879,8a5347349fd22277,53296161792968a0,22,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-008,S04,333e8eb3334b53d3,36e4aaacb37e33fb,37131d7353517315,21,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-009,S12,01c9d81c98c94828,f3121ae27a8e2d01,54e9919595e00100,22,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-010,S12,74edc9cc8c883070,6df1ae62258f18bf,bc8ccccccccc4400,18,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-011,S11,86228c988e8c9c9c,db49f86558cc33e0,9c971296960c0c0c,23,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-012,S06,2b2b2b3b2b3b71f0,d1cb2017ea1ab9a4,b3b3b3b33333313c,19,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-013,S13,6652d266461f1c10,75e7772673ad33bc,5671cf4e4e7d854c,23,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-014,S16,c88c94948c278c58,3a4b8f4ea21b249f,cc8ccccdcdcdc9c9,21,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-015,S05,160c64646cc8d9d8,1a7a3878f9a2aed6,cc8ccccdcdcdc9c9,21,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-016,S05,9c9f8e0c16dee4e4,28ef22e77892c1fb,bc8ccccccccc4400,21,净新,已对全量基线复核（1 个 evidence.csv）
+R20C-017,S17,8303b38347e7f7f6,37c51b7070268eca,171371b045171d76,22,净新,已对全量基线复核（1 个 evidence.csv）
+X-01,S04,,,,99,剔除(min-edge),沙朗柜中两顶白族虎头帽
+X-02,S07,,,,99,剔除(min-edge),白族婴孩戴银饰童帽（云南民族文化音像出版社片）
+X-03,S16,,,,99,剔除(min-edge),大理白族绣花背被（图库，371×360）
+X-04,S16,,,,99,剔除(min-edge),白族挑花背被（285×427）
+X-05,S16,,,,99,剔除(min-edge),白族绣花背被（540×360）
