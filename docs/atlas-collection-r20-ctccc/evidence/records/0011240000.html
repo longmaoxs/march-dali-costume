@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-hant-TW">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta charset="utf-8"> 
+<link rel="SHORTCUT ICON" href="/webdata/ctccc/tcdm.ctccc/images/favicon/ED30E274-DC48-4684-19AC-79071190D5F2.png" />
+
+<link rel="manifest" href="/manifest.json">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="og:title" content="輔仁大學織品服裝學系中華服飾文化中心">
+<meta name="og:author" content="apupuchen">
+<meta name="og:keywords" content="中華服飾文化中心" />
+<meta name="og:description" content="輔仁大學織品服裝學系中華服飾文化中心" />
+<meta name="og:application-name" content="輔仁大學織品服裝學系中華服飾文化中心"> 
+<meta name="og:apple-mobile-web-app-capable" content="yes">
+
+<title>輔仁大學織品服裝學系中華服飾文化中心</title>
+<link
+    rel='apple-touch-startup-image'
+    href='/pwa/splash-1125x2436.png'
+    media='(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)'
+/>
+<link rel="apple-touch-icon" sizes="192x192" href="/pwa/ios192.png">
+
+
+
+<link href="/os/fontawesome-free-5.12.1-web/css/all.css" rel="stylesheet">
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" integrity="sha384-zCbKRCUGaJDkqS1kPbPd7TveP5iyJE0EjAuZQTgFLD2ylzuqKfdKlfG/eSrtxUkn" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-fQybjgWLrvvRgtW6bFlB7jaZrFsaBXjsOMm/tB9LTS58ONXgqbR9W8oWht/amnpF" crossorigin="anonymous"></script>
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.0/font/bootstrap-icons.css">
+
+
+
+<link rel="stylesheet" href="/os/zico/css/zico.min.css" rel="stylesheet"> 
+<!--[if lt IE 9]> 
+  <script src="/js/html5shiv.min.js"></script> 
+  <script src="/js/respond.min.js"></script> 
+<![endif]--> 
+
+
+<link rel="stylesheet" href="https://cdn.ckeditor.com/ckeditor5/46.0.1/ckeditor5.css">
+<script src="https://cdn.ckeditor.com/ckeditor5/46.0.1/ckeditor5.umd.js"></script>
+
+
+<script src="/js/moment-with-locales.min.js"></script>
+<link rel="stylesheet" href="/pub_css/styles.min.css"/>
+<link rel="stylesheet" href="/pub_css/img_modify.min.css"/>
+
+
+<link rel="stylesheet" type="text/css" href="/os/DataTables/datatables.min.css"/>
+<script type="text/javascript" src="/os/DataTables/datatables.min.js"></script>
+<link rel="stylesheet" href="/os/powerFloat/css/powerFloat.min.css" />
+<script src="/js/pub_jsfunc.min.js"></script>
+
+
+<script>
+var mySignOut = function(){				
+	art.dialog({
+	lock: true,
+	icon: 'confirm',
+    skin: 'default',
+	content: '您確定要登出嗎?',
+	yesFn: function(){
+	    location.href = '/?pid=logout';
+        return true;
+	},
+    noFn: function(){
+        return true;
+	}
+});
+}
+</script>	
+<script src="/js/scrolltopcontrol.min.js"></script>
+
+
+<script src="/os/powerFloat/js/jquery-powerFloat.min.js"></script>
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css" />
+
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js"></script>
+	<script type="text/javascript" src="/os/fancyBox2.1.5/lib/jquery.mousewheel-3.0.6.pack.js"></script>
+	<script type="text/javascript" src="/os/fancyBox2.1.5/source/jquery.fancybox.js?v=2.1.5"></script>
+	<link rel="stylesheet" type="text/css" href="/os/fancyBox2.1.5/source/jquery.fancybox.css?v=2.1.5" media="screen" />
+	<link rel="stylesheet" type="text/css" href="/os/fancyBox2.1.5/source/helpers/jquery.fancybox-buttons.css?v=1.0.5" />
+	<script type="text/javascript" src="/os/fancyBox2.1.5/source/helpers/jquery.fancybox-buttons.js?v=1.0.5"></script>
+	<link rel="stylesheet" type="text/css" href="/os/fancyBox2.1.5/source/helpers/jquery.fancybox-thumbs.css?v=1.0.7" />
+	<script type="text/javascript" src="/os/fancyBox2.1.5/source/helpers/jquery.fancybox-thumbs.js?v=1.0.7"></script>
+	<script type="text/javascript" src="/os/fancyBox2.1.5/source/helpers/jquery.fancybox-media.js?v=1.0.6"></script>
+
+
+
+<script>
+
+	function openfancybox(link,w,h) {
+	
+		$.fancybox.open({
+			href : link,
+			fitToView	: false,
+			autoCenter  : false,
+			width		: w,
+			height		: h,
+			type        : 'iframe',
+			modal       : true,
+			autoSize	: false,
+			closeClick	: false,
+			openEffect	: 'none',
+			closeEffect	: 'none',
+			iframe : {
+				scrolling : 'auto',
+				preload   : true
+			},
+			margin      : 0,
+			padding     : 0
+		});
+
+	};
+	
+	function openfancybox_edit(link,w,h,r) {
+	
+		$.fancybox.open({
+			href : link,
+			fitToView	: false,
+			autoCenter  : false,
+			width		: w,
+			height		: h,
+			type        : 'iframe',
+			modal       : true,
+			autoSize	: false,
+			closeClick	: false,
+			openEffect	: 'none',
+			closeEffect	: 'none',
+			iframe : {
+				scrolling : 'auto',
+				preload   : true
+			},
+			margin      : 0,
+			padding     : 0,
+			afterClose	: function() {
+				if (r == true) {
+					window.location.reload();
+				}
+			}
+		});
+	
+	};
+
+	function openfancybox_run(link,w,h,r) {
+	
+		$.fancybox.open({
+			href : link,
+			fitToView	: false,
+			autoCenter  : false,
+			width		: w,
+			height		: h,
+			type        : 'iframe',
+			modal       : true,
+			autoSize	: false,
+			closeClick	: false,
+			iframe : {
+				scrolling : 'auto',
+				preload   : false,
+				css : {
+					backgroundColor: "transparent"
+				}
+			},
+			afterClose	: function() {
+				if (r == true) {
+					window.location.reload();
+				}
+			}
+		});
+	
+	};
+		
+	$(document).ready(function() {
+		$(".fancybox").fancybox();
+	});
+	
+	
+	$.fancybox.defaults.loop = true;
+	$.fancybox.defaults.hash = false;
+	
+</script>
+
+<style>
+
+.fancybox-slide--iframe {
+	padding: 0;
+}
+
+.fancybox-slide--iframe .fancybox-content {
+  background: #fff;
+  height: calc(100% - 1px);
+  margin-bottom: 1px;
+}
+
+</style>
+<script src="/os/artDialog/artDialog.min.js"></script>
+<script>
+  (function($){
+	// 改變配置
+	var d = $.dialog.defaults;
+	// 預設緩存skin，第一個陣列為預設值
+	d.skin = ['default', 'chrome', 'facebook', 'aero'];
+	d.plus = true;
+	// 是否開啟特效
+	//d.effect = true;
+	// 指定超过此面积的对话框拖动的时候用替身
+	//d.showTemp = 0;
+	d.zIndex = 9999;
+	
+  })(art);
+</script>
+
+<script src='/js/pub_jsfunc.min.js'></script>
+
+<link rel="stylesheet" href="/pub_css/styles_powersales.css"/>
+
+<link rel="stylesheet" href="/os/Date-Time-Picker-Bootstrap-4/build/css/bootstrap-datetimepicker.min.css">
+<script src="/os/Date-Time-Picker-Bootstrap-4/src/js/bootstrap-datetimepicker.js"></script>
+
+<style>
+
+.dropdown:hover>.dropdown-menu {
+  display: block;
+}
+
+.dropdown>.dropdown-toggle:active {
+  /*Without this, clicking will make it sticky*/
+    pointer-events: none;
+}
+
+</style>
+
+<link rel='stylesheet' href='/os/jAlert/src/jAlert.css'>
+<script src='/os/jAlert/src/jAlert.js'></script>
+<script src='/os/jAlert/src/jAlert-functions.js'></script>
+<script>
+function jAlert(title, msg, theme, link, n) {
+	$.jAlert({
+		'title': title,
+		'content': msg,
+		'theme': theme,
+		'onOpen': function(alert){
+			window.setTimeout(function(){
+				alert.closeAlert();
+				if (link != '') {
+					if (link == 'reload') {
+						window.location.reload();
+					} else if (link == 'back') {
+						history.go(-1);
+					} else {
+						window.location.href=link;
+					}
+				}
+			}, n);
+			return false;
+		},
+		'onClose': function(alert){
+			alert.closeAlert();
+			if (link != '') {
+				if (link == 'reload') {
+					window.location.reload();
+				} else if (link == 'back') {
+					window.location.reload();
+					//history.go(-1);
+				} else {
+					window.location.href=link;
+				}
+			}
+			return false;
+		},
+	});	
+}
+</script>
+
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+</head>
+<body id="body" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<script src="/os/slimScroll/jquery.slimscroll.min.js"></script>
+
+<style>
+
+.card_full {
+	width:100%;
+	height:100vh;
+}
+
+#full {
+	width: 100%;
+	height: 100%;
+}
+
+
+.grid__container {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fill, minmax(calc(10vw + 10vh), 1fr));
+    grid-auto-flow: dense;
+    grid-gap: 10px;
+  } 
+
+.lazy-load--item .lazy__load {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: .3s ease-in-out;
+}
+  
+.lazy-load--item .lazy__load.loaded {
+  transition-property: opacity, transform;
+  opacity: 1;
+  transform: scale( 1 );
+}
+
+.lazy-load--item:first-child {
+    grid-column-start: span 3;
+    grid-row-start: span 3;
+}
+
+.lazy-load--item:nth-child(2n+3) {
+    grid-row-start: span 3;
+}
+
+.lazy-load--item:nth-child(4n+5) {
+    grid-column-start: span 2;
+    grid-row-start: span 2;
+}
+
+.lazy-load--item:nth-child(6n+7) {
+    grid-row-start: span 2;
+}
+
+.lazy-load--item:nth-child(8n+9) {
+    grid-column-start: span 3;
+    grid-row-start: span 3;
+}
+
+
+.field_div1 {width:180px;font-size:1.4em;color:#FF4136;text-align:right;font-weight:900;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+.field_div1a {width:180px;font-size:1.4em;color:#FF4136;text-align:right;font-weight:900;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+.field_div2 {width:750px;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+.field_div2a {width:750px;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+.field_div3 {width:270px;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+.field_div3a {width:320px;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+
+.field_div_a {width:40px;font-size:1.4em;color:#FF4136;text-align:right;font-weight:900;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+.field_div_b {width:100px;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+
+.text-height-2 {
+	line-height: 2!important;
+}
+
+@media screen and (max-width:1024px) { 
+
+	.field_div1 {width:auto;font-size:1.4em;color:#FF4136;text-align:left;font-weight:900;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+	.field_div1a {width:auto;font-size:1.4em;color:#FF4136;text-align:left;font-weight:900;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+	.field_div2 {width:auto;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+	.field_div2a {width:auto;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+	.field_div3 {width:auto;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+	.field_div3a {width:auto;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+	
+	.field_div_a {width:auto;font-size:1.4em;color:#FF4136;text-align:left;font-weight:900;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+	.field_div_b {width:auto;font-size:1.4em;color:#000;text-align:left;padding:0 10px 0 0;margin:5px 0;vertical-align: top;display:inline-block;zoom: 1;*display: inline;}
+	
+}
+
+</style>
+<div class="card card_full">
+	<div class="card-header alert-info">
+		<div class="mytable w-100">
+			<div class="myrow">
+				<div class="mycell size14 weight text-center" style="width:90%;">
+					<div>登錄編號：<span class="red weight">0011240000</span></div>
+				</div>
+				<div class="mycell text-right text-nowrap" style="width:10%;">
+					<button id="close" class="btn btn-danger" type="button" onclick="parent.$.fancybox.close();"><i class="bi bi-power weight"></i>&nbsp;關閉</span></button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="full" class="card-body">
+		<div class="container-fulit">
+			<div class="row">
+				<div class="col-lg-5 col-md-12 text-center p-2 vtop">
+					<div class="grid__container">
+						<figure class="lazy-load--item">
+	<a data-fancybox="gallery" href="/webdata/ctccc/tcdm.ctccc/tcdm/photo/upload0011240000/CTCCC-0011240000101AFL.jpg" alt="CTCCC-0011240000101AFL.jpg" title="CTCCC-0011240000101AFL.jpg"><img class="lazy__load" data-src="/webdata/ctccc/tcdm.ctccc/tcdm/photo/upload0011240000/CTCCC-0011240000101AFL.jpg" /></a>
+</figure><figure class="lazy-load--item">
+	<a data-fancybox="gallery" href="/webdata/ctccc/tcdm.ctccc/tcdm/photo/upload0011240000/CTCCC-0011240000102ABL.jpg" alt="CTCCC-0011240000102ABL.jpg" title="CTCCC-0011240000102ABL.jpg"><img class="lazy__load" data-src="/webdata/ctccc/tcdm.ctccc/tcdm/photo/upload0011240000/CTCCC-0011240000102ABL.jpg" /></a>
+</figure>
+					</div>
+				</div>
+				<div class="col-lg-7 col-md-12 text-left p-2 vtop">
+					<div style="width:100%;max-width:600px;">
+						<div class="pb-3">
+							<div class="field_div1a">藏品類型:</div> 
+							<div class="field_div3a">
+								服裝 / 上身衣著 / 背心
+							</div>
+						</div>
+						<div class="pb-3">
+							<div class="field_div1a">中文名稱:</div> 
+							<div class="field_div3a">
+								立領右衽黑絨布背心
+							</div> 
+						</div> 
+						<div class="pb-3"> 
+							<div class="field_div1a">使用地理範圍:</div> 
+							<div class="field_div3a">
+								中國 / 西南地區 / 雲南省 / 大理州
+							</div> 
+						</div> 
+						<div class="pb-3"> 
+							<div class="field_div1a">族群:</div> 
+							<div class="field_div3a">
+								白族
+							</div> 
+						</div> 
+						<div class="pb-3"> 
+							<div class="field_div1a">使用時間:</div> 
+							<div class="field_div3a">
+								
+							</div> 
+						</div> 
+						<div class="pb-3"> 
+							<div class="field_div1a">收藏者(單位)名稱:</div> 
+							<div class="field_div3a">
+								輔仁大學織品服裝學系(所)中華服飾文化中心
+							</div> 
+						</div> 
+						<div class="pb-3"> 
+							<div class="field_div1a">收藏者(單位)國家:</div> 
+							<div class="field_div3a">
+								中華民國(台灣)
+							</div> 
+						</div> 
+					</div>
+					<div style="width:100%;">
+						<div class="pb-3"> 
+							<div class="field_div1">藏品簡述:</div> 
+							<div class="field_div2a text-height-2">
+								這是一件雲南大理白族自治州周城-周城型老婦盛裝立領右衽黑絨布背心，由黑色絨布製成立領右衽大襟背心，於下方處拼接藍色土布，裡布為藍色棉布，由領口至右衽處共有五對盤扣。
+							</div> 
+						</div> 
+						<div class="pb-3"> 
+							<div class="field_div1">長:</div> 
+							<div class="field_div_b">
+								71.5
+							</div>
+							<div class="field_div_a">寬:</div> 
+							<div class="field_div_b">
+								61.0
+							</div>
+							<div class="field_div_a">高:</div> 
+							<div class="field_div_b">
+								0.0
+							</div>
+							<div class="inline" style="margin-top: 6px;">(單位：公分)</div> 
+						</div>
+						<div class="pb-3"> 
+							<div class="field_div1">材質:</div> 
+							<div class="field_div2a">
+								
+							</div> 
+						</div>
+						<div class="pb-3"> 
+							<div class="field_div1">技法:</div> 
+							<div class="field_div2a">
+								
+							</div> 
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	
+	</div>
+</div>
+
+<script>
+
+$(function(){
+
+    $('#full').slimScroll({
+        height: '98%',
+		touchScrollStep: 50
+    });
+	
+});
+
+</script>
+
+<script>
+
+const options = {
+  lazyParentClass: '.lazy-load--item',
+  lazyItemClass: '.lazy__load'
+}
+
+const lazyLoadParents = document.querySelectorAll(options.lazyParentClass)
+
+const lazyLoad = new IntersectionObserver(entries => {
+  entries.map(entry => {
+    // check if observed entry is intersecting
+    if (!entry.isIntersecting) return false
+
+    // target = intersected element
+    const img = entry.target.querySelector(options.lazyItemClass)
+
+    if (img) {
+      if (img.dataset.srcset) {
+        // move data-srcset to srcset
+        img.srcset = img.dataset.srcset
+        img.removeAttribute('data-srcset')
+      }
+      if (img.dataset.src) {
+        // move data-src to src
+        img.src = img.dataset.src
+        img.removeAttribute('data-src')
+      }
+      // wait for image to load and addClass to fade in
+      img.onload = () => img.classList.add('loaded')
+    }
+  })
+})
+
+lazyLoadParents.forEach(item => {
+  // add items to IntersectionObserver
+  lazyLoad.observe(item)
+})
+
+
+</script>
+	</body>
+</html>
+
