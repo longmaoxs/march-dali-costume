@@ -1,4 +1,2 @@
 raw*/
-!*.py
-!*.txt
-!*.md
+*.html
