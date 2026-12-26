@@ -1,0 +1,9 @@
+objects        26
+  A 级         15
+  B 级         11
+material       77  （色名 16 / 纹样 28 / 其他 33）
+process-steps  34
+sources        23
+literature     8
+evidence       30  （net_new: pending）
+viewports      1280×1800 / 390×1500 已截图，见 verification.md
