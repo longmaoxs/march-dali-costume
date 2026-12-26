@@ -1,0 +1,9 @@
+institution,url,code,at,tried,reason,next_step
+Horniman Museum and Gardens,https://www.horniman.ac.uk/collections/,500,2026-12-26T02:11:42Z,GET /collections/；GET /collections-online,服务端 500（其 CMS 把 /collections/ 重定向到 project 页）,改走集合级 API 或馆方 Digital 团队提供的导出
+Rautenstrauch-Joest-Museum,https://rjm-digital.de/,0,2026-12-26T02:11:42Z,rjm-digital.de；rjm.koeln,域名 NXDOMAIN／无响应,先确认其对象库实际域名，再重试
+Smithsonian NMNH,https://collections.si.edu/search/,403,2026-12-26T02:11:45Z,GET /search/,WAF 403,需人工浏览器会话或开放数据导出，未绕过
+Peabody Museum (Harvard),https://peabody.harvard.edu/collections,403,2026-12-26T02:11:47Z,GET /collections,403,其线上目录在 iDigBio／Harvard HOLLIS 另有入口，未试
+Brooklyn Museum,https://www.brooklynmuseum.org/opencollection,429,2026-12-26T02:12:06Z,GET /opencollection,限流 429,放慢后重试；其 OpenCollection API 需申请 key
+Auckland War Memorial Museum,https://www.aucklandmuseum.com/collections-research/collections,403,2026-12-26T02:12:07Z,GET 集合页,403,其 API 需 key
+Museum of New Zealand Te Papa Tongarewa,https://collections.tepapa.govt.nz/,200,2026-12-26T02:12:54Z,GET /；GET /search?text=Yunnan,页面可开但结果为纯 JS 渲染，静态 HTML 中 0 条记录,需 api.tepapa.govt.nz 密钥
+Pitt Rivers Museum,https://www.prm.ox.ac.uk/collections-online,200,2026-12-26T02:11:45Z,GET /collections-online；database.prm.ox.ac.uk；collections.prm.ox.ac.uk,无公开对象库接口，仅站内全文检索表单；两个库域名 NXDOMAIN,待馆方恢复在线目录后重试
