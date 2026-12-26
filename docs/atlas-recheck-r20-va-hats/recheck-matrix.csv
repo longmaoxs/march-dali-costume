@@ -1,0 +1,55 @@
+row_id,obj_id,reg_no,criterion,sub_item,upstream_claim,recheck_read,verdict,delta_note,source_ref,evidence_grade
+RC-001,R20VA-001,FE.148-2025,①,同号作为『归属同一登录号』的证据,同号即铁证，同一性不再是待证事项,20 帧的 image_id 全部落在各自 item 页的图片集内，四页 ID 集合互不交集（实测无跨号）；这是记录级归属，属馆方编目链条，A 级,支持,方向一致，但『铁证』二字过度：记录级归属证明的是『编目为此件』，不是『物理同一』,https://collections.vam.ac.uk/item/O1807536/,A
+RC-002,R20VA-002,FE.149-2025,①,同号作为归属证据,同号即铁证,6 帧全在本页；人台为同一具黑漆头模、同一粉色发带、同一布景，跨帧布景连续性可作旁证,支持,同上；本件另有布景连续性旁证，弱于『铁证』但强于仅同号,https://collections.vam.ac.uk/item/O1807537/,A
+RC-003,R20VA-003,FE.150-2025,①,同号作为归属证据,同号即铁证,4 帧全在本页；平置同布景，两面互为镜像（穗在右／穗在左）,支持,同上,https://collections.vam.ac.uk/item/O1807538/,A
+RC-004,R20VA-004,"FE.151:1, 2-2025",①,同号作为归属证据,同号即铁证,"6 帧全在本页；但本件页面明写 consists of 2 parts，登录号为 FE.151:1, 2 两件合号",不可判,同号在这一件上只到『同一登录号下的两个部件』，不能替代『同一件器物』判据；7861 的面料与其馀五帧不同（见 frame-audit）,https://collections.vam.ac.uk/item/O1807539/,A
+RC-005,R20VA-001,FE.148-2025,①,同号是否足以免证『同一物理器物』,同一性在本轮不再是待证事项（全库第一次）,同号＋两帧镜像一致，够作稳定判据；但『免证』不成立：编目归属不能排除错挂，也不能分辨部件。另 148/150/149 同作坊、同面料家族，『另一件同款』在逻辑上未被排除,推翻,『免证』是把结论当前提；正确写法是『记录级归属成立，物理同一靠同号＋镜像一致旁证，判据①可用但不叫铁证』,https://collections.vam.ac.uk/item/O1807536/,A
+RC-006,R20VA-001,FE.148-2025,①,内表面与外表面互为对置面＝不可能是两件,一面花绣一面条纹衬里，这种两面构造不可能来自两件不同器物,1191 外绣＋1190 反向面，穗位镜像一致，确是同一件的正反；但『不可能来自两件』无鉴别力：148/149/150 同作坊、同为『正面绣＋背面红绿条纹棉布』，两件同款各拍一面同样成立,推翻,论证形式是循环：从『两面构造属同一件』推出『所以是同一件』。可作为一致性旁证，不能作为同一性证明,https://collections.vam.ac.uk/item/O1807536/,A
+RC-007,R20VA-003,FE.150-2025,①,内表面与外表面互为对置面＝不可能是两件,同 148,1200 正面梅花＋1199 反向面，穗位镜像一致；同理无鉴别力,推翻,同 148；且本件正反两面均无跨件唯一标识（无编号签、无破损点）,https://collections.vam.ac.uk/item/O1807538/,A
+RC-008,R20VA-001,FE.148-2025,①,0/90/180 严格面数,2 面（正 0／背 180），可进 ready（限两面）,1191≈0（±8）实打实；1190≈180 但机身略俯，且宽面质材与著录『reverse 为红绿条纹棉布』不完全吻合，仍可读作反向面。计 2 面成立,支持,面数一致；但『1190＝reverse』这一格的图像证据本身弱，须在 v 表记不确定,https://collections.vam.ac.uk/item/O1807536/,A
+RC-009,R20VA-002,FE.149-2025,①,0/90/180 严格面数,3 面（0／90／180）,1195≈0、1193＝正侧 90（人台剪影，头部侧廓成立）、1194≈180（略俯 10-15°）,支持,三面成立；1194 的俯角使 180 略软，但在带内,https://collections.vam.ac.uk/item/O1807537/,A
+RC-010,R20VA-003,FE.150-2025,①,0/90/180 严格面数,2 面（正 0／背 180）,1200≈0、1199≈180；1197/1198 为端向斜视，不落带,支持,一致,https://collections.vam.ac.uk/item/O1807538/,A
+RC-011,R20VA-004,"FE.151:1, 2-2025",①,0/90/180 严格面数,3 面（0／90／180）,1204≈0（略俯）、1202＝正侧 90、1203≈180（略俯 10°）；三帧都是裹毛巾＋扎染的那一件，部件归属单一,支持,面数成立；但只是 :1/:2 中『戴在头模上的那一件』的三面，另一部件（7861 绿绒面）无面,https://collections.vam.ac.uk/item/O1807539/,A
+RC-012,R20VA-001,FE.148-2025,①,平置件给不出 90° 的原因,平置只能给外表面/内表面两面，结构上永远没有 90°,平置与 90° 无因果关系：器物平放时绕竖轴转 90° 即可拍侧立面，看清厚度与弓高；本组缺 90° 是这次拍摄没拍，不是器物结构不允许,推翻,伪几何断言。正确写法：『本组平置拍摄未提供 90° 帧』——缺项属拍摄，不属结构,https://collections.vam.ac.uk/item/O1807536/,A
+RC-013,R20VA-003,FE.150-2025,①,平置件给不出 90° 的原因,同 148（『结构上永远没有 90°』）,同 148,推翻,同上。另 150 的端向斜视帧（1197/1198）已能看到端面厚度，说明侧向并非不可能，只是没给正侧,https://collections.vam.ac.uk/item/O1807538/,A
+RC-014,ALL,—,①,『±10°』这一精度的可验证性,逐帧判 0／90／180 是否达 ±10,20 帧无同框参照尺、无角度基准、无人台转台刻度，镜头畸变未校正；角度只能给目视估计（±12~15°），可判『落在哪个带』，不可判『是否 ±10』,推翻,『±10 达标』这种度量级结论本轮不可得；改为 band 判定＋不确定度。带名判定本身可用（支持），精度断言不成立,—,A
+RC-015,R20VA-001,FE.148-2025,②,18 个量的数值与单位逐条可复,18 个量、cm、来自 Dimensions 字段,逐条重抄 18 个量，数值与单位全部复现；148 五量、149 四量、150 五量、151 四量,支持,数值层面零差错,https://collections.vam.ac.uk/item/O1807536/,A
+RC-016,R20VA-001,FE.148-2025,②,approx. 限定词的归属,外弧长 55 标 approx.,页面原文把 (approx.) 挂在 Thickness: 5cm 这一条之后，Outer curve length: 55cm 无标注,推翻,挂错位置：软的是『厚度 5cm』，硬的是『外弧长 55cm』。此错正好把最需谨慎的厚度当成硬数、把可作比尺的弧长当成约数,https://collections.vam.ac.uk/item/O1807536/,A
+RC-017,R20VA-002,FE.149-2025,②,approx. 限定词的归属,无（页面未标 approx.）,149 四条均无 (approx.),支持,一致,https://collections.vam.ac.uk/item/O1807537/,A
+RC-018,R20VA-003,FE.150-2025,②,approx. 限定词的归属,无,150 五条均无 (approx.),支持,一致,https://collections.vam.ac.uk/item/O1807538/,A
+RC-019,R20VA-004,"FE.151:1, 2-2025",②,approx. 限定词的归属,无,151 四条均无 (approx.)；页面亦无 Fringe length 一条,支持,一致,https://collections.vam.ac.uk/item/O1807539/,A
+RC-020,R20VA-001,FE.148-2025,②,第二独立源,全部单源（V&A 藏品页）,检索制作者（Duan Piyong／段批用）、V&A 2025 入藏与 Dimensions 展相关报道、云南／大理同批入藏报道、聚合站镜像；未获第二源,支持,确为单源。聚合站镜像属同源，不计第二源,second-source-log.csv,A
+RC-021,R20VA-002,FE.149-2025,②,第二独立源,全部单源,同上,支持,同上,second-source-log.csv,A
+RC-022,R20VA-003,FE.150-2025,②,第二独立源,全部单源,同上,支持,同上,second-source-log.csv,A
+RC-023,R20VA-004,"FE.151:1, 2-2025",②,第二独立源,全部单源,同上,支持,同上,second-source-log.csv,A
+RC-024,ALL,—,②,『单源算过』这条门槛,单源馆藏著录算『过』，但不到 strict,『单源是否足以让②过』是口径选择，不是材料事实；本轮材料只能证明『有一个自洽的单源』,不可判,复核不给终裁：交用户拍板。复核方只能写『②在材料上为单源自洽，够不够由口径决定』,—,A
+RC-025,ALL,—,②,量的定义与测量法,外弧长／内弧长／高／厚／穗长,四页均未著录量法（贴面量／弦长／含穗根否）、亦未说明厚度的取点。Outer/Inner curve length 非标准术语，无定义句,不可判,数值可抄，作为比尺用之前须先接受这五个量的定义；改画/缩放引用时属推断，须标 inferred,—,A
+RC-026,R20VA-001,FE.148-2025,③,部位,✓ 前脸／上缘／顶部／内表面,原文给 front / upper edge / top / reverse 四个表面区，属装饰区位与正反两面，无一处写到结构部位（冠体、侧翼、内腔、穗根、系带）,支持,通过但偏弱：区位写得清，结构部件一个没写。判『部位』成立须在表里注明仅为表面区位,https://collections.vam.ac.uk/item/O1807536/,A
+RC-027,R20VA-001,FE.148-2025,③,材质,✓ 手织棉、十字绣、亮片、棉线,Materials and techniques 四项具名，物理描述另给条纹衬里为手织棉,支持,一致,https://collections.vam.ac.uk/item/O1807536/,A
+RC-028,R20VA-001,FE.148-2025,③,颜色,✓ 白绣／蓝地／彩片／蓝白穗／红绿条纹,正文直给『white cross stitch…on a blue ground』『coloured sequins』『Blue and white fringes』『red- and green-striped』，主体底色与绣线色都有,支持,一致，是四件里颜色写得最全的一件,https://collections.vam.ac.uk/item/O1807536/,A
+RC-029,R20VA-001,FE.148-2025,③,穿法,✓ 发辫＋红毛线固定,『secured on top of the head with the wearer's long plaits and red woollen cord』——固着位置＋固着物＋固着方式俱全,支持,一致,https://collections.vam.ac.uk/item/O1807536/,A
+RC-030,R20VA-002,FE.149-2025,③,部位,✓ 前脸／下缘／顶部／内表面,front / lower edge / top / reverse；summary 另写『Both the front and back feature elaborate embroidery』，正背两面都点到,支持,偏弱程度同 148，但多一句『正面与背面皆有绣』,https://collections.vam.ac.uk/item/O1807537/,A
+RC-031,R20VA-002,FE.149-2025,③,材质,✓ 手织棉、丝线绣、亮片、玻璃珠,四项具名；summary 另提 silver studs（银钉），未进 Materials 字段,支持,一致；银钉只见于叙述行，引用时须注明层级,https://collections.vam.ac.uk/item/O1807537/,A
+RC-032,R20VA-002,FE.149-2025,③,颜色,✓ 彩丝／红黄蓝珠／蓝白穗／红绿条纹,"『coloured silks』『Red, yellow and blue glass beads』『blue and white cotton fringes』『red and green stripes』",支持,一致,https://collections.vam.ac.uk/item/O1807537/,A
+RC-033,R20VA-002,FE.149-2025,③,穿法,✓ 假辫＋红毛线,"『secured on top of the head with the wearer's long plaits or, as in this example, a false plait, and red woollen cord』——本件特异性（假辫）也交代了",支持,一致,https://collections.vam.ac.uk/item/O1807537/,A
+RC-034,R20VA-003,FE.150-2025,③,部位,✓ 前脸／下缘／顶部／内表面,front / lower edge / top / reverse 四处齐,支持,同 148/149 偏弱,https://collections.vam.ac.uk/item/O1807538/,A
+RC-035,R20VA-003,FE.150-2025,③,材质,✓ 手织棉、棉线、戳绣、亮片、玻璃珠,Materials 五项具名,支持,一致,https://collections.vam.ac.uk/item/O1807538/,A
+RC-036,R20VA-003,FE.150-2025,③,颜色,✓ 白蓝珠／白穗／红绿条纹（判 1）,正面主体（戳绣梅花）颜色全篇未著录：只说 stylised plum blossoms worked in cotton yarn。页面给出的颜色只有珠穗（white and blue）、穗（white）、衬里（red and green stripes）——全是配饰与衬里，非主体色,推翻,把配饰色当主体色打勾。按『颜色须给到主体色』的口径，150 的颜色项不成立 → ③ 从 3/4 降为 2/4,https://collections.vam.ac.uk/item/O1807538/,A
+RC-037,R20VA-003,FE.150-2025,③,穿法,✗ 缺（判 0）,全篇只有『Married women in Dali traditionally wear similar padded headdresses as part of their everyday dress』，讲场合；无发辫、无线绳、无别针、无固定位置。逐句核全文确认无第二处,支持,同意缺；且确认不能从别处句子补——本页没有可补的句子,https://collections.vam.ac.uk/item/O1807538/,A
+RC-038,R20VA-004,"FE.151:1, 2-2025",③,部位,✓ 前脸／顶部／内表面,front / top / reverse 三处；无 lower edge（本件无珠穗缘）,支持,一致,https://collections.vam.ac.uk/item/O1807539/,A
+RC-039,R20VA-004,"FE.151:1, 2-2025",③,材质,✓ 毛巾、扎染、亮片、玻璃珠、棉线、绒,Materials 六项；velvet 只在 Brief description 出现，未进 Materials 字段,支持,绒的层级须注明（叙述行，非字段）,https://collections.vam.ac.uk/item/O1807539/,A
+RC-040,R20VA-004,"FE.151:1, 2-2025",③,颜色,✓ 靛蓝扎染／彩片／蓝白穗／红绿条纹,『indigo resist-dyed towel』为主体色，另有彩色亮片、蓝白穗、红绿条纹,支持,一致，主体色明确,https://collections.vam.ac.uk/item/O1807539/,A
+RC-041,R20VA-004,"FE.151:1, 2-2025",③,穿法,✓ 发藏于内＋别针固定,『the hair is tucked inside rather than worn outside the headdress』＋『secured with a pin』。但别针固定在何处（巾与冠之间／冠与发之间）未写,支持,方向对、程度偏弱：有固着手段，无固着对象,https://collections.vam.ac.uk/item/O1807539/,A
+RC-042,R20VA-001,FE.148-2025,④,图片许可类型,页面明确商业化需 contact Licensing；非商业可用,"manifest license 指向 V&A 网站条款（非 CC）；attribution『©Victoria and Albert Museum, London』；下载条款：非商业研究/私学、教学、非商业出版（≤A5、印数≤4000）、非商业在线（≤768px、≤5 年）",支持,同意『非商业可用』，但须写死：V&A 自有条款，非 CC，无 CC BY,https://collections.vam.ac.uk/item/O1807536/,A
+RC-043,R20VA-001,FE.148-2025,④,再分发,（上游未判）,条款只允许『非商业研究/教学使用』『内文使用』『≤768px 在线』；高分辨率原图再分发、开放数据式分发均未授权,推翻,上游把④整条留空即等于默认可分发。按 01-evidence，应记 license_class=internal-only,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-044,R20VA-001,FE.148-2025,④,能否作图鉴出版素材,（上游未判，publishable 保持 0）,图鉴属出版：印刷限 A5、印数≤4000、单次单版、仅内文；整页图版通常超 A5，且图鉴发行量/渠道不可控 → 需走 commercial terms 逐图授权。当前无任何书面许可,推翻,结论只能是『许可状态＝未获书面许可／internal-only』，不得写成可出版；更不得写 publishable=1,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-045,R20VA-002,FE.149-2025,④,图片许可类型,同上,同上（本页 manifest/T&C 同源）,支持,同 148,https://collections.vam.ac.uk/item/O1807537/,A
+RC-046,R20VA-002,FE.149-2025,④,再分发,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-047,R20VA-002,FE.149-2025,④,能否作图鉴出版素材,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-048,R20VA-003,FE.150-2025,④,图片许可类型,同上,同上,支持,同 148,https://collections.vam.ac.uk/item/O1807538/,A
+RC-049,R20VA-003,FE.150-2025,④,再分发,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-050,R20VA-003,FE.150-2025,④,能否作图鉴出版素材,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-051,R20VA-004,"FE.151:1, 2-2025",④,图片许可类型,同上,同上,支持,同 148,https://collections.vam.ac.uk/item/O1807539/,A
+RC-052,R20VA-004,"FE.151:1, 2-2025",④,再分发,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-053,R20VA-004,"FE.151:1, 2-2025",④,能否作图鉴出版素材,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-054,ALL,—,④,文本（藏品页描述）可否引用,（上游只写『非商业研究/教学可用』）,V&A 网站条款第 2 节：V&A 拥有版权的文本，非商业用途可免费使用，须作充分署名；商业化（含展览图录、展示、广告、书籍封面）须走商业条款,支持,方向一致，但须补两件：署名义务、以及书籍封面/整页图版属商业条款,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
