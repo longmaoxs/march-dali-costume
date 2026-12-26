@@ -325,7 +325,7 @@ AUDIT = [
          with_size="0", note="服饰配饰栏 12 件逐页核过，服饰无一有尺寸栏；背扇底样（民间工艺栏）例外有 53×36"),
     dict(holder="大理州博物馆", url="https://www.dlzbwg.com", reach="blocked-403",
          size_field="未能核（Cloudflare 403）", bai_items="未知（馆藏 1.6 万件，白族服饰为其核心）",
-         with_size="0", note="官网被 Cloudflare 拦截；其馆藏著录数值仅见第三方转载（见 R20OS-033～036）"),
+         with_size="0", note="官网被 Cloudflare 拦截；其馆藏著录数值仅见第三方转载（见 R20OS-032～035）"),
     dict(holder="大理市博物馆", url="—", reach="no-site",
          size_field="未发现公开藏品数据库", bai_items="未知", with_size="0", note="未检索到可访问的官网藏品页"),
     dict(holder="中国民族博物馆", url="https://www.cnmuseum.com", reach="ok",
@@ -417,7 +417,7 @@ def main():
               "label_raw", "value_cm", "value2_cm", "dims_raw", "unit_stated", "source_url",
               "source_channel", "evidence_grade", "locality", "dedup_of", "net_new", "note"]
     with open(os.path.join(OUT, "object-sizes.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=fields)
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
@@ -444,18 +444,20 @@ def main():
             values="/".join(("%g" % v) for v in vals),
             object_ids=";".join(ids), channels=";".join(chans),
             tier="A" if chans == ["museum_page"] else "mixed",
-            note="" if len(vals) >= 2 else "单条，不足以称区间",
+            note=("同一件的两处（褂／围腰各一" if len({r["id"] for r in rs}) == 1 and len(vals) > 1
+                  else ("单条，不足以称区间" if len(vals) < 2 else "")),
         ))
     with open(os.path.join(OUT, "by-part.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["part", "part_cn", "unit", "group", "n", "median",
-                                          "min", "max", "values", "object_ids", "channels", "tier", "note"])
+                                          "min", "max", "values", "object_ids", "channels", "tier", "note"],
+                           lineterminator="\n")
         w.writeheader()
         w.writerows(out)
 
     # ---- sizeless
     with open(os.path.join(OUT, "sizeless.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["holder", "object", "reg_no", "page", "what_page_has",
-                                          "why_unusable", "code"])
+                                          "why_unusable", "code"], lineterminator="\n")
         w.writeheader()
         for s in SIZELESS:
             w.writerow({"holder": s["holder"], "object": s["obj"], "reg_no": s["reg_no"],
@@ -465,7 +467,7 @@ def main():
     # ---- museum audit
     with open(os.path.join(OUT, "museum-audit.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["holder", "url", "reach", "size_field", "bai_items",
-                                          "with_size", "note"])
+                                          "with_size", "note"], lineterminator="\n")
         w.writeheader()
         w.writerows(AUDIT)
 

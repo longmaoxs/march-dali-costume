@@ -1,7 +1,7 @@
 holder,url,reach,size_field,bai_items,with_size,note
 云南省博物馆,http://www.ynmuseum.org/html/ethnic/index.html,ok,有（『规格：』行，数字相连，未标单位）,4（1 套装／1 背被／1 香包／1 扎染）,3,唯一给出『通高／宽／摆』分项的中国馆；无馆藏号
 云南民族博物馆,https://www.ynnmuseum.cn/collection-1/list-60.html,ok,服饰类无；银饰／古籍／工具类有（直径／全长／重量）,2（大理中老年五件套／兰坪勒墨人）,0,服饰配饰栏 12 件逐页核过，服饰无一有尺寸栏；背扇底样（民间工艺栏）例外有 53×36
-大理州博物馆,https://www.dlzbwg.com,blocked-403,未能核（Cloudflare 403）,未知（馆藏 1.6 万件，白族服饰为其核心）,0,官网被 Cloudflare 拦截；其馆藏著录数值仅见第三方转载（见 R20OS-033～036）
+大理州博物馆,https://www.dlzbwg.com,blocked-403,未能核（Cloudflare 403）,未知（馆藏 1.6 万件，白族服饰为其核心）,0,官网被 Cloudflare 拦截；其馆藏著录数值仅见第三方转载（见 R20OS-032～035）
 大理市博物馆,—,no-site,未发现公开藏品数据库,未知,0,未检索到可访问的官网藏品页
 中国民族博物馆,https://www.cnmuseum.com,ok,无（栏目为图文报道，无尺寸位）,未见单件著录,0,『藏品集萃』按专题成组展示，不逐件给尺寸
 中国国家博物馆,https://www.chnmuseum.cn,ok,部分展览页有；云南民族服饰未见,0,0,检索未见白族服饰藏品页；馆藏云南民族文物以银器研究项目为主
