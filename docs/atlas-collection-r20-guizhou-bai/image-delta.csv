@@ -1,0 +1,14 @@
+item,value,note
+净新幅数（evidence.csv）,12,R21-001～R21-012
+其中 实物件照片,1,R21-012 布鞋（书内图）
+其中 现场着装照片,11,大方 8、上小河 1、水城 1、百里杜鹃 1
+其中 群像／个体,9／3,R21-003、R21-009、R21-012 为个体或单品
+strict 增量,0,按本轮约定，strict 与 publishable 一律 0
+publishable 增量,0,同上
+去重候选总数,40,manifest.tsv
+dup-sha,9,其中 se-03 与 yc3 六幅均为既往轮次已收
+dup-near,1,se-02
+suspect-near,1,se-01
+批内重复,2,df24-f=df24-e；se-02/03 组内
+筛除（screen-reject）,16,见 review.csv
+复核对既往记录的更动,1,R18-237～243 图题未拆（见 handover）
