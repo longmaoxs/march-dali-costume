@@ -1,0 +1,7 @@
+pid,file,url,subject,scene_type,sid,w,h,min_edge,visible_structure,limits,evidence_grade,net_new,admit,note
+P-C01,evidence/r20car-01.jpg,https://www.mindenpictures.com/stock-photo-bai-woman-carrying-child-ethnic-minority-group-erhai-lake-dali-yunnan-naturephotography-image90171728.html,白族妇女田间背孩子（洱海畔，苍山雪背景）,民俗实景照,S-C14,478,700,478,孩子伏于母亲背上、头在母亲左肩上方、与母亲同向；一条深色宽带过母亲右肩前胸；孩子一手搭在母亲肩头；母亲腰侧可见深色花纹布片（疑背被身部或围腰，未定）；孩子头未被遮盖,图库水印压顶部；孩子下体与带的下半段被母亲手臂与腰片遮挡；无法判定双带与否,C,1,入册,本轮唯一能看清“背上如何坐”的实景之一
+P-C02,evidence/r20car-02.jpg,https://www.mindenpictures.com/stock-photo-bai-woman-carrying-child-ethnic-minority-group-erhai-lake-dali-yunnan-naturephotography-image90160312.html,白族妇女背孩子（洱海畔，2001）,民俗实景照,S-C14,700,468,468,孩子与母亲同向；一条宽背带（绿边白线）过母亲右肩，带宽约占肩宽三分之一；孩子头露于母亲右肩上方；无盖,近景裁切，背带在胸前的走向与打结处不可见；下部完全出画,C,1,入册,带宽可目测，但“带宽”非著录，不作尺寸用
+P-C03,evidence/r20car-05.jpg,（云南省博物馆藏品图，经第三方站转载）,白族绣花背被（山字形头部＋挑花菱格）,馆藏平铺照,S-C12,705,526,526,全幅展开：山字形头部（牡丹＋卷草云头）、白色菱格身部、四周窄花边、一侧伸出绣花背带,—,B,0,重复,dHash 与 r19 F06-01 距离 0（完全重复）；不重复计幅
+P-C04,evidence/r20car-06.jpg,http://news.qq.com/rain/a/20220914A097SE00,沙朗“把被”（黑地＋中央红缎方片＋蓝背带）,民间平铺照,S-C07,547,365,365,方幅黑地、中央红缎绣片、四角有系带、背带自两侧出,最短边 365＜400，未达入册门槛,B,0,低清,dHash 与 r19 F05-07 距离 0——r19 记“只取文本无图”，此说不确，已入 review
+P-C05,evidence/r20car-03.jpg,http://m.toutiao.com/group/6832133582836728332/,1987 年大理田间背孩子,历史实景照,S-C24,625,390,390,孩子伏于母亲背上，母亲弯腰劳作,最短边 390＜400；族属未注（仅“云南大理”）,C,0,不并主账,门槛与族属两项都不过
+P-C06,evidence/r20car-04.jpg,https://viewstock.com/photo/132800,大理妇女背竹编背篓（孩子在篓内）,图库实景照,S-C23,720,480,480,竹编背篓上身，孩子坐于篓内、面朝母亲背后,器物是竹背篓，不是背被；题材无效,C,0,不入册,用来区分“背被”与“背篓”两类装载方式
