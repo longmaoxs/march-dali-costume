@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R20 族属打标回写 · 42 帧 / 9 行 / 1 格</title>
+<style>
+:root{--ink:#1b1b1b;--mute:#6a6a6a;--line:#dcdcd6;--bg:#fbfaf7;--acc:#8c2f1f;--ok:#2f6b46}
+*{box-sizing:border-box}
+body{margin:0;padding:28px 20px 64px;background:var(--bg);color:var(--ink);
+font:16px/1.7 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto}
+h1{font-size:26px;line-height:1.35;margin:0 0 6px}
+.sub{color:var(--mute);font-size:14px;margin-bottom:26px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:16px;margin:22px 0 8px;color:var(--acc)}
+p,li{max-width:74ch}
+.lead{background:#fff;border:1px solid var(--line);border-left:4px solid var(--acc);padding:14px 16px;margin:0 0 26px}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.kpi div{background:#fff;border:1px solid var(--line);padding:12px}
+.kpi b{display:block;font-size:24px;line-height:1.2}
+.kpi span{color:var(--mute);font-size:12px}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:13px;margin:10px 0 20px}
+thead th{background:#f1efe8;text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);font-weight:600}
+tbody td{padding:6px 8px;border-bottom:1px solid #eeece4;vertical-align:top}
+.mono td:first-child{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;white-space:nowrap}
+.hint{color:var(--mute);font-size:12px;margin:-6px 0 2px}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.note{color:var(--mute);font-size:13px}
+.tag{display:inline-block;padding:1px 7px;border-radius:3px;font-size:12px;margin-right:4px}
+.t-hi{background:#f6ded9;color:#8c2f1f} .t-mid{background:#faf0d6;color:#7a5a12} .t-lo{background:#e2efe6;color:var(--ok)}
+pre{background:#fff;border:1px solid var(--line);padding:10px 12px;overflow-x:auto;white-space:pre-wrap;word-break:break-all;font-size:13px}
+code{word-break:break-all}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:12px}
+@media (max-width:640px){
+  body{padding:18px 12px 48px;font-size:15px}
+  h1{font-size:20px} h2{font-size:17px}
+  .kpi{grid-template-columns:repeat(2,1fr)}
+  table{font-size:12px} thead th,tbody td{padding:5px 6px}
+}
+</style></head><body><div class="wrap">
+
+<h1>族属打标回写：42 帧、9 行、1 格</h1>
+<div class="sub">R20 · docs/atlas-ethnic-flag-r20 · 上游 docs/atlas-collection-r20-ethnic-audit · 净新 0 幅 · strict 0 / publishable 0</div>
+
+<div class="lead">
+<b>一句话：</b>SMVK Lessing 1933 批次 70 件里 0 件白族。这批帧还压在账上，谁再数覆盖都会把它们当白族算。
+本轮不删账，只在账面上打族属标记并重算真实账：<b>计入 2286 → 2277</b>，
+<b>白族可用 1947 → 1947</b>（一帧没少），<b>掉落 1 格（21→14）、归零 0 格</b>。
+</div>
+
+<div class="kpi">
+<div><b>13</b><span>真正压在账上的帧（42 帧中）</span></div>
+<div><b>9</b><span>撤下的计入行（行不删）</span></div>
+<div><b>1947→1947</b><span>白族可用（未减）</span></div>
+<div><b>8</b><span>待复核批次（高 5 / 必须 4）</span></div>
+</div>
+
+<h2>1 三张标记表</h2>
+<p>42 帧按 <code>image_id</code>（馆藏号）逐条打标：可判非白族 <b>37</b>、两属皆像 <b>4</b>、无法判 <b>1</b>。
+每条都带判据原文与 <code>evidence_grade</code>；另 28 件无 ≥400px 影像的对象留档于 <code>flag-objects-unbooked.csv</code>（不占账）。</p>
+
+<h3>可判非白族（37）</h3>
+<p class="hint">表格可左右滑动查看全部列。</p>
+<div class="scroll"><table class="mono"><thead><tr><th>image_id</th><th>audit_id</th><th>器物</th><th>evidence_grade</th><th>判据</th><th>卡注族名原文</th><th>卡注地名原文</th><th>账面行</th><th>计入</th><th>动作</th></tr></thead><tbody><tr><td>1935.50.3714</td><td>EA01</td><td>童鞋</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3715</td><td>EA02</td><td>童鞋</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3717</td><td>EA03</td><td>腰带</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3720</td><td>EA06</td><td>发饰流苏</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3721</td><td>EA07</td><td>少女帽</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>r20-smvk:SM01;R9-S-106</td><td>1</td><td>撤下计入</td></tr><tr><td>1935.50.3722</td><td>EA08</td><td>帽</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>r20-smvk:SM02;R9-S-107</td><td>1</td><td>撤下计入</td></tr><tr><td>1935.50.3724</td><td>EA10</td><td>女裤</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3729</td><td>EA13</td><td>女鞋</td><td>A</td><td>①</td><td>未注</td><td>Da-ming-an (Damian)</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3730</td><td>EA14</td><td>腰带</td><td>A</td><td>①</td><td>未注</td><td>Da-ming-an (Damian)</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3731</td><td>EA15</td><td>耳坠</td><td>A</td><td>①</td><td>未注</td><td>Da-ming-an (Damian)</td><td>R9-S-096</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3733</td><td>EA17</td><td>坎肩</td><td>A</td><td>①</td><td>未注</td><td>Da-ming-an (Damian)</td><td>R9-S-116</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3735</td><td>EA19</td><td>女裤</td><td>A</td><td>①</td><td>未注</td><td>Da-ming-an (Damian)</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3739</td><td>EA21</td><td>挎包</td><td>A</td><td>①</td><td>Tai la</td><td>Yüan-djiang</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3742</td><td>EA23</td><td>头帕</td><td>A</td><td>①</td><td>Tai la</td><td>Yüan-djiang</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3744</td><td>EA25</td><td>头帕</td><td>A</td><td>①</td><td>Tai la</td><td>Yüan-djiang</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3745</td><td>EA26</td><td>头帕</td><td>A</td><td>①</td><td>Tai la</td><td>Yüan-djiang</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3748</td><td>EA28</td><td>头帕</td><td>A</td><td>①</td><td>Tai la</td><td>Yüan-djiang</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3751</td><td>EA31</td><td>坎肩</td><td>A</td><td>①</td><td>Tai Kaw</td><td>未注</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3752</td><td>EA32</td><td>短上衣</td><td>A</td><td>①</td><td>Tai Kaw</td><td>未注</td><td>R9-S-117</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3756</td><td>EA35</td><td>裙</td><td>A</td><td>①</td><td>Tai Kaw</td><td>未注</td><td>AC8-ab73e0031829f71e-e3b0c4</td><td>1</td><td>撤下计入</td></tr><tr><td>1935.50.3757</td><td>EA36</td><td>头帕</td><td>A</td><td>①</td><td>Tai Kaw</td><td>未注</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3758</td><td>EA37</td><td>短上衣</td><td>A</td><td>①</td><td>Tai Kaw</td><td>未注</td><td>R9-S-120</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3761</td><td>EA40</td><td>耳坠</td><td>A</td><td>①</td><td>Tai Kaw</td><td>未注</td><td>r20-smvk:SM09;R9-S-105</td><td>1</td><td>撤下计入</td></tr><tr><td>1935.50.3763</td><td>EA42</td><td>女裤</td><td>A</td><td>①</td><td>Tai la</td><td>Yüan-djiang</td><td>AC8-472790ede17563a4-e3b0c4</td><td>1</td><td>撤下计入</td></tr><tr><td>1935.50.3795</td><td>EA45</td><td>染齿颜料盒</td><td>A</td><td>①</td><td>未注</td><td>Indochina</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3796</td><td>EA46</td><td>染齿颜料盒</td><td>A</td><td>①</td><td>未注</td><td>Indochina</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3801</td><td>EA50</td><td>腰带</td><td>A</td><td>①</td><td>Muong</td><td>Indochina</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3802</td><td>EA51</td><td>腰带</td><td>A</td><td>①</td><td>Muong</td><td>Indochina</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3804</td><td>EA53</td><td>腰带</td><td>A</td><td>①</td><td>Muong</td><td>Indochina</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3835</td><td>EA59</td><td>腰带</td><td>A</td><td>①</td><td>annamitisk (Nrs 3829-3842)</td><td>Indochina</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3840</td><td>EA63</td><td>耳饰</td><td>A</td><td>①</td><td>annamitisk (Nrs 3829-3842)</td><td>Indochina</td><td>R9-S-102</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3841</td><td>EA64</td><td>木屐</td><td>A</td><td>①</td><td>annamitisk (Nrs 3829-3842)</td><td>Indochina</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3842</td><td>EA65</td><td>草凉鞋</td><td>A</td><td>①</td><td>annamitisk (Nrs 3829-3842)</td><td>Indochina</td><td>—（无账面行）</td><td>0</td><td>撤下计入</td></tr><tr><td>1935.50.3843</td><td>EA66</td><td>银镯</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>r20-smvk:SM10;R9-S-097</td><td>1</td><td>撤下计入</td></tr><tr><td>1935.50.3844</td><td>EA67</td><td>银镯</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>r20-smvk:SM11</td><td>1</td><td>撤下计入</td></tr><tr><td>1935.50.3845</td><td>EA68</td><td>铜镯</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>r20-smvk:SM12;R9-S-101</td><td>1</td><td>撤下计入</td></tr><tr><td>1935.50.3846</td><td>EA69</td><td>银链胸饰</td><td>A</td><td>①</td><td>Hsi-o Lo-lo</td><td>未注</td><td>r20-smvk:SM13</td><td>1</td><td>撤下计入</td></tr></tbody></table></div>
+
+<h3>两属皆像 · 并列保留（4）</h3>
+<div class="scroll"><table class="mono"><thead><tr><th>image_id</th><th>audit_id</th><th>器物</th><th>evidence_grade</th><th>判据</th><th>卡注族名原文</th><th>卡注地名原文</th><th>账面行</th><th>计入</th><th>动作</th></tr></thead><tbody><tr><td>1935.50.3718</td><td>EA04</td><td>围腰</td><td>A</td><td>①③</td><td>Hsi-o Lo-lo</td><td>未注</td><td>—（无账面行）</td><td>0</td><td>保留计入</td></tr><tr><td>1935.50.3723</td><td>EA09</td><td>女装立领</td><td>A</td><td>①③</td><td>Hsi-o Lo-lo</td><td>未注</td><td>r20-smvk:SM03;AC8-0ef6fdf4b30ff49b-e3b0c4</td><td>2</td><td>保留计入</td></tr><tr><td>1935.50.3734</td><td>EA18</td><td>额带</td><td>A</td><td>①③</td><td>未注</td><td>Da-ming-an (Damian)</td><td>r20-smvk:SM04</td><td>1</td><td>保留计入</td></tr><tr><td>1935.50.3753</td><td>EA33</td><td>围腰</td><td>A</td><td>①③</td><td>Tai Kaw</td><td>未注</td><td>r20-smvk:SM07</td><td>1</td><td>保留计入</td></tr></tbody></table></div>
+
+<h3>无法判（1）</h3>
+<div class="scroll"><table class="mono"><thead><tr><th>image_id</th><th>audit_id</th><th>器物</th><th>evidence_grade</th><th>判据</th><th>卡注族名原文</th><th>卡注地名原文</th><th>账面行</th><th>计入</th><th>动作</th></tr></thead><tbody><tr><td>1935.50.3847</td><td>EA70</td><td>银镯</td><td>B</td><td>无</td><td>未注</td><td>未注</td><td>r20-smvk:SM14;R9-S-103</td><td>1</td><td>保留计入</td></tr></tbody></table></div>
+
+<h2>2 账面打标回写（25 行）</h2>
+<p>这是“在账面上打标”的落地形式：按 <code>record_id</code> 给 <code>ethnic_flag</code> 与 <code>counted_after</code>。
+上游 <code>records-v5.csv</code> 与 <code>coverage-v5.csv</code> 一字未改——它们是生成物，手改会在重建时消失。</p>
+<div class="scroll"><table class="mono"><thead><tr><th>账面行</th><th>车道</th><th>county</th><th>grade</th><th>image_id</th><th>族属标记</th><th>计入前</th><th>计入后</th><th>动作</th></tr></thead><tbody><tr><td>r20-smvk:SM01</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3721</td><td>non_bai</td><td>1</td><td>0</td><td>撤下计入</td></tr><tr><td>r20-smvk:SM02</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3722</td><td>non_bai</td><td>1</td><td>0</td><td>撤下计入</td></tr><tr><td>r20-smvk:SM03</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3723</td><td>ambiguous</td><td>1</td><td>1</td><td>保留计入+打标</td></tr><tr><td>r20-smvk:SM04</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3734</td><td>ambiguous</td><td>1</td><td>1</td><td>保留计入+打标</td></tr><tr><td>r20-smvk:SM07</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3753</td><td>ambiguous</td><td>1</td><td>1</td><td>保留计入+打标</td></tr><tr><td>r20-smvk:SM09</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3761</td><td>non_bai</td><td>1</td><td>0</td><td>撤下计入</td></tr><tr><td>r20-smvk:SM10</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3843</td><td>non_bai</td><td>1</td><td>0</td><td>撤下计入</td></tr><tr><td>r20-smvk:SM11</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3844</td><td>non_bai</td><td>1</td><td>0</td><td>撤下计入</td></tr><tr><td>r20-smvk:SM12</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3845</td><td>non_bai</td><td>1</td><td>0</td><td>撤下计入</td></tr><tr><td>r20-smvk:SM13</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3846</td><td>non_bai</td><td>1</td><td>0</td><td>撤下计入</td></tr><tr><td>r20-smvk:SM14</td><td>r20-smvk</td><td>海外馆藏（州外）</td><td>B</td><td>1935.50.3847</td><td>unknown</td><td>1</td><td>1</td><td>保留计入+打标</td></tr><tr><td>AC8-0ef6fdf4b30ff49b-e3b0c4</td><td>v4-base</td><td>未注</td><td>D</td><td>1935.50.3723</td><td>ambiguous</td><td>1</td><td>1</td><td>保留计入+打标</td></tr><tr><td>AC8-472790ede17563a4-e3b0c4</td><td>v4-base</td><td>未注</td><td>D</td><td>1935.50.3763</td><td>non_bai</td><td>1</td><td>0</td><td>撤下计入</td></tr><tr><td>AC8-ab73e0031829f71e-e3b0c4</td><td>v4-base</td><td>未注</td><td>D</td><td>1935.50.3756</td><td>non_bai</td><td>1</td><td>0</td><td>撤下计入</td></tr><tr><td>R9-S-096</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3731</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-097</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3843</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-101</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3845</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-102</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3840</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-103</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3847</td><td>unknown</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-105</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3761</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-106</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3721</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-107</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3722</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-116</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3733</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-117</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3752</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr><tr><td>R9-S-120</td><td>v4-base</td><td>海外馆藏（州外）</td><td>D</td><td>1935.50.3758</td><td>non_bai</td><td>0</td><td>0</td><td>原本未计入，仅打标</td></tr></tbody></table></div>
+
+<h2>3 真实账：剔除可判非白族之后</h2>
+<table><thead><tr><th>指标</th><th>前</th><th>后</th><th>差</th></tr></thead><tbody>
+<tr><td>总记录（不删账）</td><td>2456</td><td>2456</td><td>0</td></tr>
+<tr><td>账面计入</td><td><b>2286</b></td><td><b>2277</b></td><td>−9</td></tr>
+<tr><td>族属未注器物（museum-object）</td><td>339</td><td>330</td><td>−9</td></tr>
+<tr><td>白族可用（计入 − 未注器物）</td><td><b>1947</b></td><td><b>1947</b></td><td><b>0</b></td></tr>
+<tr><td>州内（大理州 + 兰坪）计入</td><td>1800</td><td>1800</td><td>0</td></tr>
+<tr><td>州内白族可用</td><td>1721</td><td>1721</td><td>0</td></tr>
+</tbody></table>
+
+<p class="note">“42 帧已计入”这个前提要更正：按馆藏号与 sha256 双路对账，42 帧中只有 13 帧计入（14 行），
+5 帧有行未计，24 帧账面根本没有行。42 是文件数，不是账上的数。</p>
+
+<h3>按县：只有两行变化</h3>
+<div class="scroll"><table class=""><thead><tr><th>县</th><th>前</th><th>后</th><th>差</th><th>其中未注器物(前)</th></tr></thead><tbody><tr><td>未注</td><td>371</td><td>369</td><td>-2</td><td>228</td></tr><tr><td>海外馆藏（州外）</td><td>49</td><td>42</td><td>-7</td><td>29</td></tr></tbody></table></div>
+<p class="note">其余 20 个县一格不动；大理州 12 县市全部 0 变化——本批不进大理，也不该动大理的账。</p>
+
+<h3>覆盖矩阵（只算，不改文件）</h3>
+<div class="scroll"><table class="mono"><thead><tr><th>格</th><th>入矩阵</th><th>前</th><th>后</th><th>grade_B</th><th>格状态</th><th>归零</th></tr></thead><tbody><tr><td>海外馆藏（州外） · 展览/陈列 · 未标 · 未注</td><td>yes</td><td>21</td><td>14</td><td>17→10</td><td>filled</td><td>filled</td><td>no</td></tr><tr><td>未注 · 未注 · 未标 · 正面</td><td>no</td><td>—</td><td>—</td><td>—</td><td>unattributed（不入矩阵）</td><td>同上</td><td>no</td></tr></tbody></table></div>
+<p>矩阵 72352 格、已填 480 格。<b>归零 0 格</b>：<code>海外馆藏（州外）·展览/陈列·未标·未注</code>
+从 21 降到 14，仍为 <code>filled</code>；另 2 行本来 <code>unattributed</code>、不入矩阵，只让 <code>unattributed_counted</code> 371→369。
+<b>这轮不制造新缺口，只是把假的满格改成真的不满。</b></p>
+
+<h3>为什么“可用”一帧没少</h3>
+<p>撤下的 9 行全部 <code>kind=museum-object</code>（族属未注器物），按本轮口径它们从头到尾都在“不可当白族用”那一栏：
+2286 − 339 = 1947；2277 − 330 = 1947。
+<b>清掉的是账面虚高，不是可用素材。</b></p>
+
+<h2>4 反向风险（13 条）</h2>
+<p>会不会有被判非白族的其实该算白族？逐条查过，反证分三类：<b>形制理由弱</b>（首饰/银器，判据只靠卡注）、
+<b>工艺同法</b>（扎染、银匠活，多族共用）、<b>地理存疑</b>（元江确有白族，但公报民族构成只单列哈尼/彝/傣）。</p>
+<div class="scroll"><table class="mono"><thead><tr><th>image_id</th><th>audit_id</th><th>器物</th><th>反向风险</th><th>反证类型</th><th>处置</th></tr></thead><tbody><tr><td>1935.50.3843</td><td>EA66</td><td>银镯</td><td>高</td><td>形制</td><td>保留打标，但同时记「形制半像」；若日后查到 Hsi-o Lo-lo 组村籍在滇西，需重判</td></tr><tr><td>1935.50.3844</td><td>EA67</td><td>银镯</td><td>高</td><td>形制+铭文</td><td>列为待识读；识读前按非白族打标、可用性按「未定」处理</td></tr><tr><td>1935.50.3731</td><td>EA15</td><td>耳坠</td><td>高</td><td>形制+地理</td><td>保留打标；补村籍后整簇复核（3714–3734 中村名标 9 件）</td></tr><tr><td>1935.50.3757</td><td>EA36</td><td>头帕</td><td>中</td><td>工艺</td><td>保留打标；形制理由记「工艺像、纹样不像」，不得单引此件作「白族不用扎染」的论据</td></tr><tr><td>1935.50.3721</td><td>EA07</td><td>少女帽</td><td>中</td><td>形制</td><td>保留打标；若后续做「白族少女帽部件表」，此件只能进参照列，不可进排除列</td></tr><tr><td>1935.50.3763</td><td>EA42</td><td>女裤</td><td>中</td><td>形制</td><td>保留打标；判据降级为「倾向不像」，不与 3718 同列作形制铁证</td></tr><tr><td>1935.50.3756</td><td>EA35</td><td>裙</td><td>中</td><td>形制</td><td>保留打标；在形制表里注明「坝区口径」，不得用于否定山区白族裙装</td></tr><tr><td>1935.50.3734</td><td>EA18</td><td>额带</td><td>中</td><td>形制+地理</td><td>保留计入但锁死：引用时必须同时写「村名指向元江大明庵」</td></tr><tr><td>1935.50.3753</td><td>EA33</td><td>围腰</td><td>中</td><td>形制</td><td>保留计入但锁死：引用时必须同时写卡注 Tai Kaw</td></tr><tr><td>1935.50.3718</td><td>EA04</td><td>围腰</td><td>低</td><td>采集人自注</td><td>保留计入；任何引用必须带「采集人自注汉人也戴」一句</td></tr><tr><td>1935.50.3847</td><td>EA70</td><td>银镯</td><td>低</td><td>缺失</td><td>保留计入但标 unknown；不得计入「白族可用」的任何统计口径</td></tr><tr><td>（元江全县）</td><td>—</td><td>—</td><td>低（反证成立）</td><td>地理/人口</td><td>不改判；把「元江白族散居」写成待核线索，不能写成归属依据</td></tr><tr><td>（全批 70 件）</td><td>—</td><td>—</td><td>低（反证成立）</td><td>族称</td><td>不改判；反向风险集中在首饰与银器（形制理由弱），不在服饰主体</td></tr></tbody></table></div>
+<p class="note">结论：<b>不改判</b>。元江白族散居是事实，但只够把村名标 9 件整簇挂起等村籍，不够把 70 件翻成白族；
+全批 0 件出现 <code>Min-chia / 民家 / Bai</code>，缺这个标记比出现这个标记更有说服力。</p>
+
+<h2>5 风险批次（8 批）</h2>
+<p>账面里还有哪些批次存在同类风险？<span class="tag t-hi">高 5</span><span class="tag t-mid">中 3</span><span class="tag t-lo">低 0</span>
+其中 <b>4 批必须复核</b>。</p>
+<div class="scroll"><table class="mono"><thead><tr><th>ID</th><th>批次</th><th>行</th><th>已计入</th><th>风险</th><th>复核</th></tr></thead><tbody><tr><td>RB01</td><td>SMVK-EM · Lessing 1933 云南/印支批次 1935.50.3714–38</td><td>14</td><td>14</td><td>高</td><td>已完成（本轮打标）</td></tr><tr><td>RB02</td><td>SMVK-EM · 1986.16.0001–0011（苗族 9 件中已计入 5 件）</td><td>9</td><td>5</td><td>高</td><td>必须复核</td></tr><tr><td>RB03</td><td>SMVK 旧序列 R9-S-*（Lessing 云南序列，族属未标）</td><td>26</td><td>0</td><td>中</td><td>建议复核（低成本）</td></tr><tr><td>RB04</td><td>云南民族博物馆（昆明）著录 32 件 + Wikimedia 1 件（馆藏标签待核）</td><td>33</td><td>2</td><td>高</td><td>必须复核</td></tr><tr><td>RB05</td><td>扎染/刺绣实物（馆藏州外）30 件</td><td>30</td><td>8</td><td>高</td><td>必须复核</td></tr><tr><td>RB06</td><td>馆藏器物 AC3-*（族属未注、落位未注/县级未落）</td><td>301</td><td>301</td><td>高</td><td>必须复核（优先级最高）</td></tr><tr><td>RB07</td><td>贵州白族 12 幅 / 桑植县白族 29 幅（州外飞地）</td><td>41</td><td>41</td><td>中</td><td>建议复核（形制用不用，不是族属对不对）</td></tr><tr><td>RB08</td><td>兰坪/怒江拉玛人（那玛人）27 项</td><td>27</td><td>22</td><td>中</td><td>建议复核</td></tr></tbody></table></div>
+<p class="note">最该先动的是 <b>RB02</b>（SMVK <code>1986.16</code> 苗族 5 行已计入白族总账，族属明写苗族）与
+<b>RB06</b>（<code>AC3-*</code> 馆藏器物族属+落位双未注，占计入总数约 1/10，比本批 42 帧大一个量级）。</p>
+
+<h2>6 打标规则（可复用）</h2>
+<p>四态：<code>bai</code> / <code>non_bai</code> / <code>ambiguous</code> / <code>unknown</code>。三条硬规矩：
+<b>不删账</b>、<b>不改生成物</b>（打标落 side-table）、<b>strict 与 publishable 一律 0</b>（只用 <code>evidence_grade</code>）。
+判据只用三条（原文族名或村名 / 采集地空间关系 / 部件级形制），②③ 不得单独定案，也不得反向使用。</p>
+<p><b>引用禁令</b>：被判 <code>non_bai</code>、<code>ambiguous</code>、<code>unknown</code> 的帧不得进入“白族可用”统计，
+不得作为“白族有/没有某形制”的论据（<code>ambiguous</code> 不能证有，<code>non_bai</code> 不能证无）。
+完整字段定义与改判出口见 <code>flagging-rule.md</code>。</p>
+
+<h2>7 边界与复现</h2>
+<p>只读公开目录与公开网页；未推送、未联系机构、未登录、未绕墙。不复制上游影像（CC BY-NC-ND），本报告不含图版。
+本轮净新 <b>0 幅</b>，只打标与重算。</p>
+<pre>python3 build_flag.py    # 三张标记表 + 回写表 + summary.json
+python3 gen_docs.py      # net-count.md + flagging-rule.md
+python3 gen_report.py    # README.md + report.html + handover.md
+python3 08_viewports.py  # 1280 / 390 双视口验收</pre>
+
+<footer>docs/atlas-ethnic-flag-r20 · 上游 docs/atlas-collection-r20-ethnic-audit（atlas-texts-r8）·
+账面 docs/atlas-index-v5-coverage（records-v5 / coverage-v5 未改）</footer>
+</div></body></html>
