@@ -78,20 +78,25 @@ def readme() -> str:
         [[LAYER_LABEL[k], F5[k][0], F[k][0], f"{F5[k][2]}%", f"{F[k][2]}%",
           f"{F[k][2] - F5[k][2]:+.2f}pp", F[k][1]] for k in ["village", "town", "county", "site"]])
 
+    # SP[key] = (分母, v5 填格, v5 率, v6 填格, v6 率)
+    split_specs = [
+        ("村", "village"),
+        ("镇", "town"),
+        ("县内（大理州内各县）", "county_in"),
+        ("县/片区（州外与海外馆藏）", "county_out"),
+        ("场合场地", "site"),
+    ]
     split_tbl = md_table(
         ["细分层", "分母", "v5 填格", "v5 率", "v6 填格", "v6 率", "差"],
-        [["村", SP["village"][0], SP["village"][1], f"{SP['village'][2]}%",
-          SP["village"][4], f"{SP['village'][3]}%", f"{SP['village'][3] - SP['village'][2]:+.2f}pp"],
-         ["镇", SP["town"][0], SP["town"][1], f"{SP['town'][2]}%",
-          SP["town"][4], f"{SP['town'][3]}%", f"{SP['town'][3] - SP['town'][2]:+.2f}pp"],
-         ["县内（大理州内各县）", SP["county_in"][0], SP["county_in"][1], f"{SP['county_in'][2]}%",
-          SP["county_in"][4], f"{SP['county_in'][3]}%",
-          f"{SP['county_in'][3] - SP['county_in'][2]:+.2f}pp"],
-         ["县/片区（州外与海外馆藏）", SP["county_out"][0], SP["county_out"][1],
-          f"{SP['county_out'][2]}%", SP["county_out"][4], f"{SP['county_out'][3]}%",
-          f"{SP['county_out'][3] - SP['county_out'][2]:+.2f}pp"],
-         ["场合场地", SP["site"][0], SP["site"][1], f"{SP['site'][2]}%",
-          SP["site"][4], f"{SP['site'][3]}%", f"{SP['site'][3] - SP['site'][2]:+.2f}pp"]])
+        [[lab, SP[k][0], SP[k][1], f"{SP[k][2]:.2f}%",
+          SP[k][3], f"{SP[k][4]:.2f}%", f"{SP[k][4] - SP[k][2]:+.2f}pp"]
+         for lab, k in split_specs])
+    # 防回归：填格必须是整数、率必须是百分数、差必须由率相减得来
+    for lab, k in split_specs:
+        den, f5, r5, f6, r6 = SP[k]
+        assert isinstance(f5, int) and isinstance(f6, int), f"{k} 填格非整数"
+        assert abs(r5 - round(100.0 * f5 / den, 2)) < 0.02, f"{k} v5 率与填格不符"
+        assert abs(r6 - round(100.0 * f6 / den, 2)) < 0.02, f"{k} v6 率与填格不符"
 
     county_tbl = md_table(
         ["县/桶", "计入", "白族可用", "工艺参照", "他族或未注"],
@@ -277,7 +282,7 @@ def readme() -> str:
 县分布里最扎眼的是 **海外馆藏（州外）{S['county']['海外馆藏（州外）']['all']} 条计入 →
 {S['county']['海外馆藏（州外）'].get('白族可用', 0) + S['county']['海外馆藏（州外）'].get('白族可用（推定）', 0)} 条白族可用**：
 这批器物在 v5 里贡献了 30 幅净新，撑的是州外那一片县级格；到 v6 只剩 {S['county']['海外馆藏（州外）'].get('白族可用', 0) + S['county']['海外馆藏（州外）'].get('白族可用（推定）', 0)} 条能进矩阵，
-州外格也从 {SP['county_out'][1]} 格掉到 {SP['county_out'][4]} 格。
+州外格也从 {SP['county_out'][1]} 格掉到 {SP['county_out'][3]} 格。
 **未注（无落位）{S['county']['未注']['all']} 条里只有 {S['county']['未注'].get('白族可用', 0)} 条是白族可用**，
 其余是族属与落位双缺的器物照。
 
