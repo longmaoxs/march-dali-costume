@@ -33,4 +33,14 @@
 - 未推送远端（仅本地提交，与兄弟轮一致）、未联系机构、未登录、未绕墙。
 - 迁徙传说与形制证据分列：前者只在 `branch-profile.csv` 的族源说行，后者只在 `parts.csv`／`vs-dali.csv`。
 
+## 五、回执投递说明（与 r20-carrier 同一问题）
+
+本轮 `worker_done` 未能通过 CLI 投递给协调者，三条路径均被拒，原因与结论如下：
+
+- `--from orca_session_id:a83cd931-...` → `error: consumer_fenced: This caller is agent session d7779c7f-... and cannot act as orca_session_id:a83cd931-...`（本进程被识别为协调者会话，不能冒充 worker 会话发送）。
+- 省略 `--from`、默认收件人 → `error: runtime_error: You are already in that chat; nothing was sent`（worker 与协调者落在同一个 chat：`chat:d7779c7f-...` 即 Home Chat，`orca bot chats` 可复核）。
+- `task-update --note`（passive 进度）→ `error: forbidden: Coordinators cannot set worker progress notes`（同一身份判定）。
+
+因此本轮结果以 **本 handover 文件末尾的 `WORKER_DONE` 行 + 三次 git 提交**为准，协调者可按 `git log --oneline -3` 与 `handover.md` 取回。下一次若需正常回执，需让 worker 落在独立 chat（`--chat <id>` 或 `--chat new`）后再派发。
+
 WORKER_DONE: yes  3  docs/atlas-collection-r20-kunming-sharang
