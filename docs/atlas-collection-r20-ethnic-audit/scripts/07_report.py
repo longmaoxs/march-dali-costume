@@ -100,26 +100,40 @@ code{background:#f2efe9;padding:1px 5px;border-radius:4px;font-size:12.5px}
 </ol>
 <p><b>结论只有四种：</b>可判白族／可判非白族／两属皆像（并列保留）／无法判。每件都写“靠哪一条判”。
 <b>没有一条过硬证据的一律进“无法判”，不许因“看着像”就归白族。</b></p>
-<p><b>evidence_grade：</b>A＝有原文族名或村名，且影像可看（≥400px）；B＝有原文族名或村名，但影像缺失或低于 400px；
-C＝原文与影像至少缺一条。</p>
+<p><b>evidence_grade：</b>A＝有原文族名或村名、且影像 ≥400px；B＝两者只有其一（有原文无影像，或有影像无原文）；C＝两者皆无。</p>
 <p><b>方法声明：</b>本表<b>不改变任何既有归属</b>，只提供校正候选。最终归属需村籍或原文族名，
 否则仍记“未注”。</p>
 </div>""")
 
     out.append("<h2>二、这批东西到底是什么</h2>")
+    import collections
+    cl = collections.Counter((r["ethnic_card_original_sv"], r["place_card_original"]) for r in A)
+    def n(k):
+        return cl.get(k, 0)
+    lo = n(("Hsi-o Lo-lo", "未注"))
+    dam = n(("未注", "Da-ming-an (Damian)"))
+    taila = n(("Tai la", "Yüan-djiang"))
+    taikaw = n(("Tai Kaw", "未注"))
+    indo = sum(v for k, v in cl.items() if k[1] == "Indochina")
+    unlab = n(("未注", "未注"))
     out.append("""<p>段内 134 件并非同族同地：采集人按来源分成几簇，卡上各自有族名或村名，现代网页记录把大部分族名丢掉了，
-只剩“Yunnan／Indokina”与空白的族属字段——这就是“大量未注”的来由。逐簇如下（括号内为藏品号末四位）：</p>
-<table><thead><tr><th>簇</th><th>卡上原文</th><th>件数</th><th>卡上还写了什么</th></tr></thead><tbody>
-<tr><td>Hsi-o Lo-lo</td><td><code>Hsi-o Lo-lo</code></td><td>13</td><td>3714–3726，童鞋、腰带、围腰、少女帽、立领、裤、上衣；3718 卡上自注“此类亦为汉人所戴”</td></tr>
-<tr><td>元江大明庵</td><td><code>Da-ming-an (Damian)</code></td><td>9</td><td>3729–3736、3738，一套女装：鞋、腰带、耳坠、外套、坎肩、额带、裤、裙、猪颌骨（护身）</td></tr>
-<tr><td>元江傣</td><td><code>Tai la. Yuan-djiang</code></td><td>12</td><td>3739、3740、3742–3750、3763、3764、3771，挎包、裙、头帕、腰带、男上衣、裤</td></tr>
-<tr><td>傣（Tai Kaw）</td><td><code>Tai Kaw</code></td><td>12</td><td>3751–3762，坎肩、短上衣、围腰、护耳、发网、裙、头帕、耳坠、绑腿</td></tr>
-<tr><td>印度支那·芒／安南</td><td><code>Indochina</code>、<code>Muong</code>、<code>annamitisk</code></td><td>21</td><td>3795–3804、3829–3842，染齿漆盒、芒族裙带、安南农妇整套 14 件（含 áo dài、yếm 胸兜、木屐）</td></tr>
-<tr><td>Lo-lo 银饰</td><td><code>Hsi-o Lo-lo</code></td><td>4</td><td>3843–3846，空心银镯、铜镯、银链胸饰</td></tr>
-<tr><td>无来源</td><td>—</td><td>1</td><td>3847，卡上明写“无更详细来源”</td></tr>
-</tbody></table>
-<p class="footnote">合计 70 件贴身服饰（另 2 件染齿漆盒属体饰，已单独注明）；段内其余 64 件为工具、乐器、武器、织物样本、竹木器，
-不在族属校正范围内。</p>""")
+只剩“Yunnan／Indokina”与空白的族属字段——这就是“大量未注”的来由。逐簇如下（括号内为藏品号末四位，件数为本轮 70 件中的分布）：</p>
+<table><thead><tr><th>簇</th><th>卡上原文</th><th>件数</th><th>卡上还写了什么</th></tr></thead><tbody>""")
+    out.append(f'<tr><td>Hsi-o Lo-lo</td><td><code>Hsi-o Lo-lo</code></td><td>{lo}</td>'
+               '<td>3714–3726 及 3843–3846（银饰）；童鞋、腰带、围腰、少女帽、立领、裤、上衣、镯、胸饰；3718 卡上自注“此类亦为汉人所戴”</td></tr>')
+    out.append(f'<tr><td>元江大明庵</td><td><code>Da-ming-an (Damian)</code></td><td>{dam}</td>'
+               '<td>3729–3736，一套女装：鞋、腰带、耳坠、外套、坎肩、额带、裤、裙（同簇 3738 猪颌骨不在服饰范围内）</td></tr>')
+    out.append(f'<tr><td>元江傣</td><td><code>Tai la. Yuan-djiang</code></td><td>{taila}</td>'
+               '<td>3739、3740、3742–3750、3763、3764、3771，挎包、裙、头帕、腰带、男上衣、裤</td></tr>')
+    out.append(f'<tr><td>傣（Tai Kaw）</td><td><code>Tai Kaw</code></td><td>{taikaw}</td>'
+               '<td>3751–3762，坎肩、短上衣、围腰、护耳、发网、裙、头帕、耳坠、绑腿</td></tr>')
+    out.append(f'<tr><td>印度支那·芒／安南</td><td><code>Indochina</code>、<code>Muong</code>、<code>annamitisk</code></td><td>{indo}</td>'
+               '<td>3795–3804、3829–3842，染齿漆盒、芒族裙带、安南农妇整套 14 件（含 áo dài、yếm 胸兜、木屐）</td></tr>')
+    out.append(f'<tr><td>无标注</td><td>—</td><td>{unlab}</td>'
+               '<td>3726（3725 的内衣）、3847（镯，卡上明写“无更详细来源”）</td></tr>')
+    out.append("</tbody></table>")
+    out.append('<p class="footnote">合计 70 件贴身服饰（另 2 件染齿漆盒属体饰，已单独注明）；'
+               '段内其余 64 件为工具、乐器、武器、织物样本、竹木器，不在族属校正范围内。</p>')
 
     out.append("<h2>三、逐件校正</h2>")
     out.append('<p>共 70 行，字段：馆方族属原文（含瑞典语原词）｜采集地与年代原文｜形制判断（部件与工艺）｜三条判据｜结论与依据。</p>')
@@ -183,7 +197,7 @@ C＝原文与影像至少缺一条。</p>
 
     out.append("<h2>七、记录质量问题（顺带发现）</h2>")
     out.append("""<ul>
-<li><b>族属字段被丢过一次。</b>现代网页记录里 70 件有 69 件族属为空，而采集人卡上写明了族名或村名。本轮以卡为准，逐条抄录。</li>
+<li><b>族属字段被丢过一次。</b>现代网页记录里 70 件有 64 件族属为空（其余 6 件是 Lolo 4、tai-kaw 1、误填“man”1），而采集人卡上写明了族名或村名。本轮以卡为准，逐条抄录。</li>
 <li><b>3735 号的地名与族属双错。</b>卡上写 <code>Da-ming-an (Damian)</code>（云南元江），现代记录记作 Tonkin（越南北部）；
 族属字段填的是 <code>man</code>，这是瑞典语“男性”，不是族名。</li>
 <li><b>3715 号的族名与地域冲突。</b>卡上 <code>Hsi-o Lo-lo</code>，现代记录地域记作 Indokina。两者都不指向白族，故不影响结论。</li>
@@ -195,7 +209,7 @@ C＝原文与影像至少缺一条。</p>
     out.append("<h2>八、下一步怎么定案</h2>")
     out.append("""<ol>
 <li><b>村籍</b>：<code>Hsi-o Lo-lo</code> 这一组（13 件）卡上无地名，是唯一还悬着的簇。需 Hedinpärmen、Lessing 采集清单或 1933 年云南行程记录中的村名。</li>
-<li><b>大明庵村的族属构成</b>：元江大明庵村今为汉、彝杂居（村名源于明末永历帝驻跸之说），需村籍原文或当地志书确认 1933 年该村住户族属。</li>
+<li><b>大明庵村的族属构成</b>：该村庵堂据元江县政府页记载由“本地彝族先民募资修建”，村名源于明末永历帝驻跸之说；但 1933 年该村住户族属仍需村籍原文或当地志书确认，不能据今推昔。</li>
 <li><b>不做的事</b>：不据形制改判、不据“看着像白族”入白族谱系、不把这批材料并入大理白族图鉴的形制样本。</li>
 </ol>""")
     out.append('<p class="footnote">数据文件：ethnic-audit.csv（70 行）、questionable.csv（5 行）、lesing-itinerary.csv（8 行）；'

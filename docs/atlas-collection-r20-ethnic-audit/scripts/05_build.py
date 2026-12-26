@@ -61,6 +61,9 @@ def main():
         j = ROWS[inv]
         F = rec["fields"]
         im = imgs[inv]["chosen"]
+        has_label = bool(j["label_card"] or j["place_card"])
+        has_img = bool(im)
+        grade = "A" if (has_label and has_img) else ("B" if (has_label or has_img) else "C")
         net_new, img_hash = "no", ""
         if im:
             path = os.path.join(ROOT, "images", im["file"])
@@ -92,14 +95,14 @@ def main():
             "ethnic_card_original_sv": j["label_card"] or "未注",
             "place_card_original": j["place_card"] or "未注",
             "place_museum_sv": place,
-            "place_year_original": "Yunnan och Indochina, insamlat 1933 (H.3714–3847)",
+            "place_year_original": "1933（批次总注：Yunnan och Indochina）",
             "form_note": j["form"],
             "c1_caption": j["c1"],
             "c2_space": j["c2"],
             "c3_form_vs_bai": j["c3"],
             "verdict": j["verdict"],
             "verdict_basis": j["basis"],
-            "evidence_grade": j["grade"],
+            "evidence_grade": grade,
             "image_file": im["file"] if im else "",
             "image_w": im["width"] if im else "",
             "image_h": im["height"] if im else "",

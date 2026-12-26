@@ -12,7 +12,7 @@
 | `questionable.csv` 行 | 5 | 5 | ✅ |
 | `lesing-itinerary.csv` 行 / 列 | 8 / 10 | 8 / 10（列数为 10，无错列） | ✅ |
 | 结论分布 | 可判白族 0／可判非白族 63／两属皆像 5／无法判 2 | 合计 70 | ✅ |
-| evidence_grade | A 41／B 27／C 2 | 合计 70 | ✅ |
+| evidence_grade | A 41／B 28／C 1 | 合计 70 | ✅ |
 | 每行均写「靠哪一条判」 | `verdict_basis` 空值 0；①63、①③5、无 2 | 无空 | ✅ |
 | 形制判断列空值 | 0 | 0 | ✅ |
 | strict / publishable | 0 / 0 | 一律 0 | ✅ |
@@ -41,7 +41,7 @@ PASS 1280/390
 - 横向溢出：`scrollWidth == clientWidth`，两档均无。
 - 破图：0。页面内图片宽度均 ≥400px。
 - 宽表（12 列）在 390 档用容器横滑承载，页面本身不撑破。
-- 截图：`qc/report-1280.png`（1280×15438）、`qc/report-390.png`（390×27913）。
+- 截图：`qc/report-1280.png`（1280×14675）、`qc/report-390.png`（390×27480）。
 - 浏览器：本机 Google Chrome（Playwright `channel="chrome"`；本地 ms-playwright 缓存缺 headless shell，改用系统 Chrome，未改动项目约定）。
 
 ## 4. 证据链抽查（人工目视核对）
