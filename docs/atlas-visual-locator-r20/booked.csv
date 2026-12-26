@@ -1,0 +1,2 @@
+cell_id,village,occasion,image_file,sha256_16,px_gate,evidence_grade,reason
+# 本轮入账 0 幅：无任何一格同时满足「直接证明+场合对格+短边>=400+sha 未见」
