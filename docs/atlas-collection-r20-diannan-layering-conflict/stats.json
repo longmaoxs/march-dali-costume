@@ -1,0 +1,18 @@
+{
+ "sources_quotes": 5,
+ "quote_blocks": 19,
+ "records": 12,
+ "pairs": 6,
+ "photos": 13,
+ "variants_established": 0,
+ "grade": {
+  "A": 1,
+  "B": 21,
+  "C": 9
+ },
+ "net_new_records": 31,
+ "net_new_images_ingested": 0,
+ "candidate_images": 1,
+ "strict_delta": 0,
+ "publishable_delta": 0
+}
