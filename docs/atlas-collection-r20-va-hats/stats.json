@@ -1,0 +1,64 @@
+{
+  "objects": 4,
+  "objects_net_new": 0,
+  "objects_already_counted_in": "docs/atlas-collection-r20-object-faces",
+  "frames_read": 20,
+  "frames_net_new": 1,
+  "frames_net_new_ids": [
+    "2026PP7861"
+  ],
+  "frames_counts_as_face": 10,
+  "strict_faces_by_object": {
+    "R20VA-001": 2,
+    "R20VA-002": 3,
+    "R20VA-003": 2,
+    "R20VA-004": 3
+  },
+  "objects_with_3_faces": [
+    "R20VA-002",
+    "R20VA-004"
+  ],
+  "objects_with_2_faces": [
+    "R20VA-001",
+    "R20VA-003"
+  ],
+  "objects_with_side_90": [
+    "R20VA-002",
+    "R20VA-004"
+  ],
+  "objects_with_dims": 4,
+  "dim_rows": 18,
+  "dim_multi_source": 0,
+  "text_4of4": 3,
+  "text_fail": [
+    "FE.150-2025"
+  ],
+  "ready_candidates": [
+    "FE.148-2025",
+    "FE.149-2025",
+    "FE.151:1, 2-2025"
+  ],
+  "ready_blocked": [
+    "FE.150-2025"
+  ],
+  "branch_resolved": {
+    "dali-zhoucheng": [
+      "FE.148-2025",
+      "FE.149-2025",
+      "FE.150-2025"
+    ],
+    "unknown": [
+      "FE.151:1, 2-2025"
+    ]
+  },
+  "place_field_grain": "四件一律只到 Yunnan（省）",
+  "place_prose_grain": {
+    "FE.148-2025": "周城村",
+    "FE.149-2025": "周城村",
+    "FE.150-2025": "周城村",
+    "FE.151:1, 2-2025": "大理市（无村名）"
+  },
+  "source_credit_recorded": 0,
+  "strict": 0,
+  "publishable": 0
+}

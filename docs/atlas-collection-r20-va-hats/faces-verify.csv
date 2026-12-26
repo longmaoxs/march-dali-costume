@@ -1,0 +1,21 @@
+image_id,obj_id,image_url,native_w,native_h,px_ok_400,view_zh,angle_deg_est,angle_band,counts_as_face,criterion,pitch_deg_est,same_object_basis,evidence_grade
+2026PP1191,R20VA-001,"https://framemark.vam.ac.uk/collections/2026PP1191/full/1875,/0/default.jpg",1875,2500,yes,正面（外表面）,0,正面,1,器物平置呈弧，装饰面（正面：白地十字绣花＋彩片缘）正对镜头，弓形左右近对称、两端穗长一致；页面 physical description「The front is hand-embroidered in white cross stitch forming floral motifs on a blue ground」与图相符,0,馆藏号同一；平置正拍，无俯仰,A
+2026PP1188,R20VA-001,"https://framemark.vam.ac.uk/collections/2026PP1188/full/1875,/0/default.jpg",1875,2500,yes,侧前 3/4（约 60°）,60,无,0,弧体自左端斜看：可见端面厚度与红绿条纹衬里，正面彩片缘斜向后退；60° 不落 0/90/180 带,0,馆藏号同一；同批同布景,A
+2026PP1189,R20VA-001,"https://framemark.vam.ac.uk/collections/2026PP1189/full/1875,/0/default.jpg",1875,2500,yes,侧后 3/4（约 120°）,120,无,0,自右端反向斜看：端面衬里与正面彩片缘交替可见；120° 不落带,0,馆藏号同一；同批同布景,A
+2026PP1190,R20VA-001,"https://framemark.vam.ac.uk/collections/2026PP1190/full/1875,/0/default.jpg",1875,2500,yes,背面（内表面）,180,背面,1,内表面（红绿粉条纹棉布衬里）整体正对镜头，正面花绣不可见；页面「The reverse is covered with a handwoven red- and green-striped patterned cotton cloth」与图相符。与 1191 构成对置两面,0,馆藏号同一；平置翻面，无俯仰,A
+2026PP1195,R20VA-002,"https://framemark.vam.ac.uk/collections/2026PP1195/full/1875,/0/default.jpg",1876,2500,yes,正面（人台正视）,0,正面,1,人台头顶正对镜头，面部中线与画面中线重合、左右耳对称；帽体前脸彩绣完整无侧倾,0,馆藏号同一；人台直立，相机平视,A
+2026PP1192,R20VA-002,"https://framemark.vam.ac.uk/collections/2026PP1192/full/1875,/0/default.jpg",1875,2500,yes,侧前 3/4（约 45°）,45,无,0,人台面部转向画面右、呈 3/4 侧；珠穗在侧面垂落。45° 不落带,0,馆藏号同一；人台直立,A
+2026PP1193,R20VA-002,"https://framemark.vam.ac.uk/collections/2026PP1193/full/1875,/0/default.jpg",1875,2500,yes,侧面（正侧 90°）,90,侧面,1,人台呈正侧面：鼻尖、下颌线与视线均在画侧，面部轮廓成剪影，视轴与面部平面垂直；帽体前后缘同时入画，可见上下两层厚度,0,馆藏号同一；人台直立，相机平视,A
+2026PP1194,R20VA-002,"https://framemark.vam.ac.uk/collections/2026PP1194/full/1875,/0/default.jpg",1875,2500,yes,背面（人台背视）,180,背面,1,人台后脑正对镜头，后颈与编辫入画，前脸与珠穗全不可见,0,馆藏号同一；人台直立,A
+2026PP1196,R20VA-002,"https://framemark.vam.ac.uk/collections/2026PP1196/full/1875,/0/default.jpg",1875,2500,yes,背面偏俯视（看内腔）,180,背面,0,虽同属背向，但相机明显抬高俯看内腔（可见帽体上缘亮片缘与内壁条纹衬里、下颌被帽体挡住），俯角远超 ±10°，不作独立严格面；与 1194 同带，去重后不增面,-25,馆藏号同一；俯角不可控,A
+2026PP7860,R20VA-002,"https://framemark.vam.ac.uk/collections/2026PP7860/full/1875,/0/default.jpg",1873,2500,yes,器物单体·端向斜俯（无头模）,,无,0,撤去人台，自弧体一端斜俯看：内腔条纹衬里与外表面红橙花绣同时入画，视向沿弧轴，无法归入 0/90/180 任一立面,,馆藏号同一；单体补拍,A
+2026PP1200,R20VA-003,"https://framemark.vam.ac.uk/collections/2026PP1200/full/1875,/0/default.jpg",1875,2500,yes,正面（外表面）,0,正面,1,装饰面（红地梅花＋彩片缘）正对镜头，弧体左右对称、两端垂穗等长；白色绒边沿外凸缘,0,馆藏号同一；平置正拍,A
+2026PP1197,R20VA-003,"https://framemark.vam.ac.uk/collections/2026PP1197/full/1875,/0/default.jpg",1875,2500,yes,侧前 3/4（约 45°）,45,无,0,自左端斜看，端面厚度与内腔条纹衬里可见，正面花绣斜向后退；45° 不落带,0,馆藏号同一；同批同布景,A
+2026PP1198,R20VA-003,"https://framemark.vam.ac.uk/collections/2026PP1198/full/1875,/0/default.jpg",1823,2500,yes,侧后 3/4（约 135°）,135,无,0,自右端反向斜看，内腔衬里为主、正面花绣退至边缘；135° 不落带,0,馆藏号同一；同批同布景,A
+2026PP1199,R20VA-003,"https://framemark.vam.ac.uk/collections/2026PP1199/full/1875,/0/default.jpg",1875,2500,yes,背面（内表面）,180,背面,1,内表面（条纹棉布衬里）整体正对镜头，正面梅花绣不可见；与 1200 构成对置两面,0,馆藏号同一；平置翻面,A
+2026PP1204,R20VA-004,"https://framemark.vam.ac.uk/collections/2026PP1204/full/1875,/0/default.jpg",1875,2500,yes,正面（人台正视）,0,正面,1,人台正对镜头，面部中线居中，帽体前脸绣带完整、左右对称,0,馆藏号同一；人台直立，相机平视,A
+2026PP1201,R20VA-004,"https://framemark.vam.ac.uk/collections/2026PP1201/full/1875,/0/default.jpg",1874,2500,yes,侧前 3/4（约 45°）,45,无,0,人台面部转向画面左，帽体侧面与顶面同时可见；45° 不落带,0,馆藏号同一；人台直立,A
+2026PP1202,R20VA-004,"https://framemark.vam.ac.uk/collections/2026PP1202/full/1875,/0/default.jpg",1875,2500,yes,侧面（正侧 90°）,90,侧面,1,人台呈正侧面：面部成剪影、视线朝左，帽体前缘与后缘同时入画，可见上下两层厚度与外凸蓝穗,0,馆藏号同一；人台直立，相机平视,A
+2026PP1203,R20VA-004,"https://framemark.vam.ac.uk/collections/2026PP1203/full/1875,/0/default.jpg",1875,2500,yes,背面（人台背视）,180,背面,1,人台后脑与后颈正对镜头，前脸不可见；帽体后缘绣带与内壁衬里入画,0,馆藏号同一；人台直立,A
+2026PP1205,R20VA-004,"https://framemark.vam.ac.uk/collections/2026PP1205/full/1875,/0/default.jpg",1875,2500,yes,背面偏俯视（看内腔）,180,背面,0,同属背向，但相机抬高俯看内腔：内壁条纹衬里与顶部亮片缘占画面主体，后颈被压至画面下缘，俯角超 ±10°，不作独立严格面；与 1203 去重,-25,馆藏号同一；俯角不可控,A
+2026PP7861,R20VA-004,"https://framemark.vam.ac.uk/collections/2026PP7861/full/1875,/0/default.jpg",1875,2500,yes,器物单体·斜俯细节（绿绒面）,,无,0,撤去人台的单体补拍：绿绒地红花面＋彩片缘＋蓝穗，自斜上俯看，视向不落 0/90/180；本帧为前轮 object-faces 漏读帧，本轮首读，判 0 面,,馆藏号同一；单体补拍,A

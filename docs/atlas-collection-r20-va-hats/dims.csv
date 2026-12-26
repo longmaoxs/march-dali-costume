@@ -1,0 +1,19 @@
+obj_id,reg_no,label_raw,part_cn,value_cm,value2_cm,dims_raw,unit_stated,qualifier_raw,source_url,source_channel,multi_source,evidence_grade,gate_basis2
+R20VA-001,FE.148-2025,Outer curve length,外弧长,55,,55cm,cm,（approx.）,https://collections.vam.ac.uk/item/O1807536/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源，页面标 approx.）
+R20VA-001,FE.148-2025,Inner curve length,内弧长,41,,41cm,cm,,https://collections.vam.ac.uk/item/O1807536/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-001,FE.148-2025,Height,高,15,,15cm,cm,,https://collections.vam.ac.uk/item/O1807536/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-001,FE.148-2025,Thickness,厚,5,,5cm,cm,,https://collections.vam.ac.uk/item/O1807536/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-001,FE.148-2025,Fringe length,穗长,69,,69cm,cm,,https://collections.vam.ac.uk/item/O1807536/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-002,FE.149-2025,Outer curve length,外弧长,54,,54cm,cm,,https://collections.vam.ac.uk/item/O1807537/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-002,FE.149-2025,Thickness,厚,8,,8cm,cm,,https://collections.vam.ac.uk/item/O1807537/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-002,FE.149-2025,Height,高,12,,12cm,cm,,https://collections.vam.ac.uk/item/O1807537/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-002,FE.149-2025,Fringe length,穗长,20,,20cm,cm,,https://collections.vam.ac.uk/item/O1807537/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-003,FE.150-2025,Outer curve length,外弧长,51,,51cm,cm,,https://collections.vam.ac.uk/item/O1807538/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-003,FE.150-2025,Inner curve length,内弧长,36,,36cm,cm,,https://collections.vam.ac.uk/item/O1807538/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-003,FE.150-2025,Thickness,厚,6,,6cm,cm,,https://collections.vam.ac.uk/item/O1807538/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-003,FE.150-2025,Height,高,12,,12cm,cm,,https://collections.vam.ac.uk/item/O1807538/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-003,FE.150-2025,Fringe length,穗长,20,,20cm,cm,,https://collections.vam.ac.uk/item/O1807538/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-004,"FE.151:1, 2-2025",Outer curve length,外弧长,56,,56cm,cm,,https://collections.vam.ac.uk/item/O1807539/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-004,"FE.151:1, 2-2025",Inner curve length,内弧长,37.5,,37.5cm,cm,,https://collections.vam.ac.uk/item/O1807539/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-004,"FE.151:1, 2-2025",Height,高,14,,14cm,cm,,https://collections.vam.ac.uk/item/O1807539/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
+R20VA-004,"FE.151:1, 2-2025",Thickness,厚,5.5,,5.5cm,cm,,https://collections.vam.ac.uk/item/O1807539/,馆方藏品页 Dimensions 字段,单源（V&A 藏品页，无第二来源）,A,过（单源）
