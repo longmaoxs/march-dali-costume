@@ -1,0 +1,37 @@
+seq,kind,query_or_url,result
+1,general_search,桑植白族 麦地坪 傩戏 服饰 面具 仗鼓舞,得 0744fyg 傩戏页、hnfy1 傩戏页
+2,general_search,桑植白族 服饰 头帕 围腰 绣花鞋 童帽 背被,得 0744fyg 服饰页（《湖南白族风情》全文）、湖南省民宗委古籍页、中南民族大学 PDF、云南社科院考察报告
+3,general_search,芙蓉桥白族乡 三月街 游神 抬木龙 桑植 融媒 图片,得 2025/2026 两届三月街报道
+4,general_search,麦地坪白族乡 仗鼓舞节 十月十五 钟氏 桑植 报道,得 2021 游神稿、张家界日报《麦地坪，喜相逢》、马合口民俗节稿
+5,general_search,桑植白族 族群认同 研究 论文 民家人 认同建构,得 万方《民家情》、掌桥《民族文化资本化》
+6,general_search,贵州毕节 白族村 服饰 七星关 大方 白族乡,得 贵州省民政厅上小河村、中国民族文化资源库白素衣
+7,general_search,攀枝花 白族 仁和区 啊喇 白族村 服饰,无新增可核影像
+8,general_search,保山 隆阳 白族村 施甸 白族 分布 服饰,得区情文字（黑调），施甸未见
+9,general_search,桑植 刘家坪白族乡 洪家关白族乡 服饰 刺绣 村民 图片 报道,得 2025 村模秀、七夕村模
+10,general_search,桑植白族 挑花 刺绣 合作社 围腰 荷包 新华社,得新华社 2021 稿（合群村仗鼓舞、梭子丘刺绣）
+11,general_search,桑植白族 裹背 背带 婴儿 挑花 绣花鞋 虎头帽,得 okzjj 服饰词条、0744jccm 芙蓉桥现场（403）
+12,image_search,桑植白族 妇女 围腰 绣花 头帕,图搜无可用原图（仅检索快照）
+13,page,http://0744fyg.com/feiyidongtai/20210408/1007.html,服饰三段全文（S-01）
+14,page,http://hnfy1.txhn.net/fyml/ctxj/201609/t20160914_452379.htm,傩戏分区与制品（S-09）
+15,page,http://www.0744fyg.com/xi_ju/20160606/24.html,傩戏图组（S-08）
+16,page,https://www.hunantoday.cn/news/xhn/202504/28332387.html,2025 三月街（图 5）
+17,page,https://m.voc.com.cn/rmt/article/13444235.html,2025 三月街（图 15）
+18,page,https://zjj.rednet.cn/m/content/646048/74/15885532.html,2026 三月街（图 7）
+19,page,http://www.news.cn/politics/2021-09/10/c_1127850137.htm,合群村仗鼓舞、梭子丘刺绣（图 12）
+20,page,http://news.qq.com/rain/a/20210426A0DE6G00,2021 三月街（图 4，未取用）
+21,page,http://m.chinanews.com/wap/detail/chs/zw/317888.shtml,2024 三月街（未取用）
+22,page,https://moment.rednet.cn/content/2022/09/18/11841186.html,湖湘地理（图 4，扎染）
+23,page,https://www.hunantoday.cn/news/xhn/202511/30848779.html,2025 村模秀（图 12）
+24,page,https://m.voc.com.cn/rmt/article/14572835.html,七夕村模（图，未取用）
+25,page,https://view.inews.qq.com/a/20231128A0AYJA00,马合口民俗节（图 6）
+26,page,http://www.sangzhinews.cn/content/2915247,麦地坪游神（正文图懒加载，仅得会议配图）
+27,page,http://paper.zjjnews.cn:8081/zjjrbpad/content/202312/08/content_75785.html,麦地坪（文字）
+28,page,http://sangzhi-xhncloud.voc.com.cn/content/13647030,景区表演队（CDN 直取 8 图）
+29,page,https://mzt.guizhou.gov.cn/ztzl/rdzt/gzdmgs/202506/t20250620_88167431.html,上小河村（图 7，3 张 0 字节）
+30,page,http://mzzyk.com/mzwhzyk/674771/682269/682270/789701/index.html,贵州白族（图 2）
+31,page,http://www.0744jccm.com/content/?631.html,芙蓉桥现场（403，未取图）
+32,page,https://www.scuec.edu.cn/__local/4/2F/02/DEEE93201FA1F049ABC5ED8DAA4_839F2C0B_85B46.pdf,学术 PDF（文字）
+33,page,https://www.sky.yn.gov.cn/ztzl/yq30zn/zgwj/mzxyjs/3218716737415847284,董建中考察报告（文字）
+34,page,https://xb.kmu.edu.cn/11.pdf,昆明学院学报（族谱引述）
+35,page,http://www.okzjj.com/cityinfo/14242831707.html,服饰词条（文字）
+36,page,http://mzw.hunan.gov.cn/mzw/ztzl/c102802/c102803/c102810/202309/t20230927_29503578.html,专著书页扫描（定位）
