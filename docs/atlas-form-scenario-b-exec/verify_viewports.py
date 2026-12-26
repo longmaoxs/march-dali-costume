@@ -35,14 +35,16 @@ def main():
         return 1
 
     mx, op, bl = rows("b-cell-matrix.csv"), rows("b-open-list.csv"), rows("b-blocked.csv")
+    dn = rows("b-diannan-metrics.csv")
     with open(REPORT, "rb") as f:
         sha = hashlib.sha256(f.read()).hexdigest()
 
-    # 表顺序与行数：关键数(10) / 口径(4) / 51 格矩阵 / 开画(4) / 卡住(47) / 许可门(4)
-    expect_rows = [11, 4, len(mx), 2, len(op), len(bl), 4]
+    # 表顺序与行数：关键数(13) / 口径(4) / 51 格矩阵 / 两套读法(2) / 甸南量目(10) /
+    #               开画(4) / 卡住(47) / 许可门(4)
+    expect_rows = [13, 4, len(mx), 2, len(dn), len(op), len(bl), 4]
     result = {"report": os.path.relpath(REPORT, ROOT), "report_sha256": sha,
               "csv_rows": {"b-cell-matrix.csv": len(mx), "b-open-list.csv": len(op),
-                           "b-blocked.csv": len(bl)},
+                           "b-blocked.csv": len(bl), "b-diannan-metrics.csv": len(dn)},
               "viewports": {}, "failures": []}
 
     with sync_playwright() as p:
@@ -97,7 +99,7 @@ def main():
             need(mt["script"] == 0, "出现 <script> %d" % mt["script"])
             need(mt["iframe"] == 0, "出现 <iframe> %d" % mt["iframe"])
             need(len(external) == 0, "外部请求 %s" % external)
-            need(mt["tables"] == 7, "表格数 %d≠7" % mt["tables"])
+            need(mt["tables"] == 8, "表格数 %d≠8" % mt["tables"])
             need(mt["rows"] == expect_rows, "行数 %s ≠ 期望 %s" % (mt["rows"], expect_rows))
         browser.close()
 

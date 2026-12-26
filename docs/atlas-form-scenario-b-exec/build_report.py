@@ -33,6 +33,10 @@ LABELS = {
     "figure_type": "出什么图", "draw_allowed": "允许画", "draw_forbidden": "不许画",
     "blocked_at": "卡在第几项", "failed_items": "未过项", "stuck_on_evidence": "卡的是哪条证据",
     "fix_needed": "补什么能过", "fix_feasibility": "可行性", "note": "备注",
+    "dn_id": "件号", "component": "部件", "quote_row": "原句行", "book_page": "书页",
+    "source": "源", "measures_orig": "原文量目（一字未改）", "quant_kind": "量的是什么",
+    "measure_method_note": "量法说明（上游原文）", "main_dim": "是不是主尺寸",
+    "usable_in_drawing": "画的时候怎么用", "c2_group": "② 来源组",
 }
 
 
@@ -69,6 +73,7 @@ def main():
     op = rows("b-open-list.csv")
     bl = rows("b-blocked.csv")
     two = rows("b-two-readings.csv")
+    dn = rows("b-diannan-metrics.csv")
 
     n_open = len(op)
     n_block = len(bl)
@@ -90,6 +95,8 @@ def main():
             sum(1 for r in mx if r["c1"] == "blank"))},
         {"k": "① 变动的格", "v": "4 格：周城冠 pass→band；周城上衣／下装／鞋 blank→band（后三格因 ②③ 仍空而不开）"},
         {"k": "许可门挡住的印", "v": "%d / %d 格（可印范围全 0；3 格可画不可印，周城冠降为仅内部）" % (n_open, n_open)},
+        {"k": "第三轮：甸南成套组", "v": "10 件 = 1 个来源组（WS-H03 谢嘉槐 1994，与陈萍 2014 逐字同）→ ② 一格未升；③ 依据增厚但不改级别；格数/级别全未变"},
+        {"k": "B-3 下能否多开格", "v": "不能。甸南仍 1 格、全库仍 4 格；这批数只能把「允许画什么」从 1 句细成 7 组结构关系"},
     ]
 
     criteria = [
@@ -169,9 +176,29 @@ def main():
     body.append(table("两套读法对比（%d 行）" % len(readings),
                       ["reading", "open_n", "lv_qiwu", "lv_bujian", "crown_figure"], readings))
 
+    # ---- 3c 甸南成套组
+    body.append("<h2>3c · 甸南成套组：一套 10 件 = 1 个来源组（第三轮）</h2>")
+    body.append('<p>上游 <code>atlas-r20-film</code> 的 <code>dn-suit.csv</code> 把鹤庆甸南新娘装拆成 '
+                '<b>10 个部件、同一篇（WS-H03《鹤庆文史资料》第3辑·谢嘉槐 1994，书页 174–175）、同一时点</b>，'
+                '只到片区层。② 这一栏的关键正是：<b>这套只能算 1 个来源组，不是 10 条独立源</b>——'
+                '而且它与本族祖本（陈萍 2014）帽段逐字同，也不是第二个源。'
+                '所以 <b>② 一格都没升</b>；<b>③ 依据变厚</b>（两层结构／篾环衬／两道辫子宽窄、围腰成套结构句），'
+                '但 ③ 本来就是 pass，级别不动；<b>① 只认帧</b>，净新 0 幅，更不会动。'
+                '结论：<b>格数、级别一个都没变，4 格 / 3 支、器物级 0</b>；变的是「允许画什么」的颗粒度。</p>')
+    body.append('<p>下面这张台账里 <code>原文量目</code> 一列是从上游 <code>dn-suit.csv</code> 的 '
+                '<code>measures</code> 列<b>原样搬入、一字未改</b>；本报告只加"量的是什么／量法／是不是主尺寸／画的时候怎么用"四列判断。'
+                '注意最后两列的用途差别：<b>是主尺寸≠可以用</b>——回忆值＋量法未注，一律只作结构关系。</p>')
+    body.append(table("甸南成套组量目台账（b-diannan-metrics.csv，%d 行）" % len(dn),
+                      ["dn_id", "component", "cell_id", "book_page", "measures_orig",
+                       "quant_kind", "main_dim", "usable_in_drawing"],
+                      dn))
+
     body.append("<h2>4 · 能开画的 4 格：画什么、不许画什么</h2>")
     body.append('<p>绘图暂停期先把它写清，恢复后直接照此画。<b>「不许画」这一栏和「允许画」一样重要。</b>'
-                '注意：<b>四格全是部件级，四视图这一档已经没有了</b>。</p>')
+                '注意：<b>四格全是部件级，四视图这一档已经没有了</b>。'
+                '甸南盘盘帽这一格的「允许画」在第三轮被细化成 <b>7 组结构关系</b>'
+                '（两层连体／檐径与口径的倍数关系／篾环夹层／两道辫子宽窄／葵花与金链位置／固定方式／花位辨方位），'
+                '「不许画」加到 6 条——但<b>能画的格数没变，还是这 4 格</b>。</p>')
     body.append(table("开画清单（b-open-list.csv，%d 行）" % len(op),
                       ["branch_cn", "part_cn", "variant", "level", "source_class",
                        "figure_type", "draw_allowed", "draw_forbidden"],
@@ -201,7 +228,10 @@ def main():
                 "本轮 4 个开画格的 ② 全是单源。三种读法后果完全不同："
                 "B-1 单源可画（4 格开）／B-2 需 ≥2 独立源（4 格全关，B 归零、等于 A）／"
                 "B-3 单源可画但只出「量级图」、不出比例表。复核方原文："
-                "「单源是否足以让 ② 过——这是口径选择，不是材料事实……这一条交用户拍板，复核方不给终裁。」</li>"
+                "「单源是否足以让 ② 过——这是口径选择，不是材料事实……这一条交用户拍板，复核方不给终裁。」"
+                "<b>第三轮补一句</b>：甸南那 10 件成套没有改变这个格局——它是 1 个来源组，"
+                "所以 B-2 读法下甸南盘盘帽同样会关门。但 B-3 下它能把「允许画什么」写细（7 组结构关系），"
+                "<b>不改格数</b>。</li>"
                 "<li><b>鹤庆两格是不是一格。</b>头帕与扇面包头共用同一组照片与同一个数值源（IC01）。"
                 "按「一件一格」是 3 支 3 格，按「一种具名形制一格」是 3 支 4 格（上一轮与本轮按后者）。</li>"
                 "<li><b>① 的同件标准：严格 vs alt。</b>严格读法下周城冠 ① 是 band，器物级 0 格；"
@@ -227,7 +257,9 @@ def main():
     body.append('<p>净新 0 幅；strict／publishable 一律 0；只用 evidence_grade（A/B/C/D）；'
                 '不新采、不改任何 upstream 表、不判 ready、不启动绘图；不推送、不联系机构、不登录、不绕墙。'
                 '与并发落盘的 <code>docs/atlas-form-register-v1/</code> 只做交叉核对，不改它一个字。'
-                'Ready 仍是 0——本轮新增的只是「可画」这个状态，不是 ready。</p>')
+                '第三轮读的 <code>atlas-r20-film</code>（dn-suit／passages／recall-caveat）也只读，'
+                '那个 worktree 一个字节未改。'
+                'Ready 仍是 0——本轮新增的只是「可画」这个状态与「能画到什么颗粒度」，不是 ready。</p>')
 
     doc = ('<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">'
            '<meta name="viewport" content="width=device-width, initial-scale=1">'
@@ -263,7 +295,7 @@ def main():
         with open(path, "w", encoding="utf-8", newline="\n") as f:
             f.write(doc)
     print("OK report.html：%d 张表 / %d 字节" % (doc.count("<table"), len(doc.encode("utf-8"))))
-    print("  表格期望：7（关键数、口径、矩阵、两套读法、开画、卡住、许可门）")
+    print("  表格期望：8（关键数、口径、矩阵、两套读法、甸南量目、开画、卡住、许可门）")
     return 0
 
 
