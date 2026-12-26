@@ -8,7 +8,7 @@
 | 文件 | 内容 | 行数 |
 |---|---|---|
 | `objects.csv` | 实物藏品台账（馆藏号、题注原文、材质、尺寸、纹样、部位、许可、证据级） | 26 |
-| `material-evidence.csv` | 材质／色名／纹样名对照（`color_name`、`pattern_name` 两列，逐条引原文） | 77（色名 16 / 纹样 28 / 其他 33） |
+| `material-evidence.csv` | 材质／色名／纹样名对照（`color_name`、`pattern_name` 两列，逐条引原文） | 77（色名 17 行合 16 名 / 纹样 29 / 其他 31） |
 | `process-steps.csv` | 工艺环节图解索引（扎染、织造、刺绣、布扎、银饰五条主线） | 34 |
 | `evidence.csv` | 影像清单（SHA-256、dHash64、许可、`net_new`） | 30 |
 | `dedup.csv` | 去重记录（对 r19 基线的 SHA／dHash 判定） | 30 |

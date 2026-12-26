@@ -8,7 +8,7 @@
 | 检查项 | 结果 | 说明 |
 |---|---|---|
 | `objects.object_id` 唯一 | PASS | 26 条（OB01–OB26） |
-| `material-evidence.ev_id` 唯一 | PASS | 77 条（色名 16 / 纹样 28 / 其他 33） |
+| `material-evidence.ev_id` 唯一 | PASS | 77 条（色名 17 行合 16 名 / 纹样 29 / 其他 31） |
 | `sources.source_id` 唯一 | PASS | 23 条（R01–R23） |
 | `material-evidence.source_id` 外键闭合 | PASS | 全部命中 sources |
 | `process-steps.source_id` 外键闭合 | PASS | 全部命中 sources |
@@ -18,7 +18,7 @@
 | 全部表头不含 `strict` / `publishable` / `tier` | PASS | 三者一律 0，不设列 |
 | 正文与表内无“已授权”字样 | PASS | 统一写“版权状态/许可” |
 | `objects.collection_no` 无空值 | PASS | 26/26（馆方未公开编号者写明“未标注”） |
-| 色名按其类别非空、纹样名按其类别非空 | PASS | 色名 16 条、纹样 28 条；其余为材质/工艺，两列空属正常 |
+| 色名按其类别非空、纹样名按其类别非空 | PASS | 色名 17 行（16 个不同名，`Indigofärgad` 出现 3 行）、纹样 29 条；其余为材质/工艺，两列空属正常 |
 | `material-evidence` 每条均有 `quote_original` | PASS | 77/77，未用概述代替原文 |
 | 每条藏品有题注原文或馆方原文 | PASS | 26/26 |
 
