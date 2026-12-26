@@ -1,0 +1,6 @@
+﻿variant_id,variant_name,structural_feature,branches_present,evidence_n,source_n,evidence_kinds,status,note
+V01,长条缠绕（整幅长布缠头／盘绕成筒或螺形）,判据：可量的一段长布、绕若干圈、缠后成筒／螺／扁；不含立起成弧的。,heqing-dianbei；heqing-songgui-beiya；dali-zhoucheng；eryuan-xishan-qiaohou；yunlong-heibupa；yunlong-shandi；baoshan-ashizhai；dali-yunnan,16,12,文献／照片观测,证据最厚,
+V02,方巾折叠（一块方布／方巾叠成条或对角折后包／叠层）,判据：原文出现「见方」「方巾」「叠成」「一块…包」且未缝合成体。,heqing-dianbei；eryuan-fengyu；eryuan-dengchuan；eryuan-laping；eryuan-xishan-qiaohou；jianchuan-sanhe；jianchuan-county；lijiang-jiuhe；dali-yunnan,15,10,文献／照片观测,证据最厚,
+V03,冠状（满月弧／新月／菱形／扇面，布立起成弧面）,判据：原文出现月／新月／满月／菱形／扇面等**弧面形状词**，或照片显示布立起成弧。,dali-zhoucheng；eryuan-fengyu；yunlong-shandi；binchuan,7,4,文献／照片观测,可判结构,
+V04,包头缝合（两片以上布或帽帮缝合成立体包头体）,判据：原文出现「缝合」「两块」「两片」「连体」；成品是体，不是布条。,heqing-dianbei；eryuan-fengyu；eryuan-dengchuan；jianchuan-shaxi；binchuan,9,6,文献／照片观测,证据最厚,
+V05,帕＋冠／帕＋附件双层（缠一层再加箍、簪、帽正、内胎）,判据：同一条原文或同一张照片里出现两层可分辨的件（帕＋箍／帕＋帽／帕＋帽正／内胎＋外裹）。,heqing-dianbei；dali-taiyi；dali-yunnan,7,4,文献／照片观测／冲突,可判结构,
