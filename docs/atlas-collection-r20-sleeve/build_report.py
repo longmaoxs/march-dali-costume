@@ -56,9 +56,9 @@ stats = {
     "photo_usable_limited": sum(1 for r in photos if r["usable_for_count"].startswith("限")),
     "photo_usable_no": sum(1 for r in photos if r["usable_for_count"] == "no"),
     "px_ok": sum(1 for r in photos if r["px_ok_400"] == "yes"),
-    "branches_yes": 5,
+    "branches_yes": 4,
     "branches_no": 1,
-    "branches_unknown": 3,
+    "branches_unknown": 4,
     "strict_delta": 0,
     "publishable_delta": 0,
     "images_ingested": 0,
@@ -74,7 +74,7 @@ kpi = [
     ("花边记录", stats["ranges"]),
     ("影像帧", stats["photo_frames"]),
     ("可计数帧", stats["photo_usable_yes"]),
-    ("支系 有/无/未知", "5 / 1 / 3"),
+    ("支系 有/无/未知", "4 / 1 / 4"),
     ("strict / publishable", "0 / 0"),
 ]
 kpi_html = "".join(
@@ -190,11 +190,11 @@ tbody td:first-child{{background:#f7f3ea;margin-bottom:4px;padding-top:6px;paddi
 
 <h2>七、九支系覆盖</h2>
 <ul>
-<li><b>有（5）</b>：甸南（三段＋活动袖套＋11 道＋半截袖箍）、周城（单层 6 段多层滚边）、剑川三河（袖臂带＋袖口带）、宾川（单层 7 段条带镶拼）、鹤庆甸南</li>
+<li><b>有（4）</b>：甸南（三段＋活动袖套＋11 道＋半截袖箍）、周城（单层 6 段多层滚边）、剑川三河（袖臂带＋袖口带）、宾川（单层 7 段条带镶拼）</li>
 <li><b>无（1）</b>：云龙关坪（素袖）</li>
-<li><b>unknown（3）</b>：喜洲、凤羽、兰坪</li>
+<li><b>unknown（4）</b>：喜洲、凤羽、鹤庆（甸北）、兰坪</li>
 </ul>
-<p>鹤庆按县计须分列：甸南有，甸北本帧只是现代婚礼装的白衬衫，不作传统袖制结论。</p>
+<p>三处须分列、不要压成单一答案：<b>鹤庆</b>（甸南有／甸北 unknown，本帧只是现代婚礼装的白衬衫）·<b>剑川</b>（三河有／金华 unknown）·<b>喜洲</b>（周城属喜洲镇，但周城是独立村点，其「有」不得代填到喜洲）。</p>
 
 <h2>八、对账：层数表要改哪里</h2>
 <ol>
