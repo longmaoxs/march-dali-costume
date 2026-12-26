@@ -1,0 +1,3 @@
+﻿"change_id","table","row_id","column","value_type","before","after","errata_id","note"
+"CC-01","layers.csv","R20LY-002","note","文本（note 末尾追加，非数值）","省博展签：四件衬衫＋两件比甲（缎面黑＋红色灯芯绒）","省博展签：四件衬衫＋两件比甲（缎面黑＋红色灯芯绒） 见 ERRATA ERR-01、ERR-03","ERR-01；ERR-03","同一单元格承载两条勘误（upper_total 与 c_vest 同属 R20LY-002）"
+"CC-02","layers.csv","R20LY-003","note","文本（note 末尾追加，非数值）","媒体：以三件不同颜色长衣搭配","媒体：以三件不同颜色长衣搭配 见 ERRATA ERR-02","ERR-02","标注该行 upper_total 不得按层数读"
