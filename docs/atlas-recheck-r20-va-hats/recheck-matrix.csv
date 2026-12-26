@@ -42,7 +42,7 @@ RC-040,R20VA-004,"FE.151:1, 2-2025",③,颜色,✓ 靛蓝扎染／彩片／蓝�
 RC-041,R20VA-004,"FE.151:1, 2-2025",③,穿法,✓ 发藏于内＋别针固定,『the hair is tucked inside rather than worn outside the headdress』＋『secured with a pin』。但别针固定在何处（巾与冠之间／冠与发之间）未写,支持,方向对、程度偏弱：有固着手段，无固着对象,https://collections.vam.ac.uk/item/O1807539/,A
 RC-042,R20VA-001,FE.148-2025,④,图片许可类型,页面明确商业化需 contact Licensing；非商业可用,"manifest license 指向 V&A 网站条款（非 CC）；attribution『©Victoria and Albert Museum, London』；下载条款：非商业研究/私学、教学、非商业出版（≤A5、印数≤4000）、非商业在线（≤768px、≤5 年）",支持,同意『非商业可用』，但须写死：V&A 自有条款，非 CC，无 CC BY,https://collections.vam.ac.uk/item/O1807536/,A
 RC-043,R20VA-001,FE.148-2025,④,再分发,（上游未判）,条款只允许『非商业研究/教学使用』『内文使用』『≤768px 在线』；高分辨率原图再分发、开放数据式分发均未授权,推翻,上游把④整条留空即等于默认可分发。按 01-evidence，应记 license_class=internal-only,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
-RC-044,R20VA-001,FE.148-2025,④,能否作图鉴出版素材,（上游未判，publishable 保持 0）,图鉴属出版：印刷限 A5、印数≤4000、单次单版、仅内文；整页图版通常超 A5，且图鉴发行量/渠道不可控 → 需走 commercial terms 逐图授权。当前无任何书面许可,推翻,结论只能是『许可状态＝未获书面许可／internal-only』，不得写成可出版；更不得写 publishable=1,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-044,R20VA-001,FE.148-2025,④,能否作图鉴出版素材,（上游未判，publishable 保持 0）,图鉴属出版：印刷限 A5、印数≤4000、单次单版、仅内文；整页图版通常超 A5，且图鉴发行量/渠道不可控 → 需走 commercial terms 逐图授权。当前无任何书面许可,推翻,结论只能是『许可状态＝未获书面许可／internal-only』，不得写成可出版；更不得把 publishable 置 1,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
 RC-045,R20VA-002,FE.149-2025,④,图片许可类型,同上,同上（本页 manifest/T&C 同源）,支持,同 148,https://collections.vam.ac.uk/item/O1807537/,A
 RC-046,R20VA-002,FE.149-2025,④,再分发,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
 RC-047,R20VA-002,FE.149-2025,④,能否作图鉴出版素材,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A

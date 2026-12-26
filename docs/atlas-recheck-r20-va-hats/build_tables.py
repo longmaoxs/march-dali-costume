@@ -233,7 +233,7 @@ MATRIX = [
      "https://www.vam.ac.uk/info/va-websites-terms-conditions", "A"),
     ("R20VA-001", "④", "能否作图鉴出版素材", "（上游未判，publishable 保持 0）",
      "图鉴属出版：印刷限 A5、印数≤4000、单次单版、仅内文；整页图版通常超 A5，且图鉴发行量/渠道不可控 → 需走 commercial terms 逐图授权。当前无任何书面许可",
-     "推翻", "结论只能是『许可状态＝未获书面许可／internal-only』，不得写成可出版；更不得写 publishable=1",
+     "推翻", "结论只能是『许可状态＝未获书面许可／internal-only』，不得写成可出版；更不得把 publishable 置 1",
      "https://www.vam.ac.uk/info/va-websites-terms-conditions", "A"),
 
     ("R20VA-002", "④", "图片许可类型", "同上", "同上（本页 manifest/T&C 同源）", "支持", "同 148", "https://collections.vam.ac.uk/item/O1807537/", "A"),
