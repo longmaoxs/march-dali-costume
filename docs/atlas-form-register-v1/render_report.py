@@ -1,0 +1,234 @@
+# -*- coding: utf-8 -*-
+"""把三张表渲染成 report/index.html（离线、无外链、无 CDN、无图床）。"""
+import csv
+import html
+import os
+import re
+
+D = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(D, "report")
+os.makedirs(OUT, exist_ok=True)
+
+BID = ["yunlong", "diannan", "zhoucheng", "xizhou", "fengyu",
+       "dengchuan", "heqing", "lanping", "jinhua"]
+BZH = {"yunlong": "云龙", "diannan": "甸南", "zhoucheng": "周城", "xizhou": "喜洲",
+       "fengyu": "凤羽", "dengchuan": "邓川右所", "heqing": "鹤庆", "lanping": "兰坪",
+       "jinhua": "金华"}
+PARTS = [("apron", "围腰"), ("jacket", "上衣"), ("headwrap", "头帕"),
+         ("trousers", "下装"), ("shoes", "鞋履")]
+
+VALUE_ZH = {"text": "文", "object": "物", "photo": "照", "text+photo": "文＋照",
+            "object+text": "物＋文", "none": "—"}
+
+
+def load(fn):
+    with open(os.path.join(D, fn), encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+AX = load("part-axis-register.csv")
+MX = load("branch-part-matrix.csv")
+CF = load("conflicts.csv")
+
+COUNTS = {}
+for r in MX:
+    for p, _ in PARTS:
+        COUNTS[r[p + "_state"]] = COUNTS.get(r[p + "_state"], 0) + 1
+
+
+def esc(s):
+    return html.escape(str(s if s is not None else ""))
+
+
+def md(s):
+    """把表里的 **粗体** 转成 <strong>，其余照 HTML 转义。"""
+    t = html.escape(str(s if s is not None else ""))
+    return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+
+
+cls = {"可定": "s-a", "半可定": "s-b", "只有名无可核形": "s-c", "零证据": "s-d", "缺册": "s-x"}
+
+CSS = """
+:root{--ink:#1b1b1f;--mid:#5b5b66;--line:#dcd8d0;--paper:#faf8f4;--accent:#7a3b2e;
+--a:#2f6b4f;--b:#8a6a1f;--c:#6b6b7a;--d:#a8261a;--x:#a9a39b;--soft:#f2ede4;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:15px/1.75 -apple-system,"PingFang SC","Songti SC",serif;}
+.wrap{max-width:1180px;margin:0 auto;padding:40px 26px 80px;}
+h1{font-size:26px;line-height:1.35;margin:0 0 6px;}
+.sub{color:var(--mid);font-size:13.5px;margin-bottom:22px;}
+.rule{height:2px;background:var(--accent);width:64px;margin:0 0 26px;}
+.meta{border:1px solid var(--line);background:#fff;padding:14px 18px;margin-bottom:22px;font-size:13.5px;color:#3d3d45;}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 26px;}
+.kpi div{background:#fff;border:1px solid var(--line);padding:12px 14px;}
+.kpi b{display:block;font-size:24px;line-height:1.2;color:var(--accent);}
+.kpi span{font-size:12.5px;color:var(--mid);}
+h2{font-size:19px;margin:34px 0 10px;padding-top:8px;border-top:1px solid var(--line);}
+h3{font-size:15px;margin:18px 0 6px;color:var(--accent);}
+.note{font-size:13px;color:var(--mid);margin:6px 0 14px;}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:13px;}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left;}
+th{background:var(--soft);font-weight:600;font-size:12.5px;}
+td.st{font-weight:600;}
+td.st .ref{font-weight:400;font-size:11px;color:#6d6d78;margin-top:2px;line-height:1.5;}
+.s-a{color:var(--a);background:#eef5f0;} .s-b{color:var(--b);background:#fbf5e6;}
+.s-c{color:var(--c);background:#f1f1f4;} .s-d{color:var(--d);background:#fbeeed;}
+.s-x{color:var(--x);background:#f4f2ee;} .s-x{color:#8d867d;}
+.axis{background:#fff;border:1px solid var(--line);padding:14px 16px;margin:0 0 12px;}
+.axis .hd{font-weight:600;font-size:14.5px;}
+.axis .hd em{font-style:normal;color:var(--mid);font-weight:400;font-size:12.5px;margin-left:8px;}
+.axis .def{font-size:13.5px;margin:6px 0 10px;}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px;}
+.chip{border:1px solid var(--line);background:var(--paper);font-size:12px;padding:2px 7px;}
+.chip b{font-weight:600;}
+.chip.on{background:#eef5f0;border-color:#bcd6c7;}
+.chip.off{color:#a9a39b;}
+.kv{font-size:12.5px;color:#3d3d45;margin:2px 0;}
+.kv i{font-style:normal;color:var(--mid);}
+.cf{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);padding:14px 16px;margin:0 0 14px;}
+.cf table{font-size:12.5px;}
+.cf .two{display:grid;grid-template-columns:1fr 1fr;gap:0;}
+.pill{display:inline-block;font-size:11.5px;border:1px solid var(--line);padding:1px 7px;margin-right:6px;background:var(--paper);}
+.foot{margin-top:40px;font-size:12px;color:var(--mid);border-top:1px solid var(--line);padding-top:14px;}
+@media(max-width:760px){
+ .wrap{padding:26px 14px 60px;}
+ .kpi{grid-template-columns:1fr 1fr;}
+ table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+ .cf .two{display:block;}
+ h1{font-size:21px;}
+}
+"""
+
+
+REF = re.compile("(?:AE|J|EW|TE|SR|PS|VL|R20OS)[-\u2013]?[0-9]+(?:[-\u2013][0-9]+)?")
+
+
+def refs(text, n=6):
+    got = REF.findall(text)
+    return " · ".join(got[:n])
+
+
+def matrix_table():
+    head = "".join("<th>%s</th>" % esc(pz) for _, pz in PARTS)
+    rows = []
+    for r in MX:
+        cells = "".join(
+            '<td class="st %s"><div>%s</div><div class="ref">%s</div></td>'
+            % (cls[r[p + "_state"]], esc(r[p + "_state"]),
+               esc(refs(r[p + "_basis"])) or "（缺册）")
+            for p, _ in PARTS)
+        rows.append("<tr><th>%s<br><span style='font-weight:400;color:#5b5b66;font-size:11.5px'>%s</span></th>%s</tr>"
+                    % (esc(r["branch_zh"]), esc(r["group"]), cells))
+    return ('<table><thead><tr><th>支系</th>%s</tr></thead><tbody>%s</tbody></table>'
+            % (head, "".join(rows)))
+
+
+def matrix_basis():
+    out = []
+    for r in MX:
+        for p, pz in PARTS:
+            out.append('<div class="kv"><b>%s · %s</b> <span class="pill %s">%s</span>%s</div>'
+                       % (esc(r["branch_zh"]), esc(pz), cls[r[p + "_state"]],
+                          esc(r[p + "_state"]), md(r[p + "_basis"])))
+    return "".join(out)
+
+
+def axis_cards():
+    out = []
+    for a in AX:
+        chips = []
+        for b in BID:
+            v = a["v_" + b]
+            chips.append('<span class="chip %s"><b>%s</b> %s</span>'
+                         % ("on" if v != "none" else "off", esc(BZH[b]), esc(VALUE_ZH[v])))
+        out.append(
+            '<div class="axis"><div class="hd">%s · %s <em>%s</em></div>'
+            '<div class="def">%s</div>'
+            '<div class="chips">%s</div>'
+            '<div class="kv"><i>有值支系</i> %s / 9　<i>量法</i> %s　<i>阻碍</i> %s</div>'
+            '<div class="kv"><i>上游叫法</i> %s</div>'
+            '<div class="kv"><i>依据行号</i> %s</div>'
+            '<div class="kv"><i>说明</i> %s</div></div>'
+            % (esc(a["axis_id"]), esc(a["axis_zh"]), esc(a["part_zh"]),
+               md(a["axis_definition"]), "".join(chips),
+               esc(a["n_branch_with_value"]), esc(a["measure_noted"]),
+               esc(a["blockers"]), esc(a["upstream_axis_terms"]),
+               esc(a["evidence_refs"]), md(a["blocker_detail"])))
+    return "".join(out)
+
+
+def conflict_cards():
+    out = []
+    for c in CF:
+        out.append(
+            '<div class="cf"><div class="hd"><b>%s</b>　%s　'
+            '<span class="pill">%s</span><span class="pill">%s</span></div>'
+            '<table><tbody>'
+            '<tr><td style="width:92px">A 侧</td><td>%s<br><span style="color:#5b5b66">%s</span><br>%s</td></tr>'
+            '<tr><td>B 侧</td><td>%s<br><span style="color:#5b5b66">%s</span><br>%s</td></tr>'
+            '<tr><td>是否同件</td><td>%s</td></tr>'
+            '<tr><td>归哪册</td><td>%s</td></tr>'
+            '<tr><td>矩阵怎么处理</td><td>%s</td></tr>'
+            '<tr><td>可复核</td><td>%s</td></tr>'
+            '<tr><td>怎么才闭合</td><td>%s</td></tr>'
+            '<tr><td>备注</td><td>%s</td></tr>'
+            '</tbody></table></div>'
+            % (esc(c["conflict_id"]), esc(c["topic"]),
+               esc("跨册" if c["cross_volume"] == "yes" else "非跨册"),
+               esc(c["parts_involved"]),
+               md(c["side_a_claim"]), esc(c["side_a_value"]), esc(c["side_a_source"]),
+               md(c["side_b_claim"]), esc(c["side_b_value"]), esc(c["side_b_source"]),
+               esc(c["same_object"]), esc(c["volume_owner"]), md(c["matrix_handling"]),
+               esc(c["reproducible"]), esc(c["settle_by"]), md(c["note"])))
+    return "".join(out)
+
+
+HTML = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五册形制进度表 · 部件×支系矩阵</title><style>%(css)s</style></head><body><div class="wrap">
+<h1>五册形制进度表 · 部件 × 支系矩阵</h1>
+<div class="sub">atlas-form-register-v1｜2026-12-26｜只整理不新采｜净新 0 幅｜strict 0 · publishable 0｜只用 evidence_grade</div>
+<div class="rule"></div>
+<div class="meta"><b>一句话：</b>九支系 × 五部件＝45 格，四册已落盘的部分 36 格里有 <b>11 格可定</b>；
+可定的意思是"这句能引、换个人能复述"，<b>不是 ready（全库 ready 仍为 0）</b>，也<b>不是可画</b>。
+鞋履册未落盘，9 格记"缺册"，不代填。</div>
+<div class="kpi">
+<div><b>%(c_a)s</b><span>可定（36 格中）</span></div>
+<div><b>%(c_b)s</b><span>半可定</span></div>
+<div><b>%(c_c)s</b><span>只有名无可核形</span></div>
+<div><b>%(c_d)s</b><span>零证据</span></div>
+<div><b>%(c_x)s</b><span>缺册（鞋履整列）</span></div>
+<div><b>12</b><span>轴（5 部件：2/5/2/2/1）</span></div>
+</div>
+
+<h2>一 · 支系 × 部件矩阵（45 格）</h2>
+<div class="note">每格只此四态＋一个缺册。依据见下节逐格 basis，全部可回到四册的行号。</div>
+%(matrix)s
+
+<h2>二 · 逐格依据全文（45 格，可复核）</h2>
+<div class="note">表内每格下方小字是行号摘录；本节是同一依据的完整句子。</div>
+%(basis)s
+
+<h2>三 · 部件 × 轴登记（12 轴）</h2>
+<div class="note">九列是「该支系在这一轴有没有值」：文＝原文原句，物＝器物著录，照＝可判影像，—＝无。</div>
+%(axes)s
+
+<h2>四 · 跨册冲突（3 处 + 1 处口径待核）</h2>
+%(conflicts)s
+
+<div class="foot">
+本页离线自包含：无外链、无 CDN、无图床、无脚本。<br>
+数据来源：part-axis-register.csv（12 行）／branch-part-matrix.csv（9 行 × 45 格）／conflicts.csv（4 行）。<br>
+复现：python3 build_tables.py all → python3 render_report.py → python3 shoot.py
+</div>
+</div></body></html>
+"""
+
+out = HTML % dict(css=CSS, matrix=matrix_table(), basis=matrix_basis(),
+                  axes=axis_cards(), conflicts=conflict_cards(),
+                  c_a=COUNTS.get("可定", 0), c_b=COUNTS.get("半可定", 0),
+                  c_c=COUNTS.get("只有名无可核形", 0), c_d=COUNTS.get("零证据", 0),
+                  c_x=COUNTS.get("缺册", 0))
+with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as f:
+    f.write(out)
+print("written report/index.html", len(out), "bytes")
