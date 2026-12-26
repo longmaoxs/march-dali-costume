@@ -88,6 +88,7 @@ def main():
     dm = rows("dims-audit.csv")
     ss = rows("second-source-log.csv")
     lc = rows("license.csv")
+    br = rows("branch-origin.csv")
 
     n_ok = sum(1 for r in mx if r["verdict"] == "支持")
     n_no = sum(1 for r in mx if r["verdict"] == "推翻")
@@ -114,6 +115,7 @@ def main():
   <span class="chip">尺寸 <b>{len(dm)}</b> 量 · 限定词错挂 <b>1</b> 处</span>
   <span class="chip">第二源 <b>7 路全落空</b></span>
   <span class="chip">许可 <b>非 CC · internal-only</b></span>
+  <span class="chip">支系 <b>周城·叙述层 3 件（合并 1 份）／大理市 1 件</b></span>
   <span class="chip">净新 <b>0</b> · strict/publishable <b>0/0</b></span>
 </div>
 
@@ -173,6 +175,21 @@ def main():
                  "<li><b>151 穿法</b>：发藏于内＋别针固定＝有手段；<b>但别针固定在何处未写</b>，判支持偏弱。</li>"
                  "</ul>")
 
+    parts.append("<h2>⑤ 支系归属：产地与支系分两栏记账</h2>")
+    parts.append("<p>村名<b>不在任何著录字段里</b>。<code>Place of origin</code> 是受控词条（<code>id_place=x29911</code>＝Yunnan）；"
+                 "<code>Brief description</code> 只到 <code>Dali City</code>；<code>Zhou Cheng village</code> 只出现在详情表 "
+                 "<code>&lt;/table&gt;</code> 之后的 <code>object-page__summary</code> 策展叙述块里（148/149/150 各 2 次，151 为 0 次）。"
+                 "三级分开记，<b>不许用叙述段村名去补字段级空缺</b>。</p>")
+    parts.append(table(["件", "Place 字段", "Brief description", "叙述段", "支系三态", "conf"],
+        [[r["reg_no"], r["place_field_raw"], r["brief_desc_place"],
+          "Zhou Cheng village（summary 块）" if "Zhou Cheng" in r["place_prose_raw"] else "无",
+          r["branch_state"], r["branch_conf"]] for r in br]))
+    parts.append("<p><b>三件不是三份互证。</b>148/149/150 的村名出自同一句式模板，按 <code>01-evidence</code> 独立性原则"
+                 "<b>合并计 1 份</b>A 级叙述证据。升到字段级还差：征集地、采集人/捐赠人、制作者作坊地址（页面只给 <code>Duan Piyong, Dali City</code>）、"
+                 "地方志或田野互证。151 三层全止于市，<b>不得用前三件的周城反推</b>。</p>")
+    parts.append("<p class='small'>151 的帧数自数 <b>6 帧</b>（1201／1202／1203／1204／1205／7861），与页面 images 计数一致；"
+                 "补读 7861 <b>不改变面数</b>（仍 3 面：1204=0／1202=90／1203=180）。7861 的归属两种读法并存（内层主体／第二部件），页面裁不了。</p>")
+
     parts.append("<h2>④ 许可：四件都不是 CC</h2>")
     parts.append("<p>manifest 的 <code>license</code> 指向 V&amp;A 网站条款（<b>非 CC BY、非 CC0</b>），"
                  "attribution 为 <code>©Victoria and Albert Museum, London</code>。图片下载条款：非商业研究/私学、教学、"
@@ -183,7 +200,7 @@ def main():
     parts.append("<p class='small'>图鉴整页图版超出 A5，且发行量与渠道不可控 → 须 commercial terms 逐图授权；当前无任何书面许可。"
                  "结论只记「许可状态」，<b>不把 publishable 置 1</b>。</p>")
 
-    parts.append("<h2>上一路自证的痕迹（九条）</h2>")
+    parts.append("<h2>上一路自证的痕迹（十条）</h2>")
     parts.append("""<ol>
 <li>「登录号即铁证／同一性不再是待证事项」——归属≠物理同一，而本批恰有一件两部件合号。</li>
 <li>「内衬与外绣不可能来自两件器物」——循环论证，同作坊同款使其零鉴别力。</li>
@@ -194,10 +211,11 @@ def main():
 <li>「-25°」这类度级精度——无标定却给到 5° 粒度；1205 的降级实际只是同带去重。</li>
 <li>7861 只当「漏读帧判 0 面」——没看出面料不同（绿绒 vs 藏青扎染毛巾），也没接到「2 部件」上。</li>
 <li>在 ④ 完全没判的情况下发「3 件可进 ready 候选」——四个判据只做三个就下结论。</li>
+<li>三件的「周城」各记一次 medium，等于当成三份互证——三句是同一叙述模板，按独立性只能计 1 份。</li>
 </ol>
-<blockquote>这九条的共同形状：<b>把「记录说了什么」当成「器物是什么」，再把「器物是什么」当成「可以画了」。</b></blockquote>""")
+<blockquote>这十条的共同形状：<b>把「记录说了什么」当成「器物是什么」，再把「器物是什么」当成「可以画了」。</b></blockquote>""")
 
-    parts.append("<h2>逐格判定（54 条）</h2>")
+    parts.append(f"<h2>逐格判定（{len(mx)} 条）</h2>")
     parts.append(table(["#", "件", "判据", "子项", "上游", "本轮读数", "判定"],
         [[r["row_id"], r["reg_no"], r["criterion"], r["sub_item"], r["upstream_claim"],
           r["recheck_read"], r["verdict"]] for r in mx]))
@@ -210,7 +228,7 @@ def main():
 
     parts.append("""<h2>归口</h2>
 <blockquote><b>ready 的终裁权在用户。</b>复核只回答「材料够不够」，不给「可以开画」，不给「可以出版」，不给「可进比例表」。
-② 的单源口径、① 的两面是否够用、151 的部件粒度，三件都停在「需要用户拍板」的位置。</blockquote>
+② 的单源口径、① 的两面是否够用、151 的部件粒度，以及「叙述层村名能否算村籍」，四件都停在「需要用户拍板」的位置。</blockquote>
 <p class="small">净新 0 件 / 0 幅；strict / publishable = 0 / 0；只用 evidence_grade；不推送、不联系机构、不登录、不绕墙；不绘图。</p>
 """)
 
