@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R20 收口执行轮 · 留观格定向采集</title><style>
+:root{--ink:#16181d;--dim:#666b74;--line:#e2e4e9;--bg:#fbfbfc;--accent:#a8321f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 28px 72px}
+h1{font-size:30px;line-height:1.3;margin:0 0 6px;letter-spacing:.2px}
+.sub{color:var(--dim);font-size:13px;margin-bottom:28px}
+h2{font-size:19px;margin:36px 0 10px;padding-left:10px;border-left:3px solid var(--accent)}
+h3{font-size:15px;margin:22px 0 8px;color:var(--dim);font-weight:600}
+.verdict{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px 18px;margin:0 0 8px}
+.verdict b{font-size:16px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 4px}
+.kpi{background:#fff;border:1px solid var(--line);padding:14px 12px}
+.kpi .n{font-size:26px;font-weight:700;line-height:1.1}
+.kpi .l{font-size:12px;color:var(--dim);margin-top:4px}
+.kpi.neg .n{color:var(--accent)}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:13px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:#f4f5f7;font-weight:600;font-size:12px;color:#3c4149;white-space:nowrap}
+td.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.small{font-size:11.5px;color:#4a4f57}
+td:first-child{white-space:nowrap}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;background:#f3f4f6;padding:1px 4px;border-radius:3px}
+p{margin:10px 0}
+ul{margin:8px 0 8px 20px;padding:0}
+li{margin:3px 0}
+.foot{margin-top:34px;color:var(--dim);font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:760px){
+ .wrap{padding:26px 14px 48px}
+ h1{font-size:23px}
+ .kpis{grid-template-columns:repeat(2,1fr)}
+ table{font-size:12px}
+ th,td{padding:6px 7px}
+ .kpi .n{font-size:22px}
+ td.small{display:none}
+}
+</style></head>
+<body><div class="wrap">
+<h1>留观格还是打不下来：169 格实采，净新 0</h1>
+<div class="sub">R20 收口执行轮（closure-exec） · 2026-12-26 · 输入 closure-recommendation.csv 的“留观 / 待核”两类格 · 只计净新，strict = publishable = 0</div>
+
+<div class="verdict"><b>定向采集这条路在村级已到顶。</b><br>
+169 个留观格逐格实采，落村净新 <b>0</b> 格，填格率 <b>0.0%</b>；首扫 60 村是 3.3%，本轮是<b>降</b>。把存量可关格与改挂候选全算上也只有 1.8%，仍低于 5%。</div>
+
+<div class="kpis">
+ <div class="kpi"><div class="n">170</div><div class="l">目标格（留观 169 + 待核 1）</div></div>
+ <div class="kpi"><div class="n">169</div><div class="l">实采格（待核 1 不采）</div></div>
+ <div class="kpi neg"><div class="n">0</div><div class="l">落村净新</div></div>
+ <div class="kpi neg"><div class="n">0.0%</div><div class="l">填格率（基线 3.3%）</div></div>
+</div>
+
+<h2>一、打不下来的原因：材料形态缺位，不是搜得不够</h2>
+<table><thead><tr><th>no_source 类型</th><th>含义</th><th>格数</th><th>占比</th></tr></thead><tbody><tr><td><code>image_no_caption</code></td><td>见得到图，图注不落村</td><td class=r>57</td><td class=r>33.5%</td></tr><tr><td><code>structural_no_public</code></td><td>私域仪礼，零公开影像</td><td class=r>57</td><td class=r>33.5%</td></tr><tr><td><code>no_image</code></td><td>连图都没有</td><td class=r>29</td><td class=r>17.1%</td></tr><tr><td><code>occasion_mismatch</code></td><td>图注落村，场合不属本格</td><td class=r>26</td><td class=r>15.3%</td></tr><tr><td><code>cell_undefined</code></td><td>待核格，格定义先修</td><td class=r>1</td><td class=r>0.6%</td></tr></tbody></table>
+<p>“有图无村籍”（57）+“私域零公开影像”（57）合计 114 格，占 67.1%。凡图注落村的帧，几乎都落在已有存量的场合——接本主、赶街、火把节、表演——村级公开图库的分布与缺口表的分布是错位的。</p>
+
+<h2>二、真剩余清单：20 个县镇簇，各簇差什么</h2>
+<table><thead><tr><th>簇</th><th>县·镇</th><th>格数</th><th>私域占比</th><th>还差什么材料</th><th>涉及村</th></tr></thead><tbody><tr><td>RC-01</td><td>大理市·挖色镇</td><td class=r>24</td><td class=r>29%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>光邑村 / 大城村 / 康廊村 / 挖色村 / 海印村</td></tr><tr><td>RC-02</td><td>大理市·大理镇</td><td class=r>20</td><td class=r>30%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>才村 / 河矣城 / 马久邑村 / 龙龛村</td></tr><tr><td>RC-03</td><td>大理市·上关镇</td><td class=r>19</td><td class=r>32%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>上关村（江尾街） / 沙坪村 / 河尾村</td></tr><tr><td>RC-04</td><td>云龙县·诺邓镇</td><td class=r>14</td><td class=r>29%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>天池村 / 诺邓村</td></tr><tr><td>RC-05</td><td>剑川县·金华镇</td><td class=r>11</td><td class=r>36%</td><td>图片（村级现场影像）+ 图注写村</td><td class=small>三河村 / 桑岭村</td></tr><tr><td>RC-06</td><td>大理市·双廊镇</td><td class=r>11</td><td class=r>27%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>大建旁村 / 长育村 / 青山村</td></tr><tr><td>RC-07</td><td>云龙县·长新乡</td><td class=r>7</td><td class=r>29%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>大达村</td></tr><tr><td>RC-08</td><td>宾川县·大营镇</td><td class=r>7</td><td class=r>14%</td><td>图片（村级现场影像）+ 图注写村</td><td class=small>萂村 / 萂村（黑家邑）</td></tr><tr><td>RC-09</td><td>大理市·喜洲镇</td><td class=r>6</td><td class=r>33%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>城北村 / 桃源村</td></tr><tr><td>RC-10</td><td>大理市·湾桥镇</td><td class=r>5</td><td class=r>40%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>古生村</td></tr><tr><td>RC-11</td><td>兰坪县·营盘镇</td><td class=r>5</td><td class=r>40%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>黄梅村</td></tr><tr><td>RC-12</td><td>祥云县·禾甸镇</td><td class=r>5</td><td class=r>40%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>大营村（七宣）</td></tr><tr><td>RC-13</td><td>鹤庆县·金墩乡</td><td class=r>5</td><td class=r>40%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>化龙村</td></tr><tr><td>RC-14</td><td>宾川县·鸡足山镇</td><td class=r>5</td><td class=r>40%</td><td>图片（村级现场影像）+ 图注写村</td><td class=small>沙址村（白草龙/寺前）</td></tr><tr><td>RC-15</td><td>弥渡县·密祉镇</td><td class=r>5</td><td class=r>40%</td><td>图片（村级现场影像）+ 图注写村</td><td class=small>文盛街（大寺街）</td></tr><tr><td>RC-16</td><td>大理市·银桥镇</td><td class=r>4</td><td class=r>50%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>西城尾村</td></tr><tr><td>RC-17</td><td>兰坪县·金顶街道</td><td class=r>4</td><td class=r>50%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>文兴社区</td></tr><tr><td>RC-18</td><td>剑川县·弥沙乡</td><td class=r>4</td><td class=r>50%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>弥井村</td></tr><tr><td>RC-19</td><td>鹤庆县·草海镇</td><td class=r>4</td><td class=r>50%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>新华村</td></tr><tr><td>RC-20</td><td>剑川县·沙溪镇</td><td class=r>4</td><td class=r>50%</td><td>图注写村籍（图多有、村籍无）</td><td class=small>石龙村</td></tr></tbody></table>
+<p>缺料只有两类：<b>图注写村籍</b>（图多有、村籍无，16 簇）与<b>活动组织方式 + 图片</b>（私域仪礼，需在场授权，5 簇）。没有一簇是“再多搜两次就能出”的类型——这决定了换渠道比加检索量更有效。</p>
+
+<h2>三、分值最高的 12 个空格，也都没打下来</h2>
+<table><thead><tr><th>格</th><th>村</th><th>场合</h2></th><th>分值</th><th>判定</th><th>理由</th></tr></thead><tbody><tr><td>CE-002</td><td>大理市·大理镇·河矣城</td><td>绕三灵</td><td class=r>60</td><td>image_no_caption</td><td class=small>见得到图但图注不落村：寺前龙舞图与盛装群像，图注均不点河矣城；村名仅在正文叙述</td></tr><tr><td>CE-003</td><td>大理市·大理镇·马久邑村</td><td>绕三灵</td><td class=r>60</td><td>image_no_caption</td><td class=small>见得到图但图注不落村：绕三灵盛装群像，正文提“去庆洞村、去马久邑”，图注不落村；表演/其他节庆零村级图注</td></tr><tr><td>CE-006</td><td>大理市·上关镇·沙坪村</td><td>开海节</td><td class=r>58</td><td>occasion_mismatch</td><td class=small>图注落村但场合不属本格：唯一落村图为1988沙坪集市赶街，图注明写“上关镇沙坪集市”；场合为赶街，该格存量已有3条，不入账。开海节/火把节零影像</td></tr><tr><td>CE-007</td><td>大理市·银桥镇·西城尾村</td><td>其他明注</td><td class=r>57</td><td>image_no_caption</td><td class=small>见得到图但图注不落村：正文写“为银桥镇西城尾村的老人策划这次拍摄”“四位奶奶穿靛蓝对襟上衣”，图注不落村；丧事仅通稿文字，零影像</td></tr><tr><td>CE-010</td><td>大理市·大理镇·马久邑村</td><td>日常</td><td class=r>56</td><td>image_no_caption</td><td class=small>见得到图但图注不落村：绕三灵盛装群像，正文提“去庆洞村、去马久邑”，图注不落村；表演/其他节庆零村级图注</td></tr><tr><td>CE-013</td><td>大理市·大理镇·马久邑村</td><td>劳作/工艺</td><td class=r>55</td><td>image_no_caption</td><td class=small>见得到图但图注不落村：绕三灵盛装群像，正文提“去庆洞村、去马久邑”，图注不落村；表演/其他节庆零村级图注</td></tr><tr><td>CE-014</td><td>云龙县·诺邓镇·诺邓村</td><td>火把节</td><td class=r>55</td><td>image_no_caption</td><td class=small>见得到图但图注不落村：见执“回避/肃静”牌的白族男子列队图，页面主体为诺邓村但图注无村名；场合为本主仪仗而非火把节</td></tr><tr><td>CE-016</td><td>剑川县·金华镇·桑岭村</td><td>火把节</td><td class=r>55</td><td>no_image</td><td class=small>连图都没有：石龙村日志详记火把节组织（竖火把由新生儿父亲承担），但无桑岭影像</td></tr><tr><td>CE-020</td><td>云龙县·长新乡·大达村</td><td>火把节</td><td class=r>55</td><td>occasion_mismatch</td><td class=small>图注落村但场合不属本格：吹吹腔剧照图注写“大达村春节演出《扫平江南》”，但为戏装，非常服/节日装；火把节零影像</td></tr><tr><td>CE-021</td><td>云龙县·诺邓镇·天池村</td><td>火把节</td><td class=r>55</td><td>image_no_caption</td><td class=small>见得到图但图注不落村：所见图为云龙山地白族男孩披蓑衣，无村名；天池村零影像</td></tr><tr><td>CE-023</td><td>大理市·挖色镇·挖色村</td><td>火把节</td><td class=r>55</td><td>image_no_caption</td><td class=small>见得到图但图注不落村：两张图（盛装妇女群像、竖火把夜景）清晰，正文只写“挖色镇各村”，图注与正文均未点名挖色村</td></tr><tr><td>CE-025</td><td>大理市·上关镇·沙坪村</td><td>火把节</td><td class=r>55</td><td>occasion_mismatch</td><td class=small>图注落村但场合不属本格：唯一落村图为1988沙坪集市赶街，图注明写“上关镇沙坪集市”；场合为赶街，该格存量已有3条，不入账。开海节/火把节零影像</td></tr></tbody></table>
+
+<h2>四、存量口径上限</h2>
+<table><thead><tr><th>情形</th><th>格</th><th>依据</th></tr></thead><tbody>
+<tr><td>存量已可关格</td><td>1（古生村 其他节庆）</td><td>records-v5 已有 2 幅火把节 C 级，R20 torches 轮落账</td></tr>
+<tr><td>存量改挂候选</td><td>2（化龙村 劳作/工艺、大城村 日常）</td><td>化龙：杨文焕着甸南装持童帽图 600×689，sha256 已在 records-v5、登记为“展览/陈列”；大城：择菜图疑为首扫劳作帧，CDN 取图失败、sha 未验</td></tr>
+<tr><td>三项全计</td><td>3 / 169 = 1.8%</td><td>仍低于 5%</td></tr>
+</tbody></table>
+
+<h2>五、判据与纪律</h2>
+<ul>
+<li>落村只认<b>图注</b>（图下说明句 / alt / 紧邻首段说明文）；页面标题、正文远处提村、“某某镇各村”统称一律不算。</li>
+<li>图注落村但场合不属本格 → 记 <code>occasion_mismatch</code>，不硬塞；E2/E3/E4 的格即使看到图也不入账。</li>
+<li>净新须 sha256 不在 73 个存量登记表、3886 个 sha 之内，且短边 ≥400px（门槛不放宽）。</li>
+<li>只用 evidence_grade；不推送、不联系机构、不登录、不绕墙。</li>
+</ul>
+
+<div class="foot">数据：executed.csv（170 行）· no-source.csv · remaining-clusters.csv（20 簇）· 复算脚本 work/build.py。台账在 git 同目录，按表落盘即提交。</div>
+</div></body></html>
