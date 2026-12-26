@@ -57,7 +57,7 @@ for gid, items in groups.items():
         f"<td class=small>{esc(i['依据与说明'])}</td></tr>" for i in items)
     var_html.append(
         f"<div class=g><h4>{esc(gid)} · {esc(head['汉语名'])}<span class=tag>{len(items)} 种写法</span></h4>"
-        f"<div class=scroll><table><thead><tr><th>写法（原文）</th><th>记音方式</th><th>出处</th>"
+        f"<div class=scroll><table><thead><tr><th>写法（原文）</th><th>记音方式</th><th class=nowrap>出处</th>"
         f"<th>出处定位</th><th>地区</th><th>判定</th><th>依据与说明</th></tr></thead><tbody>{body}</tbody></table></div>"
         f"<p class=concl>{esc(head['组结论'])}</p></div>")
 
