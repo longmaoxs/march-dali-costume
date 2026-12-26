@@ -1,0 +1,67 @@
+{
+  "report": "docs/atlas-texts-r20-lexicon-gap/report/index.html",
+  "report_sha256": "2bffefaf52d6589ac62471d52a57fad3af5669cc56ccde42b575f4d8d1f1ed9b",
+  "csv_rows": {
+    "recount.csv": 2105,
+    "by-branch-delta.csv": 57,
+    "lexicon-gap.csv": 5,
+    "color-check.csv": 28
+  },
+  "tier_after": {
+    "不合格": 2015,
+    "近合格（部位+另二项，缺一项）": 43,
+    "合格（四要素全）": 18,
+    "半合格（部位+材质+颜色）": 29
+  },
+  "q4_after": 18,
+  "lexicon_gap_words_checked": 4,
+  "lexicon_gap_words_failed": [],
+  "viewports": {
+    "1280": {
+      "docScrollW": 1280,
+      "docClientW": 1280,
+      "wideEls": [],
+      "ext": [],
+      "scripts": 0,
+      "tables": 6,
+      "bodyRows": [
+        5,
+        4,
+        5,
+        2,
+        15,
+        4
+      ],
+      "screenshot": "report/acceptance/report-1280.png",
+      "no_h_overflow": true,
+      "no_external": true
+    },
+    "390": {
+      "docScrollW": 390,
+      "docClientW": 390,
+      "wideEls": [
+        "TABLE.",
+        "THEAD.",
+        "TR.",
+        "TH.",
+        "TH."
+      ],
+      "ext": [],
+      "scripts": 0,
+      "tables": 6,
+      "bodyRows": [
+        5,
+        4,
+        5,
+        2,
+        15,
+        4
+      ],
+      "screenshot": "report/acceptance/report-390.png",
+      "no_h_overflow": true,
+      "no_external": true
+    }
+  },
+  "fails": [],
+  "pass": true
+}
