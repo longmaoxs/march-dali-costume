@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R20 · SMVK 馆藏号可得性核查</title>
+<style>
+:root{--ink:#1b1b1b;--mut:#6a6a6a;--line:#e2ddd4;--bg:#faf8f4;--acc:#8a5a2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.65 -apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 64px}
+h1{font-size:clamp(22px,4.6vw,34px);margin:0 0 6px;letter-spacing:-.01em}
+.lead{color:var(--mut);margin:0 0 26px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:0 0 30px}
+.kpi div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-size:24px;line-height:1.2}
+.kpi span{color:var(--mut);font-size:13px}
+h2{font-size:18px;margin:34px 0 12px;padding-top:14px;border-top:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff;
+ border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f3efe8;font-weight:600;font-size:13px;white-space:nowrap}
+td.g,td.code{white-space:nowrap}
+.s-open{color:#1f6b3a}.s-blocked{color:#9c2b23}.s-open-but{color:#8a5a2b}
+.code{color:var(--mut);font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+ border-radius:12px;overflow:hidden}
+.thumb{background:#f0ece4;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
+.thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.noimg{color:var(--mut);font-size:13px}
+.meta{padding:12px 14px 14px}
+.id{font-size:12px;color:var(--acc);letter-spacing:.04em}
+h3{font-size:16px;margin:2px 0 8px}
+.orig{font-size:12px;color:var(--mut);margin:0 0 6px;max-height:5.2em;overflow:hidden}
+.zh{font-size:13.5px;margin:0 0 10px}
+dl{display:grid;grid-template-columns:76px 1fr;gap:2px 8px;font-size:12.5px;margin:0}
+dt{color:var(--mut)}dd{margin:0}
+.links{margin:10px 0 0;font-size:12.5px}
+.links a{color:var(--acc);margin-right:12px}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+@media (max-width:600px){
+ table{border:0;background:transparent}
+ thead{display:none}
+ tbody tr{display:block;background:#fff;border:1px solid var(--line);
+  border-radius:10px;margin:0 0 10px;padding:6px 12px}
+ tbody td{display:block;border:0;padding:6px 0}
+ tbody td:before{content:attr(data-l);display:block;font-size:11.5px;color:var(--mut);
+  letter-spacing:.04em;margin-bottom:1px}
+}
+@media (max-width:430px){
+ .wrap{padding:18px 14px 48px}
+ .cards{grid-template-columns:1fr}
+ kpi,.kpi{grid-template-columns:1fr 1fr}
+ table{font-size:12.5px}
+ th,td{padding:6px 8px}
+ dl{grid-template-columns:66px 1fr}
+}
+</style></head><body><div class="wrap">
+<h1>馆藏号可得性核查 · R20</h1>
+<p class="lead">以 SMVK（瑞典世界文化博物馆群）公开藏品库为主线的系统检索。所有馆藏号、题注、许可均取自机构自身的公开记录页；未标注 CC/PD 的一律记 unknown。</p>
+
+<div class="kpi">
+  <div><b>27</b><span>记录件数</span></div>
+  <div><b>21</b><span>净新（不计前路）</span></div>
+  <div><b>27/27</b><span>有馆藏号</span></div>
+  <div><b>2</b><span>evidence_grade A</span></div>
+  <div><b>6</b><span>许可 unknown</span></div>
+</div>
+
+<h2>逐馆结论</h2>
+<div class="scroll"><table>
+<thead><tr><th>馆</th><th>名称</th><th>给馆藏号</th><th>给许可</th><th>收录</th><th>状态 / 码</th></tr></thead>
+<tbody><tr><td data-l="编号">SMVK-EM</td><td data-l="机构">瑞典世界文化博物馆群·民族志博物馆（斯德哥尔摩）</td><td class=g data-l="给馆藏号">yes</td><td class=g data-l="给许可">yes (per image: licenseName/licenseUri)</td><td class=g data-l="收录">23</td><td data-l="状态"><span class=s-open>open</span> <span class=code>200</span></td></tr><tr><td data-l="编号">SMVK-VKM</td><td data-l="机构">瑞典世界文化博物馆群·世界文化博物馆（哥德堡）</td><td class=g data-l="给馆藏号">yes</td><td class=g data-l="给许可">yes (per image)</td><td class=g data-l="收录">2</td><td data-l="状态"><span class=s-open>open</span> <span class=code>200</span></td></tr><tr><td data-l="编号">SMVK-MM</td><td data-l="机构">瑞典世界文化博物馆群·地中海博物馆（斯德哥尔摩）</td><td class=g data-l="给馆藏号">yes</td><td class=g data-l="给许可">yes (per image)</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-open>open</span> <span class=code>200</span></td></tr><tr><td data-l="编号">NMWC</td><td data-l="机构">世界博物馆／荷兰世界文化国家博物馆（含莱顿民族学博物馆）</td><td class=g data-l="给馆藏号">yes</td><td class=g data-l="给许可">partial (Rights 字段仅部分记录有)</td><td class=g data-l="收录">2</td><td data-l="状态"><span class=s-open>open</span> <span class=code>200</span></td></tr><tr><td data-l="编号">WMW</td><td data-l="机构">维也纳世界博物馆</td><td class=g data-l="给馆藏号">no</td><td class=g data-l="给许可">unknown</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-open>open-but-no-inventory-number</span> <span class=code>200</span></td></tr><tr><td data-l="编号">HORNIMAN</td><td data-l="机构">霍尼曼博物馆</td><td class=g data-l="给馆藏号">unknown</td><td class=g data-l="给许可">unknown</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-blocked>blocked</span> <span class=code>500</span></td></tr><tr><td data-l="编号">RJM</td><td data-l="机构">劳滕施特劳赫-约斯特博物馆（科隆）</td><td class=g data-l="给馆藏号">unknown</td><td class=g data-l="给许可">unknown</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-blocked>blocked</span> <span class=code>0</span></td></tr><tr><td data-l="编号">PRM</td><td data-l="机构">皮特里弗斯博物馆（牛津）</td><td class=g data-l="给馆藏号">no</td><td class=g data-l="给许可">unknown</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-blocked>blocked</span> <span class=code>200</span></td></tr><tr><td data-l="编号">SI-NMNH</td><td data-l="机构">史密森尼国家自然史博物馆人类学部</td><td class=g data-l="给馆藏号">unknown</td><td class=g data-l="给许可">unknown</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-blocked>blocked</span> <span class=code>403</span></td></tr><tr><td data-l="编号">PEABODY</td><td data-l="机构">皮博迪博物馆（哈佛）</td><td class=g data-l="给馆藏号">unknown</td><td class=g data-l="给许可">unknown</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-blocked>blocked</span> <span class=code>403</span></td></tr><tr><td data-l="编号">BROOKLYN</td><td data-l="机构">布鲁克林博物馆</td><td class=g data-l="给馆藏号">unknown</td><td class=g data-l="给许可">unknown</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-blocked>blocked</span> <span class=code>429</span></td></tr><tr><td data-l="编号">AUCKLAND</td><td data-l="机构">奥克兰战争纪念博物馆</td><td class=g data-l="给馆藏号">unknown</td><td class=g data-l="给许可">unknown</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-blocked>blocked</span> <span class=code>403</span></td></tr><tr><td data-l="编号">TEPAPA</td><td data-l="机构">新西兰国家博物馆（蒂帕帕）</td><td class=g data-l="给馆藏号">no</td><td class=g data-l="给许可">unknown</td><td class=g data-l="收录">0</td><td data-l="状态"><span class=s-blocked>blocked</span> <span class=code>200</span></td></tr></tbody></table></div>
+<p class="note">状态 open = 可开且给馆藏号；open-but-no-inventory-number = 可开但记录页不公开馆藏号；blocked = 未能取得内容（详见 blocked.csv）。</p>
+
+<h2>藏品</h2>
+<div class="cards">
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3721.jpg" alt="1935.50.3721"></div>
+        <div class="meta">
+          <div class="id">SM01 · 1935.50.3721</div>
+          <h3>彝族少女帽（黑棉布，缀银铃与珐琅爪形坠）</h3>
+          <p class="orig">Flickmössa av svart bomullstyg i kypert. Broderad med blommor i silke. Dekorerad med olika band, bl a ett blått bindningsmönstrat. Mössan har ingen kulle, och har en ¿snibb¿ åt det ena hållet. Fodrad med rosa bomullstyg i tuskaft. Dekorerad på ena sidan med två bjällror i metall och en klo med fäste i emalj, alla fästa vid kedjor som med varsin ring är fästa vid mössan. Mössan ligger vikt. | Svart mössa av silke och </p>
+          <p class="zh">黑棉斜纹布少女帽，丝线绣花，饰以多种织带，其一为蓝地组织花纹带；帽无顶、一侧出尖角，内衬粉色平纹棉布；一侧缀两枚金属铃与一枚带珐琅座的爪形坠，均以链环系于帽上。据博物馆档案（MLK）：&quot;少女帽，黑地丝绣，前有上翘尖角，环形，顶部敞开，缀两枚银铃与一只鸟爪（疑为护符）。Hsi-o Lo-lo。&quot;（后段为馆方关于童帽辟邪习俗的考述，从略）</p>
+          <dl>
+            <dt>类型</dt><dd>头饰/帽</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Indokina | Yunnan</dd>
+            <dt>材质</dt><dd>silke | bomull | ben | övrigt</dd>
+            <dt>尺寸</dt><dd>Höjd 16 cm; Bredd 31 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1021559">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1021559">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3722.jpg" alt="1935.50.3722"></div>
+        <div class="meta">
+          <div class="id">SM02 · 1935.50.3722</div>
+          <h3>彝族少女帽（黑丝缎，蓝白缎带贴饰）</h3>
+          <p class="orig">Flickmössa av svart silkesatin. Dekorerad med applikatiner av blå och vita band i silkesatin. Mittpå ¿kullen¿ ett litet hål, kantat med ett svart bindningsmönstrat silkeband. Fodrad med mörkblått bomullstyg i tuskaft. Mössan ligger vikt. | Mössa av sidensatin med uddig form, öppen upptill. Mössan är svart, blå och vit och fodrad med mörkblått tuskaftat bomullstyg. Uppgifter i MLK i FME:s arkiv: &quot;Flickmössa av un</p>
+          <p class="zh">黑丝缎少女帽，以蓝、白丝缎带贴饰；&quot;帽顶&quot;中部一小孔，缘以黑色组织花纹丝带；内衬深蓝平纹棉布；帽折叠存放。据 MLK：&quot;少女帽，形制近前件，素缎深紫，缘白、蓝、黑。Hsi-o Lo-lo。&quot;</p>
+          <dl>
+            <dt>类型</dt><dd>头饰/帽</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Indokina | Yunnan</dd>
+            <dt>材质</dt><dd>silke | bomull</dd>
+            <dt>尺寸</dt><dd>Höjd 20 cm; Bredd 33,5 cm</dd>
+            <dt>采集</dt><dd>1933 · Under nummer 1935.50.3714 står följande i MLK: &quot;H. 3714-3847 insamlade av prof. F. Le</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1021560">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1021560">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3723.jpg" alt="1935.50.3723"></div>
+        <div class="meta">
+          <div class="id">SM03 · 1935.50.3723</div>
+          <h3>女装立领（靛蓝棉布，金属领扣）</h3>
+          <p class="orig">Löskrage för kvinnodräkt av indigofärgat bomullstyg. Styv ståkrage besatt med metallkläppar, broderad kant högst upp i gult och grönt. Knäpps bak med ett metallspänne.</p>
+          <p class="zh">靛蓝棉布女装立领，硬挺立式，缀金属领片，顶端缘以黄绿绣边，后开以金属扣合。</p>
+          <dl>
+            <dt>类型</dt><dd>领饰</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>växtfiber | bomull | proteinfiber | silke</dd>
+            <dt>尺寸</dt><dd>Höjd 18 cm; Bredd 50 cm; Diameter 37 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1225240">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1225240">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3734.jpg" alt="1935.50.3734"></div>
+        <div class="meta">
+          <div class="id">SM04 · 1935.50.3734</div>
+          <h3>女用额带（红蓝棉布，金属钉饰）</h3>
+          <p class="orig">Pannband av rött och blått bomullstyg sytt i böjd form och dekorerad med metallnitar. Enligt katalog pannband för kvinna från Yunnan eller Indo?./EM</p>
+          <p class="zh">红、蓝棉布缝制成弧形额带，饰金属铆钉。据馆方旧目录：云南或印度支那女用额带。</p>
+          <dl>
+            <dt>类型</dt><dd>头饰/帽</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Indokina | Yunnan</dd>
+            <dt>材质</dt><dd>växtfiber | bomull</dd>
+            <dt>尺寸</dt><dd>Höjd 24 cm; Bredd 12 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1250585">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1250585">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><div class="noimg">无影像</div></div>
+        <div class="meta">
+          <div class="id">SM05 · 1935.50.3741</div>
+          <h3>白棉地彩色羊毛丝显花织物（长方形）</h3>
+          <p class="orig">Rektangulärt vitt tuskaftvävt bomullstyg med inplockade olikfärgade mönsterinslag av ull (dominerande rött) och siden vilka nästan täcker bottentyget. Stadkanter i sidorna och blå tvinnade växtfiberfransar i kortsidorna. Papperetikett med ¿y3¿ fastklistrad på avigsidan.</p>
+          <p class="zh">长方形白色平纹棉织物，以羊毛（以红为主）与丝线挖梭织入异色花纹，几乎覆盖地组织；两侧为织边，两端为蓝色植物纤维绞股流苏；背面贴纸质标签&quot;y3&quot;。</p>
+          <dl>
+            <dt>类型</dt><dd>织物</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Indokina | Yunnan</dd>
+            <dt>材质</dt><dd>bomull | ull | silke | växtfiber</dd>
+            <dt>尺寸</dt><dd>Höjd 95 cm (med fransar); Bredd 31 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>unknown</dd>
+            <dt>评级</dt><dd>C · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1356598">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1356598">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><div class="noimg">无影像</div></div>
+        <div class="meta">
+          <div class="id">SM06 · 1935.50.3743</div>
+          <h3>黑棉地蓝经条丝显花织物（两幅拼缝，长方形）</h3>
+          <p class="orig">Rektangulärt kypertvävt svart bomullstyg med blå varpränder och med inplockade olikfärgade mönsterinslag i sidengarn i var kortsida (dominerande rött  i ena kortsida och cerise i andra) samt med avslutande varpfrans. Består av två likadana längder hopsydda på mitten längs stadkanterna, med en infogad mindre rektangulär bomullsbit (tuskaft) mitt på föremålets ena längd. Båda styckena i full vävbredd med stadkanter i v</p>
+          <p class="zh">长方形黑斜纹棉织物，具蓝色经条，两端以丝线挖梭织入异色花纹（一端以红为主，另一端樱桃红），并留经线流苏；由两幅等长织物沿织边在中部拼缝，其中一幅中部另嵌一小块平纹棉布；两幅均为整幅，两侧有织边；背面贴纸质标签&quot;y5&quot;。</p>
+          <dl>
+            <dt>类型</dt><dd>头饰/帽</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Indokina | Yunnan</dd>
+            <dt>材质</dt><dd>bomull | silke</dd>
+            <dt>尺寸</dt><dd>Höjd 190 cm (med fransar); Bredd 39,5 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>unknown</dd>
+            <dt>评级</dt><dd>C · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1356599">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1356599">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3753.jpg" alt="1935.50.3753"></div>
+        <div class="meta">
+          <div class="id">SM07 · 1935.50.3753</div>
+          <h3>双面围腰（靛蓝棉布，丝绣／毛绣）</h3>
+          <p class="orig">Tvåsidigt förkläde av indigoblåfärgat bomullstyg, med silkesbroderier på ena och ullbroderier på andra sidans nederkant.</p>
+          <p class="zh">靛蓝染棉布双面围腰，一面下缘为丝线绣，另一面下缘为羊毛线绣。</p>
+          <dl>
+            <dt>类型</dt><dd>围腰/围裙</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>bomull | silke | ull</dd>
+            <dt>尺寸</dt><dd>Höjd 60 cm; Bredd 63 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1356604">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1356604">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><div class="noimg">无影像</div></div>
+        <div class="meta">
+          <div class="id">SM08 · 1935.50.3755</div>
+          <h3>黑棉纱罗方巾（中部丝显花，四角系带）</h3>
+          <p class="orig">Svart kvadratisk gles bomullsväv i gasbindningmed mönstrad med inslagsrader av färgad silke på mitten. Stadkanter i två sidor och invikta fållar i två. 55-60 cm långa knytband av blå bomullssnoddar fastöglade i var hörn.</p>
+          <p class="zh">黑色方形稀织棉纱罗，中部以色丝纬线显花；两侧为织边，两侧为折边；四角各缀一条 55–60 厘米蓝色棉绳系带。</p>
+          <dl>
+            <dt>类型</dt><dd>头饰/帽</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Indokina | Yunnan</dd>
+            <dt>材质</dt><dd>bomull | silke</dd>
+            <dt>尺寸</dt><dd>Höjd 27 cm; Bredd 31 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>unknown</dd>
+            <dt>评级</dt><dd>C · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1356605">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1356605">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3761.jpg" alt="1935.50.3761"></div>
+        <div class="meta">
+          <div class="id">SM09 · 1935.50.3761</div>
+          <h3>银耳饰（一对，锥形螺旋坠）</h3>
+          <p class="orig">&quot;Örringar. 1 par. Stora ringar med stor knopp.&quot; (Förteckning över F. Lessings samling)
+
+Örhängenas knoppar är i form av en konisk spiral. (AA)
+
+&quot;Örnprydnader av silver, par. Tai-kaw.&quot; (MLK)
+
+Teckning i MLK.</p>
+          <p class="zh">&quot;耳环。一对。大环，带大坠。&quot;（Lessing 藏品清单）耳饰之坠作锥形螺旋。&quot;银制鹰饰，一对。Tai-kaw。&quot;（MLK）MLK 中有线图。</p>
+          <dl>
+            <dt>类型</dt><dd>首饰</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>silver</dd>
+            <dt>尺寸</dt><dd>未标</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1014797">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1014797">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3843.jpg" alt="1935.50.3843"></div>
+        <div class="meta">
+          <div class="id">SM10 · 1935.50.3843</div>
+          <h3>银手镯（女用，空心镂空）</h3>
+          <p class="orig">&quot;Armband av silver. För kvinna. Hsio Lo-lo.&quot; (MLK)
+
+&quot;Armband av silver, Ihåligt. Ornamenterat med genombrutet arbete. Diam. 7.5 cm. Lolo.&quot; (Förteckning över F. Lessings samling.)</p>
+          <p class="zh">&quot;银手镯。女用。Hsio Lo-lo。&quot;（MLK）&quot;银手镯，空心，镂空工艺装饰，径 7.5 厘米。Lolo。&quot;（Lessing 藏品清单）</p>
+          <dl>
+            <dt>类型</dt><dd>首饰</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>metall | silver</dd>
+            <dt>尺寸</dt><dd>Bredd 1,6 cm; Diameter 7,3 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1014568">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1014568">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3844.jpg" alt="1935.50.3844"></div>
+        <div class="meta">
+          <div class="id">SM11 · 1935.50.3844</div>
+          <h3>银手镯（开口，内壁刻汉字）</h3>
+          <p class="orig">&quot;Armband av silver. Med öppning i bandet.&quot; (MLK)
+
+Inuti är tre kinesiska tecken inristade. Dessa finns avtecknade i MLK. 
+
+&quot;Armband. Av gediget silver. Triangelform i genomskärning. Instansade ornament. Diam. 6,5 cm. Lolo.&quot; (Förteckning över F. Lessings samling.)
+
+Armbandet är sannolikt av försilvrad koppar/brons. (AA)</p>
+          <p class="zh">&quot;银手镯。环上开口。&quot;（MLK）内壁刻三汉字，MLK 有摹图。&quot;手镯。实心银，截面三角形，錾印纹样，径 6.5 厘米。Lolo。&quot;（Lessing 藏品清单）</p>
+          <dl>
+            <dt>类型</dt><dd>首饰</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>silver</dd>
+            <dt>尺寸</dt><dd>Bredd 1,8 cm; Diameter 6,2 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1014769">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1014769">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3845.jpg" alt="1935.50.3845"></div>
+        <div class="meta">
+          <div class="id">SM12 · 1935.50.3845</div>
+          <h3>黄铜手镯（开口，截面三角形）</h3>
+          <p class="orig">&quot;Armband av mässing. Med öppning i bandet.&quot; (MLK)
+
+&quot;Armband. Som föregående men av gulmetall. Triangelformig genomskärning. Instansade ornament. Diam 6.5 cm. Lolo. (Förteckning över F. Lessings samling.)
+
+Armbandet är sannolikt förgyllt. (AA)</p>
+          <p class="zh">&quot;黄铜手镯。环上开口。&quot;（MLK）&quot;手镯。同前件，黄铜质，截面三角形，錾印纹样，径 6.5 厘米。Lolo。&quot;（Lessing 藏品清单）</p>
+          <dl>
+            <dt>类型</dt><dd>首饰</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>mässing</dd>
+            <dt>尺寸</dt><dd>Bredd 2 cm; Diameter 6,3 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1014772">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1014772">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3846.jpg" alt="1935.50.3846"></div>
+        <div class="meta">
+          <div class="id">SM13 · 1935.50.3846</div>
+          <h3>银胸饰／颈饰（四枚浮雕圆牌连三枚铜钱）</h3>
+          <p class="orig">&quot;Halssmycke. Av silver. Bestående av 4 stora bucklor (största diameter 5 cm.), ornamenterade med blomstermönster. Genombrutet och drivet arbete. Bucklorna äro förenade med hakar. Från de båda yttersta bucklorna utgå ett antal silverkedjor som sammanbinda tre kinesiska mynt. Från det mellersta myntet utgå kedjor med gehäng i tre grupper. Lolo.&quot; (Förteckning över F. Lessings samling.)
+
+&quot;Halsprydnad för L</p>
+          <p class="zh">&quot;银颈饰。由四枚大圆牌（最大者径 5 厘米）组成，饰花卉纹，镂空与打制工艺；圆牌之间以钩相连；自两端圆牌引出若干银链，串连三枚中国铜钱；自中间铜钱引出成链，垂饰分三组。Lolo。&quot;（Lessing 藏品清单）&quot;Lo-lo 女用颈饰。银质……&quot;（MLK）中间铜钱上为第五军军长唐氏像，系&quot;护国&quot;纪念币，币值 86 文；另两枚为光绪年间云南省铸，各值 6 文。颈饰下端以量米器、如意及疑似佛手为坠。（据 Per-Olow Leijon）</p>
+          <dl>
+            <dt>类型</dt><dd>首饰</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>silver</dd>
+            <dt>尺寸</dt><dd>Höjd 11,3 cm; Längd 44,5 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1014569">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1014569">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1935.50.3847.jpg" alt="1935.50.3847"></div>
+        <div class="meta">
+          <div class="id">SM14 · 1935.50.3847</div>
+          <h3>银手镯（两端作双手捧链状）</h3>
+          <p class="orig">&quot;Armband av silver. Utan närmare uppgifter om ursprunget.&quot; (MLK)
+
+&quot;Armband av silver. Ändarna formade som två händer som håller i en länk.&quot; (Förteckning över F. Lessings samling.)</p>
+          <p class="zh">&quot;银手镯。来源无更详细记录。&quot;（MLK）&quot;银手镯。两端作双手捧一环之形。&quot;（Lessing 藏品清单）</p>
+          <dl>
+            <dt>类型</dt><dd>首饰</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>metall | silver</dd>
+            <dt>尺寸</dt><dd>Bredd 1 cm; Diameter 6,7 cm</dd>
+            <dt>采集</dt><dd>1933 · H. 3714-3847 insamlade av professor Ferdinand Lessing 1933 i Yunnan och Indochina. (MLK nr</dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1014776">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1014776">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1986.16.0001.jpg" alt="1986.16.0001"></div>
+        <div class="meta">
+          <div class="id">SM15 · 1986.16.0001</div>
+          <h3>苗族女上衣（亮蓝斜纹棉布，直襟）</h3>
+          <p class="orig">Rak klädnad av klarblått, kypertvävt bomullstyg. Jackans högra framstycke är avskuret under ärmhålan. Låg ståndkrage och sned knäppning, Dekorerad i övre delen av vänster framstycke med applikation i svart och turkos samt mönstervävt, rosa band. Ärmarna är dekorerade med mönstervävda band samt fält med svart och rött sammetstyg.</p>
+          <p class="zh">亮蓝斜纹棉布直身衣。右前片于袖窿下裁去，低立领，斜襟；左前片上部以黑、青绿贴布及织花玫红带装饰；两袖饰织花带与黑、红丝绒区块。</p>
+          <dl>
+            <dt>类型</dt><dd>衣</dd>
+            <dt>族属</dt><dd>Miao</dd>
+            <dt>白族关系</dt><dd>other:Miao</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>växtfiber | bomull</dd>
+            <dt>尺寸</dt><dd>Höjd 97 cm; Bredd 137 cm</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 no</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1219630">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1219630">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1986.16.0003.jpg" alt="1986.16.0003"></div>
+        <div class="meta">
+          <div class="id">SM16 · 1986.16.0003</div>
+          <h3>苗族围腰（黑丝绒，平绣花边）</h3>
+          <p class="orig">Förkläde av svart sammet och en bred bård nedtill samt längs kanterna. Den breda nedre bården består av ett plattsömsbroderi med rosa, gult och orange blommor kantat med mönstervävda band. Kantbårderna består av hopsydda mönstervävda band. Förklädets linning är sytt av svart bomulltyg och knytbanden blå och vitprickiga band. Bredden mätt utan knytbanden.</p>
+          <p class="zh">黑丝绒围腰，下缘及两侧均有宽边；下部宽边为平绣（粉、黄、橙花），缘以织花带；侧边由织花带拼缝而成；腰头为黑棉布，系带为蓝白点纹带。宽度未计系带。</p>
+          <dl>
+            <dt>类型</dt><dd>围腰/围裙</dd>
+            <dt>族属</dt><dd>Miao</dd>
+            <dt>白族关系</dt><dd>other:Miao</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>växtfiber | bomull</dd>
+            <dt>尺寸</dt><dd>Höjd 65 cm; Bredd 74 cm</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 no</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1219578">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1219578">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1986.16.0004.jpg" alt="1986.16.0004"></div>
+        <div class="meta">
+          <div class="id">SM17 · 1986.16.0004</div>
+          <h3>苗族头带（挑花纹，附红蓝格布衬）</h3>
+          <p class="orig">En huvudbonad i form av ett avlångt band, med mönster i rosa och grönt sytt i ryateknik. på baksidan ett röd- och blårutigt, glest vävt tyg vars fransade kanter sticker fram. Huvudbonaden är vadderad och i ena kortsidan sitter en lång, vit frans.</p>
+          <p class="zh">长条形头饰，粉、绿纹样以挑花（ryateknik）绣成；背面为红蓝格稀织布，毛边外露；头带内有衬垫，一端饰长白流苏。</p>
+          <dl>
+            <dt>类型</dt><dd>头饰/帽</dd>
+            <dt>族属</dt><dd>Miao</dd>
+            <dt>白族关系</dt><dd>other:Miao</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>syntetfiber | växtfiber | bomull</dd>
+            <dt>尺寸</dt><dd>Höjd 65 cm; Bredd 15 cm</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 no</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1219557">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1219557">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><div class="noimg">无影像</div></div>
+        <div class="meta">
+          <div class="id">SM18 · 1986.16.0005</div>
+          <h3>苗族童帽（拼布，顶部四簇）</h3>
+          <p class="orig">Mössa hopfogad av mindre bitar av bomullstyg och med en styv kärna, två av bitarna är vadderade. Huvudsakligen är bottentyget svart eller vitt och broderade i rosa toner. Högst upp sitter fyra tygtofsar på metallfjädrar.</p>
+          <p class="zh">以小块棉布拼缝之帽，内有硬胎，其中两块有衬垫；地布主要为黑或白，绣粉色系纹样；顶端在金属丝上立四枚布簇。</p>
+          <dl>
+            <dt>类型</dt><dd>头饰/帽</dd>
+            <dt>族属</dt><dd>Miao</dd>
+            <dt>白族关系</dt><dd>other:Miao</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>växtfiber | bomull</dd>
+            <dt>尺寸</dt><dd>Höjd 24 cm; Bredd 25 cm</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>unknown</dd>
+            <dt>评级</dt><dd>C · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1359399">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1359399">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1986.16.0006.jpg" alt="1986.16.0006"></div>
+        <div class="meta">
+          <div class="id">SM19 · 1986.16.0006</div>
+          <h3>苗族腰带（亮绿合成纤维，绣花）</h3>
+          <p class="orig">Bälte sytt av klargrönt syntet. Ändarna är v-formade och broderade med blommor i orange och rosa syntetgarn.</p>
+          <p class="zh">亮绿合成纤维缝制腰带，两端作 V 形，以橙、粉合成线绣花卉。</p>
+          <dl>
+            <dt>类型</dt><dd>腰带</dd>
+            <dt>族属</dt><dd>Miao</dd>
+            <dt>白族关系</dt><dd>other:Miao</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>syntetfiber</dd>
+            <dt>尺寸</dt><dd>Höjd 140 cm; Bredd 5 cm</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1219574">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1219574">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1986.16.0007.jpg" alt="1986.16.0007"></div>
+        <div class="meta">
+          <div class="id">SM20 · 1986.16.0007</div>
+          <h3>苗族腰带（亮蓝棉布端，中部缎带拼缝）</h3>
+          <p class="orig">Bälte vars båda ändar är sydda av klarblått bomullstyg. Mittpartiet består av flera smala, hopsydda satinband i färgerna vitt, rosa och orange. På var sida om dessa ett broderat parti.</p>
+          <p class="zh">腰带两端以亮蓝棉布缝制，中段由数条窄缎带（白、粉、橙）拼缝；两侧各有绣花区块。</p>
+          <dl>
+            <dt>类型</dt><dd>腰带</dd>
+            <dt>族属</dt><dd>Miao</dd>
+            <dt>白族关系</dt><dd>other:Miao</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>växtfiber | bomull | syntetfiber</dd>
+            <dt>尺寸</dt><dd>Höjd 145 cm; Bredd 11 cm</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1219623">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1219623">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1986.16.0008.jpg" alt="1986.16.0008"></div>
+        <div class="meta">
+          <div class="id">SM21 · 1986.16.0008</div>
+          <h3>苗族方形荷包（满绣，附三角坠与流苏）</h3>
+          <p class="orig">En kvadratiskt sydd väska av bomulltyg monterad på hård kärna. På ena sidan blått bomulltyg med maskinbroderi i vit sytråd. Andra sidan täcks av ett tätt plattsömsbroderi i främst rött, rosa, svart och grönt. Över broderiet hänger två tyglager, ett lager vitt enfärgat bomullstyg och ett svart med maskinbroderi. Sidorna är smala och täcks av ett mönstervävt band. Axelbandet av blått bomulltyg med maskinbroderi. Från v</p>
+          <p class="zh">方形棉布包，内置硬胎。一面为蓝棉布地白线机绣；另一面满覆平绣（以红、粉、黑、绿为主）；绣面之上垂两层布，一层白色素棉布、一层黑地机绣；两侧窄，覆织花带；背带为蓝棉布机绣。包底垂三枚衬垫绣三角，每枚下垂三缕流苏。</p>
+          <dl>
+            <dt>类型</dt><dd>包袋</dd>
+            <dt>族属</dt><dd>Miao</dd>
+            <dt>白族关系</dt><dd>other:Miao</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>växtfiber | bomull</dd>
+            <dt>尺寸</dt><dd>Höjd 21 cm; Bredd 23 cm</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 no</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1219561">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1219561">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1986.16.0009.jpg" alt="1986.16.0009"></div>
+        <div class="meta">
+          <div class="id">SM22 · 1986.16.0009</div>
+          <h3>苗族扁包（粗条纹棉布，十字绣）</h3>
+          <p class="orig">Platt väska av grovt, randigt bomullstyg. Framsidan dekorerad med ett korsstygnsbroderi i rött, orange, grönt och svart. Väskan är kantad med blått bomullsband och har ett axelrem av vävt, randigt bomullsband i samma fäger som broderiet. Locket är dekorerat med mönstervävda band.</p>
+          <p class="zh">粗条纹棉布扁包，正面饰红、橙、绿、黑十字绣；包缘以蓝棉布带包边，肩带为与绣色相同的织纹条纹棉带；盖部饰织花带。</p>
+          <dl>
+            <dt>类型</dt><dd>包袋</dd>
+            <dt>族属</dt><dd>Miao</dd>
+            <dt>白族关系</dt><dd>other:Miao</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>växtfiber | bomull</dd>
+            <dt>尺寸</dt><dd>Höjd 37 cm; Bredd 36 cm</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1219570">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1219570">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/1986.16.0011.jpg" alt="1986.16.0011"></div>
+        <div class="meta">
+          <div class="id">SM23 · 1986.16.0011</div>
+          <h3>苗族小荷包（绣花，拉链口）</h3>
+          <p class="orig">En liten pung, på framsidan broderat blommotiv i orange och rött och på baksidan ett maskinbroderi med vit sytråd. Börsen stängs med dragkjedja. Monterad på en styv kärna.</p>
+          <p class="zh">小荷包，正面绣橙、红花纹，背面为白线机绣；拉链封口，内置硬胎。</p>
+          <dl>
+            <dt>类型</dt><dd>包袋</dd>
+            <dt>族属</dt><dd>Miao</dd>
+            <dt>白族关系</dt><dd>other:Miao</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>växtfiber | bomull</dd>
+            <dt>尺寸</dt><dd>Höjd 11 cm; Bredd 15 cm</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.etnografiskamuseet.se/object/1219601">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-EM/objekt/1219601">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/2012.02.0001.jpg" alt="2012.02.0001"></div>
+        <div class="meta">
+          <div class="id">SM24 · 2012.02.0001</div>
+          <h3>白族扎染方巾（靛蓝，新型）</h3>
+          <p class="orig">Ny typ av batik producerat av Baifolket i Yunnanprovinsen. Indigofärgad.</p>
+          <p class="zh">&quot;云南省白族所制新型扎染（batik）。靛蓝染色。&quot;</p>
+          <dl>
+            <dt>类型</dt><dd>织物</dd>
+            <dt>族属</dt><dd>Bai</dd>
+            <dt>白族关系</dt><dd>direct</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd></dd>
+            <dt>尺寸</dt><dd>未标</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>A · 净新 no</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.varldskulturmuseet.se/object/2403125">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-VKM/objekt/2403125">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="images/2012.02.0002.jpg" alt="2012.02.0002"></div>
+        <div class="meta">
+          <div class="id">SM25 · 2012.02.0002</div>
+          <h3>白族扎染方巾（靛蓝，新型，第二件）</h3>
+          <p class="orig">Ny typ av batik producerad av Baifolket i Yunnanprovinsen. Indigofärgad</p>
+          <p class="zh">&quot;云南省白族所制新型扎染（batik）。靛蓝染色。&quot;</p>
+          <dl>
+            <dt>类型</dt><dd>织物</dd>
+            <dt>族属</dt><dd>Bai</dd>
+            <dt>白族关系</dt><dd>direct</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd></dd>
+            <dt>尺寸</dt><dd>未标</dd>
+            <dt>采集</dt><dd>未标 · </dd>
+            <dt>许可</dt><dd>Erkännande</dd>
+            <dt>评级</dt><dd>A · 净新 no</dd>
+          </dl>
+          <p class="links"><a href="https://samlingar.varldskulturmuseet.se/object/2403126">馆方页面</a>
+             <a href="http://kulturarvsdata.se/SMVK-VKM/objekt/2403126">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><div class="noimg">无影像</div></div>
+        <div class="meta">
+          <div class="id">WM01 · WM-77404</div>
+          <h3>彝族银手镯（一对，云南）</h3>
+          <p class="orig"></p>
+          <p class="zh">无题注文字（馆方仅有着录字段）。器类归入「臂、腕、手、指之服饰与装饰—手镯」。</p>
+          <dl>
+            <dt>类型</dt><dd>首饰</dd>
+            <dt>族属</dt><dd>Yi</dd>
+            <dt>白族关系</dt><dd>other:Yi</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>zilver</dd>
+            <dt>尺寸</dt><dd>h 1 x diam 8,7 cm gewicht 73 gram</dd>
+            <dt>采集</dt><dd>未标 · Collectie Wereldmuseum Rotterdam.</dd>
+            <dt>许可</dt><dd>unknown</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://collectie.wereldmuseum.nl/en/records/obj_1205935">馆方页面</a>
+             <a href="https://hdl.handle.net/20.500.11840/1205935">K-samsök</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><div class="noimg">无影像</div></div>
+        <div class="meta">
+          <div class="id">WM02 · WM-77405</div>
+          <h3>银手镯（云南）</h3>
+          <p class="orig"></p>
+          <p class="zh">无题注文字（馆方仅有着录字段）。著录参引 Cutsem, A. van,《A World of Bracelets》第 206 页。</p>
+          <dl>
+            <dt>类型</dt><dd>首饰</dd>
+            <dt>族属</dt><dd>未注</dd>
+            <dt>白族关系</dt><dd>unknown</dd>
+            <dt>地区</dt><dd>Yunnan</dd>
+            <dt>材质</dt><dd>zilver</dd>
+            <dt>尺寸</dt><dd>diam 7 x br 1,6 x d 2,9 cm gewicht 130 gram</dd>
+            <dt>采集</dt><dd>未标 · Collectie Wereldmuseum Rotterdam.</dd>
+            <dt>许可</dt><dd>unknown</dd>
+            <dt>评级</dt><dd>B · 净新 yes</dd>
+          </dl>
+          <p class="links"><a href="https://collectie.wereldmuseum.nl/en/records/obj_1205936">馆方页面</a>
+             <a href="https://hdl.handle.net/20.500.11840/1205936">K-samsök</a></p>
+        </div>
+      </article></div>
+
+<h2>阻断清单</h2>
+<div class="scroll"><table>
+<thead><tr><th>机构</th><th>状态码</th><th>原因</th></tr></thead>
+<tbody><tr><td data-l="机构">Horniman Museum and Gardens</td><td class=code data-l="状态码">500</td><td data-l="原因">服务端 500（其 CMS 把 /collections/ 重定向到 project 页）</td></tr><tr><td data-l="机构">Rautenstrauch-Joest-Museum</td><td class=code data-l="状态码">0</td><td data-l="原因">域名 NXDOMAIN／无响应</td></tr><tr><td data-l="机构">Smithsonian NMNH</td><td class=code data-l="状态码">403</td><td data-l="原因">WAF 403</td></tr><tr><td data-l="机构">Peabody Museum (Harvard)</td><td class=code data-l="状态码">403</td><td data-l="原因">403</td></tr><tr><td data-l="机构">Brooklyn Museum</td><td class=code data-l="状态码">429</td><td data-l="原因">限流 429</td></tr><tr><td data-l="机构">Auckland War Memorial Museum</td><td class=code data-l="状态码">403</td><td data-l="原因">403</td></tr><tr><td data-l="机构">Museum of New Zealand Te Papa Tongarewa</td><td class=code data-l="状态码">200</td><td data-l="原因">页面可开但结果为纯 JS 渲染，静态 HTML 中 0 条记录</td></tr><tr><td data-l="机构">Pitt Rivers Museum</td><td class=code data-l="状态码">200</td><td data-l="原因">无公开对象库接口，仅站内全文检索表单；两个库域名 NXDOMAIN</td></tr></tbody></table></div>
+</div></body></html>

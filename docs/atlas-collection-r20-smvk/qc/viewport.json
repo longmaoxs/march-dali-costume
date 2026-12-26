@@ -1,0 +1,28 @@
+[
+ {
+  "viewport": "1280",
+  "width": 1280,
+  "height": 900,
+  "scrollW": 1280,
+  "clientW": 1280,
+  "scrollH": 8777,
+  "cards": 27,
+  "broken": 0,
+  "imgs": 21,
+  "no_h_overflow": true,
+  "shot": "report-1280.png"
+ },
+ {
+  "viewport": "390",
+  "width": 390,
+  "height": 844,
+  "scrollW": 390,
+  "clientW": 390,
+  "scrollH": 27390,
+  "cards": 27,
+  "broken": 0,
+  "imgs": 21,
+  "no_h_overflow": true,
+  "shot": "report-390.png"
+ }
+]

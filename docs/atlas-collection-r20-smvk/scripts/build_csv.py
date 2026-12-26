@@ -237,10 +237,17 @@ def main():
         rec = json.load(open(fn))
         imgs = rec.get("images") or []
         if imgs and imgs[0].get("href"):
+            from urllib.parse import quote
             base = ("https://samlingar.etnografiskamuseet.se"
                     if r["institution_code"] == "EM"
                     else "https://samlingar.varldskulturmuseet.se")
-            r["image_url"] = base + imgs[0]["href"]
+            r["image_url"] = base + "/api/blob?href=" + quote(imgs[0]["href"], safe="")
+            for d in imgs[0].get("downloads") or []:
+                if d.get("label") == "Tumnagelbild":
+                    r["thumb_url"] = base + "/api/blob?href=" + quote(d["href"], safe="")
+                    break
+            else:
+                r["thumb_url"] = r["image_url"]
 
     zhs = {k: v for k, v in ZH.items()}
     for r in rows:
