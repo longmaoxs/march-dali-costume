@@ -1,0 +1,9 @@
+{
+ "files": 17,
+ "rows": 1340,
+ "sha256": 1259,
+ "dhash": 1191,
+ "scope": "atlas-index-v2b 全部历史 evidence.csv（排除本轮 r21-lemo）",
+ "captured_at": "2026-12-26",
+ "note": "本轮启动时基线；净新判定以 sha256 全等＋dhash 汉明距≤6 为近重复阈值"
+}
