@@ -1,0 +1,15 @@
+county,town,village,cells,filled,filled_level,no_source,images,record_ids,branch,note
+洱源县,茈碧湖镇,梨园村,12,0,,12,0,,eryuan,本轮无影像
+洱源县,凤羽镇,凤翔村,12,3,village,9,4,R20-002;R20-004;R20-005;R20-010,eryuan-fengyu,村籍与场合均有原文
+洱源县,凤羽镇,起凤村,11,1,village,10,1,R20-022,eryuan-fengyu,村籍与场合均有原文
+洱源县,茈碧湖镇,松鹤村,10,1,site,9,2,R20-017;R20-018,eryuan,站点级：会场在村内，队伍来源未注
+洱源县,凤羽镇,佛堂村,12,0,,12,0,,eryuan-fengyu,本轮无影像
+洱源县,邓川镇,中和村,11,0,,11,0,,eryuan-dengchuan,本轮无影像
+洱源县,邓川镇,沙坝街（集市）,11,0,,11,0,,eryuan-dengchuan,本轮无影像
+洱源县,右所镇,团结村（城西组）,11,1,town,10,3,R20-014;R20-015;R20-016,eryuan-dengchuan,同镇站点级（西湖），三帧两格共用
+洱源县,右所镇,幸福村（西河埂）,10,1,town,9,3,R20-014;R20-015;R20-016,eryuan-dengchuan,同镇站点级（西湖），三帧两格共用
+洱源县,西山乡,腊坪村,11,0,,11,0,,eryuan-laping,本轮无影像
+洱源县,炼铁乡,茄叶村,12,0,,12,0,,eryuan,本轮无影像
+洱源县,洱源县（未注乡镇）,未注（县境）,0,0,county/town,0,1,R20-001,eryuan,不入村格：原文只到县境
+洱源县,凤羽镇,未注（镇域）,0,0,county/town,0,3,R20-007;R20-008;R20-012,eryuan-fengyu,不入村格：原文只到镇
+洱源县,右所镇,未注（西湖六村七岛）,0,0,county/town,0,3,R20-014;R20-015;R20-016,eryuan-dengchuan,不入村格：站点级，供团结村/幸福村两格共用

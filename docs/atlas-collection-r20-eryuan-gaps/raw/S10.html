@@ -1,0 +1,238 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	
+    <title>老集市焕发新活力 烟火气里鼓起增收“钱袋子”_大理日报社数字报刊平台</title>
+
+    <link rel="stylesheet" href="../../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../assets/css/css.css">
+    <script src="../../assets/js/jquery.min.js"></script>
+    <script src="../../assets/js/li.js"></script>
+    <script src="../../assets/bootstrap/js/bootstrap.min.js"></script>
+	<link rel="stylesheet" href="../../assets/css/calendar.css" />
+	<script src="../../assets/js/calendar.js"></script>
+	<script type="text/javascript">
+	<meta name="keywords" content="大理日报,大理新闻,大理资讯" />
+
+//提交表单
+function per_submit()
+{
+  var flag = true;
+  
+  //("content="+form1.contentKey.value);
+  if(form1.contentKey.value==""){
+  	return;
+  }
+  if( flag == true ) 
+  {
+  	document.form1.submit(); 
+  	result_list.innerHTML="正在进行检索，请耐心等待结果...";
+  } 
+}
+
+</script>
+<!--	<script type="text/javascript">
+	if(/AppleWebKit.*Mobile/i.test(navigator.userAgent) || (/MIDP|SymbianOS|NOKIA|SAMSUNG|LG|NEC|TCL|Alcatel|BIRD|DBTEL|Dopod|PHILIPS|HAIER|LENOVO|MOT-|Nokia|SonyEricsson|SIE-|Amoi|ZTE/.test(navigator.userAgent))){
+		  if(window.location.href.indexOf("?vp-fm")<0){
+			try{
+			  if(/Android|Windows Phone|webOS|iPhone|iPod|BlackBerry|iPad/i.test(navigator.userAgent)){
+				  var pcurl = window.location.pathname;
+				  var padurl = pcurl.replace('https://dalidaily.dlzrm.cn/','https://dalidaily.dlzrm.cn/pad');
+				  window.location.href=padurl;
+				}
+			}catch(e){}
+		}
+	}
+	var _hmt = _hmt || [];
+	</script>-->
+</head>
+<body>
+    <div class="top">
+        <div class="container">
+            <a href="http://www.dalidaily.com" target="_blank"><img src="../../img/logo.png" /></a>
+
+            <p class="text-right"><span>国内统一刊号：CN53-0011 </span><span>大理日报社出版</span><span>权威性·影响力·责任感</span></p>
+        </div>
+    </div>
+    <div class="container">
+        <div class="center clearfix" style="">
+            <div class="left-btn">
+                <ul>
+                    <li>
+					<a class="r-btn btn-bg" id="candler"><i></i>日<br />历</a>
+					<div class="time-control" style="display:none;">
+									<div class="time-control-title text-center" >按日期查询</div>
+									<!--日历 begin-->
+									<div class="data_box" id="data_box" style="z-index:10000;">
+										<table cellspacing="0" cellpadding="0" style="background-color:#fff;width:213px;">
+											<tbody>
+												<tr>
+													<td>
+														<!--<img src="pre_year.gif" id="pre_y" onclick="changeY(-1);">-->
+														<span class="mr15 ft18 pointer" class="ft18" onclick="changeY(-1);">‹</span>
+														<!--<img id="pre_m" src="pre_month.gif">-->
+													</td>
+													<td>
+														<table cellspacing="0" cellpadding="0">
+															<tbody>
+																<tr>
+																	<td>
+																		<select id="year_box" onchange="changeDate();">
+																			<script type="text/javascript">
+																				yearList();
+																			</script>
+																	</td>
+																	<td align="center"><span class="ft18 ml15 pointer" onclick="changeY(1);">›</span></td>
+																	<td align="center"><span style="margin-right: 10px;" class="ft18 pointer" onclick="changeMn(-1);">‹</span></td>
+																</tr>
+															</tbody>
+														</table>
+													</td>
+													<td>
+														<table cellspacing="0" cellpadding="0">
+															<tbody>
+																<tr>
+																	<td>
+																		<select id="month_box" onchange="changeDate();">
+																			<script type="text/javascript">
+																				monthList();
+																			</script>
+																	</td>
+																</tr>
+															</tbody>
+														</table>
+													</td>
+													<td>
+														<span class="ft18 pointer" onClick="changeMn(1);">›</span>
+
+													</td>
+												</tr>
+											</tbody>
+										</table>
+										<table cellspacing="0" cellpadding="0" class="data_table" id="data_table">
+											<thead>
+												<tr>
+													<th>日</th>
+													<th>一</th>
+													<th>二</th>
+													<th>三</th>
+													<th>四</th>
+													<th>五</th>
+													<th>六</th>
+												</tr>
+											</thead>
+											<tbody>
+												<script type="text/javascript">
+													tdlist();
+													loadCalendar();
+												</script>
+											</tbody>
+										</table>
+									</div>
+									<!--日历 end-->
+								</div>
+					</li>
+                    <li><a href="#" class="t-btn btn-bg" id="goPrePeriod"><i></i>上<br />一<br />期</a></li>
+                    <li><a href="#" class="b-btn btn-bg" id="goNextPeriod">下<br />一<br />期<i></i></a></li>
+                </ul>
+            </div>
+            <div class="right-btn">
+			
+			<li><a class="f-btn" href="https://dalidaily.dlzrm.cn/202609/08/node_2.html"><i></i>返<br />回</a></li>
+						<ul>
+                    <li><a href="https://dalidaily.dlzrm.cn/202609/08/node_1.html" class="t-btn"><i></i>上<br />一<br />版</a></li>
+                    <li><a href="https://dalidaily.dlzrm.cn/202609/08/node_3.html" class="b-btn">下<br />一<br />版<i></i></a></li>
+               </ul>
+
+            </div>
+            <div class="col-md-6" style="width:47%;">
+				<form name="form1" id="f1" action="https://searchszb.dlzrm.cn/founder/SearchServlet.do" method="POST" style="margin:0px; padding:0px" target="_blank">
+					<div class="clearfix">
+						<div class="cb-text">	
+							
+							<span id="paperdate">2026年09月08日</span>
+
+							<span style="margin:0;"><input type="text" name="content" class="form-control" id="contentKey" placeholder=""></span>
+							<input type="hidden" name="siteID" value="1">
+							<input type="hidden" name="paperID" value="1">
+						</div>
+						<div class="cx-btn">
+							<a onClick="javascript:per_submit()"><img src="../../img/cx-btn.png" /></a>
+						</div>
+					</div>
+				</form>
+				
+                <div class="newspaper-pic" style="position: relative;">
+                       <img class="preview" src="https://dalidaily.dlzrm.cn/202609/08/36ee711b-831a-47db-9a27-3367110c782d.jpg.2" usemap="#PagePicMap" > 
+						<MAP NAME="PagePicMap"><Area coords="22.9718892,67.6946325,332.0481944,67.6946325,332.0481944,216.1860825,22.9718892,216.1860825" shape="polygon" href="content_84229.html"><Area coords="344.578312,67.6946325,497.0281108,67.6946325,497.0281108,199.80834750000002,344.578312,199.80834750000002" shape="polygon" href="content_84230.html"><Area coords="344.578312,210.72684,497.0281108,210.72684,497.0281108,390.88191,344.578312,390.88191" shape="polygon" href="content_84231.html"><Area coords="22.9718892,228.19642499999998,332.0481944,228.19642499999998,332.0481944,347.207955,22.9718892,347.207955" shape="polygon" href="content_84232.html"><Area coords="264.1767076,470.58688499999994,326.82731119999994,470.58688499999994,326.82731119999994,428.00477250000006,264.1767076,428.00477250000006,255.82329239999999,364.67754,27.1485968,364.67754,27.1485968,536.0978175,255.82329239999999,536.0978175" shape="polygon" href="content_84233.html"><Area coords="349.7991952,431.2803225,492.8514032,431.2803225,492.8514032,627.8131275,349.7991952,627.8131275" shape="polygon" href="content_84234.html"><Area coords="22.9718892,552.4755525,332.0481944,552.4755525,332.0481944,634.3642199999999,22.9718892,634.3642199999999" shape="polygon" href="content_84235.html"></MAP>
+						<div id="popupid" style="position:absolute;top:2.496px;left:221.55px;z-index:10;display:none;" class="popbox"></div>
+                </div>
+
+            </div>
+            <div class="col-md-6" style="width:53%; padding-right:0;">
+                <div class="ewm text-right" style="height:120px">
+				  
+                    <!--<span><img src="../../img/wx.jpg" /></span>
+                    <span><img src="../../img/khd.jpg" /></span>-->
+                </div>
+                <div class="row mt40">
+				
+					<div class="detail" style="height: 700px;overflow-y: scroll;margin-right:20px;">
+                        <div class="detail-art">
+                            <div class="totalTitle">
+                                <p class="introtitle text-center" id="PreTitle">洱源县邓川镇中和村——</p>
+                                <h2 id="Title" class="art-title text-center">老集市焕发新活力 烟火气里鼓起增收“钱袋子”</h2>
+                                <p class="subtitle text-center" id="SubTitle"></p>
+                            </div>
+
+                            <div class="attachment" align="center" style="background-color: #eee;">
+                                <!--高级资源列表-->
+                            </div>
+                            <div id="ozoom" style="zoom:100%;" class="content">
+						<founder-content>
+							<!--enpcontent--><html>
+ <head></head>
+ <body>
+  <p> □ 通讯员 王滟 周云深</p>
+  <p> 每逢周三，洱源县邓川镇中和村沙坝街热闹非凡。十里八乡的群众如约前来赶街，集市厅棚之下各类饭店、小吃摊有序布设，锅气升腾、人声鼎沸。这个传统的乡村集市，凭借地道的白族美食，成为远近闻名的打卡地。</p>
+  <p> 清晨天刚蒙蒙亮，沙坝街集市烟火渐浓，农特产品、日用百货、本土手工艺品依次摆放开来。集市里最亮眼的，便是连片设在厅棚内的餐饮摊位，每到赶街日，这里总是挤满了人，各家餐饮商户都得全员上阵。生皮、油粉、酸辣鱼、薄荷炸排骨、各式白族小炒、特色腌制品琳琅满目。菜肴食材新鲜、口味地道、价格实惠亲民，这是吸引八方食客慕名而来的重要原因。</p>
+  <p> “我是从去年开始过来摆摊的，主要是卖生皮、酸辣鱼、各类白族小炒，外地人来得比较多，生意很好。”右所农家饭店的刘绍仙介绍道。</p>
+  <p> 随着抖音、快手等短视频平台的传播，越来越多的外地游客奔赴至此，与本地村民围坐一桌，体验赶街就餐独有的乡土乐趣。不少人吃完午饭后，继续在集市上选购特色小吃、时令蔬菜以及农户自产的各类农特产品。鲜活的赶集场景被大家拍摄分享，沙坝街逐渐走红，成为热门网红打卡点。</p>
+  <p> “我们是从广东来的，听说这边的东西挺好吃的，过来感受一下，试一试。”专程远道而来的广东游客欧阳说道。</p>
+  <p> 沙坝街的变化，离不开硬件设施的提档升级。2023年起，洱源县国有资产投资集团有限责任公司接管沙坝街进行运营管理，先后实施邓川镇商贸中心建设项目、沙坝市场旅游特色产品集市提升改造项目，总投资812万元，完成市场房屋改造加固、道路硬化、绿化提升、公厕翻新、污水管网铺设，同步配齐路灯、监控摄像头等基础设施。</p>
+  <p> “自项目改造完成后，市场环境得到显著提升，吸引了大量商户入驻，餐饮商户从7家发展到15家。”洱源县国有资产投资集团有限责任公司市场部负责人杨照涛介绍。</p>
+  <p> 硬件基础夯实之后，洱源县国有资产投资集团有限责任公司持续做细做实运营服务。聚焦集市秩序维护、食品安全提醒、环境卫生保洁、交通疏导等重点环节，引导摊贩规范经营，常态化开展垃圾清运、污水处置，在最大限度保留集市原汁原味烟火气息的同时，守牢安全卫生底线。集市的火爆，还带动周边小吃、本土农特产品同步热销，不少本地农户把自家的农产品带到集市售卖，餐饮摊主也借助集市拓宽了增收渠道，老集市成为带动群众增收致富的重要平台。</p>
+ </body>
+</html><!--/enpcontent--><!--enpproperty <date>2026-09-08 00:00:00:0</date><author></author><subtitle></subtitle><introtitle>洱源县邓川镇中和村——</introtitle><keyword></keyword><paperarticleid>84232</paperarticleid><channel>1</channel><nodeid>0</nodeid><nodename></nodename><url>https://dalidaily.dlzrm.cn/202609/08/content_84232.html</url><urlpad>https://dalidaily.dlzrm.cn/pad/202609/08/content_84232.html</urlpad><siteid>1</siteid><paperid>1</paperid><papername>大理日报</papername><title>老集市焕发新活力 烟火气里鼓起增收“钱袋子”</title><liability></liability>/enpproperty-->
+						</founder-content>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+		
+		
+        <div class="footer">
+            <p>Copyright 大理日报数字报刊<span>|</span>所有内容为大理日报社版权所有.未经授权不得复制转载或建立镜像<script type="text/javascript">var cnzz_protocol = (("https:" == document.location.protocol) ? "https://" : "http://");document.write(unescape("%3Cspan style='float:right' id='cnzz_stat_icon_741473'%3E%3C/span%3E%3Cscript src='" + cnzz_protocol + "s6.cnzz.com/stat.php%3Fid%3D741473%26show%3Dpic' type='text/javascript'%3E%3C/script%3E"));</script></p>
+        </div>
+    </div>
+	
+	
+	
+	<script>
+	
+		$("#candler").click(function(){
+		     //(1111)
+			 $(".time-control").toggle();
+		});
+	</script>	
+	<script src="../../assets/js/index.js" type="text/javascript" charset="utf-8"></script>
+</div>
+</body>
+
+</html>

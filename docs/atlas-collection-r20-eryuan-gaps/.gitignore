@@ -1,0 +1,5 @@
+# 只保留来源页快照（HTML / imgs.json / url）供复核与复跑；
+# 候选原图体积大且含被判重的帧，不入库；入册 14 帧见 report/full。
+raw/*/
+raw/c01.jpg
+__pycache__/

@@ -1,0 +1,25 @@
+cand_id,family_id,locality,occasion,pixel_size,near_distance,admitted,exclude_reason,record_id,sha_dhash
+R20-01,S01,洱源县洱源县（未注乡镇）未注（县境）,栽秧会/开秧门,1080x720,18,yes,,R20-001,ffb75b8dd54f4fcc
+R20-02,S02,洱源县凤羽镇凤翔村,劳作/工艺（编织缝纫）,1080x643,17,yes,,R20-002,cd47576b2d99692c
+R20-03,S02,洱源县凤羽镇凤翔村,日常,1080x602,0,no,dhash 全等，库内已有同图：AC15-5cb1000fa2c9（atlas-collection-r15-age-ceremony，https://m.sohu.com/a/815367269_121106902）,R20-003,9d9d8db51b292d67
+R20-04,S02,洱源县凤羽镇凤翔村,日常,1080x533,18,yes,,R20-004,b4b437378f87a766
+R20-05,S02,洱源县凤羽镇凤翔村,其他明注（头饰·凤凰帽）,1080x624,18,yes,,R20-005,ddd99999dfebb9b1
+R20-06,S02,洱源县凤羽镇凤翔村,日常,1080x508,0,no,dhash 全等，库内已有同图：AC15-693762cba138（atlas-collection-r15-age-ceremony，https://m.sohu.com/a/815367269_121106902）,R20-006,8796ad8d8d243651
+R20-07,S02,洱源县凤羽镇未注（镇域）,其他明注（头饰部件）,1080x592,14,yes,,R20-007,b2b27696933383c3
+R20-08,S02,洱源县凤羽镇未注（镇域）,其他明注（头饰部件）,1080x769,14,yes,,R20-008,c4c6465f1b594b79
+R20-09,S02,洱源县凤羽镇未注（镇域）,劳作/工艺（刺绣成品）,1080x536,0,no,dhash 全等，库内已有同图：AC15-748a33568316（atlas-collection-r15-age-ceremony，https://m.sohu.com/a/815367269_121106902）,R20-009,1c6466c5cd59506c
+R20-10,S02,洱源县凤羽镇凤翔村,劳作/工艺（缝纫）,1080x492,19,yes,,R20-010,ac4c42abf0b6b676
+R20-11,S02,洱源县凤羽镇未注（镇域）,日常,1080x551,0,no,dhash 全等，库内已有同图：AC15-86980822d76f（atlas-collection-r15-age-ceremony，https://m.sohu.com/a/815367269_121106902）,R20-011,151055078e694d4d
+R20-12,S02,洱源县凤羽镇未注（镇域）,劳作/工艺（田间）,1080x519,19,yes,,R20-012,492c9820c8d12160
+R20-13,S02,洱源县凤羽镇未注（镇域）,劳作/工艺（田间行走）,1080x543,0,no,dhash 全等，库内已有同图：AC15-9ad80d6c139b（atlas-collection-r15-age-ceremony，https://m.sohu.com/a/815367269_121106902）,R20-013,4b6ce6a321a69292
+R20-14,S03,洱源县右所镇未注（西湖六村七岛）,火把节,668x535,17,yes,,R20-014,debc5a929293c59e
+R20-15,S03,洱源县右所镇未注（西湖六村七岛）,火把节,591x637,18,yes,,R20-015,5daded59688c1686
+R20-16,S03,洱源县右所镇未注（西湖六村七岛）,火把节（水上巡游）,614x495,16,yes,,R20-016,3f23c94a69295959
+R20-17,S06,洱源县茈碧湖镇松鹤村（会场）,其他节庆（梅花文化季巡游）,640x484,15,yes,,R20-017,3f3fb59e9e1b4d0f
+R20-18,S06,洱源县茈碧湖镇松鹤村（会场）,表演/舞台（走秀）,640x480,18,yes,,R20-018,03076767efdd9d26
+R20-19,S08,洱源县凤羽镇起凤村,栽秧会/开秧门,864x486,0,no,dhash 全等，库内已有同图：AC9-b7c3388ab1881f23-f07b5b（atlas-collection-round9，http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/206026928848324608）,R20-019,6541c6ca2bd3e1fd
+R20-20,S08,洱源县凤羽镇起凤村,栽秧会/开秧门（受访者）,864x486,0,no,dhash 全等，库内已有同图：AC9-39148c6344dea8b3-f07b5b（atlas-collection-round9，http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/206026928848324608）,R20-020,c859585917273676
+R20-21,S08,洱源县凤羽镇起凤村,劳作/工艺（插秧）,865x577,0,no,dhash 全等，库内已有同图：AC9-2c8618384e7f26cf-f07b5b（atlas-collection-round9，http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/206026928848324608）,R20-021,2f9d852a3a3a5a32
+R20-22,S08,洱源县凤羽镇起凤村,栽秧会/开秧门（起旗仪式）,865x577,1,yes,,R20-022,7326a4aaaea5e0bf
+R20-23,S08,洱源县凤羽镇起凤村,劳作/工艺（运秧）,865x577,0,no,dhash 全等，库内已有同图：AC9-7a3968181011bf9f-f07b5b（atlas-collection-round9，http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/206026928848324608）,R20-023,4737b593b99bc34b
+R20-24,S08,洱源县凤羽镇起凤村,表演/舞台,865x577,0,no,dhash 全等，库内已有同图：AC9-f979f0581b2b4edd-f07b5b（atlas-collection-round9，http://www.eryuan.gov.cn/eyxrmzf/c102744/pc/content/206026928848324608）,R20-024,76be369595eeec8a
