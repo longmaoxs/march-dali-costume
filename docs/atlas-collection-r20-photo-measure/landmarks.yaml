@@ -1,0 +1,533 @@
+# R20 照片比例测量 · 唯一人工输入
+# 每个像素坐标都是判读结果；改一处重跑 tools/measure.py 即得新表与新叠图。
+# refs: 参照物（kind 见 method.md §二；cm 为区间；u_ref 相对不确定度）
+# measures: 目标（part 见 method.md §七；u_proj/u_lens/u_depth 按 §四 取值）
+# 坐标一律为原图像素坐标 (x, y)；线段写作 [x1, y1, x2, y2]。
+schema: r20-photo-measure/1
+
+photos:
+
+  E-P019:
+    branch: heqing-dianbei
+    title: 甸北头饰正面近景（裁切自街头照）
+    file: 01-evidence/photos/heqing-dianbei/p05-head-detail.jpg
+    grade: C
+    angle: 正面
+    distance: close
+    occlusion: 0.0
+    refs:
+      IPD:
+        rid: R-IPD-019
+        kind: R-A
+        obj: 瞳距（左右瞳孔中心）
+        pts: [325, 372, 500, 372]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 成年女性瞳距先验 60–65 mm；本库自设常数，非引用某次测量
+    measures:
+      - mid: M001
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [112, 210, 880, 210]
+        u_proj: 0.03
+        u_lens: 0.05
+        u_depth: 0.08
+        pose: 正面平视
+        note: 取帽体最宽水平层 y=210，两端均为帽体自身轮廓；红色下摆左端另达 x≈96（该层右侧被手遮挡，不计）。帽体在面部平面之后约 8–10 cm，已计入 u_depth。
+
+  E-P012:
+    branch: heqing-dianbei
+    title: 甸北少女正面全身（白衬衫＋黑领褂＋银链流苏＋绣花围裙）
+    file: 01-evidence/photos/heqing-dianbei/p06-front-full.jpg
+    grade: C
+    angle: 正面
+    distance: full
+    occlusion: 0.05
+    refs:
+      IPD:
+        rid: R-IPD-012
+        kind: R-A
+        obj: 瞳距
+        pts: [242, 296, 298, 292]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019；该图人脸仅 56 px 瞳距，判读误差占比偏高
+    measures:
+      - mid: M002
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [208, 240, 388, 240]
+        u_proj: 0.03
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 正面平视
+        note: 帽体最宽层 y=240；两臂上举未遮挡帽体。
+      - mid: M003
+        part: 袖长
+        ref: IPD
+        tgt_px: [392, 400, 378, 688]
+        u_proj: 0.04
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 正面，右臂自然下垂
+        note: 肩缝（领褂外缘）=392,400；袖口下缘=378,688。手臂未与躯干分离，肩点按领褂外缘推定，已并入误差。
+
+  E-P013:
+    branch: heqing-dianbei
+    title: 甸北少女正面半身（日常街景）
+    file: 01-evidence/photos/heqing-dianbei/p05-front-street.jpg
+    grade: C
+    angle: 正面
+    distance: half
+    occlusion: 0.1
+    refs:
+      IPD:
+        rid: R-IPD-013
+        kind: R-A
+        obj: 瞳距
+        pts: [272, 213, 320, 212]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019；人脸 48 px 瞳距，为可读下限
+    measures:
+      - mid: M004
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [196, 158, 352, 158]
+        u_proj: 0.03
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 正面平视
+        note: 帽体最宽层 y=158；右手抬起未触帽。
+      - mid: M005
+        part: 袖长
+        ref: IPD
+        tgt_px: [152, 392, 138, 700]
+        u_proj: 0.05
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 正面，左臂自然下垂
+        note: 肩点取白衬衫外缘 152,392；袖口 138,700。手臂内侧与躯干重叠，肩点有 ±4 px 风险。
+
+  E-P017:
+    branch: heqing-dianbei
+    title: 甸北少女正面坐姿（长凳，全身）
+    file: 01-evidence/photos/heqing-dianbei/p04-front-seated.jpg
+    grade: C
+    angle: 正面
+    distance: full
+    occlusion: 0.1
+    refs:
+      IPD:
+        rid: R-IPD-017
+        kind: R-A
+        obj: 瞳距
+        pts: [327, 521, 368, 518]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019；人物低头，瞳孔纵坐标受睫毛遮挡，判读风险 +1 px
+    measures:
+      - mid: M007
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [205, 480, 400, 480]
+        u_proj: 0.08
+        u_lens: 0.05
+        u_depth: 0.10
+        pose: 正面，低头约 20°
+        note: 帽体最宽层 y=480；低头使帽体投影略大于正视值。
+      - mid: M008
+        part: 袖长
+        ref: IPD
+        tgt_px: [210, 700, 295, 885]
+        u_proj: 0.06
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 正面坐姿，双臂前伸持绣绷
+        note: 肩点 250,690 取领褂外缘；袖口 355,880。前伸手臂存在透视缩短，u_proj 加到 0.06。
+
+  E-P018:
+    branch: heqing-dianbei
+    title: 甸北少女正面蹲姿（全身）
+    file: 01-evidence/photos/heqing-dianbei/p09-front-squat.jpg
+    grade: C
+    angle: 正面
+    distance: full
+    occlusion: 0.15
+    refs:
+      IPD:
+        rid: R-IPD-018
+        kind: R-A
+        obj: 瞳距
+        pts: [287, 290, 325, 287]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019；人脸 38 px 瞳距，接近不可读
+    measures:
+      - mid: M009
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [270, 220, 400, 220]
+        u_proj: 0.10
+        u_lens: 0.05
+        u_depth: 0.10
+        pose: 正面，屈身下蹲、上身前倾
+        note: 帽体最宽层 y=220；上身前倾使帽体投影压扁，只作量级参考。
+
+  E-P045:
+    branch: dali-zhoucheng
+    title: 周城·老年妇女群像（扎染包头）
+    file: 01-evidence/photos/dali-zhoucheng/p03-elderly-group.jpg
+    grade: B
+    angle: 斜侧
+    distance: half
+    occlusion: 0.0
+    refs:
+      IPD:
+        rid: R-IPD-045
+        kind: R-A
+        obj: 瞳距
+        pts: [350, 60, 392, 58]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019；侧脸，瞳距已被透视缩短
+    measures:
+      - mid: M011
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [305, 30, 425, 30]
+        u_proj: 0.12
+        u_lens: 0.05
+        u_depth: 0.10
+        pose: 斜侧（约 30°）
+        note: 中间一位的扎染包头，最宽层 y=30。侧脸瞳距被缩短致比例尺偏小，仅作量级。
+
+  E-P046:
+    branch: dali-zhoucheng
+    title: 周城·老年妇女列队（挑花头巾）
+    file: 01-evidence/photos/dali-zhoucheng/p04-elderly-lineup.jpg
+    grade: B
+    angle: 斜侧
+    distance: full
+    occlusion: 0.0
+    refs:
+      ST:
+        rid: R-ST-046
+        kind: R-E
+        obj: 含头饰身高（列队中段一名全身可见者）
+        pts: [735, 178, 742, 580]
+        cm: [146, 162]
+        u_ref: 0.05
+        grade: C
+        basis: 滇西农村中老年女性含头饰身高先验 146–162 cm；本库自设
+    measures:
+      - mid: M012
+        part: 头帕宽度
+        ref: ST
+        tgt_px: [700, 205, 768, 205]
+        u_proj: 0.06
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 正面站立（远景人物）
+        note: 取列队中段一名全身可见者，头巾最宽层 y=205。人物仅 402 px 高，头顶边界在深色背景下判读有 ±3 px 风险。
+
+  E-P050:
+    branch: yunlong-guanping
+    title: 关坪·刺绣妇女群像（侧面／斜侧）
+    file: 01-evidence/photos/yunlong-guanping/p02-seated-embroidery.jpg
+    grade: B
+    angle: 斜侧
+    distance: half
+    occlusion: 0.0
+    refs:
+      IPD:
+        rid: R-IPD-050
+        kind: R-A
+        obj: 瞳距（左侧第一位）
+        pts: [105, 105, 140, 105]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019；人脸偏小且略侧
+    measures:
+      - mid: M013
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [60, 70, 210, 70]
+        u_proj: 0.08
+        u_lens: 0.05
+        u_depth: 0.08
+        pose: 斜侧坐姿
+        note: 左侧第一位黑包头，最宽层 y=70；逆光下包头外缘柔和，判读 ±3 px。
+
+  E-P052:
+    branch: yunlong-guanping
+    title: 关坪·两妇人正面（包头与领褂）
+    file: 01-evidence/photos/yunlong-guanping/p04-pair-front.jpg
+    grade: B
+    angle: 正面
+    distance: half
+    occlusion: 0.0
+    refs:
+      IPD-L:
+        rid: R-IPD-052L
+        kind: R-A
+        obj: 瞳距（左一位）
+        pts: [185, 120, 225, 118]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019
+      IPD-R:
+        rid: R-IPD-052R
+        kind: R-A
+        obj: 瞳距（右一位）
+        pts: [445, 115, 480, 113]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019
+    measures:
+      - mid: M014
+        part: 头帕宽度
+        ref: IPD-L
+        tgt_px: [105, 85, 288, 85]
+        u_proj: 0.05
+        u_lens: 0.05
+        u_depth: 0.08
+        pose: 正面
+        note: 左一位黑包头，最宽层 y=85。
+      - mid: M015
+        part: 头帕宽度
+        ref: IPD-R
+        tgt_px: [378, 90, 558, 90]
+        u_proj: 0.05
+        u_lens: 0.05
+        u_depth: 0.08
+        pose: 正面
+        note: 右一位黑包头，最宽层 y=90。同图两人独立换算，可作自检。
+
+  E-P058:
+    branch: binchuan
+    title: 宾川·白族新娘服全身（省博展品）
+    file: 01-evidence/photos/binchuan/p01-bride-full.jpg
+    grade: B
+    angle: 正面
+    distance: full
+    occlusion: 0.0
+    refs:
+      ST:
+        rid: R-ST-058
+        kind: R-E
+        obj: 含头饰身高（冠顶至鞋底）
+        pts: [300, 62, 300, 815]
+        cm: [156, 168]
+        u_ref: 0.04
+        grade: C
+        basis: 全身人台，冠顶至鞋底；含冠高约 8–10 cm，故取 156–168
+    measures:
+      - mid: M016
+        part: 围腰高度
+        ref: ST
+        tgt_px: [295, 440, 295, 640]
+        u_proj: 0.04
+        u_lens: 0.03
+        u_depth: 0.03
+        pose: 正面站立，人台平光
+        note: 围腰上缘（与上衣交界）295,440；下摆 295,640。正面平展，遮挡 0。
+      - mid: M017
+        part: 袖长
+        ref: ST
+        tgt_px: [250, 248, 205, 368]
+        u_proj: 0.05
+        u_lens: 0.03
+        u_depth: 0.03
+        pose: 正面站立
+        note: 短袖（及肘）；肩缝 250,248，袖口 205,368。
+      - mid: M018
+        part: 裤脚宽
+        ref: ST
+        tgt_px: [238, 775, 298, 775]
+        u_proj: 0.05
+        u_lens: 0.05
+        u_depth: 0.03
+        pose: 正面站立，双腿并拢
+        note: 左腿裤脚口外缘 238–298（y=775，裤脚口上缘），接近画幅下缘，畸变风险计入 u_lens。
+
+  E-P061:
+    branch: heqing-dianbei
+    title: 甸北·白头巾群体（劳作装，今已少见）
+    file: 01-evidence/photos/heqing-dianbei/p16-labor-white-toupa.jpg
+    grade: B
+    angle: 正面
+    distance: full
+    occlusion: 0.0
+    refs:
+      ST:
+        rid: R-ST-061
+        kind: R-E
+        obj: 含头饰身高（最左一位全身可见者）
+        pts: [150, 215, 150, 545]
+        cm: [146, 162]
+        u_ref: 0.05
+        grade: C
+        basis: 滇西农村中老年女性含头饰身高先验 146–162 cm；本库自设
+    measures:
+      - mid: M019
+        part: 头帕宽度
+        ref: ST
+        tgt_px: [140, 240, 205, 240]
+        u_proj: 0.05
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 正面站立，平视
+        note: 白头巾最宽层 y=240。白色与浅色地砖背景对比弱，端点 ±3 px。
+
+  E-P065:
+    branch: dali-yunnan
+    title: 大理坝区·男子全身（白衣／黑领褂／剪刀口鞋／白包头）
+    file: 01-evidence/photos/dali-yunnan/m01-man-full-front.jpg
+    grade: B
+    angle: 正面
+    distance: full
+    occlusion: 0.0
+    refs:
+      IPD:
+        rid: R-IPD-065
+        kind: R-A
+        obj: 瞳距
+        pts: [505, 285, 549, 283]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019；男性瞳距先验同区间
+    measures:
+      - mid: M020
+        part: 袖长
+        ref: IPD
+        tgt_px: [400, 450, 355, 868]
+        u_proj: 0.04
+        u_lens: 0.05
+        u_depth: 0.08
+        pose: 正面直立，双臂下垂
+        note: 肩点取白衣外缘 400,450；袖口 355,868。深色抠底背景，衣缘对比强。
+      - mid: M021
+        part: 裤脚宽
+        ref: IPD
+        tgt_px: [445, 1300, 520, 1300]
+        u_proj: 0.05
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 正面直立
+        note: 左腿裤脚口 445–520；画面下部接近画幅边缘，畸变风险计入 u_lens。
+
+  E-P066:
+    branch: jianchuan-jinhua
+    title: 剑川金华·新娘（黑包头＋白羊皮披毡）
+    file: 01-evidence/photos/jianchuan-jinhua/j01-bride-sheepskin.jpg
+    grade: B
+    angle: 正面
+    distance: half
+    occlusion: 0.0
+    refs:
+      IPD:
+        rid: R-IPD-066
+        kind: R-A
+        obj: 瞳距
+        pts: [222, 255, 262, 252]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019
+    measures:
+      - mid: M022
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [175, 175, 300, 175]
+        u_proj: 0.04
+        u_lens: 0.05
+        u_depth: 0.08
+        pose: 正面
+        note: 黑平顶头帕最宽层 y=175；与白色披毡对比强。
+      - mid: M023
+        part: 袖长
+        ref: IPD
+        tgt_px: [330, 420, 300, 800]
+        u_proj: 0.05
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 正面直立，右臂自然下垂
+        note: 肩点 330,420 取披毡下露出的白衣外缘；袖口 300,800。披毡部分遮挡肩部，肩点 ±4 px。
+
+  E-P055:
+    branch: yunlong-shandi
+    title: 云龙山地·整理领褂（半身）
+    file: 01-evidence/photos/yunlong-shandi/s03-dressing.jpg
+    grade: B
+    angle: 斜侧
+    distance: half
+    occlusion: 0.0
+    refs:
+      IPD:
+        rid: R-IPD-055
+        kind: R-A
+        obj: 瞳距（右侧立者）
+        pts: [695, 108, 752, 106]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019；人脸约 130 px 宽，瞳距 57 px，属可读区间下缘
+    measures:
+      - mid: M024
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [625, 50, 845, 50]
+        u_proj: 0.05
+        u_lens: 0.05
+        u_depth: 0.08
+        pose: 正面略低
+        note: 右侧立者黑包头最宽层 y=50；背景人群密集，帽缘与背景对比弱。
+      - mid: M025
+        part: 袖长
+        ref: IPD
+        tgt_px: [845, 230, 950, 505]
+        u_proj: 0.06
+        u_lens: 0.05
+        u_depth: 0.06
+        pose: 3/4 侧身，右臂下垂略外展
+        note: 肩点 845,230 取薄荷绿衣袖与领褂交界处；袖口 950,505。左侧另一人手臂入画，遮挡 0。
+
+  E-P037:
+    branch: eryuan-fengyu
+    title: 凤羽·戴凤凰帽妇女半身像
+    file: 01-evidence/photos/eryuan-fengyu/f06-portrait-indoor.jpg
+    grade: B
+    angle: 正面
+    distance: half
+    occlusion: 0.0
+    refs:
+      IPD:
+        rid: R-IPD-037
+        kind: R-A
+        obj: 瞳距
+        pts: [490, 262, 570, 258]
+        cm: [6.0, 6.5]
+        u_ref: 0.05
+        grade: C
+        basis: 同 R-IPD-019；此图瞳距 80 px、面宽 150 px，比值 0.53，落在解剖合理区间（0.42–0.55）
+    measures:
+      - mid: M026
+        part: 头帕宽度
+        ref: IPD
+        tgt_px: [470, 205, 705, 205]
+        u_proj: 0.05
+        u_lens: 0.05
+        u_depth: 0.08
+        pose: 正面
+        note: 凤凰帽（含银饰外缘）最宽层 y=150；两侧银饰外挑计入宽度，与文献口径一致。
