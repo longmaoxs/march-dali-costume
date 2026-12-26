@@ -1784,6 +1784,22 @@ def write_readme(res: dict) -> None:
       f"+ {s['gaps_new_actionable']}（本轮新开）− {to_unreach}（本轮判为不可达、转入另一本账）"
       f"= {s['gaps_actionable']}`。")
     A("")
+    A("### 1.1 县级增减（记录数）")
+    A("")
+    A("| 县/州外桶 | v4 | v5 | 增减 |")
+    A("| --- | ---: | ---: | ---: |")
+    loc = read_csv(OUT / "locations-v5.csv")
+    agg = collections.defaultdict(lambda: [0, 0])
+    for r in loc:
+        cty = r["county"] or "未注"
+        agg[cty][0] += int(r["images_v4"])
+        agg[cty][1] += int(r["images_counted"])
+    for cty, (a, b) in sorted(agg.items(), key=lambda kv: -kv[1][1]):
+        A(f"| {cty} | {a} | {b} | {b - a:+d} |")
+    A("")
+    A("州外桶（桑植、贵州、怒江、海外馆藏等）只到县/片区级，不参与村级分母；"
+      "弥渡、巍山、祥云、永平四县本轮 **一幅未增**，是下一阶段最该去的空白。")
+    A("")
     A("## 2. 清点：44 个目录，25 路产图，19 路不产图")
     A("")
     A("按目录读、不按消息读。逐目录实况在 `inventory-r20.csv`（CSV 数、主账行、空表、自报、实计、差额逐列可查）。")
