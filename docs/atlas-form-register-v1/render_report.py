@@ -193,11 +193,11 @@ HTML = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>五册形制进度表 · 部件×支系矩阵</title><style>%(css)s</style></head><body><div class="wrap">
 <h1>五册形制进度表 · 部件 × 支系矩阵</h1>
-<div class="sub">atlas-form-register-v1（v4.1）｜2026-12-26｜只整理不新采｜净新 0 幅｜strict 0 · publishable 0｜只用 evidence_grade</div>
+<div class="sub">atlas-form-register-v1（v5）｜2026-12-26｜只整理不新采｜净新 0 幅｜strict 0 · publishable 0｜只用 evidence_grade</div>
 <div class="rule"></div>
 <div class="meta"><b>一句话：</b>九支合册 9 行 ＋ 15 个扩支行 ＝ <b>24 行 × 5 部件 ＝ 120 格</b>，其中 <b>%(c_a)s 格可定</b>；
 可定的意思是"这句能引、换个人能复述"，<b>不是 ready（全库 ready 仍为 0）</b>，也<b>不是可画</b>。
-v4 把「可定」的过关条件按**轴型**钉死：14 轴 = 4 量目型（须写清量目名与量法，**可用膝位／踝位等相对参照，不要求 cm**）＋10 枚举型（只须可引结构描述）。重算结果：**掉格 0 格**、**回格 3 格**（鞋履 周城／凤羽／金华，撤部件门槛所致，非新证据）；v4.1 两格裁决：**周城围腰维持可定**、**宾川头帕降「只有名无可核形」**（无缠法／层数结构词，照片是 J3 不是 J1）。全表可定 **25**。第六源周城村志稿 15 句已逐句登记（够格 3／部分 3／不够格 9）。</div>
+v4 把「可定」的过关条件按**轴型**钉死：14 轴 = 4 量目型（须写清量目名与量法，**可用膝位／踝位等相对参照，不要求 cm**）＋10 枚举型（只须可引结构描述）。重算结果：**掉格 0 格**、**回格 3 格**（鞋履 周城／凤羽／金华，撤部件门槛所致，非新证据）；v4.1 两格裁决：**周城围腰维持可定**、**宾川头帕降「只有名无可核形」**（无缠法／层数结构词，照片是 J3 不是 J1）。全表可定 **25**。第六源周城村志稿 15 句已逐句登记（够格 3／部分 3／不够格 9）。**v5** 接入第七源政协文史资料的**甸南同源成套**（`DN-01…DN-10`，10 件同源）：写死**「同源成套＝1 个来源组」**（一套 10 件≠10 条独立证据），甸南五格**一格未变**——围腰／上衣／裤／鞋四格的量目出处换成一手成套并写清量法（平铺直线量／以大腿中部为参照／扎脚带位置），头帕仍零证据（**帽不是帕**）；三种量目陷阱只记 band：肩窝 33cm 口径不明、裤「10cm 处」是位置量、鞋「三层」是层数不是厚度。</div>
 <div class="kpi">
 <div><b>%(c_a)s</b><span>可定（120 格中；九支 15＋扩支 10）</span></div>
 <div><b>%(c_b)s</b><span>半可定</span></div>
@@ -219,13 +219,14 @@ v4 把「可定」的过关条件按**轴型**钉死：14 轴 = 4 量目型（�
 <div class="note">九列是「该九支系在这一轴有没有值」：文＝原文原句，物＝器物著录，照＝可判影像，—＝无。扩支 15 支的轴级依据不并入此表，逐格见上节 basis。</div>
 %(axes)s
 
-<h2>四 · 冲突台账（7 条：跨册 3 ＋ 非跨册 4）</h2>
+<h2>四 · 冲突台账（9 条：跨册 3 ＋ 非跨册 6）</h2>
 %(conflicts)s
 
 <div class="foot">
 本页离线自包含：无外链、无 CDN、无图床、无脚本。<br>
-数据来源：part-axis-register.csv（14 行）／branch-part-matrix.csv（24 行 × 120 格）／conflicts.csv（7 条）。<br>
+数据来源：part-axis-register.csv（14 行）／branch-part-matrix.csv（24 行 × 120 格）／conflicts.csv（9 条）。<br>
 第六源补证：atlas-collection-r20-village-gazetteer 的 SP20-01／02／03／06（周城村志稿 1985，A 级，只挂 basis 后段）。<br>
+第七源补证：atlas-collection-r20-wenshi-ziliao 的 DN-03／05／06／09（政协《鹤庆文史资料》第3辑·谢嘉槐·1940 年代中期，甸南片区层，A 级；**同源成套＝1 个来源组**，不当双源）。<br>
 复现：python3 build_tables.py all → python3 render_report.py → python3 shoot.py
 </div>
 </div></body></html>

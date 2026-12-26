@@ -299,7 +299,7 @@ Q = "缺册"
 # 九支 × 四册（上一轮 36 格，逐格已写 basis 并验收；**本轮不动一格**，仅新增鞋履列）
 CELL = {
     ("apron", "yunlong"): (H, "关坪只有朵数/题材规矩，无一句写外廓（AE67–AE72）；黑布帕、白石各 0 条；云龙通层『等腰梯形』不得下沉（AE59–AE66）"),
-    ("apron", "diannan"): (S, "上窄下宽＋长72/上口72/下口96＋镶边14或16，可引原句两稿（AE01–AE03）；图像仅 1 张群体低清"),
+    ("apron", "diannan"): (S, "上窄下宽＋长72/上口72/下口96＋镶边14或16，可引原句两稿（AE01–AE03）；图像仅 1 张群体低清。**v5 同源成套（第七源）**：`DN-06`（WS20-DN-06，鹤庆文史资料第3辑·谢嘉槐·1940 年代中期回忆，片区层 A 级）「围腰长且大，常用黑色面料，长72cm，上口宽72cm，下口宽96cm，左右两侧直镶各宽16cm绿色缎料边」——量目＝长／上口宽／下口宽／单侧镶边宽，量法＝**平铺直线量**（原文未注是否含镶边、是否含褶，故只判可定、不据此做换算或折边）；长与上口宽同为 72 系原文并列给值，不作笔误。镶边此处写 **16cm**、E-L013 鹤庆县政府稿写 **14cm**，两源各写多少只登记不裁（C-09）。`DN-07` 把手 35×3.5／腰带 58×3 属附件层，不入宽长关系。**同源成套只算 1 个来源组**（C-08）"),
     ("apron", "zhoucheng"): (S, "SP20-06（村志稿 A 级，落周城）「女性从老到少一律都系围腰，少女盖至膝盖以上，中年过膝，老年一直没过小腿，且黑或兰色；腰子用漂白布缝制，边脚以白丝线绣福寿花／万字花／石榴花／蝴蝶花」——三级长度档＋材质＋绣样，落 AP-2 的长项（只有相对词、无 cm）；器物三件 57×46／97.8×68.3／80×55＋腰头 10 仍支系未标（AE27–AE32；SR14–SR16），不与村志句互推"),
     ("apron", "xizhou"): (Z, "0 条（by-branch dali-xizhou：apron_evidence=无）"),
     ("apron", "fengyu"): (N, "只到颜色与料种（白/绿灯芯绒/红筒绒），照片为群体远景（AE52–AE56）"),
@@ -309,7 +309,7 @@ CELL = {
     ("apron", "jinhua"): (H, "『镶浅蓝边＋挑花飘带』＋『蓝白格纹』转述（AE43–AE46/AE75）；两张照片为 staged 摆拍，独立物件照 0"),
 
     ("jacket", "yunlong"): (H, "关坪只有通层句（斜襟领褂/右衽金绒衣 J-048–J-051）与 PS-09 单面素袖；黑布帕、白石 0 条；通层不得代填"),
-    ("jacket", "diannan"): (S, "襟/领/袖/长四要素齐（衬衣＋长衣＋坎肩＋活动袖套，J-001–J-021）；差衣长/通袖/摆宽三量与件数闭合"),
+    ("jacket", "diannan"): (S, "襟/领/袖/长四要素齐（衬衣＋长衣＋坎肩＋活动袖套，J-001–J-021）；差衣长/通袖/摆宽三量与件数闭合。**v5 同源成套**：`DN-03` 长衣「如男长衫状，前襟下摆齐大腿中部」——JA-5 量目＝前襟下摆位置、量法＝**以大腿中部为参照的相对档**（按 §三·二 相对参照合规，不要求 cm）；「衣袖比衬衣短 15cm」是**两件袖长差值、不是袖长**（袖长仍 0），袖口宽 24cm、袖套长 22 宽 25cm 入 JA-3；`DN-04` 坎肩「2cm 站领」按 C-02 归坎肩件、**不入上衣领式轴**，「肩窝 33cm（原文『足有 33cm』）」口径不明（肩宽／肩窝围／两肩点距三解）→ **只记 band**，不据此抬 JA-4；`DN-02` 衬衣只到袖口五色花边（装饰位，不入轴）。同源成套只算 1 个来源组（C-08）"),
     ("jacket", "zhoucheng"): (S, "两件及膝长衣＋袖口多层滚边＋男装对襟三滴水（J-055–J-060）；领型 0 句"),
     ("jacket", "xizhou"): (H, "有分量最细的著录（前襟50/后襟92/单袖31，R20OS-032）但零图、零结构句，且『喜洲』为待考支系"),
     ("jacket", "fengyu"): (H, "只有装饰分布（衣襟/袖口/前摆/后摆 J-040–J-044），无一件的形制句"),
@@ -319,7 +319,7 @@ CELL = {
     ("jacket", "jinhua"): (H, "『青色右衽衬衫』五字且为摘录转述（J-031–J-033，verbatim=partial）；领/袖/长全无"),
 
     ("headwrap", "yunlong"): (S, "黑布帕长2.4丈×1尺、折2寸宽、留2尺须四项齐（EW56–EW59）；关坪只有相对描述（EW60/EW84）；缠后高/径 unknown"),
-    ("headwrap", "diannan"): (Z, "帕类 0 条，且青年『不戴帽子和头巾』是硬否定；5 条证据全属帽（EW17–EW23）——零证据中的『确认无』型"),
+    ("headwrap", "diannan"): (Z, "帕类 0 条，且青年『不戴帽子和头巾』是硬否定；5 条证据全属帽（EW17–EW23）——零证据中的『确认无』型。**v5 同源成套**：`DN-01` 给出整顶帽的结构与量目（平顶圆形、平顶与帽口两层连体、上层扁平、下层 60 道褶、两层间篾环作衬、帽檐直径 30cm／帽口 15cm／帽厚约 3cm），`WS20-06` 另记 40 年代中期「改良风俗」**「把包头帕改为帽子」**——即帕类为零的直接原因。但**帽不是帕**：头帕轴（HW-1 缠法／HW-2 层级）判的是帕类缠折与层数，按 C-01／C-02 体例帽只作邻接件入 basis，**不得用帽把本格抬起来**（否则等于用帽代帕，宾川头帕已因同一逻辑降格）。故维持零证据"),
     ("headwrap", "zhoucheng"): (S, "四喻四构件一一对应＋背面绒球/帕脚特写（EW25–EW30）；另 SP20-01/SP20-02（村志稿 A 级）「男子头上打白布包头（长二丈四尺，宽二尺，两头绣花，吊有玻璃圆珠）」，单位尺（长／宽），量的是**布幅**不是缠后高／径，二者不得互推；帕类缠后尺寸仍 0；新娘冠另有跨册冲突见 C-01"),
     ("headwrap", "xizhou"): (Z, "0 条（by-branch dali-xizhou：headwrap_evidence=无），属『未查』"),
     ("headwrap", "fengyu"): (H, "帕侧只有『扎染帕成月形绕于额前』一句（EW36–EW41）；帽侧完整（两片鱼尾帽帮缝合）；帕类照片 0"),
@@ -329,7 +329,7 @@ CELL = {
     ("headwrap", "jinhua"): (N, "展签五字『头戴黑色包头』；两张为展讯摆拍，按纪律不当日常形制（EW48/EW55）"),
 
     ("trousers", "yunlong"): (H, "关坪只有照片黑裙、文字侧无原句（TE22/TE44）；黑布帕下装槽 src=unresolved；白石 0 条"),
-    ("trousers", "diannan"): (S, "7 条文字可复述『黑宽腰大裆＋下口扎脚带＋绞腿』（TE03–TE07/TE54）；裤长 0、无单人裤脚近景"),
+    ("trousers", "diannan"): (S, "7 条文字可复述『黑宽腰大裆＋下口扎脚带＋绞腿』（TE03–TE07/TE54）；裤长 0、无单人裤脚近景。**v5 同源成套**：`DN-05`「裤子为宽腰大裆裤…穿时裤腿下口 10cm 处用扎脚带束紧」——TR-1 宽腰大裆、TR-2 扎脚带束紧（结构档位）两轴有值；但 10cm 是**位置量（自裤脚向上）不是围度**，裤脚围仍为 0，裤长／腰围／裆深亦未提；扎脚带规格全篇未给（同源成套只算 1 个来源组，C-08）"),
     ("trousers", "zhoucheng"): (S, "绿直筒＋膝下两圈绣＋喜鹊＋裤脚边（TE08–TE10/TE37–TE39）；另 SP20-01/SP20-03（村志稿 A 级）「大短裤一条（裤管约八至九寸）」，量目是**裤管宽窄**（8—9 寸，band 不改单值），不是裤长；SP20-01 另有『腿上打绣花绑腿（白布）』属 legwear、不入裤型；裤长仍 0"),
     ("trousers", "xizhou"): (Z, "0 条（周城属喜洲镇但支系另立，不得挪用）"),
     ("trousers", "fengyu"): (N, "只证明『有裤』（组件清单），照片多为群像舞姿（TE13/TE40/TE41）"),
@@ -340,7 +340,7 @@ CELL = {
 
     # 鞋履（本轮新增：鞋履册已落盘）
     ("shoes", "yunlong"): (Z, "三行全空：关坪 FE89 列「鞋」但鞋部不可判；黑布帕 FE33 绞腿槽位 src=unresolved（连穿不穿腿绑都无原文）；白石 0 条。通层「胶底绣花鞋」属 yunlong-shandi，不得下沉"),
-    ("shoes", "diannan"): (S, "FE03 红色缎面绣花尖绑鞋（B）；FE27 鞋底三层牛皮、鞋似船形（A）；FE28 船形三层牛皮底（B）；FE02「鞋颜」调节松紧（A）。可定的支撑是 SH-1（尖／船形）与 SH-2（三层牛皮底）两条**枚举型**轴；甸南同时是全库唯一另有量目出处的支（SR21「鞋底厚」单位=层、量法=层数），量目只是加分项、不是过关条件；层≠厘米（SR21）、鞋长 0（SR23）；尖绑／船形／鞋颜三说并列不合并"),
+    ("shoes", "diannan"): (S, "FE03 红色缎面绣花尖绑鞋（B）；FE27 鞋底三层牛皮、鞋似船形（A）；FE28 船形三层牛皮底（B）；FE02「鞋颜」调节松紧（A）。可定的支撑是 SH-1（尖／船形）与 SH-2（三层牛皮底）两条**枚举型**轴；甸南同时是全库唯一另有量目出处的支（SR21「鞋底厚」单位=层、量法=层数），量目只是加分项、不是过关条件；层≠厘米（SR21）、鞋长 0（SR23）；尖绑／船形／鞋颜三说并列不合并；**v5 同源成套**：`DN-09`「常用桃红色缎料做帮，两侧绣有花边…鞋底常用牛皮三层。鞋如『船』，俗称『船形绣花鞋』」——SH-1 船形、SH-2 牛皮三层底两条枚举型轴再获一处**同支、同源组**支撑；「三层」是**层数不是厚度**（不得折 cm、不得与 SR21 的『3 层』互推为底厚）；鞋长／鞋宽／鞋码／底厚全篇未给（SH-3 帮高仍 0）。同源成套只算 1 个来源组（C-08）"),
     ("shoes", "zhoucheng"): (S, "FE06 新娘绣花鞋（B）；FE07 新郎布底绣花鞋（B，SH-2 底结构有值）；FE08 老年分头鞋「形似小驳船」（B，SH-1 头形有值）；SP20-01（村志稿 A 级）「脚穿扎满红绒珠的芝麻草鞋（花线做的，有各种颜色的花草鞋），又称『凤凰头鞋』」。v4 按轴型重判：SH-1／SH-2 是枚举型轴，只要求结构描述，**不要求量目**，故 v3 的「退回半可定」撤销（C-07 结案）；鞋长 0（SR25 仅零证据行）、底厚 0 仍如实记，但不影响本格"),
     ("shoes", "xizhou"): (Z, "0 条（周城属喜洲镇但支系另立，不得挪用）"),
     ("shoes", "fengyu"): (S, "FE75（B 级逐帧）船形绣花鞋一对陈列：鞋头高翘成尖、鞋尾起立成尾扣、鞋口大敞、口沿缀银泡串——SH-1（枚举型）有结构描述，v4 按轴型回可定（v3 的退回撤销）；FE12 只到绣色（C）；FE87 明写不作鞋证据；本支 size-ranges 仍是 0 行（鞋长／帮高全空），只在量目型轴上无值，不影响枚举型轴；上游 by-branch 记『弱（只到绣色）』，不一致见 C-06"),
@@ -450,10 +450,10 @@ CELL_X = {
 # 非可定格一律空串。matrix 的 <part>_keep_axis 列直接取此表，使「掉格清单」可逐格核。
 KEEP = {
     ("headwrap", "yunlong"): "HW-1 枚举型（原句『折 2 寸宽后裹』EW56–EW59；2.4 丈×1 尺为布幅，不入缠后尺寸）",
-    ("apron", "diannan"): "AP-1 枚举型（原句『上窄下宽』AE01/AE02）；AP-2 量目型（量目：围腰长／上口宽／下口宽／单侧镶边宽；量法：四项分列、分口比可算；出处 AE02/AE03）",
-    ("jacket", "diannan"): "JA-1 枚举型（右衽 J-001 系）；JA-2 枚举型（方领）；JA-3 枚举型（长衣＋活动袖套 J-013/J-014）",
-    ("trousers", "diannan"): "TR-1 枚举型（黑宽腰大裆 TE03–TE07）；TR-2 枚举型（下口扎脚带／绞腿；束口位置 8–10 cm 为附带量目）",
-    ("shoes", "diannan"): "SH-1 枚举型（尖绑／船形 FE03/FE27/FE28）；SH-2 枚举型（三层牛皮底 FE27；层数不折厘米）；另有 SR21 量目出处（加分项，非过关条件）",
+    ("apron", "diannan"): "AP-1 枚举型（原句『上窄下宽』AE01/AE02；DN-06『长且大＋两侧直镶』口径弱）；AP-2 量目型（量目：围腰长／上口宽／下口宽／单侧镶边宽；量法：平铺直线量四项分列、分口比可算；出处 AE02/AE03 ＋ **DN-06**（WS20-DN-06，2026-12-26 同源成套；含不含镶边／褶未注））",
+    ("jacket", "diannan"): "JA-1 枚举型（右衽 J-001 系；长衣『如男长衫状』DN-03）；JA-2 枚举型（方领 J-001 系；**坎肩 2cm 站领不入本轴**，按 C-02 归坎肩件 DN-04）；JA-3 枚举型（长衣＋外接袖套 J-013/J-014；DN-03 袖口宽 24cm、袖套 22×25cm）；JA-5 量目型（量目：前襟下摆位置；量法：以大腿中部为参照的相对档；出处 DN-03『前襟下摆齐大腿中部』）",
+    ("trousers", "diannan"): "TR-1 枚举型（黑宽腰大裆 TE03–TE07；DN-05 同）；TR-2 枚举型（下口扎脚带／绞腿 TE03–TE07；DN-05『裤腿下口用扎脚带束紧』——束口位置 10cm 是**位置量、不当围度**）",
+    ("shoes", "diannan"): "SH-1 枚举型（尖绑／船形 FE03/FE27/FE28；DN-09『鞋如船、俗称船形绣花鞋』）；SH-2 枚举型（三层牛皮底 FE27；DN-09『牛皮三层』——**层数是层数不是厚度**）；另有 SR21 量目出处（加分项，非过关条件）",
     ("apron", "zhoucheng"): "AP-2 量目型（量目：围腰长；量法：以膝上／过膝／过小腿为界的三级相对档；出处 SP20-06 书页 103）。**全表唯一靠量目型轴单独站住的格**：无 cm，只支撑『长』一项，不支撑分口比；若委托方把量目型加严到「须有数值」，本格为首个应降格",
     ("jacket", "zhoucheng"): "JA-1 枚举型（男装对襟三滴水 J-057/PS-07）；JA-3 枚举型（袖口多层滚边 J-056）",
     ("headwrap", "zhoucheng"): "HW-1 枚举型（白布包头缠绕 SP20-01；四喻四构件 EW25–EW30）",
@@ -633,6 +633,41 @@ CONFLICTS = [
         reproducible="可：part-axis-register.csv 的 axis_type 列（4 量目型／10 枚举型）；branch-part-matrix.csv 任一可定格看 <part>_keep_axis，含量目型者必带「量目：」「量法：」；鞋履列 grep SR25／本支 0 行仍为 0 条量目",
         settle_by="已由委托方 2026-12-26 晚裁决（按轴型统一，本条目结案）；后续若需再动，只能动「轴型归类」本身，须逐轴复议并整表重算",
         note="这是本册第一次把「可定」的过关条件写成可机器核的形式（轴型＋量目字段），也是唯一一处口径沿革被完整留档（v3 部件版 → v4 轴型版）。鞋履 4/24 可定率从此可与其他部件直比，但仍不得与 ready 混读。"
+    ),    dict(
+        conflict_id="C-08", cross_volume="no",
+        topic="v5 规则：同源成套只算 1 个来源组——一套 10 件同源不等于 10 条独立证据",
+        parts_involved="全 5 部件（本案样本：甸南一整套新娘装，DN-01…DN-10）",
+        side_a_claim="「一套 10 件」在表上很像 10 条独立证据，容易被数成 10 条、被当成双源互证",
+        side_a_value="若按条数计：甸南在围腰／上衣／裤／鞋四格各有 3–4 条「新证据」",
+        side_a_source="直觉读法（也是本轮要防的读法）",
+        side_b_claim="同源成套只算 **1 个来源组**：10 件同出一人一篇（政协《鹤庆文史资料》第3辑·谢嘉槐·1940 年代中期回忆，书页 174–176），可作**形制内部一致性**的证据（十件能拼成一套、彼此不矛盾），**不可当双源**",
+        side_b_value="甸南四格各只增 1 个来源组；不改变任何格的「可定」级别判定，也不能用来抵消别处的单源风险",
+        side_b_source="委托方 2026-12-26 晚裁决；本册 register-rule §三·五 与 dn-suit-register.csv（source_group 列十行同值）",
+        same_object="同一批原句的「条数」与「来源组数」两种计量层",
+        volume_owner="本册口径规则；上游 wenshi-ziliao 已按片区层登记，本册不改上游",
+        matrix_handling="矩阵格 basis 只写「+ DN-xx（同源成套 1 组）」；不因十件成套而把任何格从半可定抬可定，也不把成套当双源闭合单源风险",
+        upstream_status="不改；上游 dn-suit.csv 的 10 行按部件逐条登记的做法保留（那是检索层，不是证据独立性）",
+        reproducible="可：dn-suit-register.csv 十行 source_group 完全相同；grep 该 source_group 只回 1 个来源组",
+        settle_by="已由委托方 2026-12-26 晚裁决（同源成套＝1 个来源组），本册据此执行；后续若要把成套拆成多源，须先证十件分属不同作者或不同次采集",
+        note="这条规则的作用是防「数字变大」：10 件同源在表上看着像 10 条证据，实际只证明「这一套内部自洽」。"
+    ),
+    dict(
+        conflict_id="C-09", cross_volume="no",
+        topic="甸南围腰两侧直镶边宽：E-L013／县政府稿 14cm 对 文史资料「各宽 16cm」（只登记，不裁谁对）",
+        parts_involved="围腰（AP-2 宽长关系·镶边宽一项）",
+        side_a_claim="甸南围腰「两侧直镶 14cm」",
+        side_a_value="单侧镶边 14 cm",
+        side_a_source="E-L013 鹤庆县政府稿（围腰册 AE02/AE03 摘要「镶边 14 或 16」的两稿之一）",
+        side_b_claim="「左右两侧直镶各宽16cm绿色缎料边」",
+        side_b_value="单侧镶边 16 cm",
+        side_b_source="政协《鹤庆文史资料》第3辑·谢嘉槐（WS20-DN-06，书页 175／PDF 180），本册 v5 同源成套",
+        same_object="同一支系（甸南）围腰的同一项（单侧直镶边宽）；是否同件未注",
+        volume_owner="围腰册（两稿并存已久）；本册只登记第三方读数",
+        matrix_handling="只登记两源各写多少：**E-L013 写 14cm、文史资料写 16cm**；围腰格 keep_axis 的 AP-2 量目照旧写「单侧镶边宽」，值不裁、不平均、不取中；分口比计算用长／上口／下口三项，不牵涉镶边",
+        upstream_status="上游两稿并存，本册不改、不合并",
+        reproducible="可：AE02/AE03 与 WS20-DN-06 三处原句逐字对读；grep「14」「16」+「镶边」",
+        settle_by="须一件带尺平铺实物或两稿作者的测量说明；在此之前两值并列，任何一处引用都要写清用的是哪一稿",
+        note="16 与 14 差 2cm，恰是「含不含缝份／含不含折边」常见的差量——但这只是假设，原文两边都没写量法，故不据此解释。"
     ),
 ]
 
@@ -783,6 +818,159 @@ def rows_sp20():
     return out
 
 
+# ------------------------------------- 五 · 甸南同源成套（v5）：atlas-collection-r20-wenshi-ziliao/dn-suit.csv
+# 第七源（政协文史资料）给的是鹤庆甸南一整套新娘装的同源成套描述，10 个部件逐条拆开。
+# 纪律：①只入片区层（甸南），不落村；②**同源成套只算 1 个来源组**，不当 10 条独立证据、不当双源；
+# ③量目照录，量法按原文自称（多为「未注」），口径不明的只记 band；④不改上游一字。
+DN_COLS = ["dn_id", "component", "part_id", "quote_row", "book_page", "pdf_page",
+           "form_zh", "measures_zh", "measure_name_zh", "measure_method_declared",
+           "band_flag", "axis_ids", "qualifies_for_axis", "not_qualified_reason",
+           "source_group", "level", "evidence_grade", "matrix_link", "note"]
+
+DN = [
+    dict(dn_id="DN-01", component="帽", part_id="headwrap（邻接件·帽类，不入帕形）", quote_row="WS20-DN-01",
+         book_page="174", pdf_page="179",
+         form_zh="平顶圆形；平顶与帽口两层连体；上层扁平、下层 60 道褶；两层间篾环作衬；帽口边两道黑辫子镶嵌（里 1cm／外 0.5cm）；下层靠檐处葵花／孔雀装饰；花心金链垂饰；戴时后脑勺束发髻＋长衣针固定",
+         measures_zh="帽檐直径 30cm；帽口直径 15cm；帽厚约 3cm；葵花直径约 7cm；金链约 8cm；衬子长 38cm、宽 4.5cm；褶 60 道；黑辫子 1cm／0.5cm",
+         measure_name_zh="帽檐直径／帽口直径／帽厚／葵花直径／链长／衬子长宽；褶数（道）",
+         measure_method_declared="原文只给「直径／厚／长／宽」＋数值，未注量法（内径外径、含不含镶边与褶均未说）；檐径 30 与口径 15 成对给出，据此外推檐宽 (30−15)/2=7.5cm 属推算，不入量目",
+         band_flag="部分 band：帽厚「约 3cm」、葵花「约 7cm」、链「约 8cm」均为约值；檐径／口径为成对硬值但量法未注",
+         axis_ids="HW-2（层级：两层连体／下层 60 道褶）——**但对象是帽不是帕，按 C-01／C-02 体例不入帕形轴**",
+         qualifies_for_axis="partial",
+         not_qualified_reason="结构与量目都写得比库内多数来源清楚，但它是**帽**：本册头帕轴（HW-1 缠法／HW-2 层级）判的是帕类缠折与层数，帽只作邻接件登记，不得用来把甸南头帕格从「零证据」抬起来（否则等于用帽代帕）",
+         source_group="WS20-DN（政协文史·鹤庆文史资料第3辑·谢嘉槐·1940 年代中期回忆）",
+         level="片区（甸南，原文「沙沟南一带」，不出行政村）",
+         evidence_grade="A",
+         matrix_link="头帕格 basis 附注（不入轴、不改状态）",
+         note="帽口是实戴口径（原文另以「帽口直径仅 15cm」强调）；WS20-06 另记 40 年代中期「改良风俗」把包头帕改为帽子，是甸南帕类为零的直接原因"),
+    dict(dn_id="DN-02", component="上衣·衬衣", part_id="jacket", quote_row="WS20-DN-02",
+         book_page="174", pdf_page="179",
+         form_zh="款式「一般」；唯袖口用五色花边叠接",
+         measures_zh="无（仅「五色」）",
+         measure_name_zh="无（色数是计数不是长度）",
+         measure_method_declared="无尺寸可量",
+         band_flag="—",
+         axis_ids="JA-3（袖型：袖口五色花边叠接，只到装饰位，未到袖型档）",
+         qualifies_for_axis="no",
+         not_qualified_reason="只有装饰位与颜色数，没有襟／领／袖型／长的任何档位词",
+         source_group="WS20-DN（同上，同篇同段）", level="片区（甸南）", evidence_grade="A",
+         matrix_link="并入上衣格 basis（不单独抬格）",
+         note="衬衣长、领型、襟式、面料、颜色全篇未提"),
+    dict(dn_id="DN-03", component="上衣·长衣", part_id="jacket", quote_row="WS20-DN-03",
+         book_page="174", pdf_page="179",
+         form_zh="如男长衫状；前襟下摆齐大腿中部；袖比衬衣短；四色缎料（粉红／桃红／大红／黑）；外接袖套，袖套上四段花边；穿时长衣袖口露出 2cm",
+         measures_zh="袖比衬衣短 15cm；袖口宽 24cm；袖套长 22cm、宽 25cm；花边 3cm×1／0.4cm×5／1cm×1／0.4cm×4；袖口露出 2cm",
+         measure_name_zh="袖长差 15cm（非袖长本身）／袖口宽 24cm／袖套长 22cm、宽 25cm",
+         measure_method_declared="「齐大腿中部」是相对位置不是绝对长；15cm 是两件袖长的差值；袖套 22×25 为长×宽，未见「围／筒」量法说明",
+         band_flag="JA-5 用相对参照（大腿中部）——按 register-rule §三·二 合规；袖长本身仍为 0（只有差值）",
+         axis_ids="JA-3（袖型：长衣＋外接袖套、袖口宽 24cm）；JA-5（长度：前襟下摆齐大腿中部＝相对位置档）",
+         qualifies_for_axis="yes",
+         not_qualified_reason="",
+         source_group="WS20-DN（同上）", level="片区（甸南）", evidence_grade="A",
+         matrix_link="已挂 jacket 格 keep_axis（JA-3／JA-5）",
+         note="长衣绝对衣长、胸围、下摆宽、领型、开襟方向未提；袖长只有差值不能倒推单件袖长"),
+    dict(dn_id="DN-04", component="上衣·坎肩", part_id="jacket（坎肩＝上衣册 vest-layer 件级栏）", quote_row="WS20-DN-04",
+         book_page="175", pdf_page="180",
+         form_zh="大镶滚；2cm 站领绣金色花纹；肩窝特别大；空心圆形银质钮扣；红或黑金绒面料",
+         measures_zh="站领 2cm；肩窝 33cm（原文「足有 33cm」）",
+         measure_name_zh="站领高 2cm；肩窝 33cm（口径不明）",
+         measure_method_declared="「肩窝 33cm」未注是肩宽、肩窝围还是两肩点距——口径不明，只能照录",
+         band_flag="**肩窝 33cm 只能 band**：三种口径都可能，不能当肩宽也不能当围度；站领 2cm 硬值但属坎肩件（C-02 已判站领归坎肩、不入上衣领式轴）",
+         axis_ids="JA-2（领式）——**不适用**：站领属坎肩件（C-02）；JA-4（廓形）——肩窝口径不明，不入",
+         qualifies_for_axis="partial",
+         not_qualified_reason="量目在但口径不明（肩窝三解）；站领按 C-02 归坎肩件，不计入上衣领式轴",
+         source_group="WS20-DN（同上）", level="片区（甸南）", evidence_grade="A",
+         matrix_link="并入 jacket 格 basis（band 注明）；不因 33cm 抬 JA-4",
+         note="坎肩衣长、胸围、镶滚宽度、钮扣颗数未提"),
+    dict(dn_id="DN-05", component="裤", part_id="trousers", quote_row="WS20-DN-05",
+         book_page="175", pdf_page="180",
+         form_zh="宽腰大裆裤；黑色面料；裤腿下口用扎脚带束紧",
+         measures_zh="裤腿下口 10cm 处（位置量）",
+         measure_name_zh="束口位置：自裤脚向上 10cm",
+         measure_method_declared="10cm 是「自裤脚向上的位置」，不是围度；扎脚带长度／宽度／材质全篇未给",
+         band_flag="**位置量不得当围度**：10cm 只说明束口位置，裤脚围仍为 0",
+         axis_ids="TR-1（裤型：宽腰大裆）；TR-2（束口：扎脚带束紧，结构档位）",
+         qualifies_for_axis="yes",
+         not_qualified_reason="",
+         source_group="WS20-DN（同上）", level="片区（甸南）", evidence_grade="A",
+         matrix_link="已挂 trousers 格 keep_axis（TR-1／TR-2，附 10cm 位置量注）",
+         note="裤长、腰围、裆深、裤脚围、扎脚带规格未提"),
+    dict(dn_id="DN-06", component="围腰", part_id="apron", quote_row="WS20-DN-06",
+         book_page="175", pdf_page="180",
+         form_zh="长且大；黑色面料；左右两侧直镶绿色缎料边",
+         measures_zh="长 72cm；上口宽 72cm；下口宽 96cm；两侧直镶各宽 16cm",
+         measure_name_zh="围腰长／上口宽／下口宽／单侧直镶边宽",
+         measure_method_declared="「长」「上口宽」「下口宽」皆为平铺直线量，未注是否含镶边、是否含褶；长与上口宽同为 72cm 系原文并列给值，不作笔误处理",
+         band_flag="量目与量法都写清（平铺直线量），但**含不含镶边／褶未注** → 可定成立、换算与折边不得据此做；镶边 16cm 与 E-L013 的 14cm 并列见 C-09",
+         axis_ids="AP-1（外廓形：长且大＋两侧直镶——弱，未给轮廓档位词）；AP-2（宽长关系：四项分列、分口比可算）",
+         qualifies_for_axis="yes",
+         not_qualified_reason="",
+         source_group="WS20-DN（同上）", level="片区（甸南）", evidence_grade="A",
+         matrix_link="已挂 apron 格 keep_axis（AP-2，DN-06 为量目出处之一）",
+         note="系带另列 DN-07；绣花纹样、内衬未提"),
+    dict(dn_id="DN-07", component="围腰·把手与围腰带", part_id="apron（附件层，不入 AP 轴）", quote_row="WS20-DN-07",
+         book_page="175", pdf_page="180",
+         form_zh="把手双层、红色面料；围腰带碎花面料；系时围腰自然展平、围腰带不紧束",
+         measures_zh="把手长 35cm、宽 3.5cm；围腰带长 58cm、宽 3cm",
+         measure_name_zh="把手长×宽；围腰带长×宽",
+         measure_method_declared="长×宽直量，未注围系后的长度余量；「不紧束」是系法不是尺寸",
+         band_flag="附件量目，不属围腰本体的宽长关系；「不紧束」不作尺寸",
+         axis_ids="（无对应轴：把手／腰带属附件层）",
+         qualifies_for_axis="no",
+         not_qualified_reason="附件尺寸不能并入 AP-2 的宽长关系（那四项是围腰本体），并入会把附件当本体",
+         source_group="WS20-DN（同上）", level="片区（甸南）", evidence_grade="A",
+         matrix_link="apron 格 basis 附注（不入轴）",
+         note="把手缝位、腰带打结方式、端头处理未提"),
+    dict(dn_id="DN-08", component="方巾", part_id="（邻接件·装饰，未立部件）", quote_row="WS20-DN-08",
+         book_page="175", pdf_page="180",
+         form_zh="粉红缎料；四周围翠绿缘须；对角叠成三角形；别在围腰左上部作装饰",
+         measures_zh="边长 43cm；缘须长 10cm",
+         measure_name_zh="方巾边长；缘须长",
+         measure_method_declared="边长为方巾本体边长，缘须 10cm 另计，未注是否含缝份",
+         band_flag="量目清楚但**对象不在五部件内**（方巾是围腰上的装饰件，不是头帕、也不是围腰本体）",
+         axis_ids="（无对应轴）",
+         qualifies_for_axis="no",
+         not_qualified_reason="方巾在原文里是「别在围腰左上部的装饰」，既非帕也非围腰本体；本册不新立第六部件，故只登记不入轴",
+         source_group="WS20-DN（同上）", level="片区（甸南）", evidence_grade="A",
+         matrix_link="不入矩阵（只登记）",
+         note="别法（针别还是系别）、是否兼作头巾未提——若日后要当头帕用，须先有「作头巾戴」的原句"),
+    dict(dn_id="DN-09", component="鞋", part_id="shoes", quote_row="WS20-DN-09",
+         book_page="175", pdf_page="180",
+         form_zh="桃红缎帮；两侧绣花边；后跟上缘一片杏叶形鞋叶，绣「如意」；牛皮三层底；鞋形如船（俗称船形绣花鞋）",
+         measures_zh="鞋底牛皮三层（层数，非尺寸）",
+         measure_name_zh="底层数＝3 层",
+         measure_method_declared="全篇未给鞋长、鞋宽、鞋码、底厚",
+         band_flag="**「三层」是层数不是厚度**：不得折 cm、不得与 SR21 的「3 层」互推为底厚",
+         axis_ids="SH-1（鞋头翘法／鞋形：船形，结构档位）；SH-2（鞋底结构：牛皮三层底）",
+         qualifies_for_axis="yes",
+         not_qualified_reason="",
+         source_group="WS20-DN（同上）", level="片区（甸南）", evidence_grade="A",
+         matrix_link="已挂 shoes 格 keep_axis（SH-1／SH-2，DN-09 为第二处同支鞋句）",
+         note="鞋长／鞋码／底厚／鞋口围／袜未提；SH-3 帮高仍 0"),
+    dict(dn_id="DN-10", component="首饰", part_id="（无轴：首饰不在五部件内）", quote_row="WS20-DN-10",
+         book_page="175", pdf_page="180",
+         form_zh="耳环、银镯、针筒剪链、戒指；银镯分细丝／粗丝／粗夹细三型（绳状）；针筒剪链中段「石锁」状连接、下端坠十二属相、挂胸前右侧；多为本地工匠制作、部分为亲友所赠",
+         measures_zh="银丝直径 0.1／0.2cm；绳状手镯直径 1.5cm；针筒剪链长 40cm；12 条银链",
+         measure_name_zh="银丝线径／镯体外径／链总长",
+         measure_method_declared="0.1／0.2 是银丝线径，1.5 是成形镯体直径（环径还是绳径原文未明说，按「绳状手镯」字面理解为外径）；链长 40 为总长",
+         band_flag="镯 1.5cm 口径半明（环径／绳径两解）；线径与链长清楚",
+         axis_ids="（无对应轴：本册 14 轴无首饰类）",
+         qualifies_for_axis="no",
+         not_qualified_reason="首饰不在五册部件口径内，14 轴里没有一条能接它；登记只为留档与后续立轴时复用",
+         source_group="WS20-DN（同上）", level="片区（甸南）", evidence_grade="A",
+         matrix_link="不入矩阵（只登记）",
+         note="银饰重量、成色、玉镯尺寸（只提「玉镯」未给值）、耳环形制未提"),
+]
+
+
+def rows_dn():
+    out = []
+    for d in DN:
+        r = dict(d)
+        out.append(r)
+    return out
+
+
 CONFLICT_COLS = ["conflict_id", "cross_volume", "topic", "parts_involved",
                  "side_a_claim", "side_a_value", "side_a_source",
                  "side_b_claim", "side_b_value", "side_b_source",
@@ -917,10 +1105,40 @@ def check():
     assert sorted(used) == ["SP20-01", "SP20-02", "SP20-03", "SP20-06"], used
 
     cf = CONFLICTS
-    assert len(cf) == 7
+    assert len(cf) == 9
     assert sum(1 for c in cf if c["cross_volume"] == "yes") == 3
 
-    print("ASSERT-OK axes=14 (量目型4/枚举型10) parts=5 rows=24 cells=120 states=%s cross_conflicts=3 drops=0 regains=3 regrade=1(binchuan-headwrap N)" % counts)
+    # 甸南同源成套（v5）：10 件逐条登记、全片区层、全 A 级、source_group 同一组
+    dn = rows_dn()
+    assert len(dn) == 10, len(dn)
+    assert [x["dn_id"] for x in dn] == ["DN-%02d" % i for i in range(1, 11)]
+    for x in dn:
+        assert x["level"].startswith("片区（甸南"), x["dn_id"]
+        assert x["evidence_grade"] == "A", x["dn_id"]
+        assert x["source_group"].startswith("WS20-DN"), x["dn_id"]
+        assert x["qualifies_for_axis"] in {"yes", "partial", "no"}, x["dn_id"]
+        if x["qualifies_for_axis"] != "yes":
+            assert x["not_qualified_reason"].strip(), x["dn_id"]
+    assert sorted(x["dn_id"] for x in dn if x["qualifies_for_axis"] == "yes") == ["DN-03", "DN-05", "DN-06", "DN-09"]
+    # 三条 band 纪律：肩窝口径不明只能 band／10cm 是位置量／三层不是厚度
+    assert "肩窝 33cm" in DN[3]["band_flag"] and "口径不明" in DN[3]["measure_method_declared"]
+    assert "位置量不得当围度" in DN[4]["band_flag"]
+    assert "层数不是厚度" in DN[8]["band_flag"]
+    # 同源成套＝1 个来源组，且不当双源（规则条必须存在）
+    assert any(c["conflict_id"] == "C-08" and "1 个来源组" in c["side_b_claim"] for c in CONFLICTS)
+    assert any(c["conflict_id"] == "C-09" and "14" in c["side_a_value"] and "16" in c["side_b_value"] for c in CONFLICTS)
+    # 甸南：帽写得再清楚也不抬头帕格（不得用帽代帕）
+    assert CELL[("headwrap", "diannan")][0] == Z
+    assert "帽不是帕" in CELL[("headwrap", "diannan")][1]
+    # 甸南四格：v5 只增来源组、不改级别（AP-2／JA-3／JA-5／TR-1／TR-2／SH-1／SH-2）
+    for pid in ("apron", "jacket", "trousers", "shoes"):
+        assert CELL[(pid, "diannan")][0] == S, pid
+    assert "DN-06" in KEEP[("apron", "diannan")] and "量法：平铺直线量" in KEEP[("apron", "diannan")]
+    assert "DN-03" in KEEP[("jacket", "diannan")] and "大腿中部" in KEEP[("jacket", "diannan")]
+    assert "DN-05" in KEEP[("trousers", "diannan")]
+    assert "DN-09" in KEEP[("shoes", "diannan")]
+
+    print("ASSERT-OK dn_suit=10(single source_group) conflicts=9; axes=14 (量目型4/枚举型10) parts=5 rows=24 cells=120 states=%s cross_conflicts=3 drops=0 regains=3 regrade=1(binchuan-headwrap N)" % counts)
 
 
 if __name__ == "__main__":
@@ -935,11 +1153,13 @@ if __name__ == "__main__":
         write_csv("conflicts.csv", CONFLICT_COLS, CONFLICTS)
     elif arg == "sp20":
         write_csv("sp20-sentence-register.csv", SP20_COLS, rows_sp20())
+        write_csv("dn-suit-register.csv", DN_COLS, rows_dn())
     elif arg == "all":
         write_csv("part-axis-register.csv", AXIS_COLS, rows_axis())
         write_csv("branch-part-matrix.csv", MATRIX_COLS, rows_matrix())
         write_csv("conflicts.csv", CONFLICT_COLS, CONFLICTS)
         write_csv("sp20-sentence-register.csv", SP20_COLS, rows_sp20())
+        write_csv("dn-suit-register.csv", DN_COLS, rows_dn())
         check()
     else:
         print("用法: axis|matrix|conflicts|all|--check")
