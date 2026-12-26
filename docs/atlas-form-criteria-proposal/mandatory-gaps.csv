@@ -1,0 +1,23 @@
+gap_id,branch_id,branch_cn,part,gap_kind,what_exists,what_missing,blocks,minimal_action,priority,source_ref
+G01,lanping,兰坪（含拉玛／那马）,全套（头帕／上衣／围腰／裤／鞋）,no_number·no_photo·no_text,零张支系专属实拍、零条数值、零条逐部件文本,三样全无,A／B／C 全挡,先拿 1 张支系专属实拍＋1 条逐部件文本,P0,maturity-v3.csv; numeric-inventory.csv(无 兰坪 记项)
+G02,fengyu,凤羽（洱源）,上衣／围腰／裤／鞋,no_number,10 张实拍（多为头饰与节庆群像）、③ 有文,无任何 cm 数值；洱源 1 条为泛指，未落到支系,A／B／C 全挡（②是空白不是区间）,择一部件做带尺实量（建议围腰，最容易对齐周城区间）,P0,maturity-v3.csv; numeric-inventory.csv(scope 洱源 1 条)
+G03,fengyu,凤羽（洱源）,头帕,no_number,有实拍、有 ③,无 cm；仅“凤凰帽”类定性命中,B／C 冠格挡在②,实量头帕边长与冠高,P1,maturity-v3.csv; numeric-inventory.csv(scope 洱源 1 条)
+G04,dengchuan-yousuo,邓川右所（洱源）,上衣／围腰／裤／鞋,no_number,4 张实拍,无任何本支数值记录,A／B／C 全挡,带尺实量一套常服,P0,maturity-v3.csv; numeric-inventory.csv(scope 洱源 1 条)
+G05,dengchuan-yousuo,邓川右所（洱源）,头帕,no_number,有实拍,无 cm,B／C 挡在②,实量头帕,P1,maturity-v3.csv; numeric-inventory.csv(scope 洱源 1 条)
+G06,yunlong,云龙（含长新关坪）,领褂／长衣／长围腰,no_number,3 类均有实拍（⑤关坪 5 张、山地 9 张）,连原文数值都没有,A／B／C 全挡,任一件带尺实量,P0,docs/atlas-branch-dossiers-v3/maturity-v3.csv; docs/atlas-texts-r20-multisource/independent-count.csv(IC03)
+G07,yunlong,云龙（含长新关坪）,头帕（已到原文值、缺折算）,no_unit_basis,IC03：宽 1 尺／长 2.4 丈／折叠 2 寸／须 2 尺（单源）,尺制折算依据（哪一制、谁量、量点）,B／C 的②仍是空区间,注明尺制并给出折算系数，或直接量 cm,P1,docs/atlas-branch-dossiers-v3/maturity-v3.csv; docs/atlas-texts-r20-multisource/independent-count.csv(IC03)
+G08,dengchuan-yousuo,邓川右所（洱源）,裤／鞋,no_number,无,无任何记录（连候选都没有）,A／B／C 全挡,补实拍＋数值,P1,maturity-v3.csv; numeric-inventory.csv(scope 洱源 1 条)
+G09,xizhou,喜洲（大理）,围腰／裤／鞋,no_number,只有袖长 31、衣长 111／108×61（沙坪藏品卡单条）,围腰／裤／鞋 无任何数值,A／B／C 全挡,从省博／州博藏品卡补一次围腰量,P1,maturity-v3.csv; IC09/IC21; docs/atlas-texts-r20-contemporary-parts/by-branch
+G10,xizhou,喜洲（大理）,头帕／全套,no_photo,零张支系专属实拍,支系专属实拍一张也没有,A／B／C 全挡,补 1 组同场次正＋侧实拍,P0,maturity-v3.csv; IC09/IC21; docs/atlas-texts-r20-contemporary-parts/by-branch
+G11,heqing,鹤庆（松桂六合，含甸北）,上衣三件套（面料）,no_material_word,有实拍、有 ② 尺寸、③ 头饰格成立,上衣三件套缺面料词（四要素只到三项）,B 的③只差一项、C 同,补一条带面料的逐部件文本,P0,maturity-v3.csv; docs/atlas-texts-r20-contemporary-parts/contemporary-parts.csv(R20-005…009); IC01/IC18
+G12,heqing,鹤庆（松桂六合，含甸北）,绑腿,no_color,有实拍,缺颜色词,B／C 的③挡,补一条带颜色的文本,P1,maturity-v3.csv; docs/atlas-texts-r20-contemporary-parts/contemporary-parts.csv(R20-005…009); IC01/IC18
+G13,heqing,鹤庆（松桂六合，含甸北）,裤／鞋,no_number,无,无 cm 记录,A／B／C 全挡,带尺实量,P2,maturity-v3.csv; docs/atlas-texts-r20-contemporary-parts/contemporary-parts.csv(R20-005…009); IC01/IC18
+G14,jinhua,金华（剑川）,上衣／围腰／裤／鞋,no_number,仅头帕 4 尺、孝布两档（且两地矛盾）,常服部件无任何 cm,A／B／C 全挡,带尺实量一套常服,P1,maturity-v3.csv; IC04/IC14/IC15
+G15,jinhua,金华（剑川）,头帕（尺制单源）,no_unit_basis,IC04：4 尺见方，单条,折算依据与第二源,B／C 的②仍是单值,实量并注明尺制,P2,maturity-v3.csv; IC04/IC14/IC15
+G16,jinhua,金华（剑川）,整套,no_photo,仅 1 张实拍,无第二面、无同场次,A／B／C 全挡,补同场次正＋侧,P0,maturity-v3.csv; IC04/IC14/IC15
+G17,diannan,甸南（剑川／鹤庆交界）,围腰／方巾／袖套／裤／鞋／银三件,no_photo,有 ② 单源数值、有 ③ 四要素,除头饰外无一张实拍（4 张全在头）,B 的①、C 的① 全挡,补一组全身＋部件近景,P0,docs/atlas-branch-dossiers-v3/recheck-diannan.md §1–5; maturity-v3.csv; IC06
+G18,zhoucheng,周城（大理）,裤／鞋,no_number,有 10 张实拍、③ 覆盖头帕与冠,裤／鞋 无 cm、无面料词,B／C 挡,带尺实量或藏品卡,P2,docs/atlas-collection-r20-zhoucheng-crown/verdict.md; docs/atlas-recheck-r20-va-hats/verdict.md §0–5; IC08/IC22
+G19,zhoucheng,周城（大理）,新娘冠（②为 C 级估算）,no_second_calc,影像区间 u=17.4%；文本 40×15 属另一件,第二人复算或带尺实拍,A 的②挡；B／C 可用但须标估算,第二人复算 p07 或实拍一顶当代冠,P0,docs/atlas-collection-r20-zhoucheng-crown/verdict.md; docs/atlas-recheck-r20-va-hats/verdict.md §0–5; IC08/IC22
+G20,diannan,甸南（剑川／鹤庆交界）,盘盘帽（数值—图未绑定）,no_binding,30／15／60 单源；F1／F2 两帧,没有“这顶帽＝这组数”的测量记录,A／B／C 的②都靠这一条,对某一顶帽实量并写死照片编号,P0,docs/atlas-branch-dossiers-v3/recheck-diannan.md §1–5; maturity-v3.csv; IC06
+G21,zhoucheng,周城（大理）,全支系 ④ 许可,no_license,10 张全部 internal-only；V&A 四件为 V&A 自有条款（非 CC）,无 redistributable 主体件，无书面印刷授权,只挡 A 与发布，不挡 B／C 绘图,逐图走授权或改重绘自持版权图,P0,docs/atlas-collection-r20-zhoucheng-crown/verdict.md; docs/atlas-recheck-r20-va-hats/verdict.md §0–5; IC08/IC22
+G22,dengchuan-yousuo,邓川右所（洱源）,许可未标,no_license_class,4 张 yaml 无 license_class 字段,许可档位缺失,只挡发布,补 license_class 两档标注,P1,maturity-v3.csv; numeric-inventory.csv(scope 洱源 1 条)
