@@ -1,0 +1,7 @@
+candidate,family,sha_dhash,sha256_16,nearest_prior_hash,ham_distance,verdict,todo
+R20M-01,新浪博客·亦诺野生视界,b1fbbd3e3a5a1b13,764f4052ac0ff3dd,139b59b930191b1b,19,net-new,
+R20M-02,美篇·观远《下关人的葬礼》,e9c9c3c44ee82214,7a2a091251a498ae,c8ccd4c4c961321c,17,net-new,
+R20M-03,美篇·观远《下关人的葬礼》,3f3f355d5e36154d,748cffa6859ecaa2,bf67675716260584,17,net-new,
+R20M-04,云南省图书馆·农文网校《丧葬习俗》,59494950786cbc30,d7d4466f206031f4,71490b1b49682cb4,16,net-new,
+R20M-05,云南省图书馆·农文网校《丧葬习俗》,6666cfc3535d260e,5d2b75a5aa67b186,67676723134f0f36,17,net-new,
+R20M-06,搜狐·剑川集市见闻,8ecc695d555545c4,bc6776e49c1c3e53,c4486c6d4d45c58d,16,net-new,
