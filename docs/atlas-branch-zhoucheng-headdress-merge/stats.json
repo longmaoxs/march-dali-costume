@@ -1,0 +1,42 @@
+{
+  "merged_objects": 3,
+  "merged_objects_net_new": 0,
+  "merged_reg_nos": [
+    "FE.148-2025",
+    "FE.149-2025",
+    "FE.150-2025"
+  ],
+  "excluded_151": "FE.151:1, 2-2025（叙述只到 Dali City，不得借 148/149/150 的村名）",
+  "frames_on_pages": 14,
+  "frames_counted_face": 7,
+  "objects_with_90": [
+    "FE.149-2025"
+  ],
+  "dims_rows": 14,
+  "dims_dual_source_objects": 0,
+  "q3_4of4": 2,
+  "q3_fail": [
+    "FE.150-2025"
+  ],
+  "cross_check_rows": 10,
+  "cross_check_verdicts": {
+    "不可比": 5,
+    "对上": 1,
+    "对不上": 2,
+    "非同档": 1,
+    "部分对上": 1
+  },
+  "criteria_parts": 15,
+  "c1_yes": 1,
+  "c1_partial": 1,
+  "c1_none": 13,
+  "c2_some": 6,
+  "c3_some": 5,
+  "c3_none": 10,
+  "zero_rows": 14,
+  "zero_parts": 4,
+  "zero_subparts": 10,
+  "strict": 0,
+  "publishable": 0,
+  "net_new": 0
+}
