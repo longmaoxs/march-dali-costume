@@ -1,0 +1,8 @@
+bid,url,source,blocked_reason,fallback
+B-01,http://m.daliwenlv.com/p/7923.html,大理文旅（周城）,页面为 JS 壳，正文图未渲染,改用苍山独狼同题材图集
+B-02,https://www.meipian.cn/5pms4jh7,美篇《鹤庆本主风俗记》,页面无 <img>，图在脚本内,仅取文字
+B-03,https://www.meipian.cn/1j265wmh,美篇《西湖白洁夫人本主庙会》,同上,仅取文字
+B-04,http://m.toutiao.com/group/*,今日头条多篇（萂村、周城、沙溪）,接口不返回图片（JS 壳）,换云南网／网易同源报道
+B-05,http://mt.sohu.com/20180206/n530297945.shtml,搜狐《云南年味》（沙坪抢本主）,图片 data-src 为加密串，无法解析,记 blocked，未用二手图
+B-06,https://www.chinanews.com.cn/cul/2010/08-10/2459141.shtml,中新网柏节圣妃组图,图宽 500px，未达 560 门槛,仅用于文字
+B-07,https://www.dali.gov.cn/.../1968886683784024064/,州政府《本主节》,配图 360×240、360×540，未达尺寸,仅用于文字
