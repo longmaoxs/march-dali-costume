@@ -149,3 +149,24 @@ python3 docs/atlas-form-scenario-b-exec/verify_viewports.py
 
 三行都应退出 0；第三行末行应为 `verdict=PASS`、`overflow=0`、行数 `[13,4,51,2,10,4,47,4]`。
 上游 `dn-suit.csv` 默认从同级 worktree 读（`../atlas-r20-film/docs/atlas-collection-r20-wenshi-ziliao/`）；路径不同时用 `ATLAS_SIBLING_ROOT=/path/to/march-dali-costume` 覆写。
+
+---
+
+## 第四轮验收：四项拍板落地（2026-12-26）
+
+拍板定案后逐项核对落地位置，断言全部通过：
+
+| # | 断言 | 结果 |
+|---|---|---|
+| P1 | `b-cell-matrix.csv` 的 `level` 列 51 行全部等于 `c1` 侧推导（严格读法），未见任何行取 `level_alt` | PASS |
+| P2 | 开画格 4 行、支系 3 支、器物级 0 行（`level=器物级` 计数为 0） | PASS |
+| P3 | `b-open-list.csv` 4 行的 `figure_type` 均不含「比例」字样（周城冠含「不出四视图」是否定表述，允许） | PASS |
+| P4 | `b-open-list.csv` 4 行的 `draw_forbidden` 均含「不得作／不得作为标注数值或比例尺」（甸南原句、另三格由生成脚本 `_b3_forbid` 统一补句） | PASS |
+| P5 | 鹤庆两格 `note` 均含同源标记；`caption-fixed.md` 给出两格共用固定句 | PASS |
+| P6 | `b-alt-open-list.csv` 在 README 表内标注为「档案，不执行」 | PASS |
+| P7 | `00-standards/13-proportion-sheet.md` 已加 4 格暂缓注，且注明其余规则不变 | PASS |
+| P8 | `b-cost.md` §9 已写四项对成本的影响；B-4 更名为「公开源顺手复核，不立项」 | PASS |
+| P9 | `atlas-index-r2/docs/atlas-stage-closeout-v1/decisions.md` 已含「拍板结果」节 | PASS |
+| P10 | 全目录 `strict`／`publishable` 仍为 0，未出现「ready 通过」表述 | PASS |
+
+**对外口径（此后固定，不再随轮次变动）**：4 格部件级、0 器物级、0 可印、ready 0。

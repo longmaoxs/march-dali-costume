@@ -1,6 +1,6 @@
 {
   "report": "build/atlas-form-scenario-b-exec/report.html",
-  "report_sha256": "6e4ca8e385f267958adfec08afde2af35c52fa072b7299530d5bb35d8a9f71a8",
+  "report_sha256": "df7b37553830269f4bc1bf7aebac24fa4ebd7d4c6d471dd6ff521194b53a78d7",
   "csv_rows": {
     "b-cell-matrix.csv": 51,
     "b-open-list.csv": 4,
@@ -37,7 +37,7 @@
       "link": 0,
       "script": 0,
       "iframe": 0,
-      "height": 11217,
+      "height": 11309,
       "external_requests": [],
       "h_overflow": 0,
       "screenshot": "build/atlas-form-scenario-b-exec/review-1280.png"
@@ -71,7 +71,7 @@
       "link": 0,
       "script": 0,
       "iframe": 0,
-      "height": 70255,
+      "height": 70316,
       "external_requests": [],
       "h_overflow": 0,
       "screenshot": "build/atlas-form-scenario-b-exec/review-390.png"

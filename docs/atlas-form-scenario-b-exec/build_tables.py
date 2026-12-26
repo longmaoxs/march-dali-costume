@@ -646,6 +646,12 @@ def build():
         w.writeheader()
         w.writerows(rows)
 
+    def _b3_forbid(f):
+        # 2026-12-26 拍板 B-3：四格一律不得作标注数值或比例尺（比例表暂缓）
+        if "不得作标注数值" in f or "不得作为标注数值" in f:
+            return f
+        return f + "；B-3 定案：不得作标注数值或比例尺（比例表暂缓）"
+
     open_rows = []
     for c in rows:
         if c["open"] != "是":
@@ -655,7 +661,8 @@ def build():
             cell_id=c["cell_id"], branch_id=c["branch_id"], branch_cn=c["branch_cn"],
             part_slot=c["part_slot"], part_cn=c["part_cn"], variant=c["variant"], level=c["level"],
             source_class=d["source"], evidence_rows=d["evidence"], missing_item=d["missing"],
-            figure_type=d["figure"], draw_allowed=d["allow"], draw_forbidden=d["forbid"],
+            figure_type=d["figure"], draw_allowed=d["allow"],
+            draw_forbidden=_b3_forbid(d["forbid"]),
             landscape_risk="许可门：本格全部底图 internal-only 或授权未核，只能画、不能印（见 b-license-gate.md）",
             note=d["note"]))
     with open(os.path.join(HERE, "b-open-list.csv"), "w", encoding="utf-8", newline="") as f:

@@ -204,3 +204,14 @@ python3 docs/atlas-form-scenario-b-exec/verify_viewports.py       # 1280／390�
 净新 0 幅；`strict`／`publishable` 0；只用 `evidence_grade`；不判 ready；不启动绘图；`atlas-r20-film` 只读，一字未改。
 
 WORKER_DONE: yes  0  docs/atlas-form-scenario-b-exec/
+
+---
+
+## 第四轮：四项拍板已落地（2026-12-26）
+
+用户定案：① 严格／② B-3／③ 不合并＋常驻同源标记／④ 只走公开源不联系机构。
+
+- 已改：`README.md`（顶部拍板块＋alt 表转档案）、`b-criteria.md` §10（新增拍板记录与 ① 澄清）、`b-cost.md` §9（成本定稿、B-4 更名）、`00-standards/13-proportion-sheet.md`（4 格暂缓注）、`verification.md`（第四轮 10 条断言）。
+- 已新增：`caption-fixed.md`（图注固定句与禁写清单，绘图恢复后逐格照抄）。
+- 未改数据：`b-cell-matrix.csv`／`b-open-list.csv`／`b-blocked.csv`／`b-two-readings.csv`／`b-alt-open-list.csv` **数据一行未动**——因为拍板前这些表已按严格读法与 B-3 写法编制，拍板是把既有写法**确认**为执行口径，不是改数。
+- 下一步只剩用户侧的两条路：RP-02 借阅（0 元，格数增量 0–1）、RP-03 实拍（唯一能抬围腰外廓／脚口／鞋底三轴可判率）。绘图仍暂停，恢复前须先改 `heqing-diannan` yaml 的层数 6。
