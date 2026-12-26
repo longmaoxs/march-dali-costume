@@ -298,7 +298,7 @@ def classify(r, ledger, corpus, overrides, lane_text=None, lane_eth=None):
                 or bool(CRAFT_RE.search(own + " " + corp)))
     if fb == "county" and obj_like:
         return dict(tier="U2", tier_label="族属未注·实物/工艺著录可核",
-                    basis=f"无族名；仅落位到县（{r['county']}），但有实物/工艺著录",
+                    basis=f"无族名；落位未到村镇（{r['county']}），但有实物/工艺著录",
                     bucket="工艺参照")
     if fb == "county":
         scope = BAI_LANES.get(r["lane"])

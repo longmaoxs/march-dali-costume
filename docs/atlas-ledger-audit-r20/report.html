@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>r20 账面口径审计：白族可用 1947 → 1641</title>
+<style>
+  :root { --ink:#1c1c1e; --sub:#5c5f66; --line:#e3e5e8; --accent:#8c2f24; --bg:#fbfaf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  .wrap { max-width:1080px; margin:0 auto; padding:40px 24px 64px; }
+  header { border-bottom:2px solid var(--ink); padding-bottom:18px; margin-bottom:28px; }
+  .kicker { color:var(--accent); font-size:13px; letter-spacing:.12em; text-transform:uppercase; }
+  h1 { font-size:30px; line-height:1.35; margin:10px 0 8px; }
+  .dek { color:var(--sub); font-size:15px; }
+  h2 { font-size:20px; margin:40px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+  p { margin:12px 0; }
+  .nums { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:22px 0 6px; }
+  .num { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .num b { display:block; font-size:26px; letter-spacing:-.5px; }
+  .num span { color:var(--sub); font-size:12.5px; }
+  .num.down b { color:var(--accent); }
+  .tw { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; margin:14px 0 6px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; background:#fff; }
+  th,td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; word-break:break-word; }
+  th { background:#f4f2ee; font-weight:600; }
+  .note { color:var(--sub); font-size:13px; }
+  ul { padding-left:22px; } li { margin:6px 0; }
+  code { background:#f1efeb; padding:1px 5px; border-radius:4px; font-size:13px; }
+  footer { margin-top:44px; border-top:1px solid var(--line); padding-top:14px; color:var(--sub); font-size:13px; }
+  @media (max-width:480px) {
+    .wrap { padding:24px 14px 48px; }
+    h1 { font-size:22px; } h2 { font-size:17px; }
+    .nums { grid-template-columns:1fr 1fr; }
+    .num b { font-size:21px; }
+    table { font-size:12.5px; }
+    th,td { padding:6px 7px; }
+  }
+</style></head>
+<body><div class="wrap">
+<header>
+  <div class="kicker">atlas-index-r2 · r20 账面口径审计</div>
+  <h1>D 级、族属未注、落位未注的 301 行，凭什么算"白族可用"</h1>
+  <div class="dek">四批"必须复核"风险批逐行判读 · 只判账不改生成物 · 净新 0</div>
+</header>
+
+<div class="nums">
+  <div class="num down"><b>1947 → 1641</b><span>白族可用（−306）</span></div>
+  <div class="num"><b>762 / 879</b><span>明写 / 推定</span></div>
+  <div class="num"><b>353</b><span>工艺参照</span></div>
+  <div class="num"><b>292</b><span>他族或未注</span></div>
+  <div class="num"><b>2286</b><span>计入总数（不变）</span></div>
+  <div class="num down"><b>480 → 426</b><span>覆盖矩阵 filled 格（归零 54）</span></div>
+</div>
+
+<h2>一、先纠前提</h2>
+<p>任务书写"301 行全计在白族可用 1947 里"，与账面相反。1947 的定义是
+<code>计入 2286 − 全部 museum-object 339</code>（<code>net-count.md</code> 第 85 行），器物本来就不在里面。
+它们的病是<b>混进"计入 2286"</b>：v3 <code>load_base()</code> 对固定索引行无条件 <code>counted=1</code>，
+没有族属闸门，也不过净新核验。反方向的漏算同样存在——1947 里有汉族百家锁 2 件、
+馆方自认待核 2 件在册，而馆方明写 Bai 的 3 件器物反被"器物一律不算"的粗口径切了出去。</p>
+
+<h2>二、四批结论</h2>
+<div class="tw"><table class=""><thead><tr><th>批</th><th>行数</th><th>已计入</th><th>白族可用</th><th>工艺参照</th><th>他族或未注</th></tr></thead><tbody><tr><td>RB06 馆藏器物 AC3-*（批次内）</td><td>301</td><td>301</td><td>39</td><td>255</td><td>7</td></tr><tr><td>RB06 批外 AC3（真实县份）</td><td>43</td><td>43</td><td>25</td><td>8</td><td>10</td></tr><tr><td>RB02 SMVK 1986.16 苗族</td><td>9</td><td>5</td><td>0</td><td>0</td><td>9</td></tr><tr><td>RB04 云南民族博物馆</td><td>33</td><td>2</td><td>2</td><td>0</td><td>31</td></tr><tr><td>RB05 扎染刺绣实物</td><td>30</td><td>8</td><td>17</td><td>13</td><td>0</td></tr></tbody></table></div>
+<p class="note">RB02 的 5 件已计入者全部剔除；RB04 的 2 行经 Commons 原始题注核实为白族（R9-C-037 背被、R9-C-041 扎染布），保留；
+RB05 的 3 件馆方明写 Bai（EV01/EV02/EV15）保留，5 件现场工艺照降为工艺参照。</p>
+
+<h2>三、RB06 为什么不是"整批砍"</h2>
+<div class="tw"><table class=""><thead><tr><th>处理口径</th><th>白族可用</th><th>覆盖矩阵 filled</th></tr></thead><tbody><tr><td>A 整批继续计入</td><td>1903</td><td>426</td></tr><tr><td>B 整批降为工艺参照</td><td>1602</td><td>425</td></tr><tr><td>C 整批剔除</td><td>1602</td><td>425</td></tr><tr><td>D 逐行（本轮建议）</td><td>1641</td><td>426</td></tr></tbody></table></div>
+<p>A 等于承认"D 级 + 双未注 = 白族可用"；B/C 会连 MAIYUAN-GAO 26 行、云南民族博物馆 11 行这种题名里明写"白族"的也砍掉。
+逐行后：<b>39 行继续计入</b>（家家有"白族"二字）、<b>255 行降为工艺参照</b>（辅仁馆藏 252 行，馆卡使用地只到"大理州"、族属无著录）、
+<b>7 行剔除</b>（汉族百家锁 2、苗族围腰 1、原文"非白族确认"4）。</p>
+
+<h2>四、账变成三栏</h2>
+<div class="tw"><table class=""><thead><tr><th>栏</th><th>行数</th><th>进矩阵</th><th>进形制讨论</th></tr></thead><tbody><tr><td>白族可用</td><td>1641</td><td>是</td><td>是（明写 762 优先）</td></tr><tr><td>工艺参照</td><td>353</td><td>否</td><td>只作技法旁证</td></tr><tr><td>他族或未注</td><td>292</td><td>否</td><td>否</td></tr></tbody></table></div>
+<p class="note">三栏合计 1641+353+292=2286，与 records-v5 的 counted=1 总数一致：总账行数没动，动的是每行的身份。</p>
+
+<h2>五、矩阵掉在哪</h2>
+<ul>
+  <li>filled 格 480 → 426；归零 <b>54</b> 格、缩小 45 格；入格单元 1915 → 1586。</li>
+  <li>归零 54 格里 <b>53 格是县级格</b>（只到县、无村无镇），唯一一个镇级格——掉的是"靠馆藏器物撑起来的县格"。</li>
+  <li>归零最多：宾川县 8、大理市 8、洱源县 8、兰坪县 6、云龙县 4、鹤庆县 4。</li>
+  <li>典型：海外馆藏（州外）展览/陈列 21→0；大理州（县级未落）婚礼/回门 7→0；宾川县丧葬/孝服 7→0。</li>
+</ul>
+
+<h2>六、方法写成规则</h2>
+<ul>
+  <li><b>族属只认原文</b>：馆方题注／馆藏卡／馆方族属字段／上级复核。项目自拟题名不算——EV26/EV27 自拟题写"白族扎染布"，馆方 caption 无族名，仍判工艺参照。</li>
+  <li><b>族属字段优先于题注文字</b>：仅有的两个带族属字段的车道（r20-silver 的 <code>ethnicity</code>、r20-smvk 的 <code>ethnic_group</code>）恰好就是漏得最狠的两处。</li>
+  <li><b>地名不是族属</b>：先剥"大理白族自治州""白族服饰图鉴"这类专名，再判。</li>
+  <li><b>否定句要压掉</b>："非白族确认""不作为白族""不得标为白族"都是他族信号。</li>
+  <li><b>实物著录优先于"只到县"</b>：辅仁 57 行州级器物由"他族或未注"改判"工艺参照"。</li>
+  <li><b>grade 不当族属用</b>：grade 只量落位精度（复算与账面一致率 99.6%），四档都与族属无关。</li>
+</ul>
+<p class="note">完整规则见 <code>audit-rule.md</code>（R1–R12 + 10 项入账清单），口径修订建议见 <code>ledger-policy.md</code>。</p>
+
+<h2>七、纪律</h2>
+<ul>
+  <li>只判账：records-v5.csv、coverage-v5.csv、image-ledger.csv、caption-corpus、各车道表零改动（提交只含本目录）；</li>
+  <li>不删任何原始证据，只改"算不算白族可用"；砍数逐行有据，无整批一刀切；</li>
+  <li>只计净新（本轮 <b>0</b>）；strict 与 publishable 一律 0，只用 evidence_grade；未推送、未联系机构。</li>
+</ul>
+
+<footer>atlas-index-r2 / docs/atlas-ledger-audit-r20 · 数字由 summary.json 经 gen_docs.py 生成 · 1280/390 双视口验收见 qc/viewports.json</footer>
+</div></body></html>
