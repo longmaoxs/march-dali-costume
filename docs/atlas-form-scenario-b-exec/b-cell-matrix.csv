@@ -1,0 +1,52 @@
+cell_id,branch_id,branch_cn,part_slot,part_cn,variant,c1,c1_basis,c2,c2_basis,c2_source,c3,c3_basis,met,band,level,open,summary,upstream
+b-yunlong-head,yunlong,云龙（含长新关坪）,head,头饰,头帕,blank,仅正面帧、55° 前侧低头帧；无 90°侧／180°背。旧值「2 丈 4 尺」已勘误撤回，不能当量,blank,IC03 宽 1 尺／长 2.4 丈／折叠 2 寸／须 2 尺，尺制未标、无 cm 折算,单源,pass,TX16-29 黑色菱形大包头＋右顶插花＋串珠飘带＋缨须（v2 判定，R20 未覆盖、未复核）,1,0,不可画,否,只有 ③ 一项；② 是「尺制不能折算」而不是「区间」，① 缺同件另一面,branch-parts.csv:yunlong/part-01；IC03；G06/G07
+b-yunlong-top,yunlong,云龙（含长新关坪）,top,上衣,领褂／长衣,blank,仅正面；无侧、无背,blank,无任何 cm，原文数值亦无（连尺制值都没有）,—,pass,TX16-29 内红色绣花长袖衣／外右衽黑色金绒衣，衽部绣花（v2，未复核）,1,0,不可画,否,只有 ③；② 是纯空白，不是区间,branch-parts.csv:yunlong/part-12·part-11；G06
+b-yunlong-apron,yunlong,云龙（含长新关坪）,apron,围腰,长围腰,blank,无围腰本体帧,blank,无任何数值,—,pass,长围腰为 v2 text_only 格（有文无图无尺）,1,0,不可画,否,只有 ③；图与量双缺,branch-parts.csv:yunlong/part-19·part-18；G06
+b-yunlong-trouser,yunlong,云龙（含长新关坪）,trouser,下装,大裆裤,blank,无裤帧,blank,无任何数值,—,pass,大裆裤为 v2 text_only 格,1,0,不可画,否,只有 ③,branch-parts.csv:yunlong/part-25
+b-yunlong-shoe,yunlong,云龙（含长新关坪）,shoe,鞋,绣花鞋,blank,无足部帧,blank,无任何数值,—,pass,绣花鞋为 v2 text_only 格,1,0,不可画,否,只有 ③,branch-parts.csv:yunlong/part-29
+b-diannan-head-cap,diannan,甸南（剑川／鹤庆交界）,head,头饰,盘盘帽（新娘）,band,两帧 F1 正面 25–40°／F2 侧面 80–90°，同件 7 项核判 0 项支持（背景＋衣装 2 项对不上、5 项不可判）→ 非同件；正＋侧两类帧俱在，可作 composite,pass,帽檐 30／帽口 15／褶 60（陈萍 2014 谱系，单源；与任何照片未绑定）,单源,pass,R20-010（县政府 2020）＋R20-011（传承人口述 2022），部位／材质／颜色／穿法 4/4,2,1,部件级,是,②③ 齐，① 有正＋侧角度带（非同件）→ 部件级成立；器物级不开,recheck-diannan.md §1–5；IC06；R20-010/011；G20
+b-diannan-head-roundcap,diannan,甸南（剑川／鹤庆交界）,head,头饰,圆帽,blank,无证据格,blank,无,—,blank,无,0,0,不可画,否,三判据全空,branch-parts.csv:diannan/part-03
+b-diannan-head-scarf,diannan,甸南（剑川／鹤庆交界）,head,头饰,头帕,blank,v1 无任何证据格（术语有、档案无）,blank,无,—,blank,无本支头帕逐部件文本,0,0,不可画,否,三判据全空；属「术语有、档案无」自始缺格,branch-parts.csv:diannan/part-01
+b-diannan-head-tiger,diannan,甸南（剑川／鹤庆交界）,head,头饰,虎头帽,blank,无证据格,blank,无,—,blank,无,0,0,不可画,否,三判据全空,branch-parts.csv:diannan/part-07
+b-diannan-top,diannan,甸南（剑川／鹤庆交界）,top,上衣,衬衣＋长衣＋领褂,blank,4 张实拍全在头饰；除头外无一张帧，① 无从成立,blank,无衣长；IC11 明确「甸南无绝对袖长，15 是两件之差、24 是袖口宽」，不可顶替,—,pass,R20-012 长衣（丝绸／粉红桃红／4/4）、R20-013 领褂（金绒＋银空心扣／4/4）、R20-014 坎肩大镶滚 4/4,1,0,不可画,否,只有 ③；① 与 ② 双空，且 ② 是「量错量」不是「没量」,R20-012/013/014；IC11；G17
+b-diannan-apron,diannan,甸南（剑川／鹤庆交界）,apron,围腰,新娘大围腰＋方巾＋飘带,blank,无一张围腰帧（94 幅中围腰不可逐图判）,pass,长 72／上口 72／下口 96／镶边 14 或 16／腰带 58×3.5（IC06 单源，四份文本同一祖本）,单源,pass,R20-015 大围腰（绸面＋绿丝绸镶边／4/4）、R20-016 飘带、R20-017 方巾,2,0,不可画,否,两项齐（②③），但第三项 ① 是空白不是区间：一帧都没有，没法写角度带,IC06；R20-015/016/017；G17
+b-diannan-trouser,diannan,甸南（剑川／鹤庆交界）,trouser,下装,宽腰大裆裤,blank,无裤帧,blank,IC13：只给束口位置 8–10／10 cm，不是裤长；甸南裤长为 0,—,pass,R20-018 新娘宽腰大裆裤（黑色面料＋扎脚带／4/4）,1,0,不可画,否,只有 ③；② 有数但量的是别的量,IC13；R20-018
+b-diannan-shoe,diannan,甸南（剑川／鹤庆交界）,shoe,鞋,船头鞋,blank,婚礼 23 幅未见足部特写,blank,IC20：22 cm 是大理沙坪，甸南鞋通长 0,—,pass,R20-019 船形绣花鞋（桃红绸缎＋三层牛皮底／4/4）,1,0,不可画,否,只有 ③；② 的数是别支的,IC20；R20-019
+b-zhoucheng-head-crown,zhoucheng,周城（大理）,head,头饰,新娘冠,pass,SP-G10 正斜／背向＋SP-G11 戴冠近景，正＋背两面在册（maturity-v3 lane_multiangle=已覆盖）；但上游 multi-face 的 faces_refs 为空，帧号未挂，本库无法复现,pass,冠体高 21.7[17.9–25.5]、冠总高 31.4[26.0–36.9]、冠宽 24.2[20.0–28.5]，u=17.4%，C 级影像估算；文本侧 40×15 属馆藏塔形帽另一件，不互证,单源,pass,R20-003 高顶花帽、R20-004 绒球花冠，部位／材质／颜色齐（穿法记 unknown 亦可）,3,0,器物级,是,①②③ 齐 → 器物级成立；但 ② 是单源影像估算（u=17.4%）、① 的帧号未挂，两处都须在图注写明,maturity-v3.csv:zhoucheng；zhoucheng-crown/verdict.md §3–5；photo-estimate.csv；R20-003/004；G19
+b-zhoucheng-head-scarf,zhoucheng,周城（大理）,head,头饰,头帕（扎染／风花雪月）,blank,E-P045 斜侧群像、E-P046 斜侧列队、E-P047 背面近景；无正面帧、无严格侧面 → 正＋侧两类帧不齐，区间不成立,pass,44×15 cm（IC02 省博藏品卡单条，原物未验）,单源,pass,R20-001 扎染头巾（白布／靛蓝／4/4）、R20-002 风花雪月包头 4/4,2,0,不可画,否,②③ 齐但 ① 空白（缺正面锚点）→ B 不开；C 案会因「44×15 可作区间」而开这一格——差的就是「① 允不允许空白」,IC02；R20-001/002；E-P045/046/047
+b-zhoucheng-top,zhoucheng,周城（大理）,top,上衣,长衣（新娘红绣衣）,blank,SP-G10 正向全身／背向，但档内自注「背向只见大轮廓」，且无严格侧；不算两严格面,pass,衣长／摆宽 87/107、71.5/61、111.5/122.8、88/117（IC22，CTCCC 三件＋省博卡，互不引用，tier 2＋）,真双源,blank,无本支逐部件文本；围腰／腰带／裤／鞋缺面料词,1,0,不可画,否,全网格唯二「真双源」之一，却被 ① 与 ③ 同时卡住：② 再硬也开不了,IC22；maturity-v3.csv:zhoucheng
+b-zhoucheng-apron,zhoucheng,周城（大理）,apron,围腰,围腰＋腰带,blank,无围腰本体帧（v1 立为「术语有、档案无」缺格）,pass,57×46／97.8×68.3／80×55（IC08，省博卡＋辅仁 CTCCC＋画册三源，tier 2＋，只能作 46–98 量级区间）,真双源,blank,缺面料词；腰带仅 CTCCC 94.6×15.5 一条量，无文,1,0,不可画,否,第二个「真双源」格，同样卡在 ①③,IC08；branch-parts.csv:zhoucheng/part-18·part-21
+b-zhoucheng-trouser,zhoucheng,周城（大理）,trouser,下装,大裆裤,blank,无帧,blank,无 cm、无面料词,—,blank,无文,0,0,不可画,否,三判据全空,maturity-v3.csv:zhoucheng；G18
+b-zhoucheng-shoe,zhoucheng,周城（大理）,shoe,鞋,绣花鞋／船头鞋,blank,无帧,blank,无 cm,—,blank,无文,0,0,不可画,否,三判据全空,maturity-v3.csv:zhoucheng；G18
+b-xizhou-head,xizhou,喜洲（大理）,head,头饰,头帕,blank,零张支系专属实拍,blank,无,—,blank,R20-002 唯一点名喜洲的句子与周城共用，按独立性只计 1 份且已归周城,0,0,不可画,否,三判据全空；先补图，再谈口径,maturity-v3.csv:xizhou；G10
+b-xizhou-top,xizhou,喜洲（大理）,top,上衣,长衣,blank,零张专属实拍,pass,衣长 111／袖长 31／后襟 92（IC09、IC21，沙坪藏品卡单条，量法未说明）,单源,blank,0/4，无喜洲独立逐部件文本,1,0,不可画,否,只有 ②；①③ 全空,IC09/IC21；maturity-v3.csv:xizhou
+b-xizhou-apron,xizhou,喜洲（大理）,apron,围腰,围腰,blank,零帧,blank,IC07 74/95 属沙坪征集件、非喜洲专属,—,blank,无,0,0,不可画,否,三判据全空,IC07；G09
+b-xizhou-trouser,xizhou,喜洲（大理）,trouser,下装,裤,blank,零帧,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G09
+b-xizhou-shoe,xizhou,喜洲（大理）,shoe,鞋,绣花鞋,blank,零帧,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G09
+b-fengyu-head,fengyu,凤羽（洱源）,head,头饰,头帕／凤凰帽,blank,仅正面；同一位三婶两帧同角，不增面,blank,无 cm；「凤凰帽」类只给定性命中，无尺寸,—,pass,TX16-27 靛蓝头巾（v2 判定 D 级，R20 未覆盖、未复核）,1,0,不可画,否,只有 ③；② 是纯空白,IC；G02/G03；maturity-v3.csv:fengyu
+b-fengyu-top,fengyu,凤羽（洱源）,top,上衣,领褂,blank,仅正面,blank,无任何 cm,—,blank,v2 suspected，无四要素,0,0,不可画,否,三判据均不成立,branch-parts.csv:fengyu/part-12；G02
+b-fengyu-apron,fengyu,凤羽（洱源）,apron,围腰,围腰,blank,仅正面,blank,无任何 cm,—,blank,无,0,0,不可画,否,三判据均不成立,G02
+b-fengyu-trouser,fengyu,凤羽（洱源）,trouser,下装,裤,blank,无帧,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G02
+b-fengyu-shoe,fengyu,凤羽（洱源）,shoe,鞋,绣花鞋,blank,无帧,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G02
+b-dengchuan-head,dengchuan-yousuo,邓川右所（洱源）,head,头饰,头帕,blank,4 张均单场次，无第二面,blank,无任何本支数值,—,pass,蓝色绣花头巾（v2 判定 D 级，未复核）,1,0,不可画,否,只有 ③；② 空白,branch-parts.csv:dengchuan-yousuo/part-01；G04
+b-dengchuan-top,dengchuan-yousuo,邓川右所（洱源）,top,上衣,领褂,blank,无,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G04
+b-dengchuan-apron,dengchuan-yousuo,邓川右所（洱源）,apron,围腰,围腰,blank,无,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G04
+b-dengchuan-trouser,dengchuan-yousuo,邓川右所（洱源）,trouser,下装,裤,blank,无,blank,无（G08：连候选都没有）,—,blank,无,0,0,不可画,否,三判据全空,G08
+b-dengchuan-shoe,dengchuan-yousuo,邓川右所（洱源）,shoe,鞋,绣花鞋,blank,无,blank,无（G08）,—,blank,无,0,0,不可画,否,三判据全空,G08
+b-heqing-head-fan,heqing,鹤庆（松桂六合，含甸北）,head,头饰,扇面包头（甸北姑娘方头巾）,band,与「头帕」格共用同一组帧（E-P009／E-P010／E-P019）；扇面即方头巾折叠后的背面形态，同件未证,pass,IC01 1 尺 2 寸见方（≈40 cm），单源、按象征公式两文只计 1 份,单源,pass,R20-005 甸北方头巾（姑娘）、R20-006「吉祥的蓝天白云」头巾，均 4/4,2,1,部件级,是,②③ 齐 + ① 三带 → 部件级成立；但与「头帕」格共用照片与 IC01，两格同源，见 README「重叠」条,IC01；R20-005/006；E-P009/010/019
+b-heqing-head-roundcap,heqing,鹤庆（松桂六合，含甸北）,head,头饰,圆帽,blank,无圆帽专属帧（E-P067 是黑巾群像，文称「出嫁后换黑长头帕」，非圆帽本体）,pass,帽檐直径 45／46／48 cm（FAM-S26 单源）,单源,blank,无圆帽逐部件文本；文只提「今圆帽已取代白头巾」,1,0,不可画,否,只有 ②；①③ 空,numeric-inventory FAM-S26；E-P067
+b-heqing-head-scarf,heqing,鹤庆（松桂六合，含甸北）,head,头饰,头帕（已婚黑巾／劳作白头巾）,band,E-P019 正面近景（C）／E-P010 严格侧面（实物卸下平放）／E-P009·E-P011 背面（两名对象）／E-P067 黑巾群像；正、侧、背三类帧俱在，同件未证 → composite,pass,IC01 方巾边长 1 尺 2 寸（≈40 cm）；另「长六七尺、宽六七寸」（B 级，归洱源／鹤庆型未分村）；2 丈 4 尺已勘误判归松桂／北衙且不计②,单源,pass,R20-007 已婚黑巾、R20-008 劳作白头巾、R20-009 松桂尖尖头黑布包头，均 4/4,2,1,部件级,是,②③ 齐，① 有正／侧／背三带（非同件）→ 部件级成立；器物级不开（同件未证）,IC01；R20-007/008/009；E-P009/010/011/019/067；G03
+b-heqing-top,heqing,鹤庆（松桂六合，含甸北）,top,上衣,上衣三件套,blank,全身帧多为正面；无同件侧／背,blank,三件套无 cm（只有花边宽度 4／3／0.6／0.4／1.5 cm 等局部数）,—,blank,缺面料词，四要素只到三项（G11）,0,0,不可画,否,③ 只差一项面料词——补一条文本就能从 1 项变 2 项，但 ① 仍空,maturity-v3.csv:heqing；G11
+b-heqing-apron,heqing,鹤庆（松桂六合，含甸北）,apron,围腰,绣花围腰,blank,E-P038–E-P043 全为正面平铺／人台正面，无侧、无背,band,「方方二尺四左右」（约数＋尺制未标，未折算）,单源,blank,无本支围腰逐部件文本（R20 只覆盖头饰）,0,1,不可画,否,只有 ② 且是约数；①③ 空,numeric-inventory FAM-HQ-ESSAY；E-P038–043
+b-heqing-trouser,heqing,鹤庆（松桂六合，含甸北）,trouser,下装,大裆裤,blank,无裤帧,blank,无 cm（G13）,—,blank,无,0,0,不可画,否,三判据全空,G13
+b-heqing-shoe,heqing,鹤庆（松桂六合，含甸北）,shoe,鞋,绣花鞋,blank,无足部帧,blank,无 cm,—,blank,无,0,0,不可画,否,三判据全空,G13
+b-lanping-head,lanping,兰坪（含拉玛／那马）,head,头饰,头帕,blank,仅 1 幅背柴侧身（侧面），无第二面,blank,numeric-inventory 无「兰坪」任何记项,—,blank,无本支逐部件文本,0,0,不可画,否,三判据全空：不是单源，是空白,G01
+b-lanping-top,lanping,兰坪（含拉玛／那马）,top,上衣,长衣,blank,同上,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G01
+b-lanping-apron,lanping,兰坪（含拉玛／那马）,apron,围腰,围腰,blank,无,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G01
+b-lanping-trouser,lanping,兰坪（含拉玛／那马）,trouser,下装,裤,blank,无,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G01
+b-lanping-shoe,lanping,兰坪（含拉玛／那马）,shoe,鞋,绣花鞋,blank,无,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G01
+b-jinhua-head,jinhua,金华（剑川）,head,头饰,老年黑头帕,blank,1 张正面＋45° 侧背（非 90°）；45° 不入侧面带，两类帧不齐,blank,IC04「4 尺见方」单条，尺制未标且未给 cm → 不可折、不构成区间,—,blank,无本支逐部件文本（孝布两条属丧服口径，不进常服格）,0,0,不可画,否,三判据全空；1 张图撑不起一格,IC04/IC14/IC15；G16
+b-jinhua-top,jinhua,金华（剑川）,top,上衣,领褂,blank,仅斜侧坐姿,blank,无 cm（G14）,—,blank,无,0,0,不可画,否,三判据全空,G14
+b-jinhua-apron,jinhua,金华（剑川）,apron,围腰,围腰,blank,仅正面,blank,无 cm,—,blank,无,0,0,不可画,否,三判据全空,G14
+b-jinhua-trouser,jinhua,金华（剑川）,trouser,下装,大裆裤,blank,无,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G14
+b-jinhua-shoe,jinhua,金华（剑川）,shoe,鞋,绣花鞋,blank,无,blank,无,—,blank,无,0,0,不可画,否,三判据全空,G14
