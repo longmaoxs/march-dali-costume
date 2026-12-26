@@ -90,9 +90,9 @@ def main():
     srcs = load('sources.csv')
     delta = load('image-delta.csv')
 
-    colors = [r for r in me if r['category'] == '色名']
-    pats = [r for r in me if r['category'] == '纹样']
-    others = [r for r in me if r['category'] not in ('色名', '纹样')]
+    colors = [r for r in me if r['color_name']]
+    pats = [r for r in me if r['pattern_name']]
+    others = [r for r in me if not r['color_name'] and not r['pattern_name']]
 
     out = ['<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">',
            '<meta name="viewport" content="width=device-width,initial-scale=1">',
@@ -211,7 +211,7 @@ def main():
         f'process-steps  {len(ps)}',
         f'sources        {len(srcs)}',
         f'literature     {len(lit)}',
-        f'evidence       {len(evs)}  （net_new: pending）',
+        f'evidence       {len(evs)}  （净新 {sum(1 for e in evs if e["net_new"]=="yes")} 幅）',
         'viewports      1280×1800 / 390×1500 已截图，见 verification.md',
     ]
     (HERE / 'report-summary.txt').write_text('\n'.join(summary) + '\n', encoding='utf-8')
