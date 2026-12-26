@@ -1,0 +1,45 @@
+lane,path,unit,dir_exists,readme,handover,verification,csv_files,main_table,main_rows,empty_or_header_only,candidates,self_reported,computed,diff,self_report_source,feeds_records
+r20-accessories,atlas-archive-r8/docs/atlas-collection-r20-accessories,image,yes,yes,yes,yes,11,evidence.csv,32,,32,15,15,0,handover.md「净新 15 幅」,yes
+r20-benzhu-procession,atlas-archive-r8/docs/atlas-collection-r20-benzhu-procession,image,yes,yes,yes,yes,12,evidence.csv,36,,247,36,36,0,handover.md「净新 36 幅」,yes
+r20-dali-lakeside,atlas-collection-r7/docs/atlas-collection-r20-dali-lakeside,image,yes,yes,yes,yes,9,evidence.csv,11,,206,11,11,0,handover.md「净新幅数 11」,yes
+r20-urban-dali,atlas-collection-r7/docs/atlas-collection-r20-urban-dali,image,yes,yes,yes,yes,10,evidence.csv,35,,208,35,35,0,handover.md「净新幅数 35」,yes
+r20-lanping-nujiang,atlas-collection/docs/atlas-collection-r20-lanping-nujiang,image,yes,yes,yes,yes,10,evidence.csv,27,,33,27,27,0,handover.md「净新 27 幅」,yes
+r20-jianchuan-gaps,atlas-evidence-index/docs/atlas-collection-r20-jianchuan-gaps,image,yes,yes,yes,yes,9,evidence.csv,13,,202,13,13,0,handover.md「净新 13 幅」,yes
+r20-male-craft,atlas-evidence-index/docs/atlas-collection-r20-male-craft,image,yes,yes,yes,yes,9,evidence.csv,24,,356,24,24,0,handover.md「补进 24 幅男性净新」,yes
+r20-wenshi,atlas-evidence-index/docs/atlas-collection-r20-wenshi,image,yes,yes,yes,yes,9,evidence.csv,3,,0,3,3,0,handover.md「净新 3 幅」,yes
+r20-wenshi-texts,atlas-evidence-index/docs/atlas-collection-r20-wenshi-texts,text,yes,yes,yes,yes,10,quotes-verbatim.csv,0,quotes-verbatim.csv,0,0,0,0,handover.md「净新影像 0」,no
+r20-same-scene,atlas-index-r2/docs/atlas-collection-r20-same-scene,image,yes,yes,yes,yes,9,same-scene.csv,23,tourist-rental.csv,52,23,23,0,handover.md「净新 23 帧」,yes
+r20-staged,atlas-index-r2/docs/atlas-collection-r20-staged,image,yes,yes,yes,yes,8,evidence.csv,54,,67,54,54,0,handover.md「净新 54 幅」,yes
+r20-contemporary-parts,atlas-form-pilot/docs/atlas-texts-r20-contemporary-parts,text,yes,yes,yes,yes,4,contemporary-parts.csv,21,,0,0,0,0,handover.md（文本表，无图幅）,no
+r20-baishuyi,atlas-overseas-r8/docs/atlas-collection-r20-baishuyi,object,yes,yes,yes,yes,7,catalog-entries.csv,8,,0,0,0,0,handover.md「本轮净新 0」,no
+r20-guizhou-bai,atlas-overseas-r8/docs/atlas-collection-r20-guizhou-bai,image,yes,yes,yes,yes,10,evidence.csv,12,,40,12,12,0,handover.md「净新 12 幅」,yes
+r20-sangzhi-bai,atlas-overseas-r8/docs/atlas-collection-r20-sangzhi-bai,image,yes,yes,yes,yes,10,evidence.csv,29,,101,29,29,0,handover.md「29 幅净新（桑植 25／州外 4）」,yes
+r20-eryuan-gaps,atlas-r20-eryuan/docs/atlas-collection-r20-eryuan-gaps,image,yes,yes,yes,yes,10,evidence.csv,14,,24,14,14,0,handover.md「净新 14 幅」,yes
+r20-multi-face,atlas-r20-faces/docs/atlas-collection-r20-multi-face,image,yes,yes,yes,yes,4,faces.csv,10,,0,10,10,0,handover.md「净新 10 幅」,yes
+r20-calendar,atlas-r20-film/docs/atlas-collection-r20-calendar,text,yes,yes,yes,yes,5,calendar.csv,28,,0,0,0,0,handover.md（日历表，不产图）,no
+r20-film-stills,atlas-r20-film/docs/atlas-collection-r20-film-stills,image,yes,yes,yes,yes,5,stills.csv,19,,0,19,19,0,handover.md「19 条画面记录」,yes
+r20-production-chain,atlas-r20-film/docs/atlas-texts-r20-production-chain,text,yes,yes,yes,yes,6,chain.csv,46,,0,0,0,0,handover.md（工序链，94 条文本）,no
+r20-yardage,atlas-r20-film/docs/atlas-texts-r20-yardage,text,yes,yes,yes,yes,5,yardage.csv,20,,0,0,0,0,handover.md（衣料用量表）,no
+r20-heqing-benzhu,atlas-r20-heqing-benzhu/docs/atlas-collection-r20-heqing-jianchuan-benzhu,image,yes,yes,yes,no,13,evidence.csv,20,,197,20,20,0,image-delta.csv「纳入净新 20」,yes
+r20-photo-measure,atlas-r20-measure/docs/atlas-collection-r20-photo-measure,measure,yes,yes,yes,yes,4,measurements.csv,24,,0,0,0,0,handover.md（测量 24 条，量的是库内旧图）,no
+r20-photo-measure-v2,atlas-r20-measure/docs/atlas-collection-r20-photo-measure-v2,measure,yes,yes,yes,yes,4,*,0,,0,0,0,0,目录内无 CSV（grep 见 verification.md 说明）,no
+r20-silver,atlas-r20-nianhua/docs/atlas-collection-r20-silver,image,yes,yes,yes,yes,10,evidence.csv,11,,11,11,11,0,handover.md「影像 11 幅净新」,yes
+r20-silver-weight,atlas-r20-nianhua/docs/atlas-collection-r20-silver-weight,object,yes,yes,yes,yes,6,objects.csv,20,,0,0,0,0,handover.md「80 条净新记录」（器物/称量，非图幅）,no
+r20-torch,atlas-r20-torch/docs/atlas-collection-r20-torch,image,yes,yes,yes,yes,10,evidence.csv,57,,2,57,57,0,handover.md「净新 57 帧」,yes
+r20-bai-lexicon,atlas-r20-torch/docs/atlas-texts-r20-bai-lexicon,text,yes,yes,yes,yes,5,lexicon.csv,90,,0,0,0,0,handover.md（词条 90 条，不产图）,no
+r20-bai-verbs,atlas-r20-torch/docs/atlas-texts-r20-bai-verbs,text,yes,yes,yes,yes,6,verbs.csv,123,,0,0,0,0,handover.md「净新图幅 0」,no
+r20-smvk,atlas-texts-r8/docs/atlas-collection-r20-smvk,image,yes,yes,yes,yes,3,objects.csv,27,,0,21,21,0,objects.csv net_new=yes 21 件（每件一幅馆藏图）,yes
+r20-textile-objects,atlas-texts-r8/docs/atlas-collection-r20-textile-objects,image,yes,yes,yes,yes,9,evidence.csv,30,,30,8,8,0,handover.md「影像 30（净新 8）」,yes
+r20-artisan-voices,jinhua-lane-academic/docs/atlas-texts-r20-artisan-voices,text,yes,yes,yes,yes,4,voices.csv,74,,0,0,0,0,handover.md（74 条口述，不产图）,no
+r20-dimensions,jinhua-lane-academic/docs/atlas-texts-r20-dimensions,text,yes,yes,yes,yes,5,dimensions.csv,81,,0,0,0,0,handover.md（尺寸表）,no
+r20-dimensions-v2,jinhua-lane-academic/docs/atlas-texts-r20-dimensions-v2,text,yes,yes,yes,yes,5,exact-widths.csv,5,,0,0,0,0,handover.md（尺寸表 v2）,no
+r20-measures-field,jinhua-lane-academic/docs/atlas-texts-r20-measures-field,text,yes,yes,yes,yes,4,candidates.csv,11,,0,0,0,0,handover.md「23 条净新」（数值条）,no
+r20-child-deep,jinhua-lane-gov/docs/atlas-collection-r20-child-deep,image,yes,yes,yes,yes,9,evidence.csv,17,,22,17,17,0,handover.md「17 帧净新」,yes
+r20-mourning,jinhua-lane-gov/docs/atlas-collection-r20-mourning,image,yes,yes,yes,no,10,evidence.csv,6,,6,6,6,0,handover.md「净新 6 幅」,yes
+r20-mourning-roles,jinhua-lane-gov/docs/atlas-collection-r20-mourning-roles,image,yes,yes,yes,yes,8,evidence.csv,2,,0,1,1,0,handover.md「净新 1 幅（C）＋旧志影印 1 页」,yes
+r20-bridal-headdress,jinhua-lane-overseas/docs/atlas-collection-r20-bridal-headdress,image,yes,yes,yes,yes,9,evidence.csv,17,,169,17,17,0,handover.md「净新 17 帧」,yes
+r20-diannan-bride,jinhua-lane-overseas/docs/atlas-collection-r20-diannan-bride,image,yes,yes,yes,yes,9,evidence.csv,11,,214,11,11,0,handover.md「11 幅净新」,yes
+r20-diannan-layering-conflict,jinhua-lane-overseas/docs/atlas-collection-r20-diannan-layering-conflict,text,yes,yes,yes,yes,2,conflict-file.csv,18,,0,0,0,0,handover.md「入库图 0 幅」,no
+r20-layering,jinhua-lane-overseas/docs/atlas-collection-r20-layering,text,yes,yes,yes,yes,4,layers.csv,25,,0,0,0,0,handover.md（分层表，不产别账）,no
+r20-object-sizes,jinhua-lane-overseas/docs/atlas-collection-r20-object-sizes,object,yes,yes,yes,yes,4,object-sizes.csv,83,,0,0,0,0,handover.md「33 件净新实测尺寸」（器物，非图幅）,no
+r20-jianchuan-museum,atlas-collection/docs/atlas-collection-r20-jianchuan-museum,none,yes,yes,yes,yes,5,*,0,,0,0,0,0,目录内无 README、无任何 CSV（仅 cache 图与 report/）,no
