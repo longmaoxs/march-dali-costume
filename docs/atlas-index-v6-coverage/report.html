@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>atlas-index v6 覆盖率：按「白族可用」口径重算</title>
+<style>
+  :root { --ink:#1c1c1e; --sub:#5c5f66; --line:#e3e5e8; --accent:#8c2f24; --bg:#fbfaf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  .wrap { max-width:1080px; margin:0 auto; padding:40px 24px 64px; }
+  header { border-bottom:2px solid var(--ink); padding-bottom:18px; margin-bottom:28px; }
+  .kicker { color:var(--accent); font-size:13px; letter-spacing:.12em; text-transform:uppercase; }
+  h1 { font-size:30px; line-height:1.35; margin:10px 0 8px; }
+  .dek { color:var(--sub); font-size:15px; }
+  h2 { font-size:20px; margin:40px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+  p { margin:12px 0; }
+  .nums { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:22px 0 6px; }
+  .num { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .num b { display:block; font-size:26px; letter-spacing:-.5px; }
+  .num span { color:var(--sub); font-size:12.5px; }
+  .num.down b { color:var(--accent); }
+  .tw { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; margin:14px 0 6px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; background:#fff; }
+  th,td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; word-break:break-word; }
+  th { background:#f4f2ee; font-weight:600; }
+  .note { color:var(--sub); font-size:13px; }
+  ul { padding-left:22px; } li { margin:6px 0; }
+  code { background:#f1efeb; padding:1px 5px; border-radius:4px; font-size:13px; }
+  footer { margin-top:44px; border-top:1px solid var(--line); padding-top:14px; color:var(--sub); font-size:13px; }
+  @media (max-width:480px) {
+    .wrap { padding:24px 14px 48px; }
+    h1 { font-size:22px; } h2 { font-size:17px; }
+    .nums { grid-template-columns:1fr 1fr; }
+    .num b { font-size:21px; }
+    table { font-size:12px; }
+    th,td { padding:6px 7px; }
+  }
+</style></head>
+<body><div class="wrap">
+<header>
+  <div class="kicker">atlas-index-r2 · v6 覆盖率</div>
+  <h1>把「计入」拆成三栏之后，覆盖矩阵从 480 格变成 426 格</h1>
+  <div class="dek">只算白族可用 · 工艺参照与他族不进矩阵 · 净新 0 · 记录一条未增</div>
+</header>
+
+<div class="nums"><div class="num down"><b>1947 → 1640</b><span>白族可用（−307）</span></div><div class="num"><b>761 / 879</b><span>明写 / 推定</span></div><div class="num"><b>354</b><span>工艺参照（不进矩阵）</span></div><div class="num"><b>292</b><span>他族或未注（不进矩阵）</span></div><div class="num down"><b>480 → 426</b><span>有证据格（归零 54）</span></div><div class="num down"><b>1915 → 1586</b><span>入格单元</span></div></div>
+
+<h2>一、这一版改的是闸门，不是记录</h2>
+<p>v5 的矩阵吃 <code>counted=1</code>：2286 条里既有白族围腰，也有苗族腰带、汉族银锁、
+连县都没落到的馆藏器物。v6 只改一处——矩阵闸门换成 <code>counted_bai=1</code>。
+记录总数 <b>2456</b>、计入 <b>2286</b> 一条没动，
+cell 宇宙 <b>72352</b> 一格没动，所以两版逐格可比。</p>
+
+<h2>二、五级分层：村级一格没掉</h2>
+<p>这是本版最要紧的一条：<b>掉的 99 个格全在县级、镇级和 1 个站点</b>，
+村级 176 格一格未动。说明村级覆盖率是真材实料，县级覆盖率里有相当一块是器物虚撑。</p>
+<div class="tw"><table><thead><tr><th>层级</th><th>v5 填格</th><th>v6 填格</th><th>v5 率</th><th>v6 率</th><th>差</th></tr></thead><tbody><tr><td>村</td><td>176</td><td>176</td><td>0.44%</td><td>0.44%</td><td>+0.00pp</td></tr><tr><td>镇</td><td>132</td><td>131</td><td>0.66%</td><td>0.65%</td><td>-0.01pp</td></tr><tr><td>县/州外</td><td>167</td><td>114</td><td>1.71%</td><td>1.16%</td><td>-0.55pp</td></tr><tr><td>场合场地</td><td>5</td><td>5</td><td>0.18%</td><td>0.18%</td><td>+0.00pp</td></tr></tbody></table></div>
+
+<h2>三、逐项差异</h2>
+<div class="tw"><table><thead><tr><th>项</th><th>v5</th><th>v6</th><th>差</th></tr></thead><tbody><tr><td>records 总数</td><td>2456</td><td>2456</td><td>0</td></tr><tr><td>counted=1（进总账）</td><td>2286</td><td>2286</td><td>0</td></tr><tr><td>白族可用（进矩阵口径）</td><td>1947</td><td>1640</td><td>-307</td></tr><tr><td>工艺参照</td><td>0</td><td>354</td><td>354</td></tr><tr><td>他族或未注</td><td>0</td><td>292</td><td>292</td></tr><tr><td>入格单元（进矩阵的记录数）</td><td>1915</td><td>1586</td><td>-329</td></tr><tr><td>有证据格（filled）</td><td>480</td><td>426</td><td>-54</td></tr><tr><td>总格（分母）</td><td>72352</td><td>72352</td><td>0</td></tr><tr><td>地点数</td><td>133</td><td>133</td><td>0</td></tr><tr><td>村 填充率（%）</td><td>0.44</td><td>0.44</td><td>0.0</td></tr><tr><td>镇 填充率（%）</td><td>0.66</td><td>0.65</td><td>-0.01</td></tr><tr><td>县/州外 填充率（%）</td><td>1.71</td><td>1.16</td><td>-0.55</td></tr><tr><td>场合场地 填充率（%）</td><td>0.18</td><td>0.18</td><td>0.0</td></tr><tr><td>县内格填充率（%）</td><td>2.43</td><td>1.62</td><td>-0.81</td></tr><tr><td>州外格填充率（%）</td><td>0.8</td><td>0.6</td><td>-0.2</td></tr><tr><td>归零格</td><td>0</td><td>54</td><td>54</td></tr><tr><td>缩小格</td><td>0</td><td>45</td><td>45</td></tr><tr><td>未归属（未注）记录（不进矩阵）</td><td>371</td><td>371</td><td>0</td></tr><tr><td>每格平均幅数</td><td>3.99</td><td>3.72</td><td>-0.27</td></tr><tr><td>定向搜索 no_source 率（%）</td><td>81.6</td><td>92.8</td><td>11.2</td></tr><tr><td>净新</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div>
+
+<h2>四、掉格与救回</h2>
+<p>归零 54 格（县级 53、镇级 1），
+缩小 45 格。归零最集中的县/桶：</p>
+<div class="tw"><table><thead><tr><th>县/桶</th><th>归零格</th></tr></thead><tbody><tr><td>宾川县</td><td>8</td></tr><tr><td>大理市</td><td>8</td></tr><tr><td>洱源县</td><td>8</td></tr><tr><td>兰坪县</td><td>6</td></tr><tr><td>云龙县</td><td>4</td></tr><tr><td>鹤庆县</td><td>4</td></tr><tr><td>剑川县</td><td>3</td></tr><tr><td>怒江州（州外）</td><td>3</td></tr></tbody></table></div>
+<p>同时不是净砍：1947 那条口径把所有器物一刀切掉，逐行重判后 <b>20 件器物按白族可用留下</b>
+（16 件四批复核判回 ＋ 4 件被一刀切误排），
+落在 9 个格上，其中 3 个格完全靠它撑着：</p>
+<div class="tw"><table><thead><tr><th>格</th><th>v5</th><th>v6</th><th>去掉改判件</th><th>救回</th><th>来源</th></tr></thead><tbody><tr><td>兰坪县||| 未注</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1947 一刀切误排（原有明写/车道字段依据）</td></tr><tr><td>大理州（县级未落）||| 未注</td><td>1</td><td>1</td><td>0</td><td>1</td><td>审计逐行判回</td></tr><tr><td>海外馆藏（州外）||| 劳作/工艺</td><td>8</td><td>3</td><td>0</td><td>3</td><td>审计逐行判回</td></tr><tr><td>大理州（县级未落）||| 其他节庆</td><td>3</td><td>3</td><td>2</td><td>1</td><td>审计逐行判回</td></tr><tr><td>大理州（县级未落）||| 未注</td><td>159</td><td>120</td><td>114</td><td>6</td><td>审计逐行判回</td></tr><tr><td>大理州（县级未落）||| 未注</td><td>43</td><td>9</td><td>5</td><td>4</td><td>审计逐行判回</td></tr><tr><td>大理市|喜洲镇|周城村| 未注</td><td>7</td><td>7</td><td>6</td><td>1</td><td>审计逐行判回</td></tr><tr><td>鹤庆县||| 展览/陈列</td><td>4</td><td>3</td><td>2</td><td>1</td><td>1947 一刀切误排（原有明写/车道字段依据）</td></tr><tr><td>鹤庆县|金墩乡|| 展览/陈列</td><td>9</td><td>9</td><td>7</td><td>2</td><td>1947 一刀切误排（原有明写/车道字段依据）</td></tr></tbody></table></div>
+<p class="note">另有 14 件审计判白族可用、但因 <code>dup_of</code> 指向同一张图已在账上而不采信——采信即重复计数。</p>
+
+<h2>五、饱和：结论不变，依据更硬</h2>
+<p>核心村村级格 135/22848（0.59%），v6 未掉一格，仍近饱和；
+未采村仍空（白族可用 ≤5 条的县：巍山县、玉龙县（州外）、永平县、昆明市（州外））。
+定向 207 格的 no_source 率从 81.6% 抬到 <b>92.8%</b>——
+不是更难采，是 v5 填上的 38 格里有 23 格填的是器物，按新口径不算数。</p>
+
+<h2>六、缺口与关格：优先级不动，结论不动</h2>
+<p>766 个缺口块与 v5 逐块一一对应；分值变化 0 块、档次变化 0 块。
+关格建议保持 <b>关格 596 · 留观 169 · 待核 1</b>。
+原因：缺口块只覆盖村与站点两级，而这两级的白族可用图一格没掉。任务书说的"767 格"实际是 766 行（closure 标题笔误）。</p>
+<div class="tw"><table><thead><tr><th>类</th><th>留观</th><th>关格</th><th>待核</th><th>v6 判断</th></tr></thead><tbody><tr><td>E1 图源没有</td><td>169</td><td>271</td><td></td><td>不变（更稳）</td></tr><tr><td>E2 图注只到乡镇县</td><td></td><td>221</td><td></td><td>不变（更硬）</td></tr><tr><td>E3 活动不可归村</td><td></td><td>52</td><td></td><td>不变</td></tr><tr><td>E4 场地不在村域</td><td></td><td>52</td><td></td><td>不变</td></tr><tr><td>E0 未判</td><td></td><td></td><td>1</td><td>仍待核</td></tr></tbody></table></div>
+
+<h2>七、口径</h2>
+<ul>
+  <li><b>白族可用 1640</b>：明写 761（族名见原文或馆方字段）＋ 推定 879（靠落位或车道口径）。只有这栏进矩阵。</li>
+  <li><b>工艺参照 354</b>：族属未注但有实物/工艺著录。不进矩阵——器物像白族不等于出自白族，且器物照大多只到县，一格会被一件器物点亮。</li>
+  <li><b>他族或未注 292</b>：明写他族或双缺，不进矩阵也不进形制讨论。</li>
+</ul>
+
+<h2>八、纪律</h2>
+<ul>
+  <li>v4 / v5 / v5-closure / audit 四个上游目录零改动，本轮提交只含 <code>docs/atlas-index-v6-coverage/</code>；</li>
+  <li>原始 records 未改：records-v6 只加列，行数行序 record_id 全同 v5；</li>
+  <li>净新 <b>0</b>；strict 0；publishable 0；只用 evidence_grade；未推送、未联系任何机构。</li>
+</ul>
+
+<footer>atlas-index-r2 / docs/atlas-index-v6-coverage · 数字由 stats-v6.json 经 gen_docs.py 生成 · 1280/390 双视口验收见 qa/</footer>
+</div></body></html>

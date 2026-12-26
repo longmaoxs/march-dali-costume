@@ -132,6 +132,8 @@
   "recovered_full": 3,
   "recovered_partial": 6,
   "recovered_records": 20,
+  "recovered_records_audited": 16,
+  "recovered_records_blanket": 4,
   "not_admitted_records": 14,
   "gap_rows": 766,
   "gap_actionable": 590,

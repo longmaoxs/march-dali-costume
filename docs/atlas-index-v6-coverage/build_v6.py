@@ -45,7 +45,8 @@ def read_csv(path: Path) -> list[dict]:
 
 def write_csv(path: Path, rows: list[dict], fields: list[str]) -> None:
     with open(path, "w", encoding="utf-8", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
+        w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore",
+                           lineterminator="\n")
         w.writeheader()
         for r in rows:
             w.writerow(r)
@@ -322,9 +323,15 @@ def build() -> dict:
         if wo < n6:
             rec_ids = readmit_keys.get(k, [])
             batches = collections.Counter()
+            audited = 0
             for rid in rec_ids:
-                for b in batch_of.get(rid, ["—"]):
-                    batches[b] += 1
+                bs = batch_of.get(rid)
+                if bs:
+                    audited += 1
+                    for b in bs:
+                        batches[b] += 1
+                else:
+                    batches["非四批复核（原有依据）"] += 1
             recovered.append(dict(
                 county=c["county"], town=c["town"], village=c["village"], site=c["site"],
                 location_key=c["location_key"], fallback_level=c["fallback_level"],
@@ -334,6 +341,9 @@ def build() -> dict:
                 recovered_n=n6 - wo,
                 rescue_type="完全救回（去掉改判件后归零）" if wo == 0 else "部分救回（改判件只补一部分）",
                 batches=";".join(f"{b}:{n}" for b, n in sorted(batches.items())),
+                readmit_source=("审计逐行判回" if audited and audited == len(rec_ids)
+                                else "审计逐行判回＋1947 一刀切误排" if audited
+                                else "1947 一刀切误排（原有明写/车道字段依据）"),
                 record_ids=";".join(rec_ids),
                 admitted="yes",
                 note="1947 口径把全部馆藏器物一刀切掉；本格靠馆方明写白族的器物撑着",
@@ -354,8 +364,11 @@ def build() -> dict:
                     v5_count=0, v6_count=0, v6_without_readmit=0, recovered_n=0,
                     rescue_type="未采信（重复项）",
                     batches=b, record_ids=rid, admitted="no",
-                    note=f"审计判白族可用，但 v5 counted=0、dup_of={row['dup_of'] or '（源账标不计）'}；"
-                         f"同一张图已由 {row['dup_of'] or '另一行'} 计过，采信即重复计数",
+                    note=(f"审计判白族可用，但 v5 counted=0、dup_of={row['dup_of']}；"
+                          f"同一张图已由 {row['dup_of']} 计过，采信即重复计数")
+                         if row["dup_of"] else
+                         ("审计判白族可用，但 v5 counted=0 且 dup_of 为空——源账标 net_new=no（计数口径不计），"
+                          "本轮不推翻源账口径，列而不计"),
                 ))
     recovered_all = recovered + hypoth
 
@@ -604,6 +617,12 @@ def stats(res: dict) -> dict:
         recovered_full=len([c for c in res["recovered"] if c["rescue_type"].startswith("完全")]),
         recovered_partial=len([c for c in res["recovered"] if c["rescue_type"].startswith("部分")]),
         recovered_records=sum(c["recovered_n"] for c in res["recovered"]),
+        recovered_records_audited=sum(
+            c["recovered_n"] for c in res["recovered"]
+            if c["readmit_source"].startswith("审计逐行判回")),
+        recovered_records_blanket=sum(
+            c["recovered_n"] for c in res["recovered"]
+            if c["readmit_source"].startswith("1947")),
         not_admitted_records=len([c for c in res["recovered_all"] if c["admitted"] == "no"]),
         gap_rows=len(gaps), gap_actionable=len(act),
         gap_unreachable=len(gaps) - len(act),
@@ -649,9 +668,10 @@ def diff_rows(res: dict) -> list[dict]:
     rows = []
 
     def add(item, v5, v6, reason, note=""):
-        rows.append(dict(item=item, v5=v5, v6=v6,
-                         delta=(v6 - v5) if isinstance(v5, int) and isinstance(v6, int) else "",
-                         reason=reason, note=note))
+        delta = ""
+        if isinstance(v5, (int, float)) and isinstance(v6, (int, float)):
+            delta = round(v6 - v5, 2)
+        rows.append(dict(item=item, v5=v5, v6=v6, delta=delta, reason=reason, note=note))
 
     add("records 总数", 2456, s["records_total"],
         "口径不动记录，只改身份：一行没加、一行没删")
@@ -674,15 +694,15 @@ def diff_rows(res: dict) -> list[dict]:
         add(f"{label} 填充率（%）", f5[L][2], f6[L][2],
             "分子按白族可用重算，分母不变",
             f"{f6[L][0]}/{f6[L][1]}（v5 {f5[L][0]}/{f5[L][1]}）")
-    add("县内格填充率（%）", sp["county_in"][2], sp["county_in"][3],
+    add("县内格填充率（%）", sp["county_in"][2], sp["county_in"][4],
         "县级格最依赖馆藏器物，抽走器物后掉得最狠",
-        f"{sp['county_in'][4]}/{sp['county_in'][0]}（v5 {sp['county_in'][1]}/{sp['county_in'][0]}）")
-    add("州外格填充率（%）", sp["county_out"][2], sp["county_out"][3],
+        f"{sp['county_in'][3]}/{sp['county_in'][0]}（v5 {sp['county_in'][1]}/{sp['county_in'][0]}）")
+    add("州外格填充率（%）", sp["county_out"][2], sp["county_out"][4],
         "海外馆藏与州外支系桶同样只落县/片区级",
-        f"{sp['county_out'][4]}/{sp['county_out'][0]}（v5 {sp['county_out'][1]}/{sp['county_out'][0]}）")
+        f"{sp['county_out'][3]}/{sp['county_out'][0]}（v5 {sp['county_out'][1]}/{sp['county_out'][0]}）")
     add("归零格", 0, s["cells_zeroed"], "县级 53 + 镇级 1；村/场地零归零")
     add("缩小格", 0, s["cells_shrunk"], "器物被抽走后仍剩白族可用记录的格")
-    add("未归属（未注）记录", s["units_in_matrix_v5"] and 371, 371,
+    add("未归属（未注）记录（不进矩阵）", 371, 371,
         "未注记录不进矩阵，两版一致；其中白族可用 54 条仍无法落格")
     add("每格平均幅数", s["avg_images_per_filled_cell_v5"], s["avg_images_per_filled_cell"],
         "格少了但每格也更薄：非白族图不再充数")
@@ -742,7 +762,8 @@ def write_all(res: dict) -> None:
     write_csv(OUT / "recovered-cells.csv", res["recovered_all"], [
         "county", "town", "village", "site", "location_key", "fallback_level",
         "occasion", "age_band", "angle", "v5_count", "v6_count", "v6_without_readmit",
-        "recovered_n", "rescue_type", "batches", "record_ids", "admitted", "note",
+        "recovered_n", "rescue_type", "readmit_source", "batches", "record_ids",
+        "admitted", "note",
     ])
 
     write_csv(OUT / "v5-v6-diff.csv", diff_rows(res), ["item", "v5", "v6", "delta", "reason", "note"])
