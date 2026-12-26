@@ -248,6 +248,66 @@ MATRIX = [
     ("R20VA-004", "④", "再分发", "（未判）", "同上", "推翻", "同 148", "https://www.vam.ac.uk/info/va-websites-terms-conditions", "A"),
     ("R20VA-004", "④", "能否作图鉴出版素材", "（未判）", "同上", "推翻", "同 148", "https://www.vam.ac.uk/info/va-websites-terms-conditions", "A"),
 
+    # ---- ⑤ 支系归属（单判，不跟上一路）
+    ("R20VA-001", "⑤", "村名是否出现在著录字段内",
+     "村名只出现在叙述段（未判其字段属性）",
+     "「Zhou Cheng」在本页出现 2 次，全部在 </table> 之后的 <div class=\"object-page__summary\"> 策展叙述块内；Place of origin 字段是受控词条（id_place=x29911=Yunnan）。半结构化的 Brief description 写的是 Dali City，不是村",
+     "推翻", "「字段层到省、村名在叙述段」只说对一半：Brief 字段到市，村名连 Brief 都不进。三层必须分开记：字段=Yunnan／Brief=Dali City／叙述=Zhou Cheng",
+     "https://collections.vam.ac.uk/item/O1807536/", "A"),
+    ("R20VA-002", "⑤", "村名是否出现在著录字段内",
+     "同 148",
+     "同 148：2 次均在 summary 块；Place 字段=x29911（Yunnan）；Brief=Dali City",
+     "推翻", "同上",
+     "https://collections.vam.ac.uk/item/O1807537/", "A"),
+    ("R20VA-003", "⑤", "村名是否出现在著录字段内",
+     "同 148",
+     "同 148：2 次均在 summary 块；Place 字段=x29911（Yunnan）；Brief=Dali City",
+     "推翻", "同上",
+     "https://collections.vam.ac.uk/item/O1807538/", "A"),
+    ("R20VA-004", "⑤", "村名是否出现在著录字段内",
+     "151 无村名，只到 Dali City",
+     "全页「Zhou Cheng」0 次；Place 字段=x29911（Yunnan）；Brief=Dali City",
+     "推翻", "前半句（无村名）成立，但『只能落市』的理由要改：不只叙述段没写，Brief 字段也只到市",
+     "https://collections.vam.ac.uk/item/O1807539/", "A"),
+
+    ("R20VA-001", "⑤", "叙述段村名能否把器物升到支系级",
+     "据叙述段判 dali-zhoucheng，置信 medium",
+     "叙述段是馆方原文（A 级），按本库『村籍须有原文依据才落村』可得：可落周城。但只能记『叙述层·medium』，与字段级村籍不同权；升级仍缺征集地、采集人、作坊地址",
+     "支持", "方向对，但须写死证据层级为『叙述层』，并注明这不是字段级村籍",
+     "https://collections.vam.ac.uk/item/O1807536/", "A"),
+    ("R20VA-002", "⑤", "叙述段村名能否升支系级", "同 148",
+     "同 148（同句式）", "支持", "同上", "https://collections.vam.ac.uk/item/O1807537/", "A"),
+    ("R20VA-003", "⑤", "叙述段村名能否升支系级", "同 148",
+     "同 148（同句式）", "支持", "同上", "https://collections.vam.ac.uk/item/O1807538/", "A"),
+    ("R20VA-004", "⑤", "叙述段村名能否升支系级",
+     "151 记 unknown，只能落市",
+     "叙述段无村名、Brief 只到 Dali City；大理市不能反推周城",
+     "推翻", "『unknown + 落市』的结论本身对，但理由要改：不是『叙述段没写』，而是三层（字段/ Brief /叙述）全都止于市",
+     "https://collections.vam.ac.uk/item/O1807539/", "A"),
+
+    ("ALL", "⑤", "三件的周城村名是否互为独立证据",
+     "三件各记 medium，等于三次互证",
+     "148/149/150 的村名出自同一句式（Originating from Zhou Cheng village in Dali, Yunnan province, this…），措辞与结构一致，属同一策展叙述模板的复用；按 01-evidence 独立性原则，共享同一表述来源者合并计 1 份",
+     "推翻", "三件只提供 1 份村籍证据，不是 3 份。这直接影响支系判定的置信度算法：不能按『三件独立互证』加权",
+     "https://collections.vam.ac.uk/item/O1807536/", "A"),
+
+    # ---- ⑥ 151 帧数复查
+    ("R20VA-004", "⑥", "151 的帧数",
+     "前轮 5 帧，本轮补 7861 实为 6 帧",
+     "自数：1201/1202/1203/1204/1205/7861 共 6 个唯一 ID，与页面 images 计数一致",
+     "支持", "6 帧确认；但『补读』的定性要改（见 ⑥-2/⑥-3）",
+     "https://collections.vam.ac.uk/item/O1807539/", "A"),
+    ("R20VA-004", "⑥", "补读 7861 是否改变 ① 面数",
+     "判 0 面，故面数不变（仍 3）",
+     "7861 是斜俯单体帧，视向不落 0/90/180 任一立面；补读后计面仍为 3（1204=0／1202=90／1203=180）",
+     "支持", "面数结论不变。但『0 面』只说明它不增面，不等于它不重要——它可能是唯一能看到内层主体的一帧",
+     "https://collections.vam.ac.uk/item/O1807539/", "A"),
+    ("R20VA-004", "⑥", "7861 的属性（哪一层／哪个部件）",
+     "『撤去人台的单体补拍』，即同一件的另一角度",
+     "两种解释并存且页面无法裁定：① Brief description 写 main body decorated by punch needle embroidery, sequins, velvet，绿绒面正合『被毛巾包住的主体』，则 7861 是内层；② Parts 段列两个均名 Headdress 的部件，则 7861 可能是 :2。两种读法下它都不是 0/90/180 面",
+     "不可判", "上游把面料差异漏了；本轮也不能定死。需馆方部件级著录或征集档案",
+     "https://collections.vam.ac.uk/item/O1807539/", "A"),
+
     ("ALL", "④", "文本（藏品页描述）可否引用",
      "（上游只写『非商业研究/教学可用』）",
      "V&A 网站条款第 2 节：V&A 拥有版权的文本，非商业用途可免费使用，须作充分署名；商业化（含展览图录、展示、广告、书籍封面）须走商业条款",
@@ -300,7 +360,7 @@ FRAMES = [
     ("2026PP1205", "R20VA-004", "背面近景（略仰拍）", 180, 15, "背面", 0, 180, 0, "同", "同",
      "与 1203 同带且同向；近距裁切、俯角约 10-15°，**不是**『远超 ±10°』。降级理由应写『同带去重』而非『俯角越界』"),
     ("2026PP7861", "R20VA-004", "单体·绿绒面斜俯", None, 20, "无", 0, None, 0, "同", "同",
-     "绿绒地红花面＋银钉列＋蓝穗，与 1201-1205 的藏青扎染毛巾面**料不同**；本件 consists of 2 parts，无法判定此帧属 :1 还是 :2 → 归属不可判，不计面"),
+     "绿绒地红花面＋银钉列＋蓝穗，与 1201-1205 的藏青扎染毛巾面不同。两种解释并存：① Brief description 的 main body（velvet）＝被毛巾包住的内层，则此帧是内层；② Parts 段两个部件均名 Headdress，则可能属 :2。页面无法裁定 → 不计面、归属不可判"),
 ]
 
 # ---------------------------------------------------------------- dims-audit
@@ -484,6 +544,47 @@ def do_license():
     assert all(r[13] == "internal-only" for r in rows)
 
 
+BRANCH = [
+    # item, 字段层(受控词), Brief 层, 叙述层, 村名位置, 支系三态, conf, 还差什么
+    ("R20VA-001", "Yunnan（受控词 id_place=x29911）", "Dali City, Yunnan, China",
+     "Originating from Zhou Cheng village in Dali, Yunnan province…",
+     "summary 叙述块（</table> 之后，非任何著录字段）；全页 2 次",
+     "可落周城（叙述层）", "medium",
+     "征集地/采集人、捐赠来源、制作者作坊地址（页面仅 Dali City）、地方志或田野互证"),
+    ("R20VA-002", "Yunnan（受控词 id_place=x29911）", "Dali City, Yunnan, China",
+     "Originating from Zhou Cheng village in Dali, Yunnan province…",
+     "summary 叙述块；全页 2 次",
+     "可落周城（叙述层）", "medium",
+     "同上；本件另缺村籍的第二表述（如工坊名）"),
+    ("R20VA-003", "Yunnan（受控词 id_place=x29911）", "Dali City, Yunnan, China",
+     "Originating from Zhou Cheng village in Dali, Yunnan province…",
+     "summary 叙述块；全页 2 次",
+     "可落周城（叙述层）", "medium",
+     "同上"),
+    ("R20VA-004", "Yunnan（受控词 id_place=x29911）", "Dali City, Yunnan Province, China",
+     "（无村名，全页 Zhou Cheng 0 次）",
+     "无",
+     "只能落大理市", "low",
+     "任何层级的村名；不得用 148/149/150 的周城反推"),
+]
+
+
+def do_branch():
+    rows = []
+    for i, (obj, field, brief, prose, where, state, conf, missing) in enumerate(BRANCH, 1):
+        reg, item, url = ITEMS[obj]
+        rows.append([f"BR-{i:02d}", obj, reg, field, "no（字段层无村名）", brief, prose, where,
+                     "no", state, conf, "叙述段为馆方原文（A 级），可作村籍原文依据；但属叙述层，非字段级",
+                     missing, url, "A"])
+    write_csv("branch-origin.csv",
+              ["row_id", "obj_id", "reg_no", "place_field_raw", "village_in_field",
+               "brief_desc_place", "place_prose_raw", "village_mention_container",
+               "village_in_brief", "branch_state", "branch_conf", "branch_basis",
+               "missing_for_branch_grade", "source_url", "evidence_grade"], rows)
+    st = [r[9] for r in rows]
+    assert st[:3] == ["可落周城（叙述层）"] * 3 and st[3] == "只能落大理市", st
+
+
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
     if what in ("matrix", "all"):
@@ -494,3 +595,5 @@ if __name__ == "__main__":
         do_dims()
     if what in ("license", "all"):
         do_license()
+    if what in ("branch", "all"):
+        do_branch()

@@ -52,4 +52,16 @@ RC-050,R20VA-003,FE.150-2025,④,能否作图鉴出版素材,（未判）,同上
 RC-051,R20VA-004,"FE.151:1, 2-2025",④,图片许可类型,同上,同上,支持,同 148,https://collections.vam.ac.uk/item/O1807539/,A
 RC-052,R20VA-004,"FE.151:1, 2-2025",④,再分发,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
 RC-053,R20VA-004,"FE.151:1, 2-2025",④,能否作图鉴出版素材,（未判）,同上,推翻,同 148,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
-RC-054,ALL,—,④,文本（藏品页描述）可否引用,（上游只写『非商业研究/教学可用』）,V&A 网站条款第 2 节：V&A 拥有版权的文本，非商业用途可免费使用，须作充分署名；商业化（含展览图录、展示、广告、书籍封面）须走商业条款,支持,方向一致，但须补两件：署名义务、以及书籍封面/整页图版属商业条款,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
+RC-054,R20VA-001,FE.148-2025,⑤,村名是否出现在著录字段内,村名只出现在叙述段（未判其字段属性）,"「Zhou Cheng」在本页出现 2 次，全部在 </table> 之后的 <div class=""object-page__summary""> 策展叙述块内；Place of origin 字段是受控词条（id_place=x29911=Yunnan）。半结构化的 Brief description 写的是 Dali City，不是村",推翻,「字段层到省、村名在叙述段」只说对一半：Brief 字段到市，村名连 Brief 都不进。三层必须分开记：字段=Yunnan／Brief=Dali City／叙述=Zhou Cheng,https://collections.vam.ac.uk/item/O1807536/,A
+RC-055,R20VA-002,FE.149-2025,⑤,村名是否出现在著录字段内,同 148,同 148：2 次均在 summary 块；Place 字段=x29911（Yunnan）；Brief=Dali City,推翻,同上,https://collections.vam.ac.uk/item/O1807537/,A
+RC-056,R20VA-003,FE.150-2025,⑤,村名是否出现在著录字段内,同 148,同 148：2 次均在 summary 块；Place 字段=x29911（Yunnan）；Brief=Dali City,推翻,同上,https://collections.vam.ac.uk/item/O1807538/,A
+RC-057,R20VA-004,"FE.151:1, 2-2025",⑤,村名是否出现在著录字段内,151 无村名，只到 Dali City,全页「Zhou Cheng」0 次；Place 字段=x29911（Yunnan）；Brief=Dali City,推翻,前半句（无村名）成立，但『只能落市』的理由要改：不只叙述段没写，Brief 字段也只到市,https://collections.vam.ac.uk/item/O1807539/,A
+RC-058,R20VA-001,FE.148-2025,⑤,叙述段村名能否把器物升到支系级,据叙述段判 dali-zhoucheng，置信 medium,叙述段是馆方原文（A 级），按本库『村籍须有原文依据才落村』可得：可落周城。但只能记『叙述层·medium』，与字段级村籍不同权；升级仍缺征集地、采集人、作坊地址,支持,方向对，但须写死证据层级为『叙述层』，并注明这不是字段级村籍,https://collections.vam.ac.uk/item/O1807536/,A
+RC-059,R20VA-002,FE.149-2025,⑤,叙述段村名能否升支系级,同 148,同 148（同句式）,支持,同上,https://collections.vam.ac.uk/item/O1807537/,A
+RC-060,R20VA-003,FE.150-2025,⑤,叙述段村名能否升支系级,同 148,同 148（同句式）,支持,同上,https://collections.vam.ac.uk/item/O1807538/,A
+RC-061,R20VA-004,"FE.151:1, 2-2025",⑤,叙述段村名能否升支系级,151 记 unknown，只能落市,叙述段无村名、Brief 只到 Dali City；大理市不能反推周城,推翻,『unknown + 落市』的结论本身对，但理由要改：不是『叙述段没写』，而是三层（字段/ Brief /叙述）全都止于市,https://collections.vam.ac.uk/item/O1807539/,A
+RC-062,ALL,—,⑤,三件的周城村名是否互为独立证据,三件各记 medium，等于三次互证,"148/149/150 的村名出自同一句式（Originating from Zhou Cheng village in Dali, Yunnan province, this…），措辞与结构一致，属同一策展叙述模板的复用；按 01-evidence 独立性原则，共享同一表述来源者合并计 1 份",推翻,三件只提供 1 份村籍证据，不是 3 份。这直接影响支系判定的置信度算法：不能按『三件独立互证』加权,https://collections.vam.ac.uk/item/O1807536/,A
+RC-063,R20VA-004,"FE.151:1, 2-2025",⑥,151 的帧数,前轮 5 帧，本轮补 7861 实为 6 帧,自数：1201/1202/1203/1204/1205/7861 共 6 个唯一 ID，与页面 images 计数一致,支持,6 帧确认；但『补读』的定性要改（见 ⑥-2/⑥-3）,https://collections.vam.ac.uk/item/O1807539/,A
+RC-064,R20VA-004,"FE.151:1, 2-2025",⑥,补读 7861 是否改变 ① 面数,判 0 面，故面数不变（仍 3）,7861 是斜俯单体帧，视向不落 0/90/180 任一立面；补读后计面仍为 3（1204=0／1202=90／1203=180）,支持,面数结论不变。但『0 面』只说明它不增面，不等于它不重要——它可能是唯一能看到内层主体的一帧,https://collections.vam.ac.uk/item/O1807539/,A
+RC-065,R20VA-004,"FE.151:1, 2-2025",⑥,7861 的属性（哪一层／哪个部件）,『撤去人台的单体补拍』，即同一件的另一角度,"两种解释并存且页面无法裁定：① Brief description 写 main body decorated by punch needle embroidery, sequins, velvet，绿绒面正合『被毛巾包住的主体』，则 7861 是内层；② Parts 段列两个均名 Headdress 的部件，则 7861 可能是 :2。两种读法下它都不是 0/90/180 面",不可判,上游把面料差异漏了；本轮也不能定死。需馆方部件级著录或征集档案,https://collections.vam.ac.uk/item/O1807539/,A
+RC-066,ALL,—,④,文本（藏品页描述）可否引用,（上游只写『非商业研究/教学可用』）,V&A 网站条款第 2 节：V&A 拥有版权的文本，非商业用途可免费使用，须作充分署名；商业化（含展览图录、展示、广告、书籍封面）须走商业条款,支持,方向一致，但须补两件：署名义务、以及书籍封面/整页图版属商业条款,https://www.vam.ac.uk/info/va-websites-terms-conditions,A
