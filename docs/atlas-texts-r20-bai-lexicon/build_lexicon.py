@@ -116,13 +116,13 @@ def main():
     print(f"lexicon 词条 {len(rows_out)} 条，全部通过词典原文校验")
 
     with open(os.path.join(HERE, "lexicon.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["entry_id", "汉语名", "部位", "白语词（原文写法）", "记音方式", "释义（原文）",
                     "出处", "出处定位（页/网址）", "地区", "evidence_grade", "备注"])
         w.writerows(rows_out)
 
     with open(os.path.join(HERE, "variant-spellings.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["group_id", "汉语名", "写法", "记音方式", "出处", "出处定位", "地区", "判定", "依据与说明", "组结论"])
         for gid, han, items, concl in R.VARIANTS:
             for it in items:
@@ -133,7 +133,7 @@ def main():
     for r in rows_out:
         parts.setdefault(r[2], []).append(r)
     with open(os.path.join(HERE, "by-part.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["部位", "是否查到白语词", "词条数", "白语词（列举例）", "结论说明"])
         for part, flag, note in R.PARTS_ORDER:
             got = parts.get(part, [])
@@ -146,13 +146,13 @@ def main():
         sys.exit(1)
 
     with open(os.path.join(HERE, "rejects.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["reject_id", "条目", "来源", "原文", "拒收理由"])
         for r in R.REJECTS:
             w.writerow(list(r))
 
     with open(os.path.join(HERE, "sources.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["source_id", "名称", "url", "类型", "层级", "evidence_grade", "说明"])
         for s in SOURCES:
             w.writerow(list(s))
