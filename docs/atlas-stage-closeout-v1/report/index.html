@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大理白族服饰图鉴 · 阶段结项总账（R20 至今）</title>
+<style>
+:root{
+  --ink:#1b1d21; --ink2:#4b5058; --line:#d8dbe1; --bg:#f6f5f2; --card:#fff;
+  --accent:#8a2b2b; --accent2:#c9a227; --ok:#2c6b4f; --warn:#8a5a12; --bad:#8a2b2b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+ line-height:1.75;font-size:16px;-webkit-text-size-adjust:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 28px 72px}
+header{border-bottom:2px solid var(--ink);padding-bottom:22px;margin-bottom:34px}
+.eyebrow{font-size:12px;letter-spacing:.18em;color:var(--ink2)}
+h1{margin:10px 0 8px;font-size:34px;line-height:1.25;font-weight:700}
+.lede{color:var(--ink2);font-size:15px;max-width:780px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px 0 8px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.kpi .n{font-size:29px;font-weight:700;color:var(--accent);line-height:1.2}
+.kpi .u{font-size:12px;color:var(--ink2);margin-top:2px}
+.kpi .l{font-size:13px;color:var(--ink);margin-top:8px;font-weight:600}
+h2{font-size:22px;margin:52px 0 6px;padding-left:12px;border-left:4px solid var(--accent)}
+h2 .num{font-size:12px;color:var(--ink2);font-weight:400;margin-left:8px;letter-spacing:.08em}
+h3{font-size:16px;margin:26px 0 6px;color:var(--ink)}
+p{margin:10px 0;color:var(--ink2)}
+p strong,li strong{color:var(--ink)}
+.note{border-left:3px solid var(--accent2);background:#fdfaf0;padding:12px 16px;margin:16px 0;font-size:14.5px;color:var(--ink)}
+.quote{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.5px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;background:var(--card);margin:14px 0 6px;font-size:14px}
+table.dense{min-width:880px}
+table.dense th:nth-child(1){width:15%}
+table.dense th:nth-child(2){width:38%}
+table.dense th:nth-child(3){width:30%}
+table.paths{min-width:920px}
+table.paths th:nth-child(1){width:12%}
+table.paths th:nth-child(2){width:26%}
+table.paths th:nth-child(3){width:14%}
+table.paths th:nth-child(4){width:24%}
+table.paths th:nth-child(5){width:24%}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#efeee9;font-weight:600;font-size:13px;color:var(--ink)}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:4px;border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
+.tag.ok{border-color:#bcd8c9;background:#eff7f2;color:var(--ok)}
+.tag.warn{border-color:#e6d4ac;background:#fdf6e6;color:var(--warn)}
+.tag.bad{border-color:#e2c3c3;background:#fbeeee;color:var(--bad)}
+ul,ol{margin:8px 0 8px 22px;color:var(--ink2);padding:0}
+li{margin:5px 0}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;font-size:12.5px;color:var(--ink2)}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:var(--ink2)}
+@media (max-width:820px){
+ .wrap{padding:26px 16px 56px}
+ h1{font-size:25px}
+ .kpis{grid-template-columns:repeat(2,1fr);gap:10px}
+ .kpi{padding:12px 14px}
+ .kpi .n{font-size:24px}
+ h2{font-size:19px}
+ table{font-size:13px;min-width:560px}
+ th,td{padding:8px 9px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">atlas-index-r2 · docs/atlas-stage-closeout-v1</div>
+  <h1>大理白族服饰图鉴<br>阶段结项总账（R20 至今）</h1>
+  <div class="lede">供项目负责人拍板下一阶段。只汇编、不新采、不改上游、不判 ready；本轮净新 0 幅。数字逐条取自各 docs 目录的 README 与 handover，核对表见 verification.md。</div>
+</header>
+
+<div class="kpis">
+  <div class="kpi"><div class="n">91</div><div class="u">条路线台账</div><div class="l">R20 至今逐条列，含净新与可再审条件</div></div>
+  <div class="kpi"><div class="n">6</div><div class="u">条采集死路</div><div class="l">4 类死因，6/6 在线重撞</div></div>
+  <div class="kpi"><div class="n">1640</div><div class="u">条白族可用</div><div class="l">明写 761 ＋ 推定 879；覆盖 426 格</div></div>
+  <div class="kpi"><div class="n">4 / 0 / 0</div><div class="u">开画格 / 器物级 / 可印</div><div class="l">ready 仍 0，strict 与 publishable 恒 0</div></div>
+</div>
+
+<div class="quote">
+<strong>一句话结项：</strong>采集端的公开线已经贴地——六条路全部判死，再派人只会重撞；形制端已从"能不能判"走到"算完账"——51 格试算能开 4 格 3 支、全部部件级、器物级 1 变 0、可印 0；账面从 2286 收到 1640 条 / 426 格。下一阶段只有三条路：买书、借书、实拍。
+</div>
+
+<h2>一、路线台账<span class="num">91 行 · route-ledger.csv</span></h2>
+
+<p>每条路线一行：路线名、车道、证据落点目录、发起日、净新、结论一句话、可再审等级与<strong>可再审条件</strong>。发起日取该目录首个提交（<span class="mono">git log --diff-filter=A</span>），不凭印象写。</p>
+
+<div class="scroll">
+<table>
+  <tr><th>可再审等级</th><th>含义</th><th class="num">条数</th><th>典型条件</th></tr>
+  <tr><td><span class="tag ok">A 可再审·低成本</span></td><td>账已判完，剩余部分照规程续判即可</td><td class="num">2</td><td>四批必须复核的余批；城区租赁侧续采</td></tr>
+  <tr><td><span class="tag ok">B 可再审·换源/换口径</span></td><td>原渠道用尽，换同类公开源还能动</td><td class="num">15</td><td>换县市融媒海报、村史馆图版、换转载页</td></tr>
+  <tr><td><span class="tag warn">C 条件·付费书或借阅</span></td><td>正文读不到，须买书或到馆</td><td class="num">11</td><td>民族调查丛刊、5 部图录、6 篇文史、村志</td></tr>
+  <tr><td><span class="tag warn">D 条件·实拍</span></td><td>须按机位重拍或实物核</td><td class="num">12</td><td>三机位全身、甸南实物核层数、展柜</td></tr>
+  <tr><td><span class="tag warn">E 条件·机构授权</span></td><td>须馆方/文旅部门放开</td><td class="num">17</td><td>州博藏品卡、申报书、馆藏多视角、403 馆</td></tr>
+  <tr><td><span class="tag bad">F 不可·通路穷尽</span></td><td>公开侧已翻到底，再派人重撞</td><td class="num">16</td><td>本主出巡影像结构性消失、称重原文不存在</td></tr>
+  <tr><td><span class="tag bad">G 不可·证据结构/素材形态</span></td><td>不是没搜到，是原文/素材本身不载</td><td class="num">18</td><td>外廓形 24 行仅 2 行有值、帮高 0 条</td></tr>
+</table>
+</div>
+
+<p><strong>合计：</strong>可再审 17 条 · 条件性 40 条 · 不可再审 34 条。其中 39 条净新为 0——它们不是失败，是把"这里没有"判实了。</p>
+
+<div class="note">台账里最值钱的一列不是净新，是<strong>可再审条件</strong>：它把"这条要不要再派人"变成一句可执行的判断（需付费书 / 需机构授权 / 需实地拍摄 / 结构上补不到）。</div>
+
+<h2>二、采集端六条死路<span class="num">6 条 · dead-ends.csv</span></h2>
+
+<div class="scroll">
+<table>
+  <tr><th>路线</th><th>关键数</th><th>死因类别</th><th>再派人？</th></tr>
+  <tr><td>照片比例测量 v3<br><span class="mono">photo-measure-v3</span></td><td class="num">82 张 → 6 张过三关<br>可测率 7.3%</td><td><span class="tag bad">素材形态</tag></td><td>会重撞</td></tr>
+  <tr><td>尺制专档 v1<br><span class="mono">unit-ruler-v1</span></td><td class="num">31 条 = 1 单值 / 21 区间 / 8 不折</td><td><span class="tag bad">证据结构</tag></td><td>要单值才重撞</td></tr>
+  <tr><td>图内找字救村籍<br><span class="mono">visual-locator-r20</span></td><td class="num">57 格 → 救回 0.0%</td><td><span class="tag bad">素材形态</tag></td><td>会重撞</td></tr>
+  <tr><td>全身构图定向采集<br><span class="mono">shots-fullbody-r20</span></td><td class="num">30 张全拒收，合格 A/B/C = 0</td><td><span class="tag bad">素材形态＋资源不可达</tag></td><td>会重撞</td></tr>
+  <tr><td>民族调查丛刊<br><span class="mono">ethnographic-survey</span></td><td class="num">11 种口径 0 种可读正文</td><td><span class="tag bad">资源不可达</tag></td><td>线上会重撞</td></tr>
+  <tr><td>村志/乡镇志<br><span class="mono">village-gazetteer</span></td><td class="num">16 条 → 1 条可读</td><td><span class="tag bad">资源不可达</tag></td><td>线上会重撞</td></tr>
+</table>
+</div>
+
+<p><strong>死因拆分：</strong>素材形态 3（DE-01/03/04）· 证据结构 1（DE-02）· 资源不可达 2（DE-05/06）。</p>
+<p><strong>哪几条是"再派人只会重撞"：</strong>六条在线路上都是。区别在出口——DE-05/06 买书或借阅后不再是死路；DE-02 只要不追求单值就仍可作为"区间＋量级"用；DE-01/03/04 只能换素材（实拍或馆藏平铺）。</p>
+
+<h2>三、账的三次校正<span class="num">account-correction.md</span></h2>
+
+<div class="scroll">
+<table>
+  <tr><th>次序</th><th>做了什么</th><th class="num">校正前</th><th class="num">校正后</th><th class="num">差额</th></tr>
+  <tr><td>第 1 次</td><td>v5 把"计入"当"可用"</td><td class="num">—</td><td class="num">计入 2286</td><td class="num">—</td></tr>
+  <tr><td>第 2 次</td><td>逐行判族属，拆三栏</td><td class="num">1947</td><td class="num">1640（明写 761 / 推定 879）</td><td class="num">−307</td></tr>
+  <tr><td>第 3 次</td><td>矩阵改读 counted_bai</td><td class="num">480 格</td><td class="num">426 格</td><td class="num">−54</td></tr>
+  <tr><td colspan="2">记录总数 / 计入</td><td class="num">2456 / 2286</td><td class="num">2456 / 2286</td><td class="num">0</td></tr>
+</table>
+</div>
+
+<p><strong>1947 与 1640 的差别：</strong>1947 是"计入 2286 − 全部器物 339"的一刀切，既含少量明写他族行，又漏掉明写 Bai 的 46 件器物；1640 是逐行判族属后的三栏之一（另两栏：工艺参照 354、他族或未注 292），三栏相加仍是 2286。</p>
+
+<div class="quote"><strong>可对外引用的一句：</strong>本项目白族可用记录为 1640 条（明写族名 761 条＋落位推定 879 条），覆盖 426 格；1947 是旧口径（计入 2286 减全部器物 339 的一刀切），与 1640 不可混用、不可相加、不可互校。</div>
+
+<p><strong>426 格是怎么掉的：</strong>54 格归零里 53 个县级格、1 个镇级格，<strong>村与场地零归零</strong>；45 格缩小但仍非零。归零最多：宾川 8、大理市 8、洱源 8、兰坪 6、云龙 4、鹤庆 4。这 53 个县级格应读作"待补族名"，不是永久判死。</p>
+
+<h2>四、形制端正状<span class="num">form-status.md</span></h2>
+
+<h3>五册专档（全部落盘）</h3>
+<div class="scroll">
+<table>
+  <tr><th>册</th><th class="num">证据行</th><th>硬事实</th></tr>
+  <tr><td>一·围腰</td><td class="num">79</td><td>外廓形 24 行只有 2 行有可画外缘句</td></tr>
+  <tr><td>二·头帕</td><td class="num">84</td><td>缠后尺寸 33 行无一行有</td></tr>
+  <tr><td>三·下装</td><td class="num">56</td><td>甸南裤长 0、周城无裤类尺寸</td></tr>
+  <tr><td>四·上衣</td><td class="num">84</td><td>14 支有证据、13 支零证据</td></tr>
+  <tr><td>五·鞋履</td><td class="num">92</td><td>帮高 0 条、鞋跟高 0 条</td></tr>
+</table>
+</div>
+
+<h3>120 格矩阵：25 / 28 / 19 / 48</h3>
+<div class="scroll">
+<table>
+  <tr><th>层</th><th class="num">可定</th><th class="num">半可定</th><th class="num">只有名</th><th class="num">零证据</th><th class="num">合计</th></tr>
+  <tr><td>九支合册</td><td class="num">15</td><td class="num">10</td><td class="num">10</td><td class="num">10</td><td class="num">45</td></tr>
+  <tr><td>扩支行</td><td class="num">10</td><td class="num">18</td><td class="num">9</td><td class="num">38</td><td class="num">75</td></tr>
+  <tr><td><strong>全表</strong></td><td class="num"><strong>25</strong></td><td class="num"><strong>28</strong></td><td class="num"><strong>19</strong></td><td class="num"><strong>48</strong></td><td class="num"><strong>120</strong></td></tr>
+</table>
+</div>
+<p>14 条轴按轴型钉死：<strong>4 条量目型</strong>（须量目出处＋量目名＋量法）、<strong>10 条枚举型</strong>（只须可引结构描述）。25 个可定格里 21 格靠枚举型轴，仅 4 格另有量目型支撑。"可定"不等于三判据齐，也不等于可画。</p>
+
+<h3>B 案 51 格试算</h3>
+<div class="scroll">
+<table>
+  <tr><th>项</th><th class="num">值</th><th>说明</th></tr>
+  <tr><td>试算格</td><td class="num">51</td><td>9 支 × 5 部件，头饰列展开为 15 格</td></tr>
+  <tr><td>能开画</td><td class="num">4 格 / 3 支</td><td>周城新娘冠、甸南盘盘帽、鹤庆头帕、鹤庆扇面包头</td></tr>
+  <tr><td>级别</td><td class="num">部件级 4 / 器物级 0</td><td>整套级 0；能出的图从"四视图"降到"局部有锚点图"</td></tr>
+  <tr><td>① 现状</td><td class="num">pass 0 / band 7 / blank 44</td><td>上一轮 1 / 3 / 47</td></tr>
+  <tr><td>② 现状</td><td class="num">单源 4 / 真双源 0</td><td>唯二真双源格（周城上衣、围腰）仍不开</td></tr>
+  <tr><td>许可门</td><td class="num">可印 0</td><td>周城冠降"仅内部"，另三格"可画不可印"</td></tr>
+</table>
+</div>
+
+<p><strong>器物级 1 → 0 的原因：</strong>帧号补挂后，周城冠三面（正 Z23-30 / 侧 Z23-27 / 背 Z23-26）确实齐，但同件只到"同一新人同一场婚礼"，够不上缝线/破损/编号/同框尺任一，冠细部不足 400 px，原判"正面"其实是正斜。于是 ① 由 pass 降 band，全库唯一器物级消失。alt 读法下回到 1 格，本轮不裁。</p>
+
+<div class="note"><strong>三行恒为 0：</strong>全库 <span class="mono">ready</span> 0（甸南 ready 不成立、降 partial）· <span class="mono">strict</span> 0 · <span class="mono">publishable</span> 0。形制端的进步全部发生在判据内部的精度，没有一格越过 ready 与可发布的门。</div>
+
+<h2>五、待决四项<span class="num">decisions.md</span></h2>
+
+<div class="scroll">
+<table class="dense">
+  <tr><th>项</th><th>三种选择与后果</th><th>协调者建议</th></tr>
+  <tr>
+    <td>② 单源门槛</td>
+    <td>B-1 单源可画＋标 single_source → 4 格开、比例表照出 · B-2 需 ≥2 独立源 → 4 格全关、B 归零等于 A · B-3 只出量级图、比例表一律不出 → 4 格开、数值风险归零</td>
+    <td><span class="tag ok">B-3 画形不画数</span><br>25 格中 21 格靠枚举型轴，正好落在有证据的一侧</td>
+  </tr>
+  <tr>
+    <td>① 严格 vs alt</td>
+    <td>严格 → 器物级 0、全部件级 · alt → 器物级 1，但 27 同件组/20 硬同件口径整体放宽 · 两套并列 → 对外答不出"几格器物级"</td>
+    <td><span class="tag ok">严格</span><br>alt 收益 1 格，代价是整条 ① 判据失效</td>
+  </tr>
+  <tr>
+    <td>鹤庆两格</td>
+    <td>合并 → 3 支 3 格、抹掉具名形制 · 不合并 → 3 支 4 格，但共用 IC01 会被读成两源 · 不合并＋常驻同源标记 → 4 格且单源显式暴露</td>
+    <td><span class="tag ok">不合并，常驻同源标记</span><br>与 B-3 天然一致</td>
+  </tr>
+  <tr>
+    <td>是否补帧（B-4）</td>
+    <td>不补 → 0 器物级结项 · 公开源轻补 → 预期仍 0 格（30/30 拒收、0/57 救回） · 联系机构/实拍 → 或可回 1 格，但该格已"仅内部"</td>
+    <td><span class="tag ok">走公开源，不联系机构</span><br>为 1 格印不出的成果立项不划算</td>
+  </tr>
+</table>
+</div>
+
+<h2>六、剩余三条路径<span class="num">remaining-paths.md</span></h2>
+
+<div class="scroll">
+<table class="paths">
+  <tr><th>路径</th><th>要什么</th><th>成本</th><th>预期格数（表内依据）</th><th>风险</th></tr>
+  <tr>
+    <td><strong>A 购书</strong><br><span class="mono">丛刊 1983/1987/1991</span></td>
+    <td>二辑 1987（BS07 唯一服饰入节名）、一辑 1983（BS02 下沐邑）、三辑 1991（BS13 周城）</td>
+    <td>孔夫子约 ¥7–800</td>
+    <td><strong>表内无可推格数</strong>：passages 现 0 行，买到只确定"7 处节位可读"＋3 件悬案原句</td>
+    <td>书里可能无服饰段；综述节不标村；无内页书影可验</td>
+  </tr>
+  <tr>
+    <td><strong>B 借阅</strong><br><span class="mono">州图/大理大学/云南民大</span></td>
+    <td>丛刊四辑＋修订本、州志卷九、5 部图录、4 村村志、6 篇文史、州省志</td>
+    <td>0 元，但要人到 1–2 天/馆</td>
+    <td><strong>0–1 格</strong>（唯可指名的是周城志稿余章）；其余是"读不到→读过"的通道</td>
+    <td>馆藏未必齐；不外借禁拍；预约排队</td>
+  </tr>
+  <tr>
+    <td><strong>C 实拍/授权</strong><br><span class="mono">fullbody-spec 三机位</span></td>
+    <td>A 正面全身含脚、B 含下摆到膝、C 侧身含脚；短边 ≥800px；同框尺入镜</td>
+    <td>设备＋差旅＋许可谈判</td>
+    <td><strong>+1 器物级（有条件）</strong>；三轴可判率 围腰外廓 10% / 脚口 4% / 鞋底 2% 抬升；<strong>A 案 0 格仍无解</strong></td>
+    <td>周城冠许可"仅内部"；肖像与仪式授权；三支跨县一次成型难</td>
+  </tr>
+</table>
+</div>
+
+<p><strong>顺序建议：</strong>先 B（顺带用馆藏核对 A 的书版本）→ 再决定要不要 C。理由：4 格开画的瓶颈是 ①③ 空，不是 ② 不够；文本侧决定 ②③，先拍也开不了新格。</p>
+
+<footer>
+  <p><strong>本轮纪律：</strong>只汇编、不新采、不改上游目录、不判 ready，净新 0 幅。所有表落盘即提交。</p>
+  <p><strong>交付：</strong>route-ledger.csv（91 行）· dead-ends.csv（6 行）· account-correction.md · form-status.md · decisions.md · remaining-paths.md · README.md · handover.md · verification.md · report/index.html（本页，自包含、无外链，1280/390 双视口）。</p>
+  <p>生成于 2026-12-26 · 车道 atlas-index-r2 · 证据链核对见 verification.md</p>
+</footer>
+
+</div>
+</body>
+</html>
