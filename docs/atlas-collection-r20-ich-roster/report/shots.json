@@ -1,0 +1,34 @@
+[
+ {
+  "viewport": "1280x900",
+  "file": "w1280.png",
+  "innerWidth": 1280,
+  "docScrollWidth": 1280,
+  "bodyScrollWidth": 1280,
+  "docHeight": 11999,
+  "slices": 7,
+  "overflowCount": 0,
+  "overflow": [],
+  "screenshot": [
+   2560,
+   23998
+  ],
+  "verdict": "PASS"
+ },
+ {
+  "viewport": "390x844",
+  "file": "w390.png",
+  "innerWidth": 390,
+  "docScrollWidth": 390,
+  "bodyScrollWidth": 390,
+  "docHeight": 20733,
+  "slices": 13,
+  "overflowCount": 0,
+  "overflow": [],
+  "screenshot": [
+   780,
+   41466
+  ],
+  "verdict": "PASS"
+ }
+]
