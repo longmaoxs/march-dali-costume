@@ -27,22 +27,46 @@ LANE = [
 def clean(s):
     return (s or "").replace("\n", " ").strip()
 
+R22 = {
+ ("兰坪（含拉玛/那马）", "头帕"): "已抬：只有名→半可定（R22-S01，男装句）",
+ ("宾川（含萂村）", "头帕"): "已试仍 0：萂村材料是『帽』不是『帕』",
+ ("大理海东", "头帕"): "已试仍 0：结构句在县级/类型级",
+ ("大理上关／双廊", "头帕"): "已得句不抬：单动词『扎』无材质色",
+ ("大理挖色", "头帕"): "已得句不抬：『作头帕』是用途判断不是缠法",
+ ("洱源腊坪", "头帕"): "已试仍 0：洱源型通层句不下沉",
+ ("鹤庆（松桂六合，含甸北）", "鞋履"): "已试仍 0：甸南极厚但六合 0，邻村不挪村",
+ ("洱源西山／乔后", "鞋履"): "已试仍 0：只有工序（密纳鞋底）",
+ ("祥云（禾甸／米甸）", "鞋履"): "已试仍 0：无鞋头形/底结构句",
+ ("甸南（鹤庆·金墩）", "头帕"): "已试仍 0：零证据格",
+}
+
+
+def r22_status(layer, branch, what):
+    if layer != "形制判据":
+        return ""
+    for (b, w), v in R22.items():
+        if branch == b and w in what:
+            return v
+    return ""
+
+
 rows = []
 for r in csv.DictReader(open(G_MASTER, encoding="utf-8-sig")):
     rows.append([
         "形制判据", clean(r["支系"]), clean(r["最缺哪件"]), clean(r["补什么最快"]),
         clean(r["成本"]), clean(r["补一件能到"]), "", "master-gaps 排名 " + clean(r["排名"]),
+        r22_status("形制判据", clean(r["支系"]), clean(r["最缺哪件"])),
     ])
 for r in csv.DictReader(open(G_CARDS, encoding="utf-8-sig")):
     rows.append([
         "开画门槛", clean(r["branch_cn"]), clean(r["blocking_item"]), clean(r["cheapest_fix"]),
         clean(r["fix_cost_class"]), "开画格 +" + clean(r["open_cells_gained"]), clean(r["dependency"]),
-        "gaps-priority 排名 " + clean(r["priority_rank"]),
+        "gaps-priority 排名 " + clean(r["priority_rank"]), "",
     ])
 for l in LANE:
-    rows.append(list(l))
+    rows.append(list(l) + [""])
 
-HDR = ["层", "支系／对象", "缺什么", "补什么最快", "成本", "预期增量", "依赖", "来源"]
+HDR = ["层", "支系／对象", "缺什么", "补什么最快", "成本", "预期增量", "依赖", "来源", "R22 进展（2026-12-27）"]
 
 with io.open(OUT_CSV, "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
@@ -67,11 +91,17 @@ with io.open(OUT_MD, "w", encoding="utf-8") as f:
     f.write("# next-actions-v2 —— 下一步动作表（形制缺口 24 ＋ 开画缺口 11 ＋ 路级 4，共 %d 行）\n\n" % len(rows))
     f.write("> 合并自 `master-gaps.csv`（形制判据层）与 `gaps-priority.csv`（开画门槛层），**只排序不改数**。\n")
     f.write("> 两层不是一回事：形制判据决定“能不能定型”，开画门槛决定“能不能画”，同一支系可能一层有缺另一层满足。\n\n")
-    f.write("| # | 层 | 支系／对象 | 缺什么 | 补什么最快 | 成本 | 预期增量 |\n|---|---|---|---|---|---|---|\n")
+    f.write("| # | 层 | 支系／对象 | 缺什么 | 补什么最快 | 成本 | 预期增量 | R22 进展 |\n|---|---|---|---|---|---|---|---|\n")
     for i, r in enumerate(rows_sorted, 1):
-        f.write("| %d | %s | %s | %s | %s | %s | %s |\n" % (i, r[0], r[1], r[2], r[3], r[4], r[5]))
+        f.write("| %d | %s | %s | %s | %s | %s | %s | %s |\n" % (i, r[0], r[1], r[2], r[3], r[4], r[5], r[8]))
     f.write("\n## 计数\n\n")
     f.write("- 形制判据层：%d 条\n- 开画门槛层：%d 条\n- 路级：%d 条\n" % (
         sum(1 for r in rows if r[0] == "形制判据"), sum(1 for r in rows if r[0] == "开画门槛"),
         sum(1 for r in rows if r[0].startswith("库级"))))
+    f.write("\n## R22 已试的 12 格（2026-12-27，`atlas-collection-r22-sentence-gap/verdict.md`）\n\n")
+    f.write("- **抬级 1 格**：兰坪头帕 只有名→半可定（`R22-S01`，男装「头顶包长条黑布帕子」）。底册 v4.2：可定 25／半可定 29／只有名 18／零 48。\n")
+    f.write("- **得句不抬 3 格**：邓川右所童鞋（童鞋不撑成人鞋格）、挖色「作头帕」（用途判断非缠法）、上关双廊「扎块头巾」（单动词无材质色）。\n")
+    f.write("- **仍 0 共 8 格**：金华／腊坪／海东／宾川（头帕）、鹤庆六合／西山乔后／祥云／上关双廊（鞋履）——结构性原因：结构句写在县级/类型级，格在镇/村级，不得下沉。\n")
+    f.write("- **对最大缺口的修正**：『缠法句』缺口由 7 格降为 **6 格**；下一步应改做『县级句可下沉性核验』，而非继续镇村检索。\n")
+
 print("rows", len(rows), "->", OUT_CSV, OUT_MD)
