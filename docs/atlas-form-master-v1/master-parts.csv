@@ -36,7 +36,7 @@ heqing-trousers,heqing,鹤庆（松桂六合，含甸北）,九支合册,下装,
 heqing-shoes,heqing,鹤庆（松桂六合，含甸北）,九支合册,鞋履,V16 绣花鞋通名,只有名,—,,无,不适用,4,2,—,是（≥2 组独立源）,S004、S014,FE01、FE04、FE31、FE70,鞋履册 atlas-part-footwear-v1（footwear-evidence.csv／by-branch.csv／variants.csv）；底册 branch-part-matrix.csv,
 lanping-apron,lanping,兰坪（含拉玛/那马）,九支合册,围腰,无（0 条）,零,—,,无,不适用,0,0,—,否（0 源）,（无可用行）,,围腰册 atlas-part-apron-v1（apron-evidence.csv／by-branch.csv／variants.csv）；底册 branch-part-matrix.csv,格内 0 条
 lanping-jacket,lanping,兰坪（含拉玛/那马）,九支合册,上衣,无（0 条）,零,—,,无,不适用,0,0,—,否（0 源）,（无可用行）,,上衣册 atlas-part-jacket-v1（jacket-evidence.csv／by-branch.csv／variants.csv）；底册 branch-part-matrix.csv,格内 0 条
-lanping-headwrap,lanping,兰坪（含拉玛/那马）,九支合册,头帕,（册内未立变体；见 basis 原句）,只有名,—,,无,不适用,1,1,—,否（单源）,SG-未注（原文未给源组）,EW67,头帕册 atlas-part-headwrap-v1（headwrap-evidence.csv／by-branch.csv／variants.csv）；底册 branch-part-matrix.csv,只有白语词条（词表级），不构成形制句
+lanping-headwrap,lanping,兰坪（含拉玛/那马）,九支合册,头帕,（册内未立变体；见 basis 原句）,半可定,—,,无,不适用,1,1,—,否（单源）,SG-未注（原文未给源组）,EW67,头帕册 atlas-part-headwrap-v1（headwrap-evidence.csv／by-branch.csv／variants.csv）；底册 branch-part-matrix.csv,只有白语词条（词表级），不构成形制句
 lanping-trousers,lanping,兰坪（含拉玛/那马）,九支合册,下装,无（0 条）,零,—,,无,不适用,0,0,—,否（0 源）,（无可用行）,,下装册 atlas-part-trousers-v1（trousers-evidence.csv／by-branch.csv／variants.csv）；底册 branch-part-matrix.csv,格内 0 条
 lanping-shoes,lanping,兰坪（含拉玛/那马）,九支合册,鞋履,V11 素面布鞋,半可定,—,,无,不适用,1,1,—,否（单源）,R20:photo,FE78,鞋履册 atlas-part-footwear-v1（footwear-evidence.csv／by-branch.csv／variants.csv）；底册 branch-part-matrix.csv,FE78 是州外拉玛人对照，只到「白布鞋」；不作兰坪白族鞋本体
 jinhua-apron,jinhua,金华（剑川）,九支合册,围腰,V02 上窄下宽梯形／扇形·两侧直镶大边；V04 素面或格纹·无绣,半可定,—,,无,不适用,5,4,—,是（≥2 组独立源）,S-BRANCHES-REPORT、S-MEAS-V3、S007、S035,AE43、AE44、AE45、AE46…,围腰册 atlas-part-apron-v1（apron-evidence.csv／by-branch.csv／variants.csv）；底册 branch-part-matrix.csv,
