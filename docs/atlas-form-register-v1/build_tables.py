@@ -325,7 +325,7 @@ CELL = {
     ("headwrap", "fengyu"): (H, "帕侧只有『扎染帕成月形绕于额前』一句（EW36–EW41）；帽侧完整（两片鱼尾帽帮缝合）；帕类照片 0"),
     ("headwrap", "dengchuan"): (H, "『白洋布绣花头巾或彩色毛巾＋红毛线缠辫盘系』（EW42–EW44）：缠法一句、材质本身不定"),
     ("headwrap", "heqing"): (S, "甸北唯一有『卸下平放』实物照（EW10/EW11），冠/箍/簪/穗四件可数；方巾 1尺2寸见方两源一致；六合 0 条"),
-    ("headwrap", "lanping"): (N, "词条级『中老年打包头或线帽』，无原文无 URL，不可引（EW67）"),
+    ("headwrap", "lanping"): (H, "R22-S01（金锄头文库转载《兰坪县拉玛人服饰艺术探析》，C 级，原刊未核）『五十岁以下的男性…头顶包长条黑布帕子』：部位＋材质（黑布）＋颜色（黑）＋穿法（包）＋形（长条）；**男装，分性别记**；缺层数／圈数／结位 → 半可定（HW-1 缠法单轴，枚举型）"),
     ("headwrap", "jinhua"): (N, "展签五字『头戴黑色包头』；两张为展讯摆拍，按纪律不当日常形制（EW48/EW55）"),
 
     ("trousers", "yunlong"): (H, "关坪只有照片黑裙、文字侧无原句（TE22/TE44）；黑布帕下装槽 src=unresolved；白石 0 条"),
@@ -663,8 +663,8 @@ CONFLICTS = [
         side_b_source="政协《鹤庆文史资料》第3辑·谢嘉槐（WS20-DN-06，书页 175／PDF 180），本册 v5 同源成套",
         same_object="同一支系（甸南）围腰的同一项（单侧直镶边宽）；是否同件未注",
         volume_owner="围腰册（两稿并存已久）；本册只登记第三方读数",
-        matrix_handling="只登记两源各写多少：**E-L013 写 14cm、文史资料写 16cm**；围腰格 keep_axis 的 AP-2 量目照旧写「单侧镶边宽」，值不裁、不平均、不取中；分口比计算用长／上口／下口三项，不牵涉镶边",
-        upstream_status="上游两稿并存，本册不改、不合并",
+        matrix_handling="两源各写多少留档：**E-L013 写 14cm、文史资料一手句写 16cm**；**索引层 `atlas-index-v7-merge/errata-v7.md` E2 已按一手原句裁为 16cm 单一值（14cm 行标 superseded_by，不再并列）**——矩阵引用主值 16、14 只留转抄记录，不平均、不取中；围腰格 keep_axis 的 AP-2 量目照旧写「单侧镶边宽」；分口比计算用长／上口／下口三项，不牵涉镶边",
+        upstream_status="上游两稿并存已由索引层 E2 裁到一手值，本册照一手引用、不改上游文件",
         reproducible="可：AE02/AE03 与 WS20-DN-06 三处原句逐字对读；grep「14」「16」+「镶边」",
         settle_by="须一件带尺平铺实物或两稿作者的测量说明；在此之前两值并列，任何一处引用都要写清用的是哪一稿",
         note="16 与 14 差 2cm，恰是「含不含缝份／含不含折边」常见的差量——但这只是假设，原文两边都没写量法，故不据此解释。"
@@ -995,7 +995,7 @@ def write_csv(name, cols, rows, multivalue=()):
     print("written", name, len(rows), "rows")
 
 
-BADGE = re.compile(r"(AE[0-9]|J-[0-9]|EW[0-9]|TE[0-9]|FE[0-9]|SR[0-9]|VL-[0-9]|PS-[0-9]|SP[0-9]|R20OS-|E-[LEPM][0-9]|S-OBJ-)")
+BADGE = re.compile(r"(AE[0-9]|J-[0-9]|EW[0-9]|TE[0-9]|FE[0-9]|SR[0-9]|VL-[0-9]|PS-[0-9]|SP[0-9]|R20OS-|R22-S[0-9]|E-[LEPM][0-9]|S-OBJ-)")
 
 
 def check():
@@ -1083,7 +1083,8 @@ def check():
     assert CELL_X[("headwrap", "binchuan")][0] == N, CELL_X[("headwrap", "binchuan")]
     assert "名不是形" in CELL_X[("headwrap", "binchuan")][1]
     assert ("headwrap", "binchuan") not in KEEP
-    assert counts == {S: 25, H: 28, N: 19, Z: 48}, counts
+    # v4.2（2026-12-27）：兰坪头帕 只有名 → 半可定（R22-S01 男装「头顶包长条黑布帕子」，C 级转载、原刊未核）
+    assert counts == {S: 25, H: 29, N: 18, Z: 48}, counts
     # 周城围腰：靠 AP-2（量目型）单独站住，必须写明量目与量法（相对参照亦合规，不要求 cm）
     kz = KEEP[("apron", "zhoucheng")]
     assert "AP-2 量目型" in kz and "量法：" in kz
