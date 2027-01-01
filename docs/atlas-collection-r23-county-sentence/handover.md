@@ -38,7 +38,7 @@
 | `longmaoxs/jinhua-lane-academic` | `02-form/sources/S037.yaml`；头帕册 `EW85`／V02／by-branch／readiness／docs／report；总表 `master-parts/metrics/gaps`（24 条断言） | `ffb82ab4f3711a654b2160ba19f68f64c9ac8175` |
 | `longmaoxs/atlas-form-pilot` | 登记册 `branch-part-matrix.csv` `dali-shangguan` 头帕格 半可定；`build_tables.py` 35 条断言；docs／report／双视口 | `4cf652ccb2b42c2d92f74457de1186a65dd3eb02` |
 | `longmaoxs/atlas-index-r2` | `decisions.md` 增「R23 裁决（2027-01-01）」；`next-actions-v2` 增 R22/R23 进展列（39 行不变）；`build_next_actions.py` 可重跑；报告双视口复核 | `66e670a36caf362047e57713b24bc06182e63ee4` |
-| `longmaoxs/atlas-evidence-index` | 本目录 `verdict.md`＋`handover.md`＋`README/verification` 补录 | `W2_COMMIT_PLACEHOLDER`（回填提交仅改本行，最终 HEAD 以 `git log -1` 为准） |
+| `longmaoxs/atlas-evidence-index` | 本目录 `verdict.md`＋`handover.md`＋`README/verification` 补录 | `5b3c42e814e5f2bd878960365f9a29458eebf788`（回填提交仅改本行，最终 HEAD 以 `git log -1` 为准） |
 
 **计数断言结果**
 
