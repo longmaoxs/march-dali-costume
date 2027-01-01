@@ -372,8 +372,8 @@ def build_parts(matrix, ev, variants):
         for k, zh in PARTS:
             rows = part_rows_for(ev, k, bid)
             groups = [g for g in {ev_source_group(k, x) for x in rows}]
-            groups = ["SG-未注（原文未给源组）" if g in ("N/A", "—", "") else g for g in groups]
-            groups = sorted(set(groups))
+            # 口径 R24-01：无来源行（N/A／—／空）不计来源组，既不充当一个源，也不参与「真双源」。
+            groups = sorted({g for g in groups if g not in ("N/A", "—", "")})
             ids = [x.get(ev_id_key(k), "") for x in rows]
             st = r[k + "_state"]
             ax = r[k + "_keep_axis"].strip()
@@ -421,7 +421,8 @@ def build_parts(matrix, ev, variants):
                 "来源组数": out_groups,
                 "同源成套": "1 组（DN）" if (bid == "diannan" and k in DIAN_NAN_SUIT_PARTS) else "—",
                 "真双源是否成立": dual,
-                "主要来源组": ("、".join(groups[:5]) + ("…" if len(groups) > 5 else "")) if st != "零证据" else "（无可用行）",
+                "主要来源组": ("、".join(groups[:5]) + ("…" if len(groups) > 5 else "")) if (st != "零证据" and groups)
+                              else ("（无来源记录）" if st != "零证据" else "（无可用行）"),
                 "主要证据行": "、".join([i for i in ids if i][:4]) + ("…" if len([i for i in ids if i]) > 4 else ""),
                 "上溯文件": f'{UPSTREAM_LABEL[k]}（{EV_FILE[k]}／{BB_FILE}／{VAR_FILE}）；底册 branch-part-matrix.csv',
                 "备注": note,
@@ -484,15 +485,16 @@ CELL_NOTE = {
     ("heqing", "apron"): "12 张实拍判整幅矩形；文献『扇形』出自甸南节，不得当甸北结论（C-03）",
     ("binchuan", "headwrap"): "只到型名（勒子／凤凰帽／八角包头），无一句绕／缠／裹／层数；v4.1 由可定降为只有名",
     ("xizhou", "apron"): "『未查』型零证据（库里没搜到），与甸南头帕『确认无』型相反，必须补",
-    ("lanping", "headwrap"): "只有白语词条（词表级），不构成形制句",
+    ("lanping", "headwrap"): "半可定依据＝R22-S01／EW86：男装『头顶包长条黑布帕子』（C 级、缺层数／结位）；EW67 是无原句的台账行，不计来源组；女装仍 0 句",
     ("yunlong", "apron"): "山地『等腰梯形』是通层句，不得下沉到关坪／黑布帕／白石",
     ("yunlong", "shoes"): "三行全空；通层『胶底绣花鞋』属山地，不得下沉",
     ("lijiang-jiuhe", "headwrap"): "12 条彩布叠成头包；条数是计数不是长度",
     ("baoshan-ashizhai", "apron"): "『长可及地』是孤证二手转述，不得推任何大理支系长度（V09）",
     ("jianchuan-shaxi", "headwrap"): "两块鱼形布缝合；『等尖等／鱼尾帽／凤凰帽』三名同物不合并",
     ("xizhou", "jacket"): "上衣册 evidence 内 0 条喜洲行；依据 R20OS-032（另一工作树，前襟50/后襟92/单袖31，单源、零图、零结构句）",
-    ("dali-wase", "headwrap"): "EW35 一条、源组未给（N/A）：「凤点头」发式＋丝网罩＋绣花巾或黑布包头；单条无名无结构句",
+    ("dali-wase", "headwrap"): "EW35 一条、无来源记录（原挂源为空）：「凤点头」发式＋丝网罩＋绣花巾或黑布包头；单条无名无结构句；按口径 R24-01 来源组＝0",
     ("lanping", "shoes"): "FE78 是州外拉玛人对照，只到「白布鞋」；不作兰坪白族鞋本体",
+    ("dali-haidong", "headwrap"): "EW31／EW32 两行原挂 S012／S004 经核均不含该句（EW32 属串源），已改记「无来源记录」；来源组＝0，仍只有名（口径 R24-01）",
 }
 
 
@@ -663,7 +665,7 @@ GAP_HINT = {
     ("binchuan", "headwrap"): ("只有勒子／凤凰帽／八角包头三个型名，无一句绕／缠／裹／层数", "补一句缠法（绕几圈／折几层）", "v4.1 已降格，补一句即可回半可定"),
     ("xizhou", "apron"): ("整支 0 条（未查型零证据）", "补任意一条村级围腰原句", "『未查』不是『确认无』，必须补"),
     ("diannan", "headwrap"): ("确认无帕：帽有整顶结构与量目，但不是帕", "先确认『新娘是否另备帕』一句", "零证据中唯一『不用补』型，除非确认有帕"),
-    ("lanping", "headwrap"): ("只有白语词条（头巾量词 be*），无汉文形制句", "补一句汉文形制描述", "词表级证据不能升档"),
+    ("lanping", "headwrap"): ("男装缠法句已有（EW86：头顶包长条黑布帕子），缺层数／圈数／结位，且女装 0 句", "补一句女装缠法（层数或结位）", "男装句只抵 HW-1 单轴，且 C 级转载、原刊未核"),
     ("yunlong", "apron"): ("关坪只有朵数／题材规矩，无外廓句；通层『等腰梯形』不得下沉", "补关坪一条外廓句", "补后关坪格可动，石资格仍零"),
     ("heqing", "shoes"): ("只有童鞋／鞋垫／腿绑等邻接词，鞋本体 0 句", "补一句鹤庆鞋本体结构（头形或底结构）", "枚举型轴，成本最低"),
     ("dengchuan", "trousers"): ("0 条；E-L010 邓川只到领褂", "补一句裤型", ""),
@@ -799,6 +801,15 @@ def main(mode="all"):
         if c["branch_id"] == "diannan" and c["部件"] in ("围腰", "上衣", "下装", "鞋履"):
             assert c["同源成套"] == "1 组（DN）", c["cell_no"]
             assert c["真双源是否成立"].startswith("否"), c["cell_no"]
+    _lp = [c for c in parts if c["cell_no"] == "lanping-headwrap"][0]
+    assert _lp["可定级别"] == "半可定" and _lp["主要来源组"] == "R22-S01", _lp
+    assert set(_lp["主要证据行"].split("、")) == {"EW67", "EW86"}, _lp["主要证据行"]
+    assert _lp["来源组数"] == 1 and _lp["真双源是否成立"] == "否（单源）", _lp
+    _hd = [c for c in parts if c["cell_no"] == "dali-haidong-headwrap"][0]
+    assert _hd["可定级别"] == "只有名" and _hd["来源组数"] == 0, _hd
+    assert _hd["真双源是否成立"] == "否（0 源）", _hd
+    _ws = [c for c in parts if c["cell_no"] == "dali-wase-headwrap"][0]
+    assert _ws["来源组数"] == 0 and _ws["真双源是否成立"] == "否（0 源）", _ws
     print("  assertions: 24 条通过（120 格／25·30·17·48／九支 16·11·8·10／扩支 9·19·9·38／头帕 7·5·5·7／dali-shangguan-headwrap=半可定 EW33/34/85 S022/S035/S037／冲突 11／缺口 24）")
 
     if mode == "--check":

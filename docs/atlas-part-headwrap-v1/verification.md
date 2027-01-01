@@ -9,7 +9,7 @@
 
 | 文件 | 行数 | 说明 |
 |---|---|---|
-| `headwrap-evidence.csv` | 85 | 证据集中册（v4.3 增 EW85） |
+| `headwrap-evidence.csv` | 86 | 证据集中册（v4.3 增 EW85；R24-P0 增 EW86） |
 | `variants.csv` | 5 | V01–V05 |
 | `by-branch.csv` | 33 | 27 L3 ＋ L1 ＋ 附录 ＋ 通层 ＋ 3 地点行 |
 | `age-marital.csv` | 29 | bound 23 ＋ listed 6 |
@@ -28,7 +28,7 @@
 
 ## 二、原句回查（自动）
 
-`audit_quotes.py`：把 60 条「原文摘录」各取 12 个连续汉字作指纹，在全仓 1.9 MB（已剔除非汉字）的 md／yaml／csv／txt 里回搜（比对前统一剔除非汉字，以免标点断句造成假阴性）。
+`audit_quotes.py`：把 59 条「原文摘录」各取 12 个连续汉字作指纹，在全仓 1.9 MB（已剔除非汉字）的 md／yaml／csv／txt 里回搜（比对前统一剔除非汉字，以免标点断句造成假阴性）。
 
 ```
 扫描文本量：1.6 MB（已剔除非汉字）
@@ -61,14 +61,15 @@
 ## 四、双视口验收（1280／390）
 
 ```
-1280 scrollWidth 1280 clientWidth 1280 no-overflow
-390  scrollWidth 390  clientWidth 390  no-overflow
+1280 scrollWidth 1280 bodyScrollWidth 1280 clientWidth 1280 pageHeight 17515 no-overflow
+390  scrollWidth 390  bodyScrollWidth 390  clientWidth 390  pageHeight 11444 no-overflow
 ```
 
 - `report/view-1280.png`（全页）／`report/crop-view-1280.png`（首屏）
 - `report/view-390.png`（全页）／`report/crop-view-390.png`（首屏）
 - 390 档表格改为横向滚动（`table{display:block;overflow-x:auto}`），页面本身不溢出。
 - 已目视检查两张首屏：中文正常、KPI 卡 390 下两列换行、无文字截断。
+- 截图脚本 `shoot.py` 自 R24-P0 起**不再依赖 playwright**：直接调用本机 Google Chrome 无头模式；窄视口用 390px iframe 量宽（Chrome 无头窗口有 500px 下限），全页图按量得的页高设窗口高截全页，首屏图按 1280×900／390×844 截。`python3 shoot.py` 一条命令重出四张 PNG 并打印 overflow 判定。
 
 ---
 
@@ -101,4 +102,18 @@
 - 行数重算：`headwrap-evidence.csv` **85** 行；记录类型 文献 63／照片观测 21／冲突 1；句源 原文摘录 60／照片观测 21／无可引原句 4；等级 A 20／B 46／C 15／未知 4；独立来源 36；已归入变体 55。
 - `variants.csv` V02：`branches_present` 自动含 `dali-shangguan`（`heqing-dianbei；dali-shangguan；eryuan-fengyu；eryuan-dengchuan；eryuan-laping；eryuan-xishan-qiaohou；jianchuan-sanhe；jianchuan-county；lijiang-jiuhe；dali-yunnan`），`evidence_n=16`、`source_n=11`（生成器自动重算，未手改）。
 - `by-branch.csv` dali-shangguan：`headwrap_evidence=有`、`text_n=3`、`photo_n=0`、`object_n=0`、`source_n=3`、`j1_form=有`、`j2_measure=无`、`j3_image=无`；`readiness.md` 该支由 C 档移入 B 档，档位行数改为 **A 4／B 7／C 13／D 9**（总 33 行不变）。
-- 校验：`python3 build_tables.py --check` → `CHECK-OK 六表与生成器一致；evidence=85 strict=publishable=0；V02 含 dali-shangguan（16 条／11 源）；by-branch dali-shangguan J1=有 text_n=3 source_n=3`；`python3 audit_quotes.py` → 60／60；`strict`／`publishable` 全 0。
+- 校验：`python3 build_tables.py --check` → `CHECK-OK 六表与生成器一致；evidence=86（含 EW86=R22-S01 兰坪男装缠法）strict=publishable=0；口径 R24-01 无来源行不计来源组（海东 0 源／兰坪 1 源）；V02 含 dali-shangguan（16 条／11 源）；by-branch dali-shangguan J1=有 text_n=3 source_n=3`；`python3 audit_quotes.py` → **59／59**；`strict`／`publishable` 全 0。
+
+## 八、R24-P0 追加（2027-01-01，依据对齐＋来源组口径）
+
+| 项 | 结果 |
+| --- | --- |
+| `headwrap-evidence.csv` | 85→**86** 行；新增 `EW86`（`lanping` 男装缠法，`R22-S01`，C 级，`variant_id=—`） |
+| `EW31`／`EW32` | `source_id` `S012`／`S004`→**`N/A`**；`quote_kind` 「原文摘录」→**「无可引原句」**；原句栏保留为「要述」 |
+| `by-branch.csv` | `dali-haidong.source_n` 2→**0**、`dali-wase.source_n` 1→**0**、`lanping.source_n` 仍 **1**；其余行不变 |
+| `cross-place.csv` | 仅 `CP15` 一行改写（判语改「无法比（兰坪侧无尺寸）」），18 行总数不变 |
+| `variants.csv` / `size-ranges.csv` | 5 行／25 行不变；`V02` 仍 16 条／11 源 |
+| 原句回查 | `audit_quotes.py` → 原文摘录 **59** 条、指纹命中 **59**、未命中 **0**（**59／59**） |
+| 断言 | `build_tables.py --check` → `CHECK-OK`（含 `EW86` 与「海东 0 源／兰坪 1 源」两条新断言） |
+| 红线 | `strict`／`publishable` 全 **0**；未新采、未改判任何格 |
+| 报告层 | `render_report.py` 的来源计数同步 R24-01（不计 `N/A` 伪组）→ **35 组**；`report/index.html` 86 行／zero-branch 9；双视口 PNG 四张按上节数值重出 |

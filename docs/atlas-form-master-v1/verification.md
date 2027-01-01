@@ -16,7 +16,7 @@
 | `README.md` | 122 | — | 七节 |
 | `merge-rule.md` | 92 | — | 九节 |
 | `report/index.html` | 单文件 | — | 离线、无外链、无脚本 |
-| `report/view-1280.png` / `view-390.png` | 1280×47265 / 390×81492 | — | 全页截图 |
+| `report/view-1280.png` / `view-390.png` | 1280×47941 / 390×85743 | — | 全页截图 |
 
 生成与核验脚本：`build_master.py`（四表唯一来源）、`render_report.py`、`shoot.py`。
 
@@ -69,8 +69,10 @@
 
 | 视口 | 视口尺寸 | scrollWidth | bodyScrollWidth | clientWidth | 页高 | 结论 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 桌面 | 1280×900 | 1280 | 1280 | 1280 | 47894 | **overflow 0** |
-| 手机 | 390×844 | 390 | 390 | 390 | 85552 | **overflow 0** |
+| 桌面 | 1280×900 | 1280 | 1280 | 1280 | 47941 | **overflow 0** |
+| 手机 | 390×844 | 390 | 390 | 390 | 85743 | **overflow 0** |
+
+截图脚本 `shoot.py` 自 R24-P0 起不再依赖 playwright：直接调用本机 Google Chrome 无头模式，窄视口用 iframe 量宽、全页图按量得页高截图（表内页高即该法实测值）。
 
 窄屏处理方式：表用 `table-layout:fixed` ＋ `overflow-wrap:anywhere`，次级列在 760px 以下 `display:none`；总表 130 行改为卡片式（每格一卡），不做横向滚动。
 
@@ -91,3 +93,15 @@ python3 build_master.py --check # 只核对，不写盘
 python3 render_report.py        # 出 report/index.html
 python3 shoot.py                # 出双视口 PNG 并打印 overflow 判定
 ```
+
+## R24-P0 追加（2027-01-01）
+
+| 项 | 结果 |
+| --- | --- |
+| `master-parts.csv` | 130 行 × 19 列不变；只改 4 行（`lanping-headwrap`、`dali-haidong-headwrap`、`dali-wase-headwrap`、`xizhou-jacket`） |
+| 四态 | **25／30／17／48** 不变；九支 16/11/8/10、扩支 9/19/9/38、头帕 7/5/5/7 不变 |
+| 来源组口径 | 新增 R24-01：无来源行不计来源组 → 海东 2→0、挖色 1→0、兰坪 1（R22-S01）；喜洲上衣 `主要来源组` 显式写「（无来源记录）」 |
+| `master-gaps.csv` | 24 行不变；仅 `lanping/headwrap` 缺口改写为「男装缠法句已有（EW86），缺层数／结位、女装 0 句」 |
+| 断言 | `build_master.py` → `assertions: 24 条通过`，并新增 3 组断言（兰坪 半可定／1 源／R22-S01；海东 0 源；挖色 0 源） |
+| 红线 | `strict`／`publishable`／`ready` 仍 0；对外口径仍 4 格部件级／0 器物级／0 可印 |
+| 报告层 | `render_report.py` 来源计数同步 R24-01 → 35 组；`report/index.html` 重出；双视口 PNG 四张按 1280×47941／390×85743 重出，overflow 0 |

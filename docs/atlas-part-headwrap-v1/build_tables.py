@@ -62,6 +62,7 @@ SRC = {
     "S035": ("S035", "云南省博物馆展品说明（昆明信息港转载）"),
     "S036": ("S036", "剑川县行政区划（2023）"),
     "S037": ("S037", "新浪博客·松石间意《双廊古镇》（2019-05-21）"),
+    "R22-S01": ("R22-S01", "金锄头文库《兰坪县拉玛人服饰艺术探析》（docx 转载，C 级，原刊未核；研究对象为石登乡拉玛人）"),
     "SD07": ("SD07", "中国文物网综合稿《白族服饰》（甸北方巾 1 尺 2 寸）"),
     "SD08": ("SD08", "中财论坛《朴实大方，实用天成，美仑美奂的鹤庆白族服饰》"),
     "SD09": ("SD09", "徐东海《试论云龙县白族妇女服饰的文化内涵》"),
@@ -78,6 +79,10 @@ SRC = {
     "WEB-UNDATED": ("WEB-UNDATED", "无年份网文《白族服饰文化·白族姑娘的头饰》"),
     "N/A": ("N/A", "无来源记录（仅分支台账线索）"),
 }
+
+# 口径 R24-01（无来源行不计来源组）：source_group 为 N/A 的行是「无来源记录」，
+# 它证明「本格只有台账线索」，不能充当一个来源组；故不计入 source_n，也不参与「真双源」。
+NO_SOURCE_GROUPS = ("N/A", "—", "")
 
 # (id, aspect, branch, branch_zh, gender, src, record_type, quote_kind, quote, locator, grade, variant, note)
 EW = [
@@ -210,14 +215,14 @@ EW = [
      "全库少数能看到「结在哪」的照片之一；但为舞蹈动态，故只记系结位置，不量长度。"),
 
     # ============ 大理·海东 ============
-    ("EW31", "形制", "dali-haidong", "大理·海东", "女", "S012", "文献", "原文摘录",
+    ("EW31", "形制", "dali-haidong", "大理·海东", "女", "N/A", "文献", "无可引原句",
      "鼓钉帽：窄帽帮箍住额头，正面排满银尖齿与银泡钉（现有条目为要述，原句待补）",
      "02-form/components/head/head-dali-haidong.yaml", "未知", "—",
-     "**无可引原句**：该支 head 条目的 claims 均标「原句待补」，本轮不能据以写形制，只登记存在。"),
-    ("EW32", "婚况", "dali-haidong", "大理·海东", "女", "S004", "文献", "原文摘录",
+     "**无可引原句**，原挂 S012 经 R23-W1／R24-01 核明不含该句 → 改记「无来源记录」；该支 claims 仍标「原句待补」，不能据以写形制，只登记存在。"),
+    ("EW32", "婚况", "dali-haidong", "大理·海东", "女", "N/A", "文献", "无可引原句",
      "婚后挽髻罩网，外绕挑花帕；老年蓝布帕外包黑色宽檐帽（现有条目为要述，原句待补）",
      "同上", "未知", "—",
-     "同样**无可引原句**；「帕外包帽」这一双层关系若成立，属 V05，但须先补原句——本轮不定变体。"),
+     "**无可引原句**；原挂 S004 是期刊《鹤庆甸南与甸北白族服饰的差异》，与海东无涉，属转抄串源（R23-W1 核明）→ 改记「无来源记录」；「帕外包帽」这一双层关系若成立属 V05，但须先补原句——仍不定变体。"),
 
     # ============ 大理·上关／双廊、挖色、喜洲、银桥 ============
     ("EW33", "邻接件-帽", "dali-shangguan", "大理·上关／双廊", "女", "S035", "文献", "原文摘录",
@@ -378,6 +383,10 @@ EW = [
      "中老年打包头或线帽，服饰已大幅淡化；仅词条级记载",
      "02-form/branches/lanping.yaml open_questions", "未知", "—",
      "**无可引原句**、无来源 URL。属「未查」而非「确认无」。"),
+    ("EW86", "缠法", "lanping", "兰坪", "男", "R22-S01", "文献", "原文摘录",
+     "五十岁以下的男性通常身着天蓝色毛衣，配以藏蓝色马甲与黑色长裤，头顶包长条黑布帕子",
+     "金锄头文库《兰坪县拉玛人服饰艺术探析》正文；研究对象为兰坪县石登乡拉玛人", "C", "—",
+     "R22-S01（R22 裁决：只有名→半可定）。部位（帕子）＋材质（黑布）＋色（黑）＋穿法（头顶包）＋形（长条）；**男装，分性别记**；缺层数／圈数／结位，只抵 HW-1 单轴；C 级文库转载、原刊未核。本行补记后，本格「半可定」不再只挂在无原句的 EW67 上（R24-P0 依据对齐）。"),
     ("EW68", "尺寸", "baoshan-ashizhai", "保山·阿石寨（州外）", "女", "S018", "文献", "原文摘录",
      "保山阿石寨则用7米多的长白布或黑布作包头",
      "「白族头饰」条", "B", "V01",
@@ -818,10 +827,10 @@ CP = [
      "无法比（不是同一部件）", "E-M005",
      "白素衣是**上衣**，不是头饰。列入本表只为把边界说清：跨地对照必须同部件，否则「白」字一撞就会被拼成一条假证据。"),
     ("CP15", "兰坪", "兰坪", "云龙·黑布帕",
-     "中老年打包头或线帽，服饰已大幅淡化；仅词条级记载",
+     "①EW67（无原句）中老年打包头或线帽，服饰已大幅淡化；②EW86 五十岁以下的男性……头顶包长条黑布帕子（男装，C 级）",
      "头巾长2.4丈、宽1尺，折2寸宽后裹",
-     "无法比（兰坪侧仅词条）", "02-form/branches/lanping.yaml vs SD09",
-     "兰坪只有「打包头或线帽」六个字，无原文无尺寸。**黑布帕与兰坪是否同源，本轮不给结论。**"),
+     "无法比（兰坪侧无尺寸）", "02-form/branches/lanping.yaml＋EW86 vs SD09",
+     "兰坪侧现有两句：EW67 无原句；EW86 有穿法（包）与形（长条），但**无尺寸**且是**男装**。云龙黑布帕有「2.4 丈×1 尺」的量目——尺度层不可比；**黑布帕与兰坪是否同源，本轮仍不给结论。**"),
     ("CP16", "保山·阿石寨", "保山·阿石寨（州外）", "云龙·黑布帕",
      "用7米多的长白布或黑布作包头",
      "头巾长2.4丈、宽1尺",
@@ -958,6 +967,7 @@ def rows_branch():
         pho = len([e for e in evs if e[6] in ("照片观测", "照片")])
         obj = len([e for e in evs if e[6] == "实物"])
         srcs = {SRC.get(e[5], (e[5],))[0] for e in evs}
+        srcs = {x for x in srcs if x not in NO_SOURCE_GROUPS}   # 口径 R24-01
         kind = []
         if txt:
             kind.append("文字")
@@ -1041,15 +1051,22 @@ def check():
             want = [str(x) for x in row]
             assert got == want, (fn, i, want[:4], got[:4])
     ev = rows_evidence()
-    assert len(ev) == 85, len(ev)
+    assert len(ev) == 86, len(ev)
     assert all(str(r[13]) == "0" and str(r[14]) == "0" for r in ev)
     ew85 = [r for r in ev if r[0] == "EW85"]
     assert len(ew85) == 1 and ew85[0][2] == "dali-shangguan" and ew85[0][15] == "V02"
+    ew86 = [r for r in ev if r[0] == "EW86"]
+    assert len(ew86) == 1 and ew86[0][2] == "lanping" and ew86[0][4] == "男" and ew86[0][5] == "R22-S01"
+    assert [r for r in ev if r[0] == "EW31"][0][5] == "N/A" and [r for r in ev if r[0] == "EW32"][0][5] == "N/A"
+    _br_haidong = [r for r in rows_branch() if r[0] == "dali-haidong"][0]
+    assert _br_haidong[9] == 0, _br_haidong   # 海东原挂源两行改无来源后，来源组 = 0
+    _br_lanping = [r for r in rows_branch() if r[0] == "lanping"][0]
+    assert _br_lanping[9] == 1, _br_lanping  # 兰坪 EW86 一个来源组（R22-S01）
     v2 = [r for r in rows_variants() if r[0] == "V02"][0]
     assert "dali-shangguan" in v2[3] and v2[4] == 16 and v2[5] == 11, v2
     br = [r for r in rows_branch() if r[0] == "dali-shangguan"][0]
     assert br[4] == "有" and br[6] == 3 and br[9] == 3, br
-    print("CHECK-OK 六表与生成器一致；evidence=85 strict=publishable=0；V02 含 dali-shangguan（16 条／11 源）；by-branch dali-shangguan J1=有 text_n=3 source_n=3")
+    print("CHECK-OK 六表与生成器一致；evidence=86（含 EW86=R22-S01 兰坪男装缠法）strict=publishable=0；口径 R24-01 无来源行不计来源组（海东 0 源／兰坪 1 源）；V02 含 dali-shangguan（16 条／11 源）；by-branch dali-shangguan J1=有 text_n=3 source_n=3")
 
 
 if __name__ == "__main__":

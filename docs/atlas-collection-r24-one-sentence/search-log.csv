@@ -1,0 +1,11 @@
+id,query_or_source,site,result,url_or_status,notes
+COMMON,先读：docs/atlas-collection-r22-sentence-gap/verdict.md、R23 目录 verdict.md／handover.md,本库（只读）,found,文件均存在并已读,沿用 R22 三条尺子与 R23 不抬结论；核对上一轮已试检索面，避免重复
+R24-01,打开《大理洱源凤羽白族女性服饰研究》,金锄头文库,found,https://m.jinchutou.com/shtml/4106e44f379fdfd034149cedd101a3e1.html（HTTP 200）,拿到「系图案少或无图案围腰」；无腰头／飘带／长短／层数 → 不抬
+R24-02,打开省博展签全文（白族服饰精品展）,wl.km.gov.cn（春城文艺）,found,http://wl.km.gov.cn/c/2020-06-09/3572659.shtml（HTTP 200）,金华套「下身穿深色长裤」；展签为清单式体裁，止于色＋部件名 → 不抬
+R24-03,同上页（腊坪套）,wl.km.gov.cn（春城文艺）,found,同上,腊坪套「下身穿深色长裤」；无裤型 → 不抬
+R24-04,同上页（上关鱼尾帽金花服套）,wl.km.gov.cn（春城文艺）,found,同上,「腰系黑色绣花镶边大围腰」与 EW33 同句同源，无净增 → 不抬
+R24-05,同上页（上关套鞋履句）＋大理市《白族绣鞋》,wl.km.gov.cn；yndali.gov.cn,found,①http://wl.km.gov.cn/c/2020-06-09/3572659.shtml；②http://www.yndali.gov.cn/dlsrmzf/c103383/pc/content/1981555781886119936/content_1981555781886119936.html（HTTP 200）,①「脚著绣花鞋」无结构；②「船型绣花鞋……盛行于大理海东、下关山区、洱源等地」是分布句、未点名双廊 → 不抬
+R24-05-M,交叉核对镜像页是否逐字一致,昆明信息港；腾讯新闻；文旅新闻；360快搜,found,https://www.kunming.cn/news/c/2020-06-09/12968995.shtml；http://news.qq.com/rain/a/20200612A0DYV800；http://m.wenlvnews.com/p/320977.html；https://www.360kuai.com/pc/detail?cota=3&kuai_so=1&sign=360_e39369d1&url=90ae471c342621e34,四处镜像正文与 S02 逐字一致；正文可作展签全文引用
+R24-06,复核宾川／萂村是否有「帕」句,腾讯新闻（萂村报道）；公开检索,not_found,https://view.inews.qq.com/k/20260428A06P3900?no-redirect=1（HTTP 200）,萂村材料全是帽／勒子，无头帕句 → 仍 0
+R24-06-R,回查「宾川鞋履」是否真是「只有名」,本库（footwear 册 FE 行）,found,本库只读,FE10／FE11／FE69／FE86 已有 S007／S035／web-bcrmtzx，状态已是半可定 → 原清单口径误记，本轮目标改为宾川头帕
+COMMON-F,复核类型文是否可下沉,上海师范大学期刊网镜像（shturl.cc）,found,http://www.shturl.cc/cbde68449401298f323ac24ebeda68c2（HTTP 200）,「长裤及髆」等句属类型／通层，按地名不推村不落村格

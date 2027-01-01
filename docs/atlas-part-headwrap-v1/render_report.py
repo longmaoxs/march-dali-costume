@@ -49,7 +49,8 @@ for fn, *_ in SECTIONS:
 
 with open(os.path.join(D, "headwrap-evidence.csv"), encoding="utf-8-sig") as _f:
     _rows = list(csv.DictReader(_f))
-SOURCES = len({r["source_group"] for r in _rows})
+# 口径 R24-01：无来源行（N/A／—／空）不计来源组
+SOURCES = len({r["source_group"] for r in _rows if r["source_group"] not in ("N/A", "—", "")})
 N_BRANCH = COUNTS["by-branch.csv"]
 N_ZERO = len([r for r in csv.DictReader(open(os.path.join(D, "by-branch.csv"), encoding="utf-8-sig"))
               if r["text_n"] == "0" and r["photo_n"] == "0" and r["object_n"] == "0"])

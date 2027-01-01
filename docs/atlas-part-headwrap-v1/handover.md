@@ -9,7 +9,7 @@
 
 | 产出 | 状态 |
 |---|---|
-| 证据集中册 `headwrap-evidence.csv` | 85 条，60 条原文摘录**全部**经 `audit_quotes.py` 回查到仓库原文（60/60） |
+| 证据集中册 `headwrap-evidence.csv` | 86 条，59 条原文摘录**全部**经 `audit_quotes.py` 回查到仓库原文（59/59） |
 | 变体谱系 `variants.csv` | 5 类，按可观察结构分；54 条证据已归位 |
 | 逐支系三判据 `by-branch.csv` | 33 行，9 行零证据并逐条注明「未查／确认无」 |
 | 三元表 `age-marital.csv` | 29 条，bound 23 ＋ listed 6（后者单列不并入） |
@@ -64,7 +64,7 @@ python3 build_tables.py      # 改 build_tables.py 里的常量，不要手改 c
 python3 build_tables.py --check  # 只核对，不写盘
 python3 render_report.py
 python3 shoot.py             # 1280/390 截图
-python3 audit_quotes.py      # 原句回查，必须仍是 60/60
+python3 audit_quotes.py      # 原句回查，必须仍是 59/59
 ```
 
 数据全在 `build_tables.py` 的常量里（`EW`／`BRANCHES`／`AM`／`CP`／`SZ`），改完重跑即可，csv 会被覆盖。
@@ -80,3 +80,10 @@ python3 audit_quotes.py      # 原句回查，必须仍是 60/60
 - 底册联动：`atlas-form-pilot` 登记册 `dali-shangguan` 头帕格 只有名→**半可定**（底册 v4.3 全表 25／30／17／48；九支 16／11／8／10 不变；扩支 9／19／9／38；头帕列 7／5／5／7）；总表 `master-parts.csv` 同步。
 
 WORKER_DONE: yes  0  docs/atlas-part-headwrap-v1
+
+## R24-P0 补记（2027-01-01）
+
+- 增 `EW86`（兰坪，男装，缠法，`R22-S01`，C 级，`variant_id=—`）：`EW67` 是「无原句」台账行，本册原先却已按半可定计；补记 `EW86` 让兰坪头帕的半可定**在册内有可引原句**（依据对齐，不改状态）。
+- `EW31`／`EW32` 改「无可引原句」（原挂 `S012`／`S004` 经核不含该句，`EW32` 属串源）。
+- 新口径 **R24-01**：无来源行不计来源组、不参与「真双源」。改动落在 `build_tables.py`（`NO_SOURCE_GROUPS`）与总表 `build_master.py` 同名字段，两处口径一致。
+- 计数：85→**86** 条；原文摘录 60→**59**；`audit_quotes.py` **59／59**；`CHECK-OK`；`strict`／`publishable` 仍 0。
