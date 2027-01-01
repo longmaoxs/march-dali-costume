@@ -1,0 +1,43 @@
+grid,query_or_source,site,result,url_or_status,notes
+jinhua-headwrap,剑川 金华 白族 头帕 包头 缠 新娘,web_search,found,https://m.kunming.cn/news/c/2020-06-09/12968995.shtml,命中省博展「剑川金华白族新娘服 头戴黑色包头」；仅名+色，无缠法
+jinhua-headwrap,剑川 白族 头帕 裹黑纱帕 OR 黑布帕 服饰,web_search,found,https://k.sina.com.cn/article_6515121853_18454debd00100amir.html,检索另命中微信《【非遗拍摄计划】剑川白族服饰》「坝区服饰是老年妇女头裹黑头帕」摘要（验证码未取证）；并命中新浪《七彩大地的那一抹白》剑川句
+jinhua-headwrap,剑川白族服饰 坝区 头裹黑头帕 老年妇女,mp.weixin.qq.com,blocked,http://mp.weixin.qq.com/s?__biz=MzAxNDE3MTkwOQ==&mid=2650836686&idx=1&sn=e35b50b5f33e61ba5b87fc7547391b37,微信验证码页；未取证；摘要含「坝区服饰是老年妇女头裹黑头帕」
+jinhua-headwrap,早安剑川 段炳昌 民间生活与习俗 朴实型,mp.weixin.qq.com,blocked,http://mp.weixin.qq.com/s?__biz=MzI1NTIwMTU3NA==&mid=2247639040&idx=1&sn=6973da676e01a609365aaff365dabbe5,微信验证码页；未取证；摘要含「朴实型。一般束发成辫…再缠黑布头帕。黑头帕过去长约3尺，现在则长约8尺」与「清坪、庆华、白山母一带…头上以蓝色方巾包头，单层，用彩色毛线缠绕」
+jinhua-headwrap,"""早安剑川"" 剑川县林业和草原局 关注森林网",jcxlyj.isenlin.cn,found,http://jcxlyj.isenlin.cn/coohome/coserver.aspx?uid=65AB38F51F7D4438A3C4C00FEE1130F3&aid=80BD46ED60FE4B82A17BADDA253659B6&clid=&t=29,HTTP 200；此篇只载段炳昌「服饰变化」段，无头帕句
+jinhua-headwrap,"""头帕则以黑头帕包成"" ""头囊""",blog.sina.com.cn,found,http://blog.sina.com.cn/s/blog_998426d50102wiwh.html,剑川旅游博客；坝区类型句「头帕则以黑头帕包成“头囊”状」
+jinhua-headwrap,"""上裹四尺见方黑头帕""",web_search,not_found,-,未检到可读全文；库内 EW51（S013）原页未获
+jinhua-headwrap,"""剑川坝区一部分地方"" 妇女 服饰",zh.wikipedia.org,blocked,https://zh.wikipedia.org/wiki/%E5%89%91%E5%B7%9D%E5%8E%BF,连接超时（curl 25s / web_fetch 10s 均失败）；检索摘要见「头上缠黑色包头」，未取证
+jinhua-headwrap,民族服饰 白族服饰 张仁明,mp.weixin.qq.com,blocked,http://mp.weixin.qq.com/s?__biz=MzAxNTQ4Nzk4NA==&mid=2651346574&idx=2&sn=6e7bad7f482ab5ce9ff8958cc39cb1ba,微信验证码页；未取证；摘要含「剑川青年妇女裹黑布小包头…婚后改缠黑色尖包头」与「白族妇女重视头部装饰…戴头帕、头巾」
+jinhua-headwrap,云南省博物馆 剑川金华白族新娘服 藏品,ynmuseum.org,not_found,https://www.ynmuseum.org/,未检到该件藏品页；仅检到「白族女子套装」（大理地区少女装）
+jinhua-headwrap,剑川 金华 白族 服饰 金华镇 行政村,jianchuan.gov.cn,blocked,http://www.jianchuan.gov.cn/jcxrmzf/c102333/pc/content/1984050096646492160/content_1984050096646492160.html,本轮直连 403；库内 R20 L21-08 录 2025-08-21 金华镇政府页：全镇下辖文华、向前…三河、双河、庆华、清坪等18个行政村
+jinhua-headwrap,剑川白族妇女服饰 分类 坝区 三河 东山 米子坪,so.html5.qq.com,found,https://so.html5.qq.com/page/real/search_news?docid=70000021_39360d5c6d821752&faker=1,华服志《白族服饰（下）》；分类句无结构；同页重申金华/三河/坝区
+jinhua-headwrap,剑川 三河 白族 头帕 缠 玫瑰红毛线,dali.gov.cn,found,https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html,三河少女服缠玫瑰红毛线句；三河村专属，库内另立支系
+jinhua-headwrap,剑川 金华 白族 新娘 头帕 缠 布 层数,web_search,not_found,-,无金华镇村级头帕结构句；除省博展签外无金华限定原文
+binchuan-headwrap,萂村 白族 凤凰帽 结构 帽 缝制 宾川 新娘,bcrmtzx.com,found,http://www.bcrmtzx.com/folder50/folder102/2026-04-29/E1eR9MnTZZ8SId9b.html,萂村白族服饰全文；女子凤凰帽、男子八角包头；无女帕缠法
+binchuan-headwrap,宾川 白族 妇女 头帕 缠 绕 帕 服饰,web_search,not_found,-,未检到宾川女装头帕结构句
+binchuan-headwrap,"""宾川白族新娘服"" 勒子",m.kunming.cn,found,https://m.kunming.cn/news/c/2020-06-09/12968995.shtml,省博展签「头戴绣花勒子」；无缠法；与春城文艺同文
+binchuan-headwrap,宾川 萂村 白族 刺绣 头帕,bcrmtzx.com,found,http://www.bcrmtzx.com/folder50/folder58/2026-03-18/yxkDdDmDa0lRM3UL.html,萂村刺绣文；头帕仅在类名清单
+binchuan-headwrap,萂村 白族 丧葬 白孝帕,bcrmtzx.com,found,http://www.bcrmtzx.com/folder50/folder103/2026-05-07/ywOQ2d7qKfFcSw42.html,「头裹绵长的白孝帕」；丧仪，不属女装头帕
+binchuan-headwrap,萂村 白族 童帽 凉帽,dalidaily.dlzrm.cn,found,https://dalidaily.dlzrm.cn/202507/30/content_72326.html,大理日报；女孩凉帽三顶/黑色发带；帽不是帕
+binchuan-headwrap,萂村 勒子 绣花 绒球 垂珠,web_search,not_found,-,无更多勒子结构原文；省博展签仅五字（另有缀红绿绒球要述未获原文）
+binchuan-headwrap,"""已婚妇女衣前短后长"" 萂村",main.dmctv.com.cn,blocked,http://main.dmctv.com.cn/villages/53292410401/Living.html,中国传统村落数字博物馆·萂村页；WAF/证书拦截，web_fetch 与 curl 均未取正文；检索摘要「2、女性服饰」仅衣/围腰/裤，未见头帕句
+binchuan-headwrap,萂村 白族 传统文化保护区 服饰,ynich.cn,blocked,https://www.ynich.cn/item/92.html,正文页 404；手机页跨域；检索摘要仅「女性衣前短后长，有老中青及已婚未婚之分」
+binchuan-headwrap,"""白族妇女重视头部装饰"" 戴头帕 头巾",mp.weixin.qq.com,blocked,http://mp.weixin.qq.com/s?__biz=MzAxNTQ4Nzk4NA==&mid=2651346574&idx=2&sn=6e7bad7f482ab5ce9ff8958cc39cb1ba,微信验证码页；摘要为泛述且配图含宾川萂村少女服饰，但无宾川头帕结构句
+binchuan-headwrap,宾川 白族 服饰 论文 头饰 勒子,web_search,not_found,-,只检到宾川白族刺绣、萂村本主信仰论文，无头帕结构句
+binchuan-headwrap,云南省博物馆 宾川白族新娘服 藏品,manage.ynmuseum.org,not_found,http://manage.ynmuseum.org/detail/1369.html,检到「白族女子套装」（大理地区少女装），非宾川；未见宾川新娘服藏品页
+binchuan-headwrap,云南网 大理萂村白族刺绣,culture.yunnan.cn,found,http://culture.yunnan.cn/system/2026/06/03/034033378.shtml,转大理日报；讲杨艺华与针法，无头帕结构句
+binchuan-headwrap,宾川 白族 头帕 妇女 缠 绕 裹 折 层,web_search,not_found,-,无新增结果；维持无候选句
+dali-shangguan-headwrap,双廊 白族 老年 妇女 头巾 包头 帕,web_search,found,http://travel.ce.cn/gdtj/201306/24/t20130624_940992.shtml,R22-S03「平日就扎块头巾」；单动词、无材质色
+dali-shangguan-headwrap,"""双廊女人的衣服以蓝色为主调""",blog.sina.com.cn,found,https://blog.sina.com.cn/s/blog_4a3130270102y9kk.html,新浪博客《双廊古镇》全文含「包一块深蓝的扎染头巾」；可下沉主句
+dali-shangguan-headwrap,"""双廊镇白族女性服饰的基本组成""",mp.weixin.qq.com,blocked,http://mp.weixin.qq.com/s?__biz=MzU3OTAzODQ4OA==&mid=2247484126&idx=1&sn=03c2a87c5bad93786c33018c6bb2b307,微信《纸老虎74》；验证码页；摘要含「双廊镇白族女性服饰的基本组成…发式为辫子盘头顶，缠以鲜红头绳，然后用绣花或彩色头巾包裹」；未取证
+dali-shangguan-headwrap,"""发现大理之美 到双廊去看海""",dalibaizu.com,blocked,https://www.dalibaizu.com/thread-43325-1-1.html,连接超时；微信「双语中国行」摘要转引同句；未取证
+dali-shangguan-headwrap,大理州政府 白族服饰 洱滨区 周城 喜洲 挖色,dali.gov.cn,found,https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html,洱滨区通层句「将发辫盘绣花头帕外，缠以大红绒线」；举例不含上关/双廊
+dali-shangguan-headwrap,"""发式为辫子盘头顶，缠以鲜红头绳""",m.163.com,found,https://m.163.com/dy/article/D4VPPETR0515J9GK.html,网易号大理地区通层句；无村锚
+dali-shangguan-headwrap,"""未婚女子梳独辫盘在花头帕外""",k.sina.com.cn,found,https://k.sina.com.cn/article_6515121853_18454debd00100amir.html,「大理服饰」通层句；无村锚
+dali-shangguan-headwrap,双廊 白族 老年 妇女 青色头帕,travel.fengniao.com,found,https://travel.fengniao.com/422/4229067_2.html,蜂鸟网/羊城晚报；「包着白族人特有的头巾」「青色头帕」；单动词/无结构
+dali-shangguan-headwrap,在双廊 戴风花雪月 接本主 大建旁村,blog.sina.com.cn,found,https://blog.sina.com.cn/s/blog_5f0aae6c0101bjo9.html,记双廊四村接本主；「大妈们头上黑底蓝花或红花的包头更是扎得一丝不苟」；游客视角、无材质/层数
+dali-shangguan-headwrap,双廊 白族 头帕 缠 绣花 老年妇女 服饰,web_search,not_found,-,无新增可读结构句
+dali-shangguan-headwrap,上关 白族 妇女 头帕 鱼尾帽 金花,m.kunming.cn,found,https://m.kunming.cn/news/c/2020-06-09/12968995.shtml,上关展签只有「头戴鱼尾帽」（帽不是帕）；已入库 EW33
+dali-shangguan-headwrap,上关 江尾 白族 妇女 头巾 帕,web_search,not_found,-,无上关镇/村级头帕原文
+dali-shangguan-headwrap,上关 白族 妇女 头饰 帕 包头 大理,web_search,not_found,-,仅检到洱源江尾（非上关）馆藏页；无上关头帕句
+dali-shangguan-headwrap,双廊 白族 服饰 非遗 头饰,web_search,not_found,-,仅检到本主节「佩戴绣花头巾」活动描述（微信，无结构）；无缠法句
