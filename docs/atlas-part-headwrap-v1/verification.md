@@ -9,7 +9,7 @@
 
 | 文件 | 行数 | 说明 |
 |---|---|---|
-| `headwrap-evidence.csv` | 84 | 证据集中册 |
+| `headwrap-evidence.csv` | 85 | 证据集中册（v4.3 增 EW85） |
 | `variants.csv` | 5 | V01–V05 |
 | `by-branch.csv` | 33 | 27 L3 ＋ L1 ＋ 附录 ＋ 通层 ＋ 3 地点行 |
 | `age-marital.csv` | 29 | bound 23 ＋ listed 6 |
@@ -18,26 +18,26 @@
 
 证据册内部构成：
 
-- 记录类型：文献 62／照片观测 21／冲突 1
-- 句源：原文摘录 59／照片观测 21／无可引原句 4
-- 等级：A 20／B 46／C 14／未知 4
-- 独立来源（`source_group` 去重）：**35**
-- 已归入变体的条目：54（余 30 条为命名、负证据、邻接件-帽、仪式等不入变体谱的行，属设计如此）
+- 记录类型：文献 63／照片观测 21／冲突 1
+- 句源：原文摘录 60／照片观测 21／无可引原句 4
+- 等级：A 20／B 46／C 15／未知 4
+- 独立来源（`source_group` 去重）：**36**
+- 已归入变体的条目：55（余 30 条为命名、负证据、邻接件-帽、仪式等不入变体谱的行，属设计如此）
 
 ---
 
 ## 二、原句回查（自动）
 
-`audit_quotes.py`：把 59 条「原文摘录」各取 12 个连续汉字作指纹，在全仓 13.7 MB 的 md／yaml／csv／txt 里回搜（比对前统一剔除非汉字，以免标点断句造成假阴性）。
+`audit_quotes.py`：把 60 条「原文摘录」各取 12 个连续汉字作指纹，在全仓 1.9 MB（已剔除非汉字）的 md／yaml／csv／txt 里回搜（比对前统一剔除非汉字，以免标点断句造成假阴性）。
 
 ```
 扫描文本量：1.6 MB（已剔除非汉字）
-原文摘录条目： 59
-指纹命中仓库原文： 59
+原文摘录条目： 60
+指纹命中仓库原文： 60
 未命中： 0
 ```
 
-**59／59 全部在仓库原文里找得到。** 没有一条是转述冒充原文。
+**60／60 全部在仓库原文里找得到。** 没有一条是转述冒充原文。
 
 > 反向说明：这只能证明「这句话在库里有出处」，**不能**证明「这句话说的是真的」。原句真伪属来源分级（`evidence_grade`），本轮不动。
 
@@ -91,3 +91,14 @@
 | 文档、报告、验收后 | 见 `handover.md` 末行同批次 | 见 git log |
 
 提交按「每表落盘即提交」执行：六表一次性生成后立即提交，随后 md／report 成批提交。
+
+---
+
+## 七、v4.3 追加（2027-01-01，R23-W2 裁决落地）
+
+- 新增 `02-form/sources/S037.yaml`：新浪博客·松石间意《双廊古镇》（2019-05-21，C 级、reference-only、retrieved 2027-01-01）。
+- `headwrap-evidence.csv` 增 **EW85**（`dali-shangguan`／缠法／女／S037／C／V02／strict 0／publishable 0）：逐字原句「男人的服装已经汉化，而妇女们都还穿着白族服饰，和大理城楼下金花们的改良白族服装不同，双廊女人的衣服以蓝色为主调，系一条围腰，包一块深蓝的扎染头巾，简洁朴实。」locator 写「新浪博客《双廊古镇》（2019-05-21）正文；原文自限『双廊女人』」；note 写 C 级单源、仅 HW-1 单轴、无层数／缠后尺寸、R23-SG-01。
+- 行数重算：`headwrap-evidence.csv` **85** 行；记录类型 文献 63／照片观测 21／冲突 1；句源 原文摘录 60／照片观测 21／无可引原句 4；等级 A 20／B 46／C 15／未知 4；独立来源 36；已归入变体 55。
+- `variants.csv` V02：`branches_present` 自动含 `dali-shangguan`（`heqing-dianbei；dali-shangguan；eryuan-fengyu；eryuan-dengchuan；eryuan-laping；eryuan-xishan-qiaohou；jianchuan-sanhe；jianchuan-county；lijiang-jiuhe；dali-yunnan`），`evidence_n=16`、`source_n=11`（生成器自动重算，未手改）。
+- `by-branch.csv` dali-shangguan：`headwrap_evidence=有`、`text_n=3`、`photo_n=0`、`object_n=0`、`source_n=3`、`j1_form=有`、`j2_measure=无`、`j3_image=无`；`readiness.md` 该支由 C 档移入 B 档，档位行数改为 **A 4／B 7／C 13／D 9**（总 33 行不变）。
+- 校验：`python3 build_tables.py --check` → `CHECK-OK 六表与生成器一致；evidence=85 strict=publishable=0；V02 含 dali-shangguan（16 条／11 源）；by-branch dali-shangguan J1=有 text_n=3 source_n=3`；`python3 audit_quotes.py` → 60／60；`strict`／`publishable` 全 0。

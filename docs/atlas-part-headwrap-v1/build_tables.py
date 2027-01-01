@@ -61,6 +61,7 @@ SRC = {
     "S034": ("S034", "洱源县人民政府《【图说洱源】凤凰帽》"),
     "S035": ("S035", "云南省博物馆展品说明（昆明信息港转载）"),
     "S036": ("S036", "剑川县行政区划（2023）"),
+    "S037": ("S037", "新浪博客·松石间意《双廊古镇》（2019-05-21）"),
     "SD07": ("SD07", "中国文物网综合稿《白族服饰》（甸北方巾 1 尺 2 寸）"),
     "SD08": ("SD08", "中财论坛《朴实大方，实用天成，美仑美奂的鹤庆白族服饰》"),
     "SD09": ("SD09", "徐东海《试论云龙县白族妇女服饰的文化内涵》"),
@@ -227,6 +228,10 @@ EW = [
      "偶尔在老屋檐下的旧布帘上，或是街角阿婆的头巾边角，能看到几针简单的绣纹，多是靛蓝或深褐的线，绣着小巧的十字花或几何纹",
      "「一、踏访双廊周城」段", "C", "—",
      "只证「双廊老年头巾上有绣」，不是形制记录。"),
+    ("EW85", "缠法", "dali-shangguan", "大理·上关／双廊", "女", "S037", "文献", "原文摘录",
+     "男人的服装已经汉化，而妇女们都还穿着白族服饰，和大理城楼下金花们的改良白族服装不同，双廊女人的衣服以蓝色为主调，系一条围腰，包一块深蓝的扎染头巾，简洁朴实。",
+     "新浪博客《双廊古镇》（2019-05-21）正文；原文自限「双廊女人」", "C", "V02",
+     "R23-SG-01：原文自限「双廊女人」；包（穿法）＋一块（量）＋深蓝（色）＋扎染（工艺／材质）＋头巾（部件），踩 V02「一块…包」判据；C 级单源个人游记，仅 HW-1 单轴，无层数／缠后尺寸；R23 裁决 只有名→半可定。"),
     ("EW35", "形制", "dali-wase", "大理·挖色", "女", "N/A", "文献", "无可引原句",
      "「凤点头」发式＋丝网罩＋绣花巾或黑布包头（02-form/branches 记：央视报道＋实拍，未取得原文 URL）",
      "02-form/branches/dali-wase.yaml open_questions", "未知", "—",
@@ -514,11 +519,11 @@ BRANCHES = [
      "本支照片 0。既有 head 条目引用的 E-P004 经查为 dali-zhoucheng 新娘照，**不得借给海东**。",
      "零图像支系；形制只能停在「有线索」。"),
     ("dali-shangguan", "大理·上关／双廊", "G1", "大理市",
-     "弱", "无", "无",
-     "省博展签只有一句「头戴鱼尾帽」；另有一条只证「老人头巾有绣」的踏访文字。",
-     "无。",
+     "有", "无", "无",
+     "省博展签一句「头戴鱼尾帽」是帽不是帕；新增 EW85（C 级，R23-SG-01）「双廊女人的衣服……包一块深蓝的扎染头巾」：包＋一块＋深蓝＋扎染＋头巾，原文自限双廊女人，踩 V02「一块…包」判据；EW34 只证老人头巾有绣。",
+     "无（EW85 无层数／缠后尺寸；EW33/EW34 无尺寸）。",
      "无（E-L050 为工艺踏访，非形制照）。",
-     "第一条线索是帽不是帕。"),
+     "R23 抬格：只有名 → 半可定（上关／双廊头帕，EW85，C 级单源，HW-1 单轴）；帽不是帕的边界照旧。"),
     ("dali-wase", "大理·挖色", "G1", "大理市",
      "弱", "无", "无",
      "「凤点头」发式＋丝网罩＋绣花巾或黑布包头——条目自注「央视报道＋实拍，未取得原文 URL」。",
@@ -992,31 +997,65 @@ def rows_size():
     return out
 
 
+def tables():
+    return [
+        ("headwrap-evidence.csv",
+         ["ew_id", "aspect", "branch", "branch_zh", "gender", "source_id", "source_group",
+          "source_title", "record_type", "quote_kind", "quote_verbatim", "locator",
+          "evidence_grade", "strict", "publishable", "variant_id", "note"],
+         rows_evidence()),
+        ("variants.csv",
+         ["variant_id", "variant_name", "structural_feature", "branches_present",
+          "evidence_n", "source_n", "evidence_kinds", "status", "note"],
+         rows_variants()),
+        ("by-branch.csv",
+         ["branch", "branch_zh", "group", "county", "headwrap_evidence", "material_form",
+          "text_n", "photo_n", "object_n", "source_n", "j1_form", "j2_measure", "j3_image",
+          "j1_note", "j2_note", "j3_note", "note"],
+         rows_branch()),
+        ("age-marital.csv",
+         ["am_id", "branch", "branch_zh", "age_band", "marital", "wrap_or_color",
+          "binding", "quote_verbatim", "source_id", "source_group", "evidence_grade",
+          "variant_id", "note"],
+         rows_am()),
+        ("cross-place.csv",
+         ["cp_id", "axis", "place_a", "place_b", "quote_a", "quote_b", "verdict",
+          "source_pair", "note"],
+         rows_cp()),
+        ("size-ranges.csv",
+         ["sr_id", "branch", "branch_zh", "item_part", "lo", "hi", "unit", "basis_kind",
+          "sample_n", "source_ref", "method", "merge_policy", "note", "strict", "publishable"],
+         rows_size()),
+    ]
+
+
+def check():
+    """--check：只核对，不写盘。核对六表与生成器常量一致，并跑 v4.3 关键断言。"""
+    for fn, header, rows in tables():
+        with open(os.path.join(D, fn), encoding="utf-8-sig") as f:
+            disk = list(csv.DictReader(f))
+        assert len(disk) == len(rows), (fn, len(disk), len(rows))
+        assert list(disk[0].keys()) == header, (fn, list(disk[0].keys()), header)
+        for i, (row, d) in enumerate(zip(rows, disk)):
+            got = [d[h] for h in header]
+            want = [str(x) for x in row]
+            assert got == want, (fn, i, want[:4], got[:4])
+    ev = rows_evidence()
+    assert len(ev) == 85, len(ev)
+    assert all(str(r[13]) == "0" and str(r[14]) == "0" for r in ev)
+    ew85 = [r for r in ev if r[0] == "EW85"]
+    assert len(ew85) == 1 and ew85[0][2] == "dali-shangguan" and ew85[0][15] == "V02"
+    v2 = [r for r in rows_variants() if r[0] == "V02"][0]
+    assert "dali-shangguan" in v2[3] and v2[4] == 16 and v2[5] == 11, v2
+    br = [r for r in rows_branch() if r[0] == "dali-shangguan"][0]
+    assert br[4] == "有" and br[6] == 3 and br[9] == 3, br
+    print("CHECK-OK 六表与生成器一致；evidence=85 strict=publishable=0；V02 含 dali-shangguan（16 条／11 源）；by-branch dali-shangguan J1=有 text_n=3 source_n=3")
+
+
 if __name__ == "__main__":
-    w("headwrap-evidence.csv",
-      ["ew_id", "aspect", "branch", "branch_zh", "gender", "source_id", "source_group",
-       "source_title", "record_type", "quote_kind", "quote_verbatim", "locator",
-       "evidence_grade", "strict", "publishable", "variant_id", "note"],
-      rows_evidence())
-    w("variants.csv",
-      ["variant_id", "variant_name", "structural_feature", "branches_present",
-       "evidence_n", "source_n", "evidence_kinds", "status", "note"],
-      rows_variants())
-    w("by-branch.csv",
-      ["branch", "branch_zh", "group", "county", "headwrap_evidence", "material_form",
-       "text_n", "photo_n", "object_n", "source_n", "j1_form", "j2_measure", "j3_image",
-       "j1_note", "j2_note", "j3_note", "note"],
-      rows_branch())
-    w("age-marital.csv",
-      ["am_id", "branch", "branch_zh", "age_band", "marital", "wrap_or_color",
-       "binding", "quote_verbatim", "source_id", "source_group", "evidence_grade",
-       "variant_id", "note"],
-      rows_am())
-    w("cross-place.csv",
-      ["cp_id", "axis", "place_a", "place_b", "quote_a", "quote_b", "verdict",
-       "source_pair", "note"],
-      rows_cp())
-    w("size-ranges.csv",
-      ["sr_id", "branch", "branch_zh", "item_part", "lo", "hi", "unit", "basis_kind",
-       "sample_n", "source_ref", "method", "merge_policy", "note", "strict", "publishable"],
-      rows_size())
+    import sys
+    if "--check" in sys.argv:
+        check()
+    else:
+        for _fn, _hdr, _rows in tables():
+            w(_fn, _hdr, _rows)

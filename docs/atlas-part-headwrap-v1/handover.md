@@ -9,14 +9,14 @@
 
 | 产出 | 状态 |
 |---|---|
-| 证据集中册 `headwrap-evidence.csv` | 84 条，59 条原文摘录**全部**经 `audit_quotes.py` 回查到仓库原文（59/59） |
+| 证据集中册 `headwrap-evidence.csv` | 85 条，60 条原文摘录**全部**经 `audit_quotes.py` 回查到仓库原文（60/60） |
 | 变体谱系 `variants.csv` | 5 类，按可观察结构分；54 条证据已归位 |
 | 逐支系三判据 `by-branch.csv` | 33 行，9 行零证据并逐条注明「未查／确认无」 |
 | 三元表 `age-marital.csv` | 29 条，bound 23 ＋ listed 6（后者单列不并入） |
 | 跨地对照 `cross-place.csv` | 18 项：一致 2／矛盾 5／同名不合并 1／无法比 10 |
 | 尺寸三栏 `size-ranges.csv` | 25 行；**实物量 0**，文本值 20，照片估算 2，unknown 3 |
 | 白语命名 `bai-naming.md` | 词表无物名、只有量与工序；附五条存疑＋三条禁令 |
-| readiness `readiness.md` | A 4／B 6／C 14／D 9 |
+| readiness `readiness.md` | A 4／B 7／C 13／D 9 |
 
 纪律项：只整理不定案 ✅／同名不合并 ✅／staged 不当日常 ✅／三栏不合并 ✅／尺制不折算 ✅／净新 0 ✅／strict＝publishable＝0 ✅／1280·390 双视口 no-overflow ✅
 
@@ -61,14 +61,22 @@
 ```sh
 cd docs/atlas-part-headwrap-v1
 python3 build_tables.py      # 改 build_tables.py 里的常量，不要手改 csv
+python3 build_tables.py --check  # 只核对，不写盘
 python3 render_report.py
 python3 shoot.py             # 1280/390 截图
-python3 audit_quotes.py      # 原句回查，必须仍是 59/59
+python3 audit_quotes.py      # 原句回查，必须仍是 60/60
 ```
 
 数据全在 `build_tables.py` 的常量里（`EW`／`BRANCHES`／`AM`／`CP`／`SZ`），改完重跑即可，csv 会被覆盖。
 新增一条证据＝在 `EW` 里加一个元组；若它属于某变体，填 `variant_id`，`variants.csv` 的条数与源数会自动重算。
 
 ---
+
+## v4.3 追加（2027-01-01，R23-W2 裁决落地）
+
+- 新来源卡 `02-form/sources/S037.yaml`（新浪博客·松石间意《双廊古镇》，2019-05-21，C 级、reference-only、retrieved 2027-01-01）。
+- `headwrap-evidence.csv` 增 **EW85**（`dali-shangguan`／缠法／女／S037／C／V02／strict=0／publishable=0），原文自限「双廊女人」；`build_tables.py` 自动重算：证据 84→**85** 条、V02 `branches_present` 加 `dali-shangguan`（`evidence_n` 15→16、`source_n` 10→11）、by-branch `dali-shangguan` J1 弱→有（text_n 2→3、source_n 2→3、J2/J3 仍无）。
+- `readiness.md`：该支由 C 档移入 B 档，档位行数 **A 4／B 7／C 13／D 9**（总计 33 行不变）；`audit_quotes.py` **60／60**；`build_tables.py --check` 全过；report 重渲染（1280／390 双视口见 verification.md §七）。
+- 底册联动：`atlas-form-pilot` 登记册 `dali-shangguan` 头帕格 只有名→**半可定**（底册 v4.3 全表 25／30／17／48；九支 16／11／8／10 不变；扩支 9／19／9／38；头帕列 7／5／5／7）；总表 `master-parts.csv` 同步。
 
 WORKER_DONE: yes  0  docs/atlas-part-headwrap-v1

@@ -157,7 +157,7 @@ for fn, title, cols in SECTIONS:
 parts.append("""<div class="note">
 <b>另两份不在此页展开：</b>
 <code>bai-naming.md</code>——白语词表里<b>没有头帕的物名</b>，只有量词例句（一条头巾／买了两庹长的布包头）与工序名（包头一端缝合的工序）；三条观察支持「命名落在动作上」，但明写<b>不得据此推断形制</b>。
-<code>readiness.md</code>——逐支系一句话：A 可先定 4 支（甸北／周城／三河／甸南，各自定的是不同的事）、B 可定范围 6 支、C 只能登记 14 支、D 不能进册 9 支。总答：能分区定，不能整件定；可写条目，不可开画。
+<code>readiness.md</code>——逐支系一句话：A 可先定 4 支（甸北／周城／三河／甸南，各自定的是不同的事）、B 可定范围 7 支、C 只能登记 13 支、D 不能进册 9 支。总答：能分区定，不能整件定；可写条目，不可开画。
 </div>
 <footer>docs/atlas-part-headwrap-v1 · 本页由 build_tables.py 生成数据、render_report.py 渲染 ·
 1280／390 双视口验收见 verification.md · 只整理不定案</footer>
