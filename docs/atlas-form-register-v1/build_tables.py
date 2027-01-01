@@ -397,7 +397,7 @@ CELL_X = {
     # 大理上关/双廊
     ("apron", "dali-shangguan"): (N, "AE42 展签一句『黑绣花镶边大围腰』：颜色＋镶边＋大小，无外廓句、无尺寸"),
     ("jacket", "dali-shangguan"): (H, "J-061/J-062 蓝色右衽衬衣＋衽边花边；衣长 108／褂 61.5／摆 61 为 1950s 征集、村籍待核"),
-    ("headwrap", "dali-shangguan"): (N, "EW33/EW34 省博展签一句『头戴鱼尾帽』＋一条只证「老人头巾有绣」的踏访文字：帽名不是帕形"),
+    ("headwrap", "dali-shangguan"): (H, "**v4.3（2027-01-01，R23-SG-01）：只有名 → 半可定**——EW85（新浪博客·松石间意《双廊古镇》2019-05-21，S037，C 级单源）「男人的服装已经汉化……双廊女人的衣服以蓝色为主调，系一条围腰，包一块深蓝的扎染头巾，简洁朴实。」**原文自限『双廊女人』**；包（穿法）＋一块（量）＋深蓝（色）＋扎染（工艺／材质）＋头巾（部件），踩 V02『一块…包』判据；**C 级单源、无层数／缠后尺寸，只抵 HW-1 缠法单轴（枚举型）**。旧 EW33 省博展签『头戴鱼尾帽』是帽不是帕，边界照旧；EW34 只证老人头巾有绣"),
     ("trousers", "dali-shangguan"): (S, "TE11（B）『下身穿绿色滚边阔腿裤，脚著绣花鞋』：TR-1 阔腿有值；上游 lower_state=未定（因一句），不一致见 C-06"),
     ("shoes", "dali-shangguan"): (N, "FE09（B）『脚著绣花鞋』五字：品名，无结构"),
     # 宾川
@@ -1083,8 +1083,12 @@ def check():
     assert CELL_X[("headwrap", "binchuan")][0] == N, CELL_X[("headwrap", "binchuan")]
     assert "名不是形" in CELL_X[("headwrap", "binchuan")][1]
     assert ("headwrap", "binchuan") not in KEEP
-    # v4.2（2026-12-27）：兰坪头帕 只有名 → 半可定（R22-S01 男装「头顶包长条黑布帕子」，C 级转载、原刊未核）
-    assert counts == {S: 25, H: 29, N: 18, Z: 48}, counts
+    # v4.3（2027-01-01）：上关／双廊头帕 只有名 → 半可定（R23-SG-01；EW85，C 级单源，V02「一块…包」，HW-1 单轴）
+    assert CELL_X[("headwrap", "dali-shangguan")][0] == H, CELL_X[("headwrap", "dali-shangguan")]
+    assert "EW85" in CELL_X[("headwrap", "dali-shangguan")][1] and "双廊女人" in CELL_X[("headwrap", "dali-shangguan")][1]
+    assert "HW-1" in CELL_X[("headwrap", "dali-shangguan")][1]
+    # v4.2（2026-12-27）：兰坪头帕 只有名 → 半可定（R22-S01）
+    assert counts == {S: 25, H: 30, N: 17, Z: 48}, counts
     # 周城围腰：靠 AP-2（量目型）单独站住，必须写明量目与量法（相对参照亦合规，不要求 cm）
     kz = KEEP[("apron", "zhoucheng")]
     assert "AP-2 量目型" in kz and "量法：" in kz
@@ -1139,7 +1143,7 @@ def check():
     assert "DN-05" in KEEP[("trousers", "diannan")]
     assert "DN-09" in KEEP[("shoes", "diannan")]
 
-    print("ASSERT-OK dn_suit=10(single source_group) conflicts=9; axes=14 (量目型4/枚举型10) parts=5 rows=24 cells=120 states=%s cross_conflicts=3 drops=0 regains=3 regrade=1(binchuan-headwrap N)" % counts)
+    print("ASSERT-OK dn_suit=10(single source_group) conflicts=9; axes=14 (量目型4/枚举型10) parts=5 rows=24 cells=120 states=%s cross_conflicts=3 drops=0 regains=3 regrade=2(binchuan-headwrap N / dali-shangguan-headwrap H)" % counts)
 
 
 if __name__ == "__main__":
