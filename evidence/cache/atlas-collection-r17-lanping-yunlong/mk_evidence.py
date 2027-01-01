@@ -30,7 +30,24 @@ FAM = {
     "F12": ("https://m.kunming.cn/news/c/2017-12-10/4874556.shtml", "昆明信息港(转春城晚报)·云龙云顶村羊皮衣", "2017-12-10", "B"),
     "H04": ("https://m.sohu.com/a/219323737_185829/", "中国大理网(搜狐号)·云顶村羊皮衣", "2018-01-27", "C"),
     "H02": ("https://www.edehong.com/xinwen/znlgc/2026/0107/241893.html", "德宏网(转云龙县融媒体中心)·杨加爱刺绣", "2026-01-07", "C"),
+    # —— 以下为本轮抓取但未入选的门，仅用于 dedup／image-delta 记账 ——
+    "F06": ("https://m.yunnan.cn/system/2025/05/20/033485391.shtml", "云南网·中排烟川开秧门", "2025-05-20", "B"),
+    "F07": ("https://www.lanping.gov.cn/xxgk/015280789/info/2021-168148.html", "兰坪县政府·河西共兴村杯日往", "2021-06-18", "B"),
+    "F08": ("https://www.lanping.gov.cn/xxgk/577250565/info/2024-248837.html", "兰坪县政府·非物质文化遗产", "2024-06-25", "B"),
+    "F09": ("https://dali.yunnan.cn/system/2026/01/30/033850749.shtml", "云南网·云龙山地白族服饰", "2026-01-30", "B"),
+    "F10": ("https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html", "大理州政府·白族服饰", "2026-04-07", "B"),
+    "F11": ("https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886790038327296/content_1968886790038327296.html", "大理州政府·白族服饰专文", "2026-04-07", "B"),
+    "F14": ("http://www.isenlin.cn/sf_82D17D89B4494D2F8B07BF48EA943BEE_209_A952252C215.html", "关注森林网·云龙诺邓", "2024-01-01", "C"),
+    "F15": ("https://www.panj.gov.cn/2017/0522/14163.html", "怒江长安网·那马山寨行", "2017-05-22", "B"),
+    "F16": ("http://blog.sina.com.cn/s/blog_691d5cf40102ydf3.html", "新浪博客·那马人文化守护者", "2017-01-01", "C"),
+    "F17": ("https://www.thepaper.cn/newsDetail_forward_13918460", "澎湃新闻·诺邓田野笔记", "2021-08-19", "C"),
+    "F18": ("https://www.ynxc.gov.cn/html/2023/whxdfocus_1026/241.html", "云南乡村网·诺邓盐文化", "2023-10-26", "C"),
+    "G02": ("http://m.yizuren.com/social/yw/38580.html", "彝族人网(转云南网)·石登三角河", "2019-08-15", "C"),
+    "G04": ("https://m.yunnan.cn/system/2022/03/14/031969406.shtml", "云南网·兰坪杯日往傩戏", "2022-03-14", "B"),
+    "G07": ("https://ynnmuseum.com/detail/4104.html", "云南民族博物馆·兰坪勒墨人女服", "2024-01-01", "C"),
 }
+
+YB = {"F09","F10","F11","F12","F14","F17","F18","H02","H04"}
 
 # ---------------- 入册记录（净新 24 幅） ----------------
 INCLUDE = [
