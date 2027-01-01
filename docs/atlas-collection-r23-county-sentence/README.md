@@ -80,6 +80,7 @@
 | `search-log.csv` | 42 行：3 格各 14 步；`found` 20／`not_found` 12／`blocked` 10；无空格 |
 | `sources.csv` | 19 个实际打开的来源 |
 | `verification.md` | 断言与回查记录 |
+| `verdict.md` | 协调方 R23-W2 裁决（2027-01-01）：3 格逐格裁决与底册 v4.3 净效果 |
 | `handover.md` | 交接与 `WORKER_DONE` |
 
 ## 六、纪律声明
