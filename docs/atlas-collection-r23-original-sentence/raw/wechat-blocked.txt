@@ -1,0 +1,14 @@
+抓取日期: 2027-01-01
+
+1) https://mp.weixin.qq.com/s/EekWf-lUCChIFjt0YOt_4Q
+   HTTP 200 但跳转 mp.weixin.qq.com/mp/wappoc_appmsgcaptcha，页面显示「环境异常／当前环境异常，完成验证后即可继续访问」。未取正文，停手。
+   该文标题《兰坪•民族团结丨(民族) 白族》，来源快懂百科词条参考条目：兰坪在线微信公众平台，2023-09-27。
+
+2) https://mp.weixin.qq.com/s?__biz=MzA4NzgxMDEwNg==&mid=2649695319&idx=5&sn=682d760ecf8dc8d6b3f1e0f2d34d4a10
+   HTTP 200 但同样跳验证码页「环境异常」。未取正文，停手。
+
+3) https://mp.weixin.qq.com/s?__biz=MzAxMjgyNTIwMQ==&mid=2247483783&idx=3&sn=de9ac606d5952b9ef6cdcf627390bc5a
+   HTTP 200 但跳验证码页「环境异常」。未取正文，停手。
+
+4) 百度百科（兰坪白族普米族自治县 / 白族服饰 / 江头河村志等）
+   HTTP 403 百度安全验证；wapbaike 页面 HTTP 200 但未含目标正文。未取作引。

@@ -1,0 +1,43 @@
+id,query_or_source,site,result,url_or_status,notes
+COMMON,先读：docs/atlas-collection-r22-sentence-gap/verdict.md §五、not-found.csv、docs/atlas-stage-closeout-v1/next-actions-v2.md 第5/7/33/34/35行,本库（只读）,found,文件均存在并已读,核对上一轮已试检索式，本轮避免重复；改用精确原句、来源链与原页状态核查
+R23-01,检索式：「窄帽帮箍住额头」,公开搜索索引（web_search）,not_found,0 条命中,无目标原句
+R23-01,检索式：「正面排满银尖齿」「银尖齿与银泡钉」,公开搜索索引（web_search）,not_found,0 条命中,结果为无关词条／文档
+R23-01,检索式：「婚后挽髻罩网」「外绕挑花帕」,公开搜索索引（web_search）,not_found,0 条命中,无目标原句
+R23-01,检索式：「蓝布帕外包黑色宽檐帽」「黑色宽檐帽 白族」,公开搜索索引（web_search）,not_found,0 条命中,只有现代时尚内容，无关白族头帕
+R23-01,检索式：「鼓钉帽 海东 白族 头饰」「鼓钉帽 银泡 海东」,公开搜索索引（web_search）,not_found,名称级线索：百度百科「大理洱海东岸白族戴双缨鱼尾帽、鼓钉帽」,只有名称，无结构／缠法句
+R23-01,检索式：「海东 白族 妇女 头饰 鼓钉帽 银泡钉 挑花帕」,公开搜索索引（web_search）,not_found,0 条目标句,无
+R23-01,检索式：「海东白族服饰」「海东服饰韵风月」,公开搜索索引（web_search）,not_found,索引见《海东服饰韵风月》（署苍洱时讯）,仅索引片段（年轻女子月牙形头巾、老年男八瓣圆帽等），原页打不开；未取
+R23-01,打开 S012：《大理新娘服饰，看得我想“恋爱”了》,腾讯新闻（view.inews.qq.com → news.qq.com）,not_found,https://view.inews.qq.com/k/20260108A025ZP00（HTTP 200；最终 https://news.qq.com/rain/a/20260108A025ZP00）,全文「海东」0 次、「鼓钉帽」0 次；与 EW31 挂 S012 不符
+R23-01,打开 S006：《穿在身上的“风花雪月”，大理白族服饰演绎“最炫民族风”》,大理白族自治州人民政府,not_found,https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886790038327296/content_1968886790038327296.html（HTTP 200）,全文「海东」「挑花帕」「宽檐」「罩网」「鼓钉」均 0 次；与 head yaml 标 E-L008 不符
+R23-01,打开 S004：《鹤庆甸南与甸北白族服饰的差异》,中国期刊网（chinaqikan.com）,blocked,https://www.chinaqikan.com/thesis/view/3804203（HTTP 200 安全访问确认页）,未读正文；库内 01-evidence/raw/S004/text.md 只写鹤庆甸南／甸北，无海东／挑花／宽檐
+R23-01,打开《海东服饰韵风月》,大理白族网（dalibaizu.com）,blocked,https://dalibaizu.com/forum.php?mod=viewthread&action=printable&tid=1066（连接超时 HTTP 000；m.dali8.net 镜像 HTTP 404）,原页无法访问；索引片段未取作逐字引文
+R23-01,打开州政府《白族服饰》（2026-04-07）,大理白族自治州人民政府,not_found,https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html（HTTP 200）,「大理海东挖色服饰」仅图注；正文无目标句
+R23-01,打开《白族服饰》词条,百度百科,blocked,https://baike.baidu.com/item/%E7%99%BD%E6%97%8F%E6%9C%8D%E9%A5%B0/1209871（HTTP 403 百度安全验证）,索引有「鼓钉帽」名称级；未能打开，未取
+R23-01-APP,打开《白族服饰精品展6月13日在云南省博物馆开展》,昆明信息港,found,https://www.kunming.cn/news/c/2020-06-09/12968995.shtml（HTTP 200）,得附行「海东老年赶会服」逐字原句；非 EW31／EW32 目标句
+R23-01-APP,打开《白族服饰精品展》,春城文艺（ccwy.kunming.cn）,found,http://ccwy.kunming.cn/c/2020-06-09/3572659.shtml（HTTP 200）,附行同句逐字一致
+R23-01-APP,打开《白族服饰精品展将在云南省博物馆启幕》,云南网民族频道,not_found,https://minzu.yunnan.cn/system/2020/06/09/030705352.shtml（HTTP 200）,仅图注「海东老年赶会服」，无文字展签
+R23-01,检索式：「鹤庆甸南与甸北白族服饰的差异」,公开搜索索引（web_search）,not_found,未见可读全文镜像,题名与库内摘录均落鹤庆，不涉海东
+R23-01,打开 360 百科《白族服饰》旧链,360百科,blocked,https://baike.so.com/doc/5988992-6201959.html（HTTP 200「无法找到此ID对应的词条信息」）,URL 失效，未取
+R23-02,检索式：「洱源 腊坪 白族 新娘服 多层挑花 绒球 包头」「多层挑花带绒球包头」,公开搜索索引（web_search）,found,命中昆明信息港、春城文艺、云南网、微信转载,命中在册原句；看是否有底色／层数／动词／绒球数／尺寸
+R23-02,打开《白族服饰精品展6月13日在云南省博物馆开展》,昆明信息港,found,https://www.kunming.cn/news/c/2020-06-09/12968995.shtml（HTTP 200）,逐字原句；无底色、无具体层数、无缠法动词、无绒球数、无缠后尺寸
+R23-02,打开《白族服饰精品展》（S035 原 URL）,春城文艺／昆明市文联（wl.km.gov.cn）,found,http://wl.km.gov.cn/c/2020-06-09/3572659.shtml（HTTP 200；与 ccwy 同页）,逐字一致；确认无新增
+R23-02,打开《白族服饰精品展将在云南省博物馆启幕》,云南网民族频道,not_found,https://minzu.yunnan.cn/system/2020/06/09/030705352.shtml（HTTP 200）,只有图注「洱源腊坪白族新娘服 云南省博物馆 供图」及通用介绍，无展签句
+R23-02,检索式：「洱源腊坪白族妇女服饰」「洱源 腊坪 白族 妇女 服饰 张仁明」,公开搜索索引（web_search）,blocked,命中微信文章《民族服饰｜白族服饰》（两号）,只读索引；正文被验证码拦截，未取
+R23-02,打开《民族服饰｜白族服饰》等微信转载,微信公众平台,blocked,HTTP 200 跳转验证码页「环境异常」,未读正文；索引片段含「洱源腊坪白族妇女服饰」「婚后改缠黑色尖包头」等，归属未核、未引
+R23-02,检索式：「云南省博物馆 蝴蝶泉边好梳妆 官网」「site:ynmuseum.org 腊坪」,公开搜索索引（web_search）,not_found,未检出省博官网腊坪藏品／展品说明页,只查到云南网／昆明信息港／微信转载
+R23-02,检索式：「洱源 腊坪 白族 服饰 非遗」「洱源县 西山乡 腊坪村 白族 服饰 包头」「腊坪 挑花 层 颜色」,公开搜索索引（web_search）,not_found,0 条新增,无底色／层数／缠法／绒球数／尺寸
+R23-03,检索式：「央视 洱海东岸 妇女 梳 凤点头」「洱海东岸妇女梳凤点头」,公开搜索索引（web_search）,found,命中 https://www.cctv.cn/lm/121/14/21629.html 与旧链 https://www.cctv.com/geography/mfms/20010627/266.html,找到央视通述页；未见同名视频页
+R23-03,打开《白族男女崇尚白色》,央视网（cctv.cn/lm/121/14/21629.html）,found,https://www.cctv.cn/lm/121/14/21629.html（HTTP 200，GBK）,逐字原句；只到「洱海东岸妇女」，未点名挖色；无层数／尺寸
+R23-03,打开旧链《白族男女崇尚白色》,央视网国家地理旧链（cctv.com/geography/mfms/20010627/266.html）,blocked,HTTP 404,旧链失效
+R23-03,检索式：「挖色 白族 妇女 凤点头 丝网 绣花巾 黑布包头」「挖色 凤点头 央视 报道」,公开搜索索引（web_search）,not_found,无点名挖色原文；多站只转「洱海东部／东岸」句,地名不推村，不能落挖色
+R23-03,打开《白族服饰》词条,百度百科,blocked,https://baike.baidu.com/item/%E7%99%BD%E6%97%8F%E6%9C%8D%E9%A5%B0/1209871（HTTP 403 百度安全验证）,索引有近句（洱海东部地区…），未能打开，未取
+R23-03,读分支台账 open_questions,本库 02-form/branches/dali-wase.yaml,not_found,02-form/branches/dali-wase.yaml,只记「央视报道＋实拍，未取得原文 URL」；本轮补上央视原页 URL
+R23-04,检索式：「兰坪 白族 打包头 线帽」「中老年妇女打包头，或戴线帽」,公开搜索索引（web_search）,found,命中快懂百科与微信《兰坪•民族团结丨(民族) 白族》,找到词条与微信线索
+R23-04,检索式：「中老年打包头或线帽」「服饰已大幅淡化」,公开搜索索引（web_search）,not_found,0 条原样命中,「服饰已大幅淡化」为库内要述，不是公开原句
+R23-04,检索式：「兰坪白族普米族自治县 快懂百科」,公开搜索索引（web_search）,found,https://www.baike.com/wikiid/7281613135030419517,命中词条
+R23-04,打开《兰坪白族普米族自治县》词条,快懂百科（baike.com）,found,https://www.baike.com/wikiid/7281613135030419517（HTTP 200）,逐字原句；参考条目 [61] 指向兰坪在线微信 2023-09-27
+R23-04,打开《兰坪•民族团结丨(民族) 白族》,微信公众号（兰坪在线）,blocked,https://mp.weixin.qq.com/s/EekWf-lUCChIFjt0YOt_4Q（HTTP 200 跳转验证码「环境异常」）,未读正文，未取作逐字引文
+R23-04,打开《怒江兰坪•民族团结丨(民族) 白族》,微信公众号（转载号）,blocked,https://mp.weixin.qq.com/s?__biz=MzA4NzgxMDEwNg==&mid=2649695319&idx=5&sn=682d760ecf8dc8d6b3f1e0f2d34d4a10（HTTP 200 验证码「环境异常」）,未读正文，未取
+R23-04,打开《兰坪白族普米族自治县》,百度百科／wapbaike,blocked,https://baike.baidu.com/item/%E5%85%B0%E5%9D%AA%E7%99%BD%E6%97%8F%E6%99%AE%E7%B1%B3%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8E%BF（HTTP 403 百度安全验证；wapbaike HTTP 200 但无目标正文）,未取
+R23-04,检索式：site:lanping.gov.cn 白族 服饰 打包头／线帽；兰坪县 志 白族 服饰,公开搜索索引（web_search）,not_found,兰坪县政府网及公开志书正文未检出该句,未找到公开可读县志／民族志原页
+R23-04,检索式：「江头河村志 线帽 女头帕」,公开搜索索引（web_search）,found,百度百科《江头河村志》目录含「一、男衣：对襟汗褐、线帽」「二、女头帕…」,仅为目录线索，百度 403 未打开；未取，留作后续

@@ -1,0 +1,18 @@
+抓取日期: 2027-01-01
+URL | HTTP | 结果
+https://www.cctv.cn/lm/121/14/21629.html | 200 | 可读（GBK）；逐字原句
+https://www.cctv.com/geography/mfms/20010627/266.html | 404 | 旧链失效
+https://www.kunming.cn/news/c/2020-06-09/12968995.shtml | 200 | 可读；腊坪原句＋海东老年赶会服原句
+http://ccwy.kunming.cn/c/2020-06-09/3572659.shtml | 200 | 可读；同上
+https://minzu.yunnan.cn/system/2020/06/09/030705352.shtml | 200 | 可读；仅图注
+https://www.baike.com/wikiid/7281613135030419517 | 200 | 可读；兰坪词条原句
+https://www.baike.com/wikiid/7281613135030419517 (原始来源链接) https://mp.weixin.qq.com/s/EekWf-lUCChIFjt0YOt_4Q | 200→验证码 | 环境异常，未读正文
+https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886790038327296/content_1968886790038327296.html | 200 | 可读；无目标句
+https://www.dali.gov.cn/dlzrmzf/c100008/pc/content/1968886760053248000/content_1968886760053248000.html | 200 | 可读；海东挖色仅图注
+https://view.inews.qq.com/k/20260108A025ZP00 | 200→news.qq.com | 可读；无「海东／鼓钉帽」
+https://www.chinaqikan.com/thesis/view/3804203 | 200 | 安全访问确认页，未读正文
+https://dalibaizu.com/forum.php?mod=viewthread&action=printable&tid=1066 | 000 | 连接超时
+https://baike.baidu.com/item/白族服饰/1209871 | 403 | 百度安全验证
+https://baike.baidu.com/item/兰坪白族普米族自治县 | 403 | 百度安全验证
+https://baike.so.com/doc/5988992-6201959.html | 200 | 「无法找到此ID对应词条」
+http://wl.km.gov.cn/c/2020-06-09/3572659.shtml | 200 | 可读；S035 原 URL，与春城文艺同文，腊坪句及海东老年赶会服句逐字一致

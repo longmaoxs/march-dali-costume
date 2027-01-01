@@ -1,0 +1,9 @@
+URL: https://www.baike.com/wikiid/7281613135030419517
+HTTP 200；页面标题：兰坪白族普米族自治县-快懂百科；小节：民族服饰 > 白族
+抓取日期: 2027-01-01
+
+逐字原句：
+男性及青年妇女服饰现与汉族无异，中老年妇女打包头，或戴线帽，上身穿大襟衣或右衽长袖短衣，外罩灯芯绒或毛料领褂，或对襟绾边领褂，腰系布带和花边花衿围腰，爱被披绵羊皮披风。传统服饰除在节日、舞台表演或边远山区中老年妇女穿着外，大部分人穿着与时代无异。
+
+页面内参考条目（引用号 61 对应节点 ln0jpebd1ph4；原始参考 URL 与字段，逐字片段）：
+"URL":"https://mp.weixin.qq.com/s/EekWf-lUCChIFjt0YOt_4Q","AuthorList":[""],"Title":"兰坪•民族团结丨(民族) 白族","WebsiteName":"兰坪在线微信公众平台","ReferenceDate":"2023-09-27","NodeIDList":["ln0jooyxxo3","ln0jpebd1ph4"],"ReferenceID":"ln0jooyrqc7","ImageList":[]},{"Type":1,"URL":"https://mp.weixin.qq.com/s/az3hsJeIN8D2kGSv9YWHGg","AuthorList":[""],
