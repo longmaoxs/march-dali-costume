@@ -1,0 +1,36 @@
+cell_no,branch_id,支系,部件,现状态,现证据条数,现轴型,本轮可落句数,本轮命中轴,建议
+diannan-apron,diannan,甸南（鹤庆·金墩）,围腰,可定,9,量目型＋枚举型,1,AP-1（枚举）,补句不抬
+diannan-jacket,diannan,甸南（鹤庆·金墩）,上衣,可定,21,量目型＋枚举型,1,JA-1／JA-3（枚举）,补句不抬
+diannan-headwrap,diannan,甸南（鹤庆·金墩）,头帕,零,0,—,1,,**不补**（帽≠帕）
+diannan-trousers,diannan,甸南（鹤庆·金墩）,下装,可定,7,枚举型,1,TR-1／TR-2（枚举）,补句不抬
+diannan-shoes,diannan,甸南（鹤庆·金墩）,鞋履,可定,9,枚举型,1,SH-1（枚举）,补句不抬
+zhoucheng-apron,zhoucheng,周城（大理）,围腰,可定,6,量目型,1,AP-1（枚举）,补句不抬
+zhoucheng-jacket,zhoucheng,周城（大理）,上衣,可定,6,枚举型,1,JA-1／JA-3（枚举）,补句不抬
+zhoucheng-headwrap,zhoucheng,周城（大理）,头帕,可定,6,枚举型,1,HW-2（枚举）,补句不抬
+zhoucheng-trousers,zhoucheng,周城（大理）,下装,可定,6,枚举型,1,TR-1（枚举）,补句不抬
+zhoucheng-shoes,zhoucheng,周城（大理）,鞋履,可定,4,枚举型,1,SH-1／SH-2（枚举）,补句不抬
+jinhua-apron,jinhua,金华（剑川）,围腰,半可定,5,—,1,AP-1（枚举）,补句不抬
+jinhua-jacket,jinhua,金华（剑川）,上衣,半可定,3,—,1,JA-1（枚举）,补句不抬
+jinhua-headwrap,jinhua,金华（剑川）,头帕,只有名,2,—,1,HW-1（枚举）,补句不抬
+jinhua-trousers,jinhua,金华（剑川）,下装,只有名,4,—,1,TR-1（枚举）,补句不抬
+jinhua-shoes,jinhua,金华（剑川）,鞋履,可定,5,枚举型,1,SH-2（枚举）,补句不抬
+eryuan-laping-apron,eryuan-laping,洱源腊坪,围腰,半可定,1,—,1,AP-1（枚举）,补句不抬
+eryuan-laping-jacket,eryuan-laping,洱源腊坪,上衣,半可定,1,—,1,JA-1（枚举）,补句不抬
+eryuan-laping-headwrap,eryuan-laping,洱源腊坪,头帕,只有名,1,—,1,HW-1／HW-2（枚举）,补句不抬
+eryuan-laping-trousers,eryuan-laping,洱源腊坪,下装,只有名,1,—,1,TR-1（枚举）,补句不抬
+eryuan-laping-shoes,eryuan-laping,洱源腊坪,鞋履,零,0,—,1,SH-1／SH-2（枚举）,建议只登记，维持零
+dali-haidong-apron,dali-haidong,大理海东,围腰,零,0,—,1,AP-1（枚举）,建议只登记，维持零
+dali-haidong-jacket,dali-haidong,大理海东,上衣,零,0,—,1,JA-1（枚举）,建议 零→半可定
+dali-haidong-headwrap,dali-haidong,大理海东,头帕,只有名,2,—,1,HW-1（枚举）,补句不抬
+dali-haidong-trousers,dali-haidong,大理海东,下装,零,0,—,1,TR-1（枚举）,建议 零→半可定
+dali-haidong-shoes,dali-haidong,大理海东,鞋履,半可定,2,—,1,SH-1（枚举）,补句不抬
+dali-shangguan-apron,dali-shangguan,大理上关／双廊,围腰,只有名,1,—,1,AP-1（枚举）,补句不抬
+dali-shangguan-jacket,dali-shangguan,大理上关／双廊,上衣,半可定,2,—,1,JA-1（枚举）,补句不抬
+dali-shangguan-headwrap,dali-shangguan,大理上关／双廊,头帕,半可定,3,—,1,,不补（帽）
+dali-shangguan-trousers,dali-shangguan,大理上关／双廊,下装,可定,1,枚举型,1,TR-1（枚举）,补句不抬
+dali-shangguan-shoes,dali-shangguan,大理上关／双廊,鞋履,只有名,1,—,1,SH-1／SH-2（枚举）,补句不抬
+binchuan-apron,binchuan,宾川（含萂村）,围腰,半可定,2,—,1,,无句
+binchuan-jacket,binchuan,宾川（含萂村）,上衣,可定,3,枚举型,1,JA-1（枚举）,补句不抬
+binchuan-headwrap,binchuan,宾川（含萂村）,头帕,只有名,4,—,1,,**不补**（勒子≠帕）
+binchuan-trousers,binchuan,宾川（含萂村）,下装,可定,3,枚举型,1,TR-1（枚举）,补句不抬
+binchuan-shoes,binchuan,宾川（含萂村）,鞋履,半可定,4,—,1,SH-2（枚举）,补句不抬
